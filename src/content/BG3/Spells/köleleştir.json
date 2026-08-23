@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Köleleştir",
+    "en": "Enthrall"
+  },
+  "adresParçası": {
+    "tr": "köleleştir",
+    "en": "enthrall"
+  },
+  "özet": {
+    "tr": "Bir yaratığın çevresel görüşünü kısıtlayıp sana bakmaya zorlarsın.",
+    "en": "Reduce a creature's peripheral vision and make it look at you."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/köleleştir.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "6 m",
+    "en": "6 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "ozan",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

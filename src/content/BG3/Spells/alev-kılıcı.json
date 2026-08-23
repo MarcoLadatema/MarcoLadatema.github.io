@@ -1,0 +1,55 @@
+{
+  "ad": {
+    "tr": "Alev Kılıcı",
+    "en": "Flame Blade"
+  },
+  "adresParçası": {
+    "tr": "alev-kılıcı",
+    "en": "flame-blade"
+  },
+  "özet": {
+    "tr": "Eline 3d6 Ateş hasarı veren ve 3 m yarıçapına parlak ışık, 6 m yarıçapına loş ışık saçan ateşten bir eğri kılıç çağırırsın.",
+    "en": "Conjure a flaming scimitar in your hand that deals 3d6 Fire damage and sheds bright light in a 3 m radius and dim light in a 6 m radius."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/alev-kılıcı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "yıkım",
+  "kullanımSüresi": "bonus-eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "ateş",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Her 2 seviyede fazladan 1d6 Ateş hasarı verir.",
+    "en": "Deals an additional 1d6 Fire damage per 2 levels."
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/barbar-1.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "barbar",
+  "altSınıf": null,
+  "seviye": 1,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Hiddet",
+        "en": "Rage"
+      },
+      "açıklama": {
+        "tr": "Hiddet özelliğini kullanabilirsin.",
+        "en": "You can use the Rage feature."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Zırhsız Savunma",
+        "en": "Unarmoured Defence"
+      },
+      "açıklama": {
+        "tr": "Bedenin zırh gibi dayanıklı. Zırh giymezken Dayanıklılık Etkenin Zırh Sınıfına eklenir.",
+        "en": "Your body is as resilient as any armour. While not wearing armour, you add your Constitution Modifier to your Armour Class."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 yetenek seç",
+        "en": "Choose 2 skills"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yeterlilik"
+    }
+  ],
+  "büyüYuvaları": null
+}

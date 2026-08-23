@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/düzenbaz-11.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "düzenbaz",
+  "altSınıf": null,
+  "seviye": 11,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Güvenilir Yetenek",
+        "en": "Reliable Talent"
+      },
+      "açıklama": {
+        "tr": "Yeterli olduğun bir Yetenekle Kabiliyet Denemesi yaptığında zarda gelebilecek en düşük sonuç 10 olur.",
+        "en": "When you make an Ability Check with a Skill you are Proficient with, the lowest result you can roll on the die is 10."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "İyiyi ve Kötüyü Defet",
+    "en": "Dispel Evil And Good"
+  },
+  "adresParçası": {
+    "tr": "iyiyi-ve-kötüyü-defet",
+    "en": "dispel-evil-and-good"
+  },
+  "özet": {
+    "tr": "Garabetler, semaviler, elementaller, feyler, zebaniler ve hortlaklar sana karşı attıkları Saldırı Zarlarına Dezavantaj alır.",
+    "en": "Aberrations, celestials, elementals, fey, fiends, and undead have Disadvantage on Attack Rolls against you."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/iyiyi-ve-kötüyü-defet.png",
+  "patchSürümü": "patch-8",
+  "seviye": 5,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Seferci Gömleği",
+    "en": "Crusader's Mantle"
+  },
+  "adresParçası": {
+    "tr": "seferci-gömleği",
+    "en": "crusaders-mantle"
+  },
+  "özet": {
+    "tr": "Seni ve yakınındaki müttefiklerini cesaretlendiren kutsal bir güç yayar. Senin ve müttefiklerinin silah saldırıları ekstra 1d4 Işıltı hasarı verir.",
+    "en": "Radiate a holy power that emboldens you and nearby allies. You and your allies' weapon attacks deal an additional 1d4 Radiant damage."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/seferci-gömleği.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "ozan",
+    "paladin",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

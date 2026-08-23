@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Otiluke'un Dirençli Küresi",
+    "en": "Otiluke's Resilient Sphere"
+  },
+  "adresParçası": {
+    "tr": "otilukeun-dirençli-küresi",
+    "en": "otilukes-resilient-sphere"
+  },
+  "özet": {
+    "tr": "Bir hedefi parlak bir güç küresinin içine hapsedersin, ona hedeflenen her türlü hasarı ve büyülü etkiyi engellersin.",
+    "en": "Enclose a target in a sphere of shimmering force, blocking all incoming damage and spell effects."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/otilukeun-dirençli-küresi.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "9 m",
+    "en": "9 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

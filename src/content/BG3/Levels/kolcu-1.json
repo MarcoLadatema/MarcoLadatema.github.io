@@ -1,0 +1,43 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/kolcu-1.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "altSınıf": null,
+  "seviye": 1,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "3 yetenek seç",
+        "en": "Choose 3 skills"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yeterlilik"
+    },
+    {
+      "ad": {
+        "tr": "1 özellik seç",
+        "en": "Choose 1 feature"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 özellik seç",
+        "en": "Choose 1 feature"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Kutsal Alev",
+    "en": "Sacred Flame"
+  },
+  "adresParçası": {
+    "tr": "kutsal-alev",
+    "en": "sacred-flame"
+  },
+  "özet": {
+    "tr": "Bir hedefi alevsi bir parlaklıkla sararsın.",
+    "en": "Engulf a target in a flame-like radiance."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kutsal-alev.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "ışıma",
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "ozan",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

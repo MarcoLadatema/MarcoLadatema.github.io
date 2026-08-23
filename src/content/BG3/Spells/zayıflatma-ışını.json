@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Zayıflatma Işını",
+    "en": "Ray of Enfeeblement"
+  },
+  "adresParçası": {
+    "tr": "zayıflatma-ışını",
+    "en": "ray-of-enfeeblement"
+  },
+  "özet": {
+    "tr": "Bir düşmanı zayıflatırsın: Kuvvet kullanan silah saldırılarıyla yarı hasar verir.",
+    "en": "Weaken a foe: they deal half damage with weapon attacks using Strength."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/zayıflatma-ışını.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "ruhban",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

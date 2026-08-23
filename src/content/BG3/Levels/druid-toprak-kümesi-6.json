@@ -1,0 +1,43 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/druid-toprak-kümesi-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "druid",
+  "altSınıf": "druid-toprak-kümesi",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Diyarı Aşmak: Zorlu Arazi",
+        "en": "Land's Stride: Difficult Terrain"
+      },
+      "açıklama": {
+        "tr": "Yabanda hareket etme konusunda biz uzman oldun. Zorlu Arazi artık seni yavaşlatmaz.",
+        "en": "You have become an expert at moving through the wilderness. Difficult Terrain no longer slows you down."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Diyarı Aşmak: Bitkiler",
+        "en": "Land's Stride: Plants"
+      },
+      "açıklama": {
+        "tr": "Yabanda hareket etme konusunda biz uzman oldun. Dikenli, iğneli ya da benzer tehlikeler artık sana zarar vermez.",
+        "en": "You have become an expert at moving through the wilderness. Plant-based surfaces with thorns, spines, or similar hazards no longer harm you."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Diyarı Aşmak: Avantaj",
+        "en": "Land's Stride: Advantage"
+      },
+      "açıklama": {
+        "tr": "Yabanda ilerlemek konusunda bir uzman hâline geldin. Senin hareketini kısıtlamak için büyü yoluyla yaratılmış bitkilere karşı attığın Kurtarma Atışlarında Avantaj sahibisin.",
+        "en": "You have become an expert at moving through the wilderness. You have Advantage on Saving Throws against plants that are magically created to impede your movement."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

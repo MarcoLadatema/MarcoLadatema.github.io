@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/keşiş-ayyaş-ustanın-ekolü-4.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "keşiş",
+  "altSınıf": "keşiş-ayyaş-ustanın-ekolü",
+  "seviye": 4,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Parti Hayatı",
+        "en": "Life of the Party"
+      },
+      "açıklama": {
+        "tr": "Sarhoş Eden Darbe her vurduğunda keşiş Parti Hayatı kazanır, bu da Zırh Sınıfını ve Saldırı Zarlarını Sarhoş hedeflere karşı artırır.",
+        "en": "Every time Intoxicating Strike hits, the monk gains Life of the Party, which increases Armour Class and Attack Rolls against Drunk targets."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

@@ -1,0 +1,23 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sehhar-2.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sehhar",
+  "altSınıf": null,
+  "seviye": 2,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "2 özellik seç",
+        "en": "Choose 2 features"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": [
+    2
+  ]
+}

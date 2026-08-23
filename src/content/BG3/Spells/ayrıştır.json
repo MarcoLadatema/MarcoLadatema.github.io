@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Ayrıştır",
+    "en": "Disintegrate"
+  },
+  "adresParçası": {
+    "tr": "ayrıştır",
+    "en": "disintegrate"
+  },
+  "özet": {
+    "tr": "Hedef Çeviklik Kurtarma Atışını başaramazsa ve 10d6+40 Güç hasarı, sağlık puanını 0'a indirirse bir kül yığınına dönüşür.",
+    "en": "If the target fails a Dexterity Saving Throw, and the 10d6+40 Force damage reduces it to 0 hit points, it disintegrates into a crumbly ash."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/ayrıştır.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "9 m",
+    "en": "9 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "güç",
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

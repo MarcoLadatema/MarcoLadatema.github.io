@@ -1,0 +1,51 @@
+{
+  "ad": {
+    "tr": "Kör Eden Çarpma",
+    "en": "Blinding Smite"
+  },
+  "adresParçası": {
+    "tr": "kör-eden-çarpma",
+    "en": "blinding-smite"
+  },
+  "özet": {
+    "tr": "Bir semavi alev çağır ve hedefini ihtimale bağlı olarak Kör Et.",
+    "en": "Evoke a heavenly flare and possibly Blind your target."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kör-eden-çarpma.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Yakın dövüş silahı menzili",
+    "en": "Melee weapon range"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": "ışıma",
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "paladin"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

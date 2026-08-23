@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Böcek Sürüsü",
+    "en": "Insect Plague"
+  },
+  "adresParçası": {
+    "tr": "böcek-sürüsü",
+    "en": "insect-plague"
+  },
+  "özet": {
+    "tr": "Çekirgeler menzilleri içerisindeki herkese saldırırlar, bölgeyi Zorlu Arazi hâline getirirler ve Tespit Denemelerine Dezavantaj verirler.",
+    "en": "Locusts attack everyone within range, make the area Difficult Terrain, and impose Disadvantage on Perception Checks."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/böcek-sürüsü.png",
+  "patchSürümü": "patch-8",
+  "seviye": 5,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "zehir",
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d10 Delme hasarı verir.",
+    "en": "Deals an additional 1d10 Piercing damage per level."
+  },
+  "sınıflar": [
+    "druid",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

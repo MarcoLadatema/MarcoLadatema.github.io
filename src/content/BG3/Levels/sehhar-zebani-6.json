@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sehhar-zebani-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sehhar",
+  "altSınıf": "sehhar-zebani",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Karanlık Olanın Kendi Şansı",
+        "en": "Dark One's Own Luck"
+      },
+      "açıklama": {
+        "tr": "Kaderini değiştirmesi için Hamini çağır ve bir Kabiliyet Denemesine bir 1z10 ekle.",
+        "en": "Call on your patron to change your fate and add a 1d10 to an Ability Check."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

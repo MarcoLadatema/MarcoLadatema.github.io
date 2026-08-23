@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Bitki Büyüt",
+    "en": "Plant Growth"
+  },
+  "adresParçası": {
+    "tr": "bitki-büyüt",
+    "en": "plant-growth"
+  },
+  "özet": {
+    "tr": "Yerden otların çıkmasını ve alanı doldurmasını sağlarsın. Otların üstünde yürüyen yaratıkların hareket hızları dörtte bire düşer.",
+    "en": "Make weeds burst from the ground and smother the area. Creatures moving through the weeds have their movement speed quartered."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/bitki-büyüt.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "druid",
+    "kolcu",
+    "ozan",
+    "paladin",
+    "ruhban",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

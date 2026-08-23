@@ -1,11 +1,11 @@
 {
-  "tr": {
-    "ad": "LimanKorku",
-    "açıklama": "Korku türünde Unity oyunu."
+  "ad": {
+    "tr": "LimanKorku",
+    "en": "LimanKorku"
   },
-  "en": {
-    "ad": "LimanKorku",
-    "açıklama": "A horror genre Unity game."
+  "açıklama": {
+    "tr": "Korku türünde Unity oyunu.",
+    "en": "A horror genre Unity game."
   },
   "kategori": "oyun",
   "durum": "rafa-kaldirildi",

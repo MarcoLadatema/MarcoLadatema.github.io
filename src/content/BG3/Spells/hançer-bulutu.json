@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Hançer Bulutu",
+    "en": "Cloud of Daggers"
+  },
+  "adresParçası": {
+    "tr": "hançer-bulutu",
+    "en": "cloud-of-daggers"
+  },
+  "özet": {
+    "tr": "İçinde kalan herkese saldıran bir hançer bulutu çağırırsın.",
+    "en": "Conjure a cloud of spinning daggers that attack anyone inside."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/hançer-bulutu.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "kesici",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 2d4 Kesme hasarı verir.",
+    "en": "Deals an additional 2d4 Slashing damage per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

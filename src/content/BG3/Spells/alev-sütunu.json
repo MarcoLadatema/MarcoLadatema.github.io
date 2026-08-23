@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Alev Sütunu",
+    "en": "Flame Strike"
+  },
+  "adresParçası": {
+    "tr": "alev-sütunu",
+    "en": "flame-strike"
+  },
+  "özet": {
+    "tr": "İlahi bir ateş sütunu, hakarete uğramış meleklerin gazabı gibi göklerden kükreyerek yağar.",
+    "en": "Make a pillar of divine fire roar down from the heavens like the wrath of affronted angels."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/alev-sütunu.png",
+  "patchSürümü": "patch-8",
+  "seviye": 5,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "ışıma",
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d6 Ateş hasarı ve 1d6 Işıltı hasarı verir.",
+    "en": "Deals an additional 1d6 Fire damage and 1d6 Radiant damage per level."
+  },
+  "sınıflar": [
+    "ruhban",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

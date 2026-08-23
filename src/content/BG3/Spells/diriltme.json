@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Diriltme",
+    "en": "Revivify"
+  },
+  "adresParçası": {
+    "tr": "diriltme",
+    "en": "revivify"
+  },
+  "özet": {
+    "tr": "Bir yoldaşı diriltirsin. 1 sağlık puanıyla hayata geri dönerler.",
+    "en": "Revive a companion. They return to life with 1 hit point."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/diriltme.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "9 m",
+    "en": "9 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "ozan",
+    "paladin",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

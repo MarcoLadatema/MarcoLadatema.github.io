@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Işık Âlemi",
+    "en": "Light Domain"
+  },
+  "adresParçası": {
+    "tr": "ışık-âlemi",
+    "en": "light-domain"
+  },
+  "özet": {
+    "tr": "Işık Âlemi adaletin, ihtişamın ve ezeli ateşin ilahları tarafından bahşedilir. Karanlığı defeden ve hortlaklara zarar veren büyüler sunar.",
+    "en": "Gods of primordial flame bathe you in resplendent light, providing magics to dispel darkness and immolate enemies."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/ruhban-ışık-âlemi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

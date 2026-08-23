@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "İntikam Düsturu",
+    "en": "Oath of Vengeance"
+  },
+  "adresParçası": {
+    "tr": "intikam-düsturu",
+    "en": "oath-of-vengeance"
+  },
+  "özet": {
+    "tr": "Kendi saflığını bir kenara bırakarak en affedilmez günahları işleyenlere adalet dağıtıyor ve hataları düzeltiyorsun.",
+    "en": "You have set aside even your own purity to right wrongs and deliver justice to those who have committed the most grievous sins."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/paladin-intikam-düsturu.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "paladin",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

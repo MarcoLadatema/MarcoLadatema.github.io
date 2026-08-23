@@ -1,11 +1,11 @@
 {
-  "tr": {
-    "ad": "Baldur's Gate 3",
-    "açıklama": "Sınıflar, büyüler, eşyalar ve kalıcı güçlendirmeler için kapsamlı rehber."
+  "ad": {
+    "tr": "Baldur's Gate 3",
+    "en": "Baldur's Gate 3"
   },
-  "en": {
-    "ad": "Baldur's Gate 3",
-    "açıklama": "A comprehensive guide to classes, spells, items and permanent upgrades."
+  "açıklama": {
+    "tr": "Sınıflar, büyüler, eşyalar ve kalıcı güçlendirmeler için kapsamlı rehber.",
+    "en": "A comprehensive guide to classes, spells, items and permanent upgrades."
   },
   "ikon": "ti-sword",
   "durum": "hazırlanıyor",

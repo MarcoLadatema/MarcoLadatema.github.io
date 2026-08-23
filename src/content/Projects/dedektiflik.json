@@ -1,11 +1,11 @@
 {
-  "tr": {
-    "ad": "Dedektiflik",
-    "açıklama": "Dedektiflik türünde Unity oyunu."
+  "ad": {
+    "tr": "Dedektiflik",
+    "en": "Dedektiflik"
   },
-  "en": {
-    "ad": "Dedektiflik",
-    "açıklama": "A detective genre Unity game."
+  "açıklama": {
+    "tr": "Dedektiflik türünde Unity oyunu.",
+    "en": "A detective genre Unity game."
   },
   "kategori": "oyun",
   "durum": "rafa-kaldirildi",

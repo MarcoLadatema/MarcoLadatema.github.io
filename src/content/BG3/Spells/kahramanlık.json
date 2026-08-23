@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Kahramanlık",
+    "en": "Heroism"
+  },
+  "adresParçası": {
+    "tr": "kahramanlık",
+    "en": "heroism"
+  },
+  "özet": {
+    "tr": "Kendini ya da bir hedefi Korkma durumuna karşı bağışık yaparsın ve her tur 5 geçici can puanı kazanırsın.",
+    "en": "Make yourself or a target immune to Frightened and gain 5 temporary hit points each turn."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kahramanlık.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan bir hedefi etkiler.",
+    "en": "Affect an additional target per level."
+  },
+  "sınıflar": [
+    "ozan",
+    "paladin"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

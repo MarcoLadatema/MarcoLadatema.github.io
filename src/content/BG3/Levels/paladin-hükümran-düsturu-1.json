@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/paladin-hükümran-düsturu-1.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "paladin",
+  "altSınıf": "paladin-hükümran-düsturu",
+  "seviye": 1,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Hükümran Düsturu Doktrinleri",
+        "en": "Oath of the Crown Tenets"
+      },
+      "açıklama": {
+        "tr": "Hükümran Düsturu paladinleri şu doktrinlere biat eder: Kanun. Medeniyeti ve düzeni baki kıl. Sadakat. Sözün senettir; sadakat olmadan yeminlerin ve kanunların anlamı yoktur. Sorumluluk. Eylemlerinin sonuçlarıyla yüzleş, vazifeni ve yükümlülüklerini yerine getir.",
+        "en": "Oath of the Crown paladins abide by the following tenets: Law. Uphold civilisation and order. Loyalty. Your word is your bond; without loyalty, oaths and laws are meaningless. Responsibility. Deal with the consequences of your actions, and fulfill your duties and obligations."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

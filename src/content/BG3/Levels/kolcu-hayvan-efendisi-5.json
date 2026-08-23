@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/kolcu-hayvan-efendisi-5.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "altSınıf": "kolcu-hayvan-efendisi",
+  "seviye": 5,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Yoldaş Bağı",
+        "en": "Companion's Bond"
+      },
+      "açıklama": {
+        "tr": "Hayvan yoldaşınla aranızdaki bağ güçlenir. Senin Yeterlilik Bonusun onun Zırh Sınıfına eklenir ve hasar artar.",
+        "en": "The bond between you and your animal companion grows stronger. Your Proficiency Bonus is added to its Armour Class and damage rolls."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

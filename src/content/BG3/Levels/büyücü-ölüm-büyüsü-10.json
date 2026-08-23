@@ -1,0 +1,43 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-ölüm-büyüsü-10.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": "büyücü-ölüm-büyüsü",
+  "seviye": 10,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Ölümsüzlüğe Alışmış",
+        "en": "Inured to Undeath"
+      },
+      "açıklama": {
+        "tr": "Ölüm konusunda o kadar derine batmışsın ki Çürüme hasarına karşı Dirençlisin ve sağlık puanının maksimum değeri azaltılamaz.",
+        "en": "You have steeped yourself so completely in death that you are Resistant to Necrotic damage, and moreover your hit point maximum cannot be reduced."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 bazbüyü seç",
+        "en": "Choose 1 cantrip"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

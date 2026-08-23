@@ -1,0 +1,27 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sehhar-11.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sehhar",
+  "altSınıf": null,
+  "seviye": 11,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "1 Mistik Muamma seç",
+        "en": "Choose 1 Mystic Arcanum"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": [
+    0,
+    0,
+    0,
+    0,
+    3
+  ]
+}

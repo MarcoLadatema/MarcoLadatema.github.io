@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Hadar'ın Açlığı",
+    "en": "Hunger of Hadar"
+  },
+  "adresParçası": {
+    "tr": "hadarın-açlığı",
+    "en": "hunger-of-hadar"
+  },
+  "özet": {
+    "tr": "Bu kara kürenin içindeki yaratıklar Kör Olur ve turlarının sonunda ve başında hasar alırlar.",
+    "en": "Creatures within this black sphere are Blinded and take damage at the end of their turn and the start of their turn."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/hadarın-açlığı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "ozan",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-oluşturma-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": "büyücü-oluşturma",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Etkili Bazbüyü",
+        "en": "Potent Cantrip"
+      },
+      "açıklama": {
+        "tr": "Bazbüyülerinin tamamen savuşturulması daha zor hâle gelir. Bir yaratık senin bir bazbüyüne karşı yaptığı Kurtarma Atışını başarsa bile yine de bazbüyünün hasarının yarısını alır ama ekstra bir etkiye maruz kalmaz.",
+        "en": "Your cantrips become harder to evade entirely. When a creature succeeds its Saving Throw against one of your cantrips, it still takes half the cantrip's damage, but suffers no additional effects."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

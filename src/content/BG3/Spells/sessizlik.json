@@ -1,0 +1,61 @@
+{
+  "ad": {
+    "tr": "Sessizlik",
+    "en": "Silence"
+  },
+  "adresParçası": {
+    "tr": "sessizlik",
+    "en": "silence"
+  },
+  "özet": {
+    "tr": "Ses geçirmez bir küre yaratırsın. İçindeki herkes Susturulur ve Ses hasarına Bağışık olur.",
+    "en": "Create a sound-proof sphere. All within are Silenced and Immune to Thunder damage."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/sessizlik.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "yanılsama",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": true,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "druid",
+    "keşiş",
+    "kolcu",
+    "ozan",
+    "paladin",
+    "ruhban",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

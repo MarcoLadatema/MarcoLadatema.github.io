@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Kem Silahşör",
+    "en": "The Hexblade"
+  },
+  "adresParçası": {
+    "tr": "kem-silahşör",
+    "en": "the-hexblade"
+  },
+  "özet": {
+    "tr": "Gölgeyarı'ndaki gizemli bir varlıkla bir pakt yaparsın. Hamgölgeden bilinci olan silahlar yaratabilen bir güce erişim sağlarsın.",
+    "en": "You have made your pact with a mysterious entity from the Shadowfell - a force that manifests in sentient magic weapons carved from the stuff of shadow."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/sehhar-kem-silahşör.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sehhar",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

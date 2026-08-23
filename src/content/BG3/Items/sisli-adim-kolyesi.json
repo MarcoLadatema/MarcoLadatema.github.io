@@ -1,0 +1,69 @@
+{
+  "ad": {
+    "tr": "Sisli Adım Kolyesi",
+    "en": "Amulet of Misty Step"
+  },
+  "adresParçası": {
+    "tr": "sisli-adım-kolyesi",
+    "en": "amulet-of-misty-step"
+  },
+  "özet": {
+    "tr": "Büyü yapmayan karakterlere bonus eylemle ışınlanma kazandıran kolye.",
+    "en": "An amulet that grants non-casters a bonus action teleport."
+  },
+  "ikon": "/bg3/ikonlar/esyalar/sisli-adim-kolyesi.png",
+  "patchSürümü": "patch-8",
+  "tür": "kolye",
+  "nadirlik": "nadir",
+  "bulunduğuAct": 1,
+  "nerede": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "nasılAlınır": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "koşullar": {
+    "tr": "Yok",
+    "en": "None"
+  },
+  "kaçırılabilir": false,
+  "etkiler": [
+    {
+      "tr": "Sisli Adım büyüsünü bonus eylemle kullanma imkânı verir.",
+      "en": "Grants the ability to cast Misty Step as a bonus action."
+    }
+  ],
+  "ilişkiler": [
+    {
+      "tür": "büyü",
+      "kimlik": "sis-sıçraması",
+      "ilişkiTürü": "alternatif",
+      "açıklama": {
+        "tr": "Büyü yapan karakterler aynı etkiyi büyü yuvasıyla alır.",
+        "en": "Casters get the same effect through a spell slot."
+      }
+    }
+  ],
+  "avantaj": {
+    "tr": [
+      "Büyü yuvası harcamaz",
+      "Büyü yapmayan sınıflara hareket seçeneği verir"
+    ],
+    "en": [
+      "Consumes no spell slot",
+      "Gives non-casters a movement option"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Kolye yuvasını işgal eder",
+      "Kullanım sayısı sınırlıdır"
+    ],
+    "en": [
+      "Occupies the amulet slot",
+      "Has a limited number of uses"
+    ]
+  }
+}

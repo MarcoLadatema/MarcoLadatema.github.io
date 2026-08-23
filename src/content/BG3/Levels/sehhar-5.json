@@ -1,0 +1,36 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sehhar-5.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sehhar",
+  "altSınıf": null,
+  "seviye": 5,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Derin Pakt",
+        "en": "Deepened Pact"
+      },
+      "açıklama": {
+        "tr": "Hizmetinden memnun kalan dünya dışı hamin paktına yeni nimetler ekledi. Kılıç Paktı: Pakt silahınla bir Ekstra Saldırı kazanırsın. Zincir Paktı: Evcilin bir Ekstra Saldırı kazanır. Kadim Cilt Paktı: Her uzun dinlenme başına bir kez Ölü Hareketlendir, Hızlandırve Yıldırım Çağır büyülerini yapabilirsin.",
+        "en": "Pleased with your service, your otherworldly patron added new boons to the terms of your pact. Pact of the Blade: You gain an Extra Attack with your pact weapon. Pact of the Chain: Your familiar gains an Extra Attack. Pact of the Tome: You can cast Animate Dead, Haste, and Call Lightning once each per Long Rest."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 özellik seç",
+        "en": "Choose 1 feature"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": [
+    0,
+    0,
+    2
+  ]
+}

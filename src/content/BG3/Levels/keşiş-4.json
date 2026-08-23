@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/keşiş-4.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "keşiş",
+  "altSınıf": null,
+  "seviye": 4,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Yavaş Düşüş",
+        "en": "Slow Fall"
+      },
+      "açıklama": {
+        "tr": "Düştüğünde reaksiyonunu kullanıp Düşme hasarına Direnç kazanabilirsin.",
+        "en": "When you fall, you can use your reaction to gain Resistance to Falling damage."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Marifet",
+        "en": "Feat"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yetenek-puanı"
+    }
+  ],
+  "büyüYuvaları": null
+}

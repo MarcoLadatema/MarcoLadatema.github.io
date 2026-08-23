@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Çelik Şakıtan",
+    "en": "Bladesinging"
+  },
+  "adresParçası": {
+    "tr": "çelik-şakıtan",
+    "en": "bladesinging"
+  },
+  "özet": {
+    "tr": "Büyücülüğün ve kılıç dansının bir ustası olarak bir savaşçının zarif manevralarıyla bir büyücünün yıkıcı büyülerini birleştirirsin.",
+    "en": "A master of wizardry and swordplay, you combine the elegant manoeuvres of a warrior with the devastating magics of a mage."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/büyücü-çelik-şakıtan.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

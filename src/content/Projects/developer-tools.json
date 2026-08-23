@@ -1,11 +1,11 @@
 {
-  "tr": {
-    "ad": "Developer Tools",
-    "açıklama": "Unity geliştiricileri için bir düzine editör aracı sunan eklenti paketi."
+  "ad": {
+    "tr": "Developer Tools",
+    "en": "Developer Tools"
   },
-  "en": {
-    "ad": "Developer Tools",
-    "açıklama": "A plugin package offering a dozen editor tools for Unity developers."
+  "açıklama": {
+    "tr": "Unity geliştiricileri için bir düzine editör aracı sunan eklenti paketi.",
+    "en": "A plugin package offering a dozen editor tools for Unity developers."
   },
   "kategori": "eklenti",
   "durum": "gelistiriliyor",

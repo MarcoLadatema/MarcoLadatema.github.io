@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sihirbaz-fırtına-sihirbazı-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sihirbaz",
+  "altSınıf": "sihirbaz-fırtına-sihirbazı",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Fırtınanın Kalbi",
+        "en": "Heart of the Storm"
+      },
+      "açıklama": {
+        "tr": "1. Seviye veya daha üzeri Ses hasarı ya da Yıldırım hasarı veren bir büyü yaptığında ufak, bölgesel bir fırtınaya sebep olursun. 6 m içerisinde bulunan bütün düşmanlar [1] ya da [3] alır.",
+        "en": "When you cast a spell of Level 1 or higher that deals Lightning or Thunder damage, you cause a small, local storm. All enemies within 6 m take [1] or [3]."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Fırtınanın Kalbi: Direnç",
+        "en": "Heart of the Storm: Resistance"
+      },
+      "açıklama": {
+        "tr": "Yıldırım hasarına ve Ses hasarına karşı Dirençlisin.",
+        "en": "You are Resistant to Lightning and Thunder damage."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

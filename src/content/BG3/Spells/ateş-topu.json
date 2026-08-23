@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Ateş Topu",
+    "en": "Fireball"
+  },
+  "adresParçası": {
+    "tr": "ateş-topu",
+    "en": "fireball"
+  },
+  "özet": {
+    "tr": "Parmaklarından, temas hâlinde patlayan ve çevresindeki her şeyi tutuşturan parlak bir alev ateşlersin.",
+    "en": "Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/ateş-topu.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "ateş",
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "keşiş",
+    "ozan",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

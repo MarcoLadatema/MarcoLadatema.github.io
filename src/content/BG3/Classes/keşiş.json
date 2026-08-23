@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Keşiş",
+    "en": "Monk"
+  },
+  "adresParçası": {
+    "tr": "keşiş",
+    "en": "monk"
+  },
+  "özet": {
+    "tr": "Sersemletici darbeler ve savaş sanatı saldırılarından oluşan bir kasırgayla düşmanlarını ustaca atlatıp etkili bir şekilde ortadan kaldırmak için kozmik aydınlanmanı kanalize edersin.",
+    "en": "Some reach enlightenment by languid meditation - others do so in the heat of battle. Monks manipulate ki to empower their own strikes and debilitate their foes."
+  },
+  "ikon": "/bg3/ikonlar/sınıflar/keşiş.png",
+  "patchSürümü": "patch-8",
+  "hitZarı": "d8",
+  "birincilYetenek": [
+    "çeviklik"
+  ],
+  "kurtarmaYeterlilikleri": [
+    "güç",
+    "çeviklik"
+  ],
+  "zırhYeterlilikleri": [],
+  "silahYeterlilikleri": {
+    "tr": "Basit Silahlar, Kısa-Kılıçlar",
+    "en": "Simple Weapons, Shortswords"
+  },
+  "büyüYeteneği": null,
+  "altSınıfSeviyesi": 3,
+  "sıra": 6,
+  "avantaj": {
+    "tr": [
+      "Bonus eylemle gelen silahsız darbeler tur başına saldırı sayısını yükseltir",
+      "Yüksek hareket hızı çatışmada konumlanmayı serbest bırakır",
+      "Ki puanları kısa dinlenmede yenilenir; uzun günlerde yorulmaz"
+    ],
+    "en": [
+      "Bonus-action unarmed strikes push the number of attacks per turn up",
+      "High movement speed makes positioning almost free",
+      "Ki refreshes on a short rest, so long days do not drain it"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Üç yeteneğe birden ihtiyaç duyar; yetenek dağıtımı en dar sınıftır",
+      "Zırh kuşanamaz; erken seviyelerde kırılgandır",
+      "Menzilli seçenekleri neredeyse yoktur"
+    ],
+    "en": [
+      "It wants three abilities at once — the tightest spread of any class",
+      "It cannot wear armour and is fragile early",
+      "Ranged options are nearly absent"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "ad": {
+    "tr": "Zayıf Onarım",
+    "en": "Lesser Restoration"
+  },
+  "adresParçası": {
+    "tr": "zayıf-onarım",
+    "en": "lesser-restoration"
+  },
+  "özet": {
+    "tr": "Bir yaratığın hastalığını, zehirlenmesini, felcini ya da körlüğünü tedavi edersin.",
+    "en": "Cure a creature from disease, poison, paralysis or blindness."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/zayıf-onarım.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "druid",
+    "kolcu",
+    "ozan",
+    "paladin",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

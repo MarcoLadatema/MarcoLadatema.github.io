@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Hayvan Dostluğu",
+    "en": "Animal Friendship"
+  },
+  "adresParçası": {
+    "tr": "hayvan-dostluğu",
+    "en": "animal-friendship"
+  },
+  "özet": {
+    "tr": "Bir hayvanı sana saldırmamaya ikna edersin.",
+    "en": "Convince a beast not to attack you."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/hayvan-dostluğu.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan bir hedefi etkiler.",
+    "en": "Affect an additional target per level."
+  },
+  "sınıflar": [
+    "druid",
+    "kolcu",
+    "ozan",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

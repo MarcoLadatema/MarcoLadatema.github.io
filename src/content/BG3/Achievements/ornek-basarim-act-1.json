@@ -1,0 +1,28 @@
+{
+  "ad": {
+    "tr": "Örnek Başarım — ornek-basarim-act-1",
+    "en": "Sample Achievement — ornek-basarim-act-1"
+  },
+  "adresParçası": {
+    "tr": "ornek-basarim-act-1",
+    "en": "ornek-basarim-act-1"
+  },
+  "özet": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "ikon": "/bg3/ikonlar/basarimlar/ornek-basarim-act-1.png",
+  "patchSürümü": "patch-8",
+  "gizli": false,
+  "kaçırılabilir": false,
+  "bulunduğuAct": 1,
+  "zorlukGerektirir": null,
+  "nasılAlınır": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "koşullar": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sihirbaz-fırtına-sihirbazı-11.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sihirbaz",
+  "altSınıf": "sihirbaz-fırtına-sihirbazı",
+  "seviye": 11,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Fırtınanın Hiddeti",
+        "en": "Storm's Fury"
+      },
+      "açıklama": {
+        "tr": "Bir yakın dövüş saldırısından hasar aldığında saldırgana [1] verir ve ihtimale bağlı olarak geri istersin.",
+        "en": "When you are hit by a melee attack, you deal [1] to the attacker and potentially push them away."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

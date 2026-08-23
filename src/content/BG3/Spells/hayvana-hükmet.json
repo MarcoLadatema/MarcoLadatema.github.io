@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Hayvana Hükmet",
+    "en": "Dominate Beast"
+  },
+  "adresParçası": {
+    "tr": "hayvana-hükmet",
+    "en": "dominate-beast"
+  },
+  "özet": {
+    "tr": "Bir hayvanın yanında savaşmasını sağlarsın. Hayvan her hasar aldığında senin hâkimiyetine karşı İrfan Kurtarma Atışı yapar.",
+    "en": "Make a beast fight alongside you. Every time the beast takes damage, it makes a Wisdom Saving Throw against your domination."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/hayvana-hükmet.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "druid",
+    "ozan",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

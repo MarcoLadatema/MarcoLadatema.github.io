@@ -1,0 +1,43 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/keşiş-açık-el-ekolü-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "keşiş",
+  "altSınıf": "keşiş-açık-el-ekolü",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Beden Tezahürü",
+        "en": "Manifestation of Body"
+      },
+      "açıklama": {
+        "tr": "Ellerin düşmanlarının bedenlerinden ki enerjisi emer. Silahsız saldırıların ekstra [1] verir.",
+        "en": "Your hands sap the ki from your enemies' bodies. Your unarmed attacks deal an additional [1]."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Zihin Tezahürü",
+        "en": "Manifestation of Mind"
+      },
+      "açıklama": {
+        "tr": "Saldırıların, düşmanlarının zihinlerine akan ki enerjisine müdahale eder. Silahsız saldırıların ekstra [1] verir.",
+        "en": "Your strikes interrupt the ki flow to your enemies' minds. Your unarmed attacks deal an additional [1]."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Ruh Tezahürü",
+        "en": "Manifestation of Soul"
+      },
+      "açıklama": {
+        "tr": "Darbelerini bedeninin dışındaki ki enerjisiyle aşılarsın. Silahsız saldırıların ekstra [1] verir.",
+        "en": "Infuse your strikes with ki from outside your body. Your unarmed attacks deal an additional [1]."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/kolcu-avcı-7.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "altSınıf": "kolcu-avcı",
+  "seviye": 7,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "1 özellik seç",
+        "en": "Choose 1 feature"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

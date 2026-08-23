@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/keşiş-ayyaş-ustanın-ekolü-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "keşiş",
+  "altSınıf": "keşiş-ayyaş-ustanın-ekolü",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Ayağa Fırla",
+        "en": "Leap to Your Feet"
+      },
+      "açıklama": {
+        "tr": "Düşmüşken ayağa kalkmak sadece 1.5 m hareket hızı harcar.",
+        "en": "When you are Prone, standing up uses only 1.5 m of your movement speed."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Saldırının Yönünü Değiştir",
+        "en": "Redirect Attack"
+      },
+      "açıklama": {
+        "tr": "Bir yaratık bir yakın dövüş saldırısıyla seni ıskaladığında bir reaksiyon kullanarak 1 Ki Puanı harcayıp o yaratığa karşı Silahsız Saldırı yapabilirsin.",
+        "en": "When a creature misses you with a melee attack, you can spend 1 Ki Point as a reaction to use Unarmed Strike back at them."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

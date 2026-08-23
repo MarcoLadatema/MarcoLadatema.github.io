@@ -1,0 +1,61 @@
+{
+  "ad": {
+    "tr": "Paladin",
+    "en": "Paladin"
+  },
+  "adresParçası": {
+    "tr": "paladin",
+    "en": "paladin"
+  },
+  "özet": {
+    "tr": "Adalet ve hakkaniyeti sağlamak için edindiğin düsturla karanlık zamanlarda bir umut ışığısın.",
+    "en": "A promise made so deeply that it becomes divine in itself flows through a paladin, burning bright enough to inspire allies and smite foes."
+  },
+  "ikon": "/bg3/ikonlar/sınıflar/paladin.png",
+  "patchSürümü": "patch-8",
+  "hitZarı": "d10",
+  "birincilYetenek": [
+    "güç"
+  ],
+  "kurtarmaYeterlilikleri": [
+    "bilgelik",
+    "karizma"
+  ],
+  "zırhYeterlilikleri": [
+    "hafif",
+    "orta",
+    "ağır",
+    "kalkan"
+  ],
+  "silahYeterlilikleri": {
+    "tr": "Basit Silahlar, Savaş Silahları",
+    "en": "Simple Weapons, Martial Weapons"
+  },
+  "büyüYeteneği": "karizma",
+  "altSınıfSeviyesi": 1,
+  "sıra": 7,
+  "avantaj": {
+    "tr": [
+      "Kutsal Vuruş tek darbede oyunun en yüksek hasarlarından birini verir",
+      "Auralar bütün takıma kurtarma atışı üstünlüğü taşır",
+      "Ağır zırh, iyileştirme ve hasarı tek sınıfta birleştirir"
+    ],
+    "en": [
+      "Divine Smite delivers one of the biggest single hits in the game",
+      "Auras carry saving throw bonuses to the whole party",
+      "It combines heavy armour, healing and damage in one class"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Büyü yuvaları hem Vuruş hem büyü için kullanılır; sürekli seçim baskısı vardır",
+      "Düstur ihlalinin oyunda gerçek sonuçları olur",
+      "Hareket kabiliyeti düşüktür; kaçan hedeflere yetişemez"
+    ],
+    "en": [
+      "Spell slots feed both Smite and spells, so the pressure to choose never stops",
+      "Breaking the oath has real consequences in play",
+      "Low mobility means fleeing targets get away"
+    ]
+  }
+}

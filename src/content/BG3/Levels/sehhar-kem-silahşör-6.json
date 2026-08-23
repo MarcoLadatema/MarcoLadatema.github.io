@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sehhar-kem-silahşör-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sehhar",
+  "altSınıf": "sehhar-kem-silahşör",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Uğursuz Hayalet",
+        "en": "Accursed Spectre"
+      },
+      "açıklama": {
+        "tr": "Sen ya da 18 m yakınındaki bir müttefikin Kem Silahşörün Laneti ile etkilenmiş bir yaratığı öldürürseniz kısa süreliğine yanında savaşacak bir Lanetli Hayalet çağırabilirsin.",
+        "en": "When you or an ally within 18 m slay a creature that is afflicted with Hexblade's Curse, you can raise an Accursed Spectre that will fight alongside you for a short period of time."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

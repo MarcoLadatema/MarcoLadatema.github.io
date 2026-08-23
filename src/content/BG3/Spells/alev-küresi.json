@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Alev Küresi",
+    "en": "Flaming Sphere"
+  },
+  "adresParçası": {
+    "tr": "alev-küresi",
+    "en": "flaming-sphere"
+  },
+  "özet": {
+    "tr": "Yakındaki düşmanlara ve nesnelere hasar veren bir alev küresi çağırırsın. Küreyi hareket ettirebilirsin. Parlak ışık saçar.",
+    "en": "Summon a flaming sphere that damages nearby enemies and objects. You can move the sphere. It emits a bright light."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/alev-küresi.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "ateş",
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d6 Ateş hasarı verir.",
+    "en": "Deals an additional 1d6 Fire damage per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

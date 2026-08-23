@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Kokuşmuş Bulut",
+    "en": "Stinking Cloud"
+  },
+  "adresParçası": {
+    "tr": "kokuşmuş-bulut",
+    "en": "stinking-cloud"
+  },
+  "özet": {
+    "tr": "O kadar mide bulandırıcı bir gaz bulutu yaratırsın ki yaratıkların aksiyon almasını engellersin.",
+    "en": "Create a cloud of gas so nauseating it prevents creatures from taking actions."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kokuşmuş-bulut.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ozan",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

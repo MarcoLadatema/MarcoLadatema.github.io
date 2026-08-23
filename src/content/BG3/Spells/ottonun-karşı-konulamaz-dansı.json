@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Otto'nun Karşı Konulamaz Dansı",
+    "en": "Otto's Irresistible Dance"
+  },
+  "adresParçası": {
+    "tr": "ottonun-karşı-konulamaz-dansı",
+    "en": "ottos-irresistible-dance"
+  },
+  "özet": {
+    "tr": "Bir yaratığın dans etmeye başlamasına neden olur, aksiyon almasına ya da hareket etmesine engel olursun. Saldırganları Saldırı Zarlarına Avantaj kazanır.",
+    "en": "Cause a creature to start dancing, making it unable to take actions or move. Its attackers have Advantage on Attack Rolls."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/ottonun-karşı-konulamaz-dansı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "9 m",
+    "en": "9 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "ozan"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

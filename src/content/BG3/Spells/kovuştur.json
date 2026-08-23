@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Kovuştur",
+    "en": "Banishment"
+  },
+  "adresParçası": {
+    "tr": "kovuştur",
+    "en": "banishment"
+  },
+  "özet": {
+    "tr": "Hedefini başka bir varoluş düzlemine Kovarsın.",
+    "en": "Temporarily Banish your target to another plane of existence."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kovuştur.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "karizma",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "ozan",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

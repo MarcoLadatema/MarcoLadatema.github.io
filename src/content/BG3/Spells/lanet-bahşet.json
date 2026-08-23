@@ -1,0 +1,59 @@
+{
+  "ad": {
+    "tr": "Lanet Bahşet",
+    "en": "Bestow Curse"
+  },
+  "adresParçası": {
+    "tr": "lanet-bahşet",
+    "en": "bestow-curse"
+  },
+  "özet": {
+    "tr": "Bir yaratığı dokunuşunla lanetlersin. Bu lanet ya Denemelere ve Kurtarma Atışlarına ya da Saldırı Zarlarına Dezavantaj verir, hedefe ekstra hasar vermeni ya da aksiyon almasını engellemeni sağlar.",
+    "en": "Curse a creature with your touch. The curse either bestows Disadvantage on checks and Saving Throws or attacks, lets you deal additional damage to the target, or robs it of its actions."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/lanet-bahşet.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": {
+    "tr": "Yaratıkları daha uzun bir süre etkiler.",
+    "en": "Affects creatures for a longer duration."
+  },
+  "sınıflar": [
+    "büyücü",
+    "ozan",
+    "paladin",
+    "ruhban",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

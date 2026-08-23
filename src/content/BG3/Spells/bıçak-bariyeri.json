@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Bıçak Bariyeri",
+    "en": "Blade Barrier"
+  },
+  "adresParçası": {
+    "tr": "bıçak-bariyeri",
+    "en": "blade-barrier"
+  },
+  "özet": {
+    "tr": "Bölgeyi Zorlu Araziye döndüren ve yaklaşacak kadar aptal olan herkese hasar veren, jilet kadar keskin bıçaklardan oluşan bir falanks duvarı çağırırsın.",
+    "en": "Summon a wall of razor-sharp blades that turns the area into Difficult Terrain and damages anyone foolish enough to come close."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/bıçak-bariyeri.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

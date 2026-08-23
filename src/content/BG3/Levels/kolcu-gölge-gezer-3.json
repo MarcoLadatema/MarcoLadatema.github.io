@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/kolcu-gölge-gezer-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "altSınıf": "kolcu-gölge-gezer",
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Dehşetli Pusucu",
+        "en": "Dread Ambusher"
+      },
+      "açıklama": {
+        "tr": "Düşmanlarını hızlıca ve acımasızca alt etme konusunda uzmansın. Öncelik zarına +3 bonus kazanırsın. Dövüşün ilk turunda, hareket hızın 3 m artar ve ekstra 1d8 hasar veren bir saldırı yapabilirsin.",
+        "en": "You specialise in taking out foes swiftly and ruthlessly. You gain a +3 bonus to Initiative. On the first turn of combat, your movement speed increases by 3 m, and you can make an attack that deals an additional 1d8 damage."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Üstün Karagörü",
+        "en": "Superior Darkvision"
+      },
+      "açıklama": {
+        "tr": "Karanlıkta 24 m uzaklığa kadar görebilirsin.",
+        "en": "You can see in the dark up to 24 m."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

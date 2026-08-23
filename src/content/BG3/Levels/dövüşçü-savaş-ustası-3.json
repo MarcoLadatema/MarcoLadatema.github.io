@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/dövüşçü-savaş-ustası-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "dövüşçü",
+  "altSınıf": "dövüşçü-savaş-ustası",
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "3 özellik seç",
+        "en": "Choose 3 features"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

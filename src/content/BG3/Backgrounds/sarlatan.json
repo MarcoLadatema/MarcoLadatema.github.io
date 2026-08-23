@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Şarlatan",
+    "en": "Charlatan"
+  },
+  "adresParçası": {
+    "tr": "şarlatan",
+    "en": "charlatan"
+  },
+  "özet": {
+    "tr": "Aldatma ve el çabukluğu üzerine kurulu geçmiş.",
+    "en": "A background built on deception and sleight of hand."
+  },
+  "ikon": "/bg3/ikonlar/gecmisler/sarlatan.png",
+  "patchSürümü": "patch-8",
+  "beceriYeterlilikleri": [
+    "aldatma",
+    "el-çabukluğu"
+  ],
+  "ilhamHedefleri": [
+    {
+      "ad": {
+        "tr": "Ustaca Kandırma",
+        "en": "Masterful Deceit"
+      },
+      "açıklama": {
+        "tr": "Hedef tamamlandığında ilham puanı kazandırır.",
+        "en": "Grants an inspiration point when completed."
+      }
+    }
+  ],
+  "koşullar": {
+    "tr": "Yok",
+    "en": "None"
+  },
+  "avantaj": {
+    "tr": [
+      "Diyalog kontrollerinde güçlü"
+    ],
+    "en": [
+      "Strong in dialogue checks"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Doğrudan savaş katkısı yok"
+    ],
+    "en": [
+      "No direct combat contribution"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/barbar-başıbozuk-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "barbar",
+  "altSınıf": "barbar-başıbozuk",
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Hiddet, Çılgınlığa dönüşür",
+        "en": "Rage Becomes Frenzy"
+      },
+      "açıklama": {
+        "tr": "Kana susamışlığın hiddetini dönüştürerek daha güçlü kılar.",
+        "en": "Your bloodthirst transforms your rage, making it stronger."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

@@ -1,0 +1,55 @@
+{
+  "ad": {
+    "tr": "Asit Sıçraması",
+    "en": "Acid Splash"
+  },
+  "adresParçası": {
+    "tr": "asit-sıçraması",
+    "en": "acid-splash"
+  },
+  "özet": {
+    "tr": "Vurduğu her canlıya hasar veren bir asit köpüğü atarsın.",
+    "en": "Throw a bubble of acid that damages each creature it hits."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/asit-sıçraması.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "asit",
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

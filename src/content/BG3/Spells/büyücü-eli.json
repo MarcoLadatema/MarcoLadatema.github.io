@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Büyücü Eli",
+    "en": "Mage Hand"
+  },
+  "adresParçası": {
+    "tr": "büyücü-eli",
+    "en": "mage-hand"
+  },
+  "özet": {
+    "tr": "Nesneleri manipüle edebilen ve nesnelerle etkileşime girebilen hayalet bir el oluşturursun.",
+    "en": "Create a spectral hand that can manipulate and interact with objects."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/büyücü-eli.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "kolcu",
+    "ozan",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

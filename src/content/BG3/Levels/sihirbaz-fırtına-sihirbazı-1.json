@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sihirbaz-fırtına-sihirbazı-1.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sihirbaz",
+  "altSınıf": "sihirbaz-fırtına-sihirbazı",
+  "seviye": 1,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Çalkantılı Büyü",
+        "en": "Tempestuous Magic"
+      },
+      "açıklama": {
+        "tr": "1. Seviye veya daha yüksek seviye bir büyü yaptıktan sonra turunun sonuna kadar Fırsat Saldırısı tetiklemeden bonus aksiyon olarak Uçabilirsin.",
+        "en": "After you cast a Level 1 spell or higher you can Fly as a bonus action until the end of your turn without receiving Opportunity Attacks."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

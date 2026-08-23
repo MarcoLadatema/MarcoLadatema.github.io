@@ -1,0 +1,59 @@
+{
+  "ad": {
+    "tr": "Büyü Okları",
+    "en": "Magic Missile"
+  },
+  "adresParçası": {
+    "tr": "büyü-okları",
+    "en": "magic-missile"
+  },
+  "özet": {
+    "tr": "3 büyülü dart ateşlersin, her biri 1d4+1 Güç hasarı verir. Hedeflerine daima vururlar.",
+    "en": "Shoot 3 magical darts, each dealing 1d4+1 Force damage. They always hit their target."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/büyü-okları.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "güç",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan bir dart yaratırsın.",
+    "en": "Create an additional dart per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

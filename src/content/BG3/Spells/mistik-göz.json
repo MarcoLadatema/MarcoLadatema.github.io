@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Mistik Göz",
+    "en": "Arcane Eye"
+  },
+  "adresParçası": {
+    "tr": "mistik-göz",
+    "en": "arcane-eye"
+  },
+  "özet": {
+    "tr": "Önündeki yolu gözetleyebilen görünmez, büyülü bir göz yaratırsın.",
+    "en": "Create an invisible, magical eye that can scout the path ahead for you."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/mistik-göz.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "9 m",
+    "en": "9 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "psişik",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

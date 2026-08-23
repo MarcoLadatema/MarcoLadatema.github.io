@@ -1,0 +1,59 @@
+{
+  "ad": {
+    "tr": "Kemik Ürpert",
+    "en": "Bone Chill"
+  },
+  "adresParçası": {
+    "tr": "kemik-ürpert",
+    "en": "bone-chill"
+  },
+  "özet": {
+    "tr": "Sonraki turuna kadar hedefin iyileşmesini önlersin. Hedef Yığılmış karakterlere yardım edemez. Hortlak bir hedef Saldırı Zarlarına Dezavantaj alır.",
+    "en": "Prevent the target from healing until your next turn. The target cannot help Downed characters. An undead target receives Disadvantage on Attack Rolls."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kemik-ürpert.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "nekrotik",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

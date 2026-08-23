@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Afallama",
+    "en": "Confusion"
+  },
+  "adresParçası": {
+    "tr": "afallama",
+    "en": "confusion"
+  },
+  "özet": {
+    "tr": "Bir grup yaratığı Afallatarak rastgele saldırmalarına, amaçsızca dolanmalarına ve sersemlik içinde turlarını atlamalarına neden olursun.",
+    "en": "Confuse a group of creatures, causing them to attack at random, wander around aimlessly, and occasionally skip turns in the stupor."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/afallama.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ozan",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

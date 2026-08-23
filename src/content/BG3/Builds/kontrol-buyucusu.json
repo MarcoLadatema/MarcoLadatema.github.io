@@ -1,0 +1,55 @@
+{
+  "ad": {
+    "tr": "Kontrol Büyücüsü",
+    "en": "Control Wizard"
+  },
+  "adresParçası": {
+    "tr": "kontrol-büyücüsü",
+    "en": "control-wizard"
+  },
+  "özet": {
+    "tr": "Alan büyüleriyle savaşı şekillendiren, hasarı ikinci planda tutan build.",
+    "en": "A build that shapes fights with area spells and treats damage as secondary."
+  },
+  "ikon": "/bg3/ikonlar/buildler/kontrol-buyucusu.png",
+  "patchSürümü": "patch-8",
+  "sınıfDağılımı": [
+    {
+      "sınıf": "büyücü",
+      "altSınıf": "büyücü-oluşturma",
+      "seviye": 12
+    }
+  ],
+  "ırk": "elf",
+  "geçmiş": "bilge",
+  "anahtarEşyalar": [
+    "sisli-adim-kolyesi"
+  ],
+  "anahtarFeatler": [
+    "tetikte"
+  ],
+  "oynanışTarzı": {
+    "tr": "İnisiyatifi kazan, alanı kapat ve düşmanı kendi seçtiğin zemine çek.",
+    "en": "Win initiative, lock down the area, and pull enemies onto ground of your choosing."
+  },
+  "avantaj": {
+    "tr": [
+      "Zor savaşları tek büyüyle çevirebilme",
+      "Yüksek esneklik"
+    ],
+    "en": [
+      "Can turn hard fights with a single spell",
+      "High flexibility"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Kırılgan",
+      "Doğru büyü seçimi bilgi ister"
+    ],
+    "en": [
+      "Fragile",
+      "Requires knowledge to pick the right spell"
+    ]
+  }
+}

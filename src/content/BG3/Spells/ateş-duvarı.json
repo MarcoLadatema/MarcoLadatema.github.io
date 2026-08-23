@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Ateş Duvarı",
+    "en": "Wall of Fire"
+  },
+  "adresParçası": {
+    "tr": "ateş-duvarı",
+    "en": "wall-of-fire"
+  },
+  "özet": {
+    "tr": "Çok yaklaşan herkesi yakan, alaz alaz yanan bir ateş duvarı yaratırsın.",
+    "en": "Create a blazing wall of fire, burning anyone who dares stand too close."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/ateş-duvarı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d8 verir.",
+    "en": "Deals an additional 1d8 per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ozan",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-kehanet-2.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": "büyücü-kehanet",
+  "seviye": 2,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Alamet",
+        "en": "Portent"
+      },
+      "açıklama": {
+        "tr": "Rüyalarında gördüklerin sayesinde geleceğe nüfuz edebilirsin. Her Uzun Dinlenmeden sonra iki rastgele Alamet Zarı kazanırsın. Gün boyunca reaksiyonunu kullanarak yakınında atılan Saldırı Zarı ya da Kurtarma Atışlarını Alamet Zarlarından biriyle değiştirebilirsin. Her Alamet Zarı yalnızca bir kez kullanılabilir ve günün sonunda kullanmadığın Alamet Zarlarını kaybedersin.",
+        "en": "Your dreams grant you glimpses that let you influence the future. After each Long Rest, you gain two random Portent Dice. During the day, you can use your reaction to change the die of any Attack Roll or Saving Throw rolled near you to one of your Portent Dice. Each Portent Die can only be used once, and you lose your unused Portent Dice at the end of the day."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

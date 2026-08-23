@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "Mistik Geçit",
+    "en": "Arcane Gate"
+  },
+  "adresParçası": {
+    "tr": "mistik-geçit",
+    "en": "arcane-gate"
+  },
+  "özet": {
+    "tr": "Birbirine bağlı iki ışınlanma portalı yaratırsın.",
+    "en": "Create two linked teleportation portals."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/mistik-geçit.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

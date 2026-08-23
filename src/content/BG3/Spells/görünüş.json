@@ -1,0 +1,59 @@
+{
+  "ad": {
+    "tr": "Görünüş",
+    "en": "Seeming"
+  },
+  "adresParçası": {
+    "tr": "görünüş",
+    "en": "seeming"
+  },
+  "özet": {
+    "tr": "Maceracı partinin 4 üyesinin kılığını değiştirirsin.",
+    "en": "Disguise up to 4 members of your adventuring party."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/görünüş.png",
+  "patchSürümü": "patch-8",
+  "seviye": 5,
+  "okul": "yanılsama",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "ozan",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

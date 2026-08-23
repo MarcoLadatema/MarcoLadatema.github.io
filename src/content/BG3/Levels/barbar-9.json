@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/barbar-9.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "barbar",
+  "altSınıf": null,
+  "seviye": 9,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Kritik Vahşilik",
+        "en": "Brutal Critical"
+      },
+      "açıklama": {
+        "tr": "Hızlı ve emin vuruş yapmak için eğitildin. Bir Kritik Vuruş yaptığında standart ekstra kritik vuruş zarına ek olarak bir hasar zarı daha atarsın.",
+        "en": "You've trained to strike swift and true. When you land a Critical Hit, you roll an extra damage die as well as the normal additional critical dice."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

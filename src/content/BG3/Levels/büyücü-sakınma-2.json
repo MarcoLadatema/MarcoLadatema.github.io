@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-sakınma-2.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": "büyücü-sakınma",
+  "seviye": 2,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Mistik Muhafaza",
+        "en": "Arcane Ward"
+      },
+      "açıklama": {
+        "tr": "Yaptığın büyülerden artakalan büyü kırıntıları, çevrende seni zarar görmekten koruyan bir muhafaza oluşturur.",
+        "en": "The residual magic of your spells forms a ward around you that protects you from harm."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

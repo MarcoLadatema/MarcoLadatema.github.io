@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Sulusepken Fırtınası",
+    "en": "Sleet Storm"
+  },
+  "adresParçası": {
+    "tr": "sulusepken-fırtınası",
+    "en": "sleet-storm"
+  },
+  "özet": {
+    "tr": "Büyü kullanıcılarının konsantrasyonunu bozan, ateşleri söndüren ve buz yüzeyi yaratan bir fırtına oluşturursun.",
+    "en": "Call forth a storm that disrupts the Concentration of spellcasters, douses fires, and creates an ice surface."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/sulusepken-fırtınası.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ozan",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

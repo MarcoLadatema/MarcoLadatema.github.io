@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Açık El Ekolü",
+    "en": "Way of the Open Hand"
+  },
+  "adresParçası": {
+    "tr": "açık-el-ekolü",
+    "en": "way-of-the-open-hand"
+  },
+  "özet": {
+    "tr": "Silahsız dövüşte uzmansın, ellerini ve ki enerjisi üstündeki kontrolünü kullanarak iyileştirebilir ya da ağır yaralar açabilirsin.",
+    "en": "You specialise in unarmed combat, using your hands and your control of ki to heal or inflict grievous hurt."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/keşiş-açık-el-ekolü.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "keşiş",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

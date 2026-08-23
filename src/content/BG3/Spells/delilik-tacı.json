@@ -1,0 +1,61 @@
+{
+  "ad": {
+    "tr": "Delilik Tacı",
+    "en": "Crown of Madness"
+  },
+  "adresParçası": {
+    "tr": "delilik-tacı",
+    "en": "crown-of-madness"
+  },
+  "özet": {
+    "tr": "Bir insansı düşmanı delirterek müttefiki bile olsa en yakınındakine (sen hariç) saldırmasını sağlarsın.",
+    "en": "Instil madness in a humanoid enemy, making them attack the creature closest to them (other than you), even if it's allied."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/delilik-tacı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "paladin",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

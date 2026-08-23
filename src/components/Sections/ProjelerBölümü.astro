@@ -45,7 +45,7 @@ const kategorirenkler: Record<string, { kenar: string; metin: string }> = {
               {proje.data.görseller?.find((g) => g.kapak) ? (
                 <img
                   src={proje.data.görseller.find((g) => g.kapak)!.yol}
-                  alt={proje.data[dil].ad}
+                  alt={proje.data.ad[dil]}
                 />
               ) : (
                 <div class="yer-tutucu-ikon">
@@ -54,8 +54,8 @@ const kategorirenkler: Record<string, { kenar: string; metin: string }> = {
               )}
             </div>
             <div class="proje-karti-gövde">
-              <div class="proje-karti-başlık">{proje.data[dil].ad}</div>
-              <div class="proje-karti-açıklama">{proje.data[dil].açıklama}</div>
+              <div class="proje-karti-başlık">{proje.data.ad[dil]}</div>
+              <div class="proje-karti-açıklama">{proje.data.açıklama[dil]}</div>
               <div class="proje-karti-etiketler">
                 <span
                   class="etiket"

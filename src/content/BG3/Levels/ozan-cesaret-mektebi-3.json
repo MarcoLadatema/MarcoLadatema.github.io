@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ozan-cesaret-mektebi-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ozan",
+  "altSınıf": "ozan-cesaret-mektebi",
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Dövüş İlhamı",
+        "en": "Combat Inspiration"
+      },
+      "açıklama": {
+        "tr": "Dövüş İlhamı kullanabilir.",
+        "en": "Can use Combat Inspiration."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

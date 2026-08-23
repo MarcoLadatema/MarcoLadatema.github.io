@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Evcil Çağır",
+    "en": "Find Familiar"
+  },
+  "adresParçası": {
+    "tr": "evcil-çağır",
+    "en": "find-familiar"
+  },
+  "özet": {
+    "tr": "Seçtiğin bir hayvanın şeklini alan bir fey ruhu, bir evcil çağırırsın.",
+    "en": "Summon a familiar, a fey spirit that takes an animal form of your choosing."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/evcil-çağır.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": true,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "psişik",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

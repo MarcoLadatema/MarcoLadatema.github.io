@@ -1,0 +1,71 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ozan-10.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ozan",
+  "altSınıf": null,
+  "seviye": 10,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gelişmiş Ozan İlhamı",
+        "en": "Improved Bardic Inspiration"
+      },
+      "açıklama": {
+        "tr": "Ozan İlhamından kazanılan bonus +1d10 artar.",
+        "en": "The bonus gained from Bardic Inspiration increases to +1d10."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 bazbüyü seç",
+        "en": "Choose 1 cantrip"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    },
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    },
+    {
+      "ad": {
+        "tr": "2 yetenekte uzman ol",
+        "en": "Gain expertise in 2 skills"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yeterlilik"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": [
+    4,
+    3,
+    3,
+    3,
+    2
+  ]
+}

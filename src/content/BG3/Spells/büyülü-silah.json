@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Büyülü Silah",
+    "en": "Magic Weapon"
+  },
+  "adresParçası": {
+    "tr": "büyülü-silah",
+    "en": "magic-weapon"
+  },
+  "özet": {
+    "tr": "Bir silaha mistik enerji aşılarsın. Silah büyülü olur, Saldırı Zarlarına ve Hasar Zarlarına +1 bonus alır.",
+    "en": "Infuse a weapon with arcane energy. The weapon becomes magical, receiving a +1 bonus to Attack and Damage Rolls."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/büyülü-silah.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü 4. ya da 5. seviye büyü hanesi kullanarak yapmak bonusunu 2, 6. seviye büyü hanesi kullanarak yapmak 3 artırır.",
+    "en": "Casting this spell using a 4th or 5th level spell slot will increase the bonus by 2, and a 6th level spell slot will increase it by 3."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "paladin",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

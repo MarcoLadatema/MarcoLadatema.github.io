@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "Ateş Kalkanı",
+    "en": "Fire Shield"
+  },
+  "adresParçası": {
+    "tr": "ateş-kalkanı",
+    "en": "fire-shield"
+  },
+  "özet": {
+    "tr": "Bedenini alevlerle kaplarsın, 3 m yarıçapına ışık yayar, Ateş ya da Soğuk hasarına Direnç sağlar ve sana yakın dövüş saldırısıyla vuran herkese 3 m verir.",
+    "en": "Wreathe your body in flames that shed light in a 3 m radius, provide Resistance to Fire or Cold damage, and retaliate against melee attacks."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/ateş-kalkanı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "ateş",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "ozan",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

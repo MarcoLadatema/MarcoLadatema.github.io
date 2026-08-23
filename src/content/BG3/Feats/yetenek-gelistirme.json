@@ -1,0 +1,45 @@
+{
+  "ad": {
+    "tr": "Yetenek Geliştirme",
+    "en": "Ability Improvement"
+  },
+  "adresParçası": {
+    "tr": "yetenek-geliştirme",
+    "en": "ability-improvement"
+  },
+  "özet": {
+    "tr": "İki yetenek puanı dağıtan, her build için geçerli varsayılan seçim.",
+    "en": "Distributes two ability points and is the default choice for any build."
+  },
+  "ikon": "/bg3/ikonlar/featler/yetenek-gelistirme.png",
+  "patchSürümü": "patch-8",
+  "koşullar": {
+    "tr": "Yok",
+    "en": "None"
+  },
+  "nasılAlınır": {
+    "tr": "Feat kazanılan seviyelerde seçilir.",
+    "en": "Chosen at levels that grant a feat."
+  },
+  "yetenekPuanıVerir": true,
+  "tekrarlanabilir": true,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [
+      "Her sınıfta işe yarar",
+      "Birincil yeteneği tavana taşır"
+    ],
+    "en": [
+      "Useful for every class",
+      "Pushes the primary ability to its cap"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Yeni bir yetenek kazandırmaz"
+    ],
+    "en": [
+      "Grants no new capability"
+    ]
+  }
+}

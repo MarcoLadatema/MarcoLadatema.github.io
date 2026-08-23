@@ -1,0 +1,45 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ruhban-1.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "altSınıf": null,
+  "seviye": 1,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Âlem Büyüleri",
+        "en": "Domain Spells"
+      },
+      "açıklama": {
+        "tr": "Âleminden gelen büyülere sahip olursun. Büyüler Hep Hazırdır.",
+        "en": "You gain spells from your domain. They are Always Prepared."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 yetenek seç",
+        "en": "Choose 2 skills"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yeterlilik"
+    },
+    {
+      "ad": {
+        "tr": "3 bazbüyü seç",
+        "en": "Choose 3 cantrips"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": [
+    2
+  ]
+}

@@ -1,0 +1,141 @@
+---
+import { getCollection } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { rehberÇevirisi } from "../çeviri";
+
+/**
+ * Seviye ilerleme tablosu. Sınıf sayfasında yalnızca sınıfın kazanımlarını,
+ * alt sınıf sayfasında sınıf ve alt sınıf kazanımlarını birlikte gösterir.
+ *
+ * Birleşik görünüm bilinçli bir tercihtir: alt sınıf kayıtları çok seyrektir
+ * (Başıbozuk 12 seviyede iki kazanım verir) ve tek başına gösterildiklerinde
+ * okuyucu karakterinin tamamını göremez.
+ */
+
+interface Props {
+  dil: Dil;
+  sınıfKimliği: string;
+  altSınıfKimliği?: string;
+  /** Alt sınıfın açıldığı seviye; tabloda ayrı bir işaret satırı olur. */
+  altSınıfSeviyesi?: number;
+}
+
+const { dil, sınıfKimliği, altSınıfKimliği, altSınıfSeviyesi } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const EN_YÜKSEK_SEVİYE = 12;
+
+const tümKayıtlar = await getCollection("seviyeKayıtları");
+
+const sınıfKayıtları = tümKayıtlar.filter(
+  (kayıt) => kayıt.data.sınıf.id === sınıfKimliği && kayıt.data.altSınıf === null,
+);
+const altSınıfKayıtları = altSınıfKimliği
+  ? tümKayıtlar.filter((kayıt) => kayıt.data.altSınıf?.id === altSınıfKimliği)
+  : [];
+
+function seviyedeki<T extends { data: { seviye: number } }>(kayıtlar: T[], seviye: number) {
+  return kayıtlar.find((kayıt) => kayıt.data.seviye === seviye);
+}
+
+const satırlar = Array.from({ length: EN_YÜKSEK_SEVİYE }, (_, sıra) => {
+  const seviye = sıra + 1;
+  const sınıfKaydı = seviyedeki(sınıfKayıtları, seviye);
+  const altSınıfKaydı = seviyedeki(altSınıfKayıtları, seviye);
+
+  // Alt sınıf kendi yuvasını veriyorsa (Mistik Şövalye gibi) o geçerlidir.
+  const hamYuvalar =
+    altSınıfKaydı?.data.büyüYuvaları ?? sınıfKaydı?.data.büyüYuvaları ?? null;
+
+  return {
+    seviye,
+    kazanımlar: sınıfKaydı?.data.kazanımlar ?? [],
+    altSınıfKazanımları: altSınıfKaydı?.data.kazanımlar ?? [],
+    /*
+     * Dizideki konum büyü seviyesidir, bu yüzden sıfırlar veride anlamlıdır:
+     * Warlock 9. seviyede yalnızca 5. seviye yuvaya sahiptir ve altındakiler
+     * sıfırlanmıştır. Sıfırları göstermek tabloyu okunmaz kılar.
+     */
+    yuvalar: (hamYuvalar ?? [])
+      .map((adet, sıra) => ({ büyüSeviyesi: sıra + 1, adet }))
+      .filter((yuva) => yuva.adet > 0),
+  };
+});
+
+const altSınıfSütunuVarMı = altSınıfKimliği !== undefined;
+const yuvaSütunuVarMı = satırlar.some((satır) => satır.yuvalar.length > 0);
+---
+
+<section class="ilerleme">
+  <h2>{r.ilerleme.başlık}</h2>
+  {altSınıfSütunuVarMı && <p class="ilerleme-not">{r.ilerleme.birleşikNot}</p>}
+
+  <div class="ilerleme-kaydırma">
+    <table class="ilerleme-tablosu">
+      <thead>
+        <tr>
+          <th scope="col" class="ilerleme-seviye">{r.ilerleme.seviye}</th>
+          <th scope="col">{r.ilerleme.kazanımlar}</th>
+          {altSınıfSütunuVarMı && <th scope="col">{r.ilerleme.altSınıfKazanımları}</th>}
+          {yuvaSütunuVarMı && <th scope="col">{r.ilerleme.büyüYuvaları}</th>}
+        </tr>
+      </thead>
+      <tbody>
+        {
+          satırlar.map((satır) => (
+            <tr>
+              <th scope="row" class="ilerleme-seviye">{satır.seviye}</th>
+              <td>
+                {satır.seviye === altSınıfSeviyesi && (
+                  <div class="kazanım kazanım-dönüm">
+                    <span class="kazanım-ad">{r.sınıflar.altSınıfSeçimi}</span>
+                  </div>
+                )}
+                {satır.kazanımlar.length === 0 && satır.seviye !== altSınıfSeviyesi && (
+                  <span class="ilerleme-boş">{r.ilerleme.boş}</span>
+                )}
+                {satır.kazanımlar.map((kazanım) => (
+                  <div class="kazanım">
+                    <span class="kazanım-ad">{kazanım.ad[dil]}</span>
+                    {kazanım.açıklama[dil] !== "" && (
+                      <span class="kazanım-açıklama">{kazanım.açıklama[dil]}</span>
+                    )}
+                  </div>
+                ))}
+              </td>
+              {altSınıfSütunuVarMı && (
+                <td>
+                  {satır.altSınıfKazanımları.length === 0 && (
+                    <span class="ilerleme-boş">{r.ilerleme.boş}</span>
+                  )}
+                  {satır.altSınıfKazanımları.map((kazanım) => (
+                    <div class="kazanım">
+                      <span class="kazanım-ad">{kazanım.ad[dil]}</span>
+                      {kazanım.açıklama[dil] !== "" && (
+                        <span class="kazanım-açıklama">{kazanım.açıklama[dil]}</span>
+                      )}
+                    </div>
+                  ))}
+                </td>
+              )}
+              {yuvaSütunuVarMı && (
+                <td class="ilerleme-yuvalar">
+                  {satır.yuvalar.length === 0 ? (
+                    <span class="ilerleme-boş">{r.ilerleme.boş}</span>
+                  ) : (
+                    satır.yuvalar.map((yuva) => (
+                      <span class="yuva">
+                        <span class="yuva-seviye">{yuva.büyüSeviyesi}</span>
+                        <span class="yuva-adet">{yuva.adet}</span>
+                      </span>
+                    ))
+                  )}
+                </td>
+              )}
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+</section>

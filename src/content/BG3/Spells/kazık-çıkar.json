@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Kazık Çıkar",
+    "en": "Spike Growth"
+  },
+  "adresParçası": {
+    "tr": "kazık-çıkar",
+    "en": "spike-growth"
+  },
+  "özet": {
+    "tr": "Zeminin bir kısmını küçük, sert kazıklara dönüştürürsün. Hareket hızı yarılanır. Kazıklar üzerinde yürüyen bir yaratık hareket ettiği her 1.5 m için 2d4 Delme hasarı alır.",
+    "en": "Shape a piece of ground into hard spikes. Movement is halved. A creature walking on the spikes takes 2d4 Piercing damage for every 1.5 m it moves."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kazık-çıkar.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "delici",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "druid",
+    "kolcu",
+    "ozan",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

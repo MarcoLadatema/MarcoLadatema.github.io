@@ -1,0 +1,62 @@
+{
+  "ad": {
+    "tr": "Kişi Cezbet",
+    "en": "Charm Person"
+  },
+  "adresParçası": {
+    "tr": "kişi-cezbet",
+    "en": "charm-person"
+  },
+  "özet": {
+    "tr": "Bir insansıyı Cezbedip sana saldırmasını önlersin. Diyalog sırasında Karizma Denemelerine Avantaj kazanırsın.",
+    "en": "Charm a humanoid to prevent it from attacking you. You gain Advantage on Charisma Checks in dialogue."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kişi-cezbet.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan bir hedefi etkiler.",
+    "en": "Affect an additional target per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-çağırma-10.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": "büyücü-çağırma",
+  "seviye": 10,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Odaklanmış Çağırma",
+        "en": "Focused Conjuration"
+      },
+      "açıklama": {
+        "tr": "Bir Çağırma büyüsü için Konsantre Olurken aldığın hasarlar Konsantrasyonunu bozmaz.",
+        "en": "Damage taken while you are Concentrating on a Conjuration spell will not break your Concentration."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 bazbüyü seç",
+        "en": "Choose 1 cantrip"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

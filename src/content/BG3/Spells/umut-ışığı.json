@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Umut Işığı",
+    "en": "Beacon of Hope"
+  },
+  "adresParçası": {
+    "tr": "umut-ışığı",
+    "en": "beacon-of-hope"
+  },
+  "özet": {
+    "tr": "Müttefiklerin iyileştirildiklerinde olabilecek maksimum Sağlık Puanını kazanırlar ve İrfan Kurtarma Atışlarında ve Ölüm Kurtarma Atışlarında Avantaj kazanırlar.",
+    "en": "Your allies will regain the maximum hit points possible when healed. They also gain Advantage on Wisdom Saving Throws and Death Saving Throws."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/umut-ışığı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "ozan",
+    "paladin",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

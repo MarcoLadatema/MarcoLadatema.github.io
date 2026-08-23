@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ruhban-harp-âlemi-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "altSınıf": "ruhban-harp-âlemi",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İlahi Aktarım: Savaş Tanrısının Lütfu",
+        "en": "Channel Divinity: War God's Blessing"
+      },
+      "açıklama": {
+        "tr": "Yakındaki bir müttefike, Saldırı Zarına +10 bonus vermek için tanrının ihtişamını bahşedersin.",
+        "en": "Endow a nearby ally with the glory of your god to grant them a +10 bonus to their Attack Roll."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

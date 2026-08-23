@@ -1,0 +1,55 @@
+{
+  "ad": {
+    "tr": "Boyut Kapısı",
+    "en": "Dimension Door"
+  },
+  "adresParçası": {
+    "tr": "boyut-kapısı",
+    "en": "dimension-door"
+  },
+  "özet": {
+    "tr": "Kendini ve yanındaki 1 müttefikini görebildiğin bir yere ışınlarsın. Müttefikin orta boyuttan büyük olamaz.",
+    "en": "Teleport yourself and up to 1 adjacent ally to a place you can see. The ally cannot be larger than medium."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/boyut-kapısı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "2 m",
+    "en": "2 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "ozan",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

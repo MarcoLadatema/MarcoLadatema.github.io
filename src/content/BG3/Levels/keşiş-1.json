@@ -1,0 +1,76 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/keşiş-1.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "keşiş",
+  "altSınıf": null,
+  "seviye": 1,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Zırhsız Savunma",
+        "en": "Unarmoured Defence"
+      },
+      "açıklama": {
+        "tr": "Reflekslerin herhangi bir zırh kadar etkili. Zırh kuşanmamışken İrfan Etkenini Zırh Sınıfına eklersin.",
+        "en": "Your reflexes are as effective as any armour. While not wearing armour, you add your Wisdom Modifier to your Armour Class."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Dövüş Sanatları: Atik Saldırılar",
+        "en": "Martial Arts: Dextrous Attacks"
+      },
+      "açıklama": {
+        "tr": "Keşiş Silahıyla ve silahsız saldırılarla saldırdığında eğer Çevikliğin daha yüksekse Kuvvet yerine Çeviklik kullanırsın.",
+        "en": "Attacks with Monk Weapons and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Dövüş Sanatları: Maharetli Darbeler",
+        "en": "Martial Arts: Deft Strikes"
+      },
+      "açıklama": {
+        "tr": "Keşiş Silahlarıyla ve silahsız saldırılarla yapılan saldırılar, normal hasarları daha yüksek değilse [1] verir.",
+        "en": "Attacks with Monk Weapons and unarmed attacks deal [1], unless their normal damage is higher."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Dövüş Sanatları: Bonus Silahsız Darbe",
+        "en": "Martial Arts: Bonus Unarmed Strike"
+      },
+      "açıklama": {
+        "tr": "Bir Keşiş Silahıyla ya da silahsız saldırı yaptıktan sonra bonus aksiyon olarak başka bir silahsız saldırı yapabilirsin.",
+        "en": "After making an attack with a Monk Weapon or while unarmed, you can make another unarmed attack as a bonus action."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Darbe Yağmuru",
+        "en": "Flurry of Blows"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 yetenek seç",
+        "en": "Choose 2 skills"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yeterlilik"
+    }
+  ],
+  "büyüYuvaları": null
+}

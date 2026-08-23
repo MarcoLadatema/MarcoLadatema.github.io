@@ -1,0 +1,55 @@
+{
+  "ad": {
+    "tr": "Mantar İstilası",
+    "en": "Fungal Infestation"
+  },
+  "adresParçası": {
+    "tr": "mantar-istilası",
+    "en": "fungal-infestation"
+  },
+  "özet": {
+    "tr": "Bir cesedi küflenmiş bir zombi olarak kaldırırsın.",
+    "en": "Raise a mildewed, mould-encrusted zombie from a corpse."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/mantar-istilası.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "tepki",
+  "menzil": {
+    "tr": "3 m",
+    "en": "3 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "nekrotik",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Daha yüksek seviyelerde daha fazla ve daha güçlü Hortlaklar yarat.",
+    "en": "Create more and stronger undead at higher levels."
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

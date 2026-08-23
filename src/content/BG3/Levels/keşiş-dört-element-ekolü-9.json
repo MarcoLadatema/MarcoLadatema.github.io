@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/keşiş-dört-element-ekolü-9.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "keşiş",
+  "altSınıf": "keşiş-dört-element-ekolü",
+  "seviye": 9,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gelişkin Elemental Ekolü",
+        "en": "Improved Elemental Casting"
+      },
+      "açıklama": {
+        "tr": "Elemental ki'ye olan aşinalığın derinleşiyor. Ofansif Dört Element özelliklerinin bazıları ekstra bir hasar zarı kazanır, Poyraz Kavrayışın ekstra bir yaratığı daha tutabilir ve Alev Fırtınasının Kalbi ekstra bir ışın daha ateşleyebilir.",
+        "en": "Your affinity with elemental ki deepens. Several of your offensive Four Elements features deal an additional dice of damage, your Clench of the North Wind can hold an additional creature, and your Embrace of the Inferno fires an extra ray."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

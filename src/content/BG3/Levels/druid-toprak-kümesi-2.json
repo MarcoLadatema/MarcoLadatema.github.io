@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/druid-toprak-kümesi-2.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "druid",
+  "altSınıf": "druid-toprak-kümesi",
+  "seviye": 2,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "1 bazbüyü seç",
+        "en": "Choose 1 cantrip"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

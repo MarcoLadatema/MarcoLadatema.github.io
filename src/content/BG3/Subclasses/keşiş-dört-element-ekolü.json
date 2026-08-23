@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Dört Element Ekolü",
+    "en": "Way of the Four Elements"
+  },
+  "adresParçası": {
+    "tr": "dört-element-ekolü",
+    "en": "way-of-the-four-elements"
+  },
+  "özet": {
+    "tr": "Ki enerjini odaklayarak elementleri iradene göre büküyorsun, onları bedeninin bir uzvu gibi kullanıyorsun.",
+    "en": "You focus your ki to bend the elements to your will, using them as an extension of your own body."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/keşiş-dört-element-ekolü.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "keşiş",
+  "büyüYeteneği": "bilgelik",
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

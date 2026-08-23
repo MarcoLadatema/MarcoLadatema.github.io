@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Nazar",
+    "en": "Hex"
+  },
+  "adresParçası": {
+    "tr": "nazar",
+    "en": "hex"
+  },
+  "özet": {
+    "tr": "Saldırılarının hedefe ekstra 1d6 Çürüme hasarı vermesini ve seçtiğin bir Kabiliyete Dezavantaj almasını sağlarsın.",
+    "en": "Make your attacks deal an additional 1d6 Necrotic damage damage to the target and give it Disadvantage on an Ability of your choosing."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/nazar.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "büyüleme",
+  "kullanımSüresi": "bonus-eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "ozan",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

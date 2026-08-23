@@ -1,0 +1,37 @@
+{
+  "ad": {
+    "tr": "Karlach",
+    "en": "Karlach"
+  },
+  "adresParçası": {
+    "tr": "karlach",
+    "en": "karlach"
+  },
+  "özet": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "ikon": "/bg3/ikonlar/originler/karlach.png",
+  "patchSürümü": "patch-8",
+  "ırk": "insan",
+  "başlangıçSınıfı": "barbar",
+  "geçmiş": "asker",
+  "benzersizÖzellik": null,
+  "oynanabilir": true,
+  "avantaj": {
+    "tr": [
+      "Ön saf hasarı ve yüksek dayanıklılık"
+    ],
+    "en": [
+      "Front line damage and high durability"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Menzilli seçeneği yok"
+    ],
+    "en": [
+      "Has no ranged option"
+    ]
+  }
+}

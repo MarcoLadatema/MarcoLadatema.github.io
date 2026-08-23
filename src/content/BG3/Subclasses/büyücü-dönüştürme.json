@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Dönüştürme",
+    "en": "Transmutation"
+  },
+  "adresParçası": {
+    "tr": "dönüştürme",
+    "en": "transmutation"
+  },
+  "özet": {
+    "tr": "Nesnelerin yapısına duyduğun ilgin, ham madde ve manipülasyonu üstünde sana inanılmaz bir güç bahşediyor. Parşömenlerden Dönüştürme büyüsü öğrenmek sana büyü seviyesi başına 50 yerine 25 altına mal olur.",
+    "en": "Your innate fascination with the structure of things has granted you an incredible power over crude matter and its manipulation. Learning Transmutation spells from scrolls only costs you 25g per spell level, not 50."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/büyücü-dönüştürme.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

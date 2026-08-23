@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Direnç",
+    "en": "Resistance"
+  },
+  "adresParçası": {
+    "tr": "direnç",
+    "en": "resistance"
+  },
+  "özet": {
+    "tr": "Bir hedefi büyü etkilerine ve durumlara karşı daha dirençli hâle getirirsin. Kurtarma Atışlarına +1d4 bonus kazanır.",
+    "en": "Make a target more resistant to spell effects and conditions: it receives a +1d4 bonus to Saving Throws."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/direnç.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "druid",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

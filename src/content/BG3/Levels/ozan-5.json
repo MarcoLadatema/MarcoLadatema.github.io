@@ -1,0 +1,47 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ozan-5.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ozan",
+  "altSınıf": null,
+  "seviye": 5,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İlham Kaynağı",
+        "en": "Font of Inspiration"
+      },
+      "açıklama": {
+        "tr": "Uzun ya da Kısa Dinlenme sonrasında bütün Ozan İlhamını geri kazanırsın.",
+        "en": "You regain all your Bardic Inspiration after a Long or Short Rest."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Gelişmiş Ozan İlhamı",
+        "en": "Improved Bardic Inspiration"
+      },
+      "açıklama": {
+        "tr": "Ozan İlhamından kazanılan bonus +1d8 artar.",
+        "en": "The bonus gained from Bardic Inspiration increases to +1d8."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": [
+    4,
+    3,
+    2
+  ]
+}

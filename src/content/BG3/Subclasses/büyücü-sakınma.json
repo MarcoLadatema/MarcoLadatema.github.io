@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Sakınma",
+    "en": "Abjuration"
+  },
+  "adresParçası": {
+    "tr": "sakınma",
+    "en": "abjuration"
+  },
+  "özet": {
+    "tr": "Sakınma büyüleri muhafazalar yaratır, düşmanları kovuşturur ve büyüyü etkisiz hâle getirir. Kendisini ve diğerlerini savunmak isteyen birine uygundur. Parşömenlerden Sakınma büyüsü öğrenmek sana büyü seviyesi başına 50 yerine 25 altına mal olur.",
+    "en": "You twist and harden the Weave into arcane wards to protect yourself and others. Learning Abjuration spells from scrolls only costs you 25g per spell level, not 50."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/büyücü-sakınma.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

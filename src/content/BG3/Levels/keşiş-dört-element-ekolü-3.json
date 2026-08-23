@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/keşiş-dört-element-ekolü-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "keşiş",
+  "altSınıf": "keşiş-dört-element-ekolü",
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "3 büyü seç",
+        "en": "Choose 3 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

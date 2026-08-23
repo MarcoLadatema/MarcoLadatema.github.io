@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/keşiş-10.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "keşiş",
+  "altSınıf": null,
+  "seviye": 10,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Zırhsız Hareket",
+        "en": "Unarmoured Movement"
+      },
+      "açıklama": {
+        "tr": "Zırh ya da kalkan kullanmıyorken hareket hızın 6 m artar.",
+        "en": "Your movement speed increases by 6 m while you are not wearing armour or using a shield."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Beden Saflığı",
+        "en": "Purity of Body"
+      },
+      "açıklama": {
+        "tr": "Bedeninde akan arındırıcı ki enerjisi sayesinde zehir hasarına Bağışıksın, Zehirlenemezsin ve hastalıklardan etkilenmezsin.",
+        "en": "You are Immune to Poison damage and can't be Poisoned or affected by disease thanks to the purifying ki flowing through your meridians."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

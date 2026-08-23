@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/kolcu-gölge-gezer-11.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "altSınıf": "kolcu-gölge-gezer",
+  "seviye": 11,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Avcının Telaşı",
+        "en": "Stalker's Flurry"
+      },
+      "açıklama": {
+        "tr": "Iskaladığın bir saldırıyı yeni bir saldırıya çevirebilecek kadar hızlısın. Silahla yaptığın bir saldırıyı kaçırdığında, koşulsuz olarak başka bir silahlı saldırı daha yapabilirsin.",
+        "en": "You are swift enough to turn a miss into a new strike. When you miss with a weapon attack, you can make another weapon attack for free."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

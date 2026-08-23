@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Ölülerle Konuş",
+    "en": "Speak with Dead"
+  },
+  "adresParçası": {
+    "tr": "ölülerle-konuş",
+    "en": "speak-with-dead"
+  },
+  "özet": {
+    "tr": "Bir insansı cesede hayat sureti bahşederek maksimum 5 sorunu yanıtlamasını sağlarsın.",
+    "en": "Grant a semblance of life to a humanoid corpse, allowing it to answer up to 5 questions."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/ölülerle-konuş.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "9 m",
+    "en": "9 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": true,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "ozan",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

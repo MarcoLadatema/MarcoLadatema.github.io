@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-dönüştürme-2.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": "büyücü-dönüştürme",
+  "seviye": 2,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Deneysel Simya",
+        "en": "Experimental Alchemy"
+      },
+      "açıklama": {
+        "tr": "Özütleri birleştirirken DC 15 olan bir Sıhhiye Denemesi başarırsan bir yerine iki simyasal çözelti oluşturabilirsin.",
+        "en": "You can brew two alchemical solutions instead of one when combining extracts, if you succeed a DC 15 Medicine Check."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sehhar-kem-silahşör-10.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sehhar",
+  "altSınıf": "sehhar-kem-silahşör",
+  "seviye": 10,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Nazar Zırhı",
+        "en": "Armour of Hexes"
+      },
+      "açıklama": {
+        "tr": "Kem Silahşörün Laneti ile lanetlediğin bir yaratık sana saldırdığında bir reaksiyon kullanıp bu saldırıyı ihtimale bağlı olarak etkisiz bırakabilirsin. Başarı şansı %50'dir.",
+        "en": "When a creature you cursed with Hexblade's Curse attacks you, potentially nullify the attack as a reaction. This has a 50% chance of succeeding."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

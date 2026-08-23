@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "Güneş Işını",
+    "en": "Sunbeam"
+  },
+  "adresParçası": {
+    "tr": "güneş-ışını",
+    "en": "sunbeam"
+  },
+  "özet": {
+    "tr": "Parlak bir ışık ışını yoluna çıkan tüm yaratıkları Kör Eder ve kavurur.",
+    "en": "A beam of brilliant light sears and Blinds all creatures in its path."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/güneş-ışını.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "ışıma",
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

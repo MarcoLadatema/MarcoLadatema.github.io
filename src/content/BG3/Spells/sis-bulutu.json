@@ -1,0 +1,62 @@
+{
+  "ad": {
+    "tr": "Sis Bulutu",
+    "en": "Fog Cloud"
+  },
+  "adresParçası": {
+    "tr": "sis-bulutu",
+    "en": "fog-cloud"
+  },
+  "özet": {
+    "tr": "Bulut, içindeki yaratıkları Kör Eder ve Tam Perdeler.",
+    "en": "The cloud Blinds and Heavily Obscures creatures within it."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/sis-bulutu.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Yüksek seviyelerde daha büyük bir alanı etkiler.",
+    "en": "Affects a larger area at higher levels."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "kolcu",
+    "ozan",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

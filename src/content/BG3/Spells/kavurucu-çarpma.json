@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "Kavurucu Çarpma",
+    "en": "Searing Smite"
+  },
+  "adresParçası": {
+    "tr": "kavurucu-çarpma",
+    "en": "searing-smite"
+  },
+  "özet": {
+    "tr": "Ekstra bir 1d6 Ateş hasarı verir ve hedefini ateşe verir: Her tur 1d6 Ateş hasarı alır.",
+    "en": "Deal an extra 1d6 Fire damage and set your target on fire: it takes 1d6 Fire damage every turn."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kavurucu-çarpma.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Yakın dövüş silahı menzili",
+    "en": "Melee weapon range"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": "ateş",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Başlangıç hasarı her seviyede 1d6 Ateş hasarı artar.",
+    "en": "The initial damage increases by 1d6 Fire damage per level."
+  },
+  "sınıflar": [
+    "paladin"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

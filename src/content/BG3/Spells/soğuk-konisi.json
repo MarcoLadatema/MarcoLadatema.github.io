@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Soğuk Konisi",
+    "en": "Cone of Cold"
+  },
+  "adresParçası": {
+    "tr": "soğuk-konisi",
+    "en": "cone-of-cold"
+  },
+  "özet": {
+    "tr": "Ellerinden dondurucu, berrak bir hava ve sıkıştırılmış kar kristalleri fışkırır.",
+    "en": "Make a flurry of frost, crisp air, and condensed snow crystals erupt from your hands."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/soğuk-konisi.png",
+  "patchSürümü": "patch-8",
+  "seviye": 5,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "soğuk",
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ozan",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

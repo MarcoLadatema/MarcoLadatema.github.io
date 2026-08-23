@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Yıldırım Oku",
+    "en": "Lightning Bolt"
+  },
+  "adresParçası": {
+    "tr": "yıldırım-oku-yıkım",
+    "en": "lightning-bolt"
+  },
+  "özet": {
+    "tr": "Patlama hizasındaki tüm yaratıklara hasar veren bir yıldırım patlaması çağırırsın.",
+    "en": "Call forth a blast of lightning that hits all creatures in the line of the eruption."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/yıldırım-oku-yıkım.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "yıldırım",
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d6 Yıldırım hasarı verir.",
+    "en": "Deals an additional 1d6 Lightning damage per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ozan",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Avcının Damgası",
+    "en": "Hunter's Mark"
+  },
+  "adresParçası": {
+    "tr": "avcının-damgası",
+    "en": "hunters-mark"
+  },
+  "özet": {
+    "tr": "Ona yaptığın her silahlı saldırıda fazladan [1] vermek için bir yaratığı avın olarak damgalarsın.",
+    "en": "Mark a creature as your quarry to deal an additional [1] whenever you hit it with a weapon attack."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/avcının-damgası.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "kehanet",
+  "kullanımSüresi": "bonus-eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "kolcu",
+    "ozan",
+    "paladin"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

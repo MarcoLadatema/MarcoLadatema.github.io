@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Hayvanlarla Konuş",
+    "en": "Speak with Animals"
+  },
+  "adresParçası": {
+    "tr": "hayvanlarla-konuş",
+    "en": "speak-with-animals"
+  },
+  "özet": {
+    "tr": "Hayvanları anlama ve onlarla iletişim kurma yeteneği kazanırsın.",
+    "en": "Gain the ability to comprehend and communicate with beasts."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/hayvanlarla-konuş.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "kehanet",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": true,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "barbar",
+    "druid",
+    "kolcu",
+    "ozan",
+    "paladin",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

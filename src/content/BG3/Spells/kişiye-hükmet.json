@@ -1,0 +1,59 @@
+{
+  "ad": {
+    "tr": "Kişiye Hükmet",
+    "en": "Dominate Person"
+  },
+  "adresParçası": {
+    "tr": "kişiye-hükmet",
+    "en": "dominate-person"
+  },
+  "özet": {
+    "tr": "Bir insansının yanında savaşmasını sağlarsın. Yaratık her hasar aldığında senin hâkimiyetine karşı İrfan Kurtarma Atışı yapar. Müttefiklere hükmedilemez.",
+    "en": "Make a humanoid fight alongside you. Every time the creature takes damage, it makes a Wisdom Saving Throw against your domination. Allies cannot be dominated."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kişiye-hükmet.png",
+  "patchSürümü": "patch-8",
+  "seviye": 5,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "ozan",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

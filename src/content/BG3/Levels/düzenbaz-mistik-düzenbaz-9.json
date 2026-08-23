@@ -1,0 +1,24 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/düzenbaz-mistik-düzenbaz-9.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "düzenbaz",
+  "altSınıf": "düzenbaz-mistik-düzenbaz",
+  "seviye": 9,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Büyülü Pusu",
+        "en": "Magical Ambush"
+      },
+      "açıklama": {
+        "tr": "Hedeflerinin, sen Saklanıyorken yaptığın büyülerine karşı attıkları Kurtarma Atışları Dezavantajlıdır.",
+        "en": "While you are Hidden, your targets have Disadvantage on Saving Throws against your spells."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": [
+    4,
+    2
+  ]
+}

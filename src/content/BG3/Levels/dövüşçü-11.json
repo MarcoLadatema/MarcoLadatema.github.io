@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/dövüşçü-11.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "dövüşçü",
+  "altSınıf": null,
+  "seviye": 11,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gelişkin Ekstra Saldırı",
+        "en": "Improved Extra Attack"
+      },
+      "açıklama": {
+        "tr": "Ana El silahınla saldırdıktan sonra iki ekstra saldırı yapabilirsin.",
+        "en": "You can make two additional attacks after attacking with your main-hand weapon."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Mistik Şövalye",
+    "en": "Eldritch Knight"
+  },
+  "adresParçası": {
+    "tr": "mistik-şövalye",
+    "en": "eldritch-knight"
+  },
+  "özet": {
+    "tr": "Mistik Şövalyeler, silahlarını desteklemek için büyü çalışarak en güçlü hasımlarının dirençlerini kırarlar.",
+    "en": "You are a warrior of spell and sword, weaving incantations that supplement your extensive martial expertise."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/dövüşçü-mistik-şövalye.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "dövüşçü",
+  "büyüYeteneği": "zeka",
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

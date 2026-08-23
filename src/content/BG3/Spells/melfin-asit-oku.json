@@ -1,0 +1,59 @@
+{
+  "ad": {
+    "tr": "Melf'in Asit Oku",
+    "en": "Melf's Acid Arrow"
+  },
+  "adresParçası": {
+    "tr": "melfin-asit-oku",
+    "en": "melfs-acid-arrow"
+  },
+  "özet": {
+    "tr": "Hedefi ve zemini asitle kaplayan yeşil bir ok fırlatırsın. Anında 4d4 Asit hasarı ve hedefin turunun sonunda 2d4 Asit hasarı verir.",
+    "en": "Shoot a green arrow that covers the target and the ground with acid. Deals 4d4 Acid damage immediately and 2d4 Acid damage at the end of the target's turn."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/melfin-asit-oku.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "asit",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d4 Asit hasarı verir.",
+    "en": "Deals an additional 1d4 Acid damage per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

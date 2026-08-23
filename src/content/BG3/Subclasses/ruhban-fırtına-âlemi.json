@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Fırtına Âlemi",
+    "en": "Tempest Domain"
+  },
+  "adresParçası": {
+    "tr": "fırtına-âlemi",
+    "en": "tempest-domain"
+  },
+  "özet": {
+    "tr": "İnancın seni, kara göğü titreten gök gürültüsüne ve korkunç bir fırtınanın damarlarında dolaşan yıldırıma dönüştürüyor.",
+    "en": "Your faith has made you the very thunder that quakes the black firmament, the lightning coursing through the veins of a terrible storm."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/ruhban-fırtına-âlemi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

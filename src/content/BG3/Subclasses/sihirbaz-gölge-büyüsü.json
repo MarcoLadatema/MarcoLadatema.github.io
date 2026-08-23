@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Gölge Büyüsü",
+    "en": "Shadow Magic"
+  },
+  "adresParçası": {
+    "tr": "gölge-büyüsü",
+    "en": "shadow-magic"
+  },
+  "özet": {
+    "tr": "Gücünü doğrudan Gölgeyarı'ndan çekersin. Ruhunun ışığı, tedirgin edici bir karanlık tarafından söndürülür.",
+    "en": "You siphon your powers from the Shadowfell itself, the light in your soul snuffed out by an unsettling darkness."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/sihirbaz-gölge-büyüsü.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sihirbaz",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

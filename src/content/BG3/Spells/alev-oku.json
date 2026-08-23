@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Alev Oku",
+    "en": "Fire Bolt"
+  },
+  "adresParçası": {
+    "tr": "alev-oku",
+    "en": "fire-bolt"
+  },
+  "özet": {
+    "tr": "Ateş parçacığı çağır.",
+    "en": "Hurl a mote of fire."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/alev-oku.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "ateş",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

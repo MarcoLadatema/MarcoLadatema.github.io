@@ -1,0 +1,43 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/düzenbaz-suikastçı-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "düzenbaz",
+  "altSınıf": "düzenbaz-suikastçı",
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Suikast Yap: Öncelik",
+        "en": "Assassinate: Initiative"
+      },
+      "açıklama": {
+        "tr": "Hazırlıksız düşmanlara karşı ölümcülsün. Dövüşte, sırasını kullanmamış yaratıklara karşı Saldırı Zarı Avantajın olur.",
+        "en": "You are deadliest against unprepared enemies. In combat, you have Advantage on Attack Rolls against creatures that haven't taken a turn yet."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Suikast Yap: Pusu",
+        "en": "Assassinate: Ambush"
+      },
+      "açıklama": {
+        "tr": "Gafil avlanmış bir yaratığa karşı yapılan her başarılı Saldırı Zarı Kritik Vuruş olur.",
+        "en": "Any successful Attack Roll against a Surprised creature is a Critical Hit."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Suikastçının Uyanıklığı",
+        "en": "Assassin's Alacrity"
+      },
+      "açıklama": {
+        "tr": "Yağmurlu ve karanlık havadaki bir sokak kedisi kadar atiksin; dövüşün başında aksiyonlarını ve bonus aksiyonlarını yenilersin.",
+        "en": "Quick as an alley cat in a rain-dark city, you immediately restore your action and bonus action at the start of combat."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

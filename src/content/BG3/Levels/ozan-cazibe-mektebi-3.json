@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ozan-cazibe-mektebi-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ozan",
+  "altSınıf": "ozan-cazibe-mektebi",
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İlham Veren Kisve",
+        "en": "Mantle of Inspiration"
+      },
+      "açıklama": {
+        "tr": "2 müttefikine kendi coşkunu aşılarsın ve onlara 5 geçici can puanı kazandırırsın. Yakın dövüş saldırısına uğrarlarsa saldırgan Cezbedilir.",
+        "en": "Imbue 2 allies with your vigour and grant them 5 temporary hit points. If they're hit with a melee attack, the attacker becomes Charmed."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

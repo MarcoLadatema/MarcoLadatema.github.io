@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Alev Yarat",
+    "en": "Produce Flame"
+  },
+  "adresParçası": {
+    "tr": "alev-yarat",
+    "en": "produce-flame"
+  },
+  "özet": {
+    "tr": "Elindeki alev 9 m yarıçapında bir ışık yayar ve fırlatıldığında 1d8 Ateş hasarı verir.",
+    "en": "A flame in your hand sheds a light in a 9 m radius and deals 1d8 Fire damage when thrown."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/alev-yarat.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "druid",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

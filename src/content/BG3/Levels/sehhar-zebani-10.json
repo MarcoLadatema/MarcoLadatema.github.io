@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sehhar-zebani-10.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sehhar",
+  "altSınıf": "sehhar-zebani",
+  "seviye": 10,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Zebani Mukavemeti",
+        "en": "Fiendish Resilience"
+      },
+      "açıklama": {
+        "tr": "Bir hasar türü seçer ve ona karşı Dirençli olursun. Her Kısa Dinlenmede yeni bir hasar türü seçebilirsin.",
+        "en": "Choose a damage type and become Resistant to it. You can pick a new damage type each Short Rest."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

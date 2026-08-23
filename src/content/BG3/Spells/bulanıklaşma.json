@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Bulanıklaşma",
+    "en": "Blur"
+  },
+  "adresParçası": {
+    "tr": "bulanıklaşma",
+    "en": "blur"
+  },
+  "özet": {
+    "tr": "Saldırganlar sana karşı attıkları Saldırı Zarlarına Dezavantaj alır.",
+    "en": "Attackers have Disadvantage on Attack Rolls against you."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/bulanıklaşma.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "yanılsama",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

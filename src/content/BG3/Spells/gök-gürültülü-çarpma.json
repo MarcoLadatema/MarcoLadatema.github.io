@@ -1,0 +1,55 @@
+{
+  "ad": {
+    "tr": "Gök Gürültülü Çarpma",
+    "en": "Thunderous Smite"
+  },
+  "adresParçası": {
+    "tr": "gök-gürültülü-çarpma",
+    "en": "thunderous-smite"
+  },
+  "özet": {
+    "tr": "Hedefini 3 m geri iter ve ihtimale bağlı olarak Düşürür.",
+    "en": "Pushes your target 3 m away and possibly knocks it Prone."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/gök-gürültülü-çarpma.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Yakın dövüş silahı menzili",
+    "en": "Melee weapon range"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": "gök-gürültüsü",
+  "kurtarmaZarı": "güç",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "ozan",
+    "paladin"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

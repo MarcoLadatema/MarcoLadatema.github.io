@@ -1,0 +1,14 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/druid-7.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "druid",
+  "altSınıf": null,
+  "seviye": 7,
+  "kazanımlar": [],
+  "büyüYuvaları": [
+    4,
+    3,
+    3,
+    1
+  ]
+}

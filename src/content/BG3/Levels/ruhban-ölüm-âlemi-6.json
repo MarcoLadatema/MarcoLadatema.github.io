@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ruhban-ölüm-âlemi-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "altSınıf": "ruhban-ölüm-âlemi",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Kaçınılmaz Yıkım",
+        "en": "Inescapable Destruction"
+      },
+      "açıklama": {
+        "tr": "Yaptığın büyüler Çürüme hasarı Direncini görmezden gelir.",
+        "en": "Spells you cast ignore Resistance to Necrotic damage."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

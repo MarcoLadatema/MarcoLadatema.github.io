@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Yabani Büyü",
+    "en": "Wild Magic"
+  },
+  "adresParçası": {
+    "tr": "yabani-büyü",
+    "en": "wild-magic"
+  },
+  "özet": {
+    "tr": "Güçlerin kadim kaostan geliyor. İçinde kaynıyor, her an patlamaya hazır şekilde bekliyor.",
+    "en": "Your powers come from ancient forces of chaos. They churn within you - waiting to burst free at any time."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/sihirbaz-yabani-büyü.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sihirbaz",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

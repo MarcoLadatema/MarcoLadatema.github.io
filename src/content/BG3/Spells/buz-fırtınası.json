@@ -1,0 +1,59 @@
+{
+  "ad": {
+    "tr": "Buz Fırtınası",
+    "en": "Ice Storm"
+  },
+  "adresParçası": {
+    "tr": "buz-fırtınası",
+    "en": "ice-storm"
+  },
+  "özet": {
+    "tr": "Gökyüzünden dolu ve buz fırtınası püskürtürsün, yeri kaplarsın ve menzil içindeki tüm nesnelere ve yaratıklara hasar verirsin.",
+    "en": "Impel a storm of hail and ice to crash from the sky, covering the ground and striking all objects and creatures within range."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/buz-fırtınası.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "soğuk",
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d8 Ezme hasarı verir.",
+    "en": "Deals an additional 1d8 Bludgeoning damage per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ozan",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/dövüşçü-9.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "dövüşçü",
+  "altSınıf": null,
+  "seviye": 9,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İnatçı",
+        "en": "Indomitable"
+      },
+      "açıklama": {
+        "tr": "Bir demir golem kadar dayanıklı hâle gelirsin. Ne zaman bir Kurtarma Atışında başarısız olursan tekrar zar atarak ikinci sonucu kullanırsın.",
+        "en": "You have become as durable as an iron golem. Whenever you fail a Saving Throw, you can roll again, using the new result instead."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

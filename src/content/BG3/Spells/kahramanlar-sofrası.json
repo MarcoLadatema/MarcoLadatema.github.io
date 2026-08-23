@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Kahramanlar Sofrası",
+    "en": "Heroes' Feast"
+  },
+  "adresParçası": {
+    "tr": "kahramanlar-sofrası",
+    "en": "heroes-feast"
+  },
+  "özet": {
+    "tr": "Sen ve etrafındaki herkes zehirlenemez, hastalanamaz ya da korkutulamaz. Sağlık Puanın artar ve İrfan Kurtarma Atışlarını Avantajlı yaparsın.",
+    "en": "You and everyone around can't be poisoned, diseased, or frightened. Your HP increases, and you make Wisdom Saves with Advantage."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kahramanlar-sofrası.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "druid",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

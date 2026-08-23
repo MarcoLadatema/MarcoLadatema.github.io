@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/barbar-başıbozuk-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "barbar",
+  "altSınıf": "barbar-başıbozuk",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Bilinçsiz Hiddet",
+        "en": "Mindless Rage"
+      },
+      "açıklama": {
+        "tr": "Hiddetin her şeyini tüketip dış etmenleri geri püskürtür. Çıldırmış durumdayken Cezbedilemez ya da Korkutulamazsın ve Sakin Duygular artık hiddetini sonlandıramaz.",
+        "en": "Your rage becomes all-consuming, repelling outside influence. While Frenzied, you can't be Charmed or Frightened, and Calm Emotions no longer ends your rage."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

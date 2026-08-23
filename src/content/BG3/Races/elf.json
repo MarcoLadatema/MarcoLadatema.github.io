@@ -1,0 +1,64 @@
+{
+  "ad": {
+    "tr": "Elf",
+    "en": "Elf"
+  },
+  "adresParçası": {
+    "tr": "elf",
+    "en": "elf"
+  },
+  "özet": {
+    "tr": "Karanlık görüşü ve büyülenmeye direnci olan çevik ırk.",
+    "en": "An agile race with darkvision and resistance to being charmed."
+  },
+  "ikon": "/bg3/ikonlar/irklar/elf.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": null,
+  "hız": 9,
+  "boyut": "orta",
+  "karanlıkGörüş": 12,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Büyülenmeye Direnç",
+        "en": "Fey Ancestry"
+      },
+      "açıklama": {
+        "tr": "Büyülenmeye karşı avantaj kazanır ve uyutulamaz.",
+        "en": "Has advantage against being charmed and cannot be put to sleep."
+      }
+    },
+    {
+      "ad": {
+        "tr": "Keskin Duyular",
+        "en": "Keen Senses"
+      },
+      "açıklama": {
+        "tr": "Algı becerisinde yeterlilik kazanır.",
+        "en": "Gains proficiency in Perception."
+      }
+    }
+  ],
+  "koşullar": {
+    "tr": "Yok",
+    "en": "None"
+  },
+  "avantaj": {
+    "tr": [
+      "Büyülenmeye karşı güçlü savunma",
+      "Karanlık görüş"
+    ],
+    "en": [
+      "Strong defence against charm",
+      "Darkvision"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Alt ırk seçilmeden özellikleri sınırlı"
+    ],
+    "en": [
+      "Traits are limited until a subrace is chosen"
+    ]
+  }
+}

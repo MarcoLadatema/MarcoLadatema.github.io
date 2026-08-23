@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ruhban-ışık-âlemi-1.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "altSınıf": "ruhban-ışık-âlemi",
+  "seviye": 1,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Muhafaza Alevi",
+        "en": "Warding Flare"
+      },
+      "açıklama": {
+        "tr": "Kendini ilahi ışıkla korursun. Reaksiyonunu saldırgana Dezavantaj sağlamak ve saldırıyı ıskalamasına neden olmak için kullanırsın.",
+        "en": "Shield yourself with divine light. Use your reaction to impose Disadvantage on an attacker, possibly causing their attack to miss."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

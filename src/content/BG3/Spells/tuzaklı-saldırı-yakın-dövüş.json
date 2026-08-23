@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Tuzaklı Saldırı (Yakın Dövüş)",
+    "en": "Ensnaring Strike (Melee)"
+  },
+  "adresParçası": {
+    "tr": "tuzaklı-saldırı-yakın-dövüş",
+    "en": "ensnaring-strike-melee"
+  },
+  "özet": {
+    "tr": "Saldırın hedefini ihtimale bağlı olarak Tuzağa Düşüren dikenli sarmaşıklar çağırır.",
+    "en": "Your attack summons thorny vines that possibly Ensnare your target."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/tuzaklı-saldırı-yakın-dövüş.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Yakın dövüş silahı menzili",
+    "en": "Melee weapon range"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "güç",
+  "üstSeviyeEtkisi": {
+    "tr": "Tuzağa Düşürülmüş durumu her seviyede fazladan 1d6 Delme hasarı verir.",
+    "en": "Ensnared condition deals an additional 1d6 Piercing damage per level."
+  },
+  "sınıflar": [],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -37,6 +37,8 @@ Bu belgenin amacı, ileride "bunu neden böyle seçmiştik" sorusunun cevapsız 
 | 23  | Rehber yerleşimi     | Kendi kök klasörü `src/BG3/`                                                         |
 | 24  | Ana siteden bağlantı | Gezinti menüsünde, tek kapı dosyası üzerinden                                        |
 | 25  | Lisans bildirimi     | Alt bilgide sayfanın dilinde özet, tam metin ayrı lisans sayfasında                  |
+| 26  | Çok dilli alan biçimi | Alan-öncelikli (`ad: { tr, en }`); ana site bu biçime taşınır                        |
+| 27  | Başarım bölümü       | 12. içerik türü olarak eklenir, platformdan bağımsız adlandırılır                    |
 
 ---
 
@@ -166,7 +168,7 @@ Klasör yerleşiminin ayrıntısı ve gerekçesi karar 23'tedir; bu maddeler yal
 
 **Gerekçe:** Nadirlik, gerçek gücün güvenilir bir göstergesi değil. Act 1'de bulunan bazı sıradan eşyalar, o aşamada Rare bir eşyadan daha belirleyici olabiliyor.
 
-**Açık nokta:** "Build'e etki eder" ölçütü yazılı bir kurala bağlanmalı; aksi halde seçim keyfîleşir. Bu, veri şeması tasarımında çözülecek.
+**Açık nokta kapandı (21 Ağustos 2026):** Ölçüt dört maddelik bir sınamaya bağlandı ve iki sınır noktası karara geçti — jenerik silah/zırh girmez, tüketilebilirlerden yalnızca build'i şekillendirenler girer. Tam metin: `VeriŞeması.md`.
 
 ---
 
@@ -185,6 +187,8 @@ Klasör yerleşiminin ayrıntısı ve gerekçesi karar 23'tedir; bu maddeler yal
 **Karar:** Şu bölümler de kapsama dahil: Irklar ve alt ırklar, Geçmişler, Multiclass rehberi, hazır build önerileri.
 
 **Gerekçe:** İlk üçü sınıf bölümünün doğal tamamlayıcısı ve büyük kısmı otomatik veriyle geliyor. Multiclass ve build önerileri tamamen elle yazılacak, ama toplulukta en çok aranan içerik bunlar.
+
+**Sonradan eklenen:** Başarım bölümü — karar 27.
 
 ---
 
@@ -357,12 +361,143 @@ Aynı doğrulamada `LisansPolitikası.md`'ye kayıtlı kalıbın güncel resmî 
 
 ---
 
+## 26. Çok dilli alan biçimi: alan-öncelikli
+
+**Karar:** Çok dilli metinler `"ad": { "tr": "...", "en": "..." }` biçiminde tutulur. Ana sitenin dil-öncelikli (`"tr": { "ad": ... }`) kayıtları ve onları okuyan bileşenler bu biçime taşınır.
+
+**Gerekçe:** Standart §10 zaten alan-öncelikli biçimi tarif ediyordu ama ana sitenin içerik kayıtları dil-öncelikli yazılmıştı. Çelişki 11 rehber şemasının tamamını etkilediği için burada kapandı.
+
+Belirleyici olan doğrulama işi: yol haritası fazlar 3–7'de ağırlığın veri doğrulama olduğunu söylüyor ve 2000 kayıt elle gözden geçirilecek. Alan-öncelikli biçimde bir alanın iki dili yan yana durur, çeviri tek bakışta karşılaştırılır. Dil-öncelikli biçimde aynı alanın karşılığını görmek için iki blok arasında gezmek gerekir ve kayıt "metin bloğu + veri yığını" diye ikiye bölünür.
+
+**Bedeli:** 7 içerik kaydı ve yaklaşık 5 bileşen taşınır. Bileşenlerde her çevrilmiş alan erişimine `[dil]` eklenir (`kayıt.ad[dil]`); dil-öncelikli biçimde tek erişim yetiyordu.
+
+**Reddedilen:** _Standardı mevcut koda göre düzeltmek._ Göç maliyeti sıfır olurdu ama doğrulama ergonomisi 2000 kayıt boyunca ödenirdi.
+
+**Reddedilen:** _Rehberin standarda, ana sitenin eski biçime uyması._ En az iş bu olurdu ama aynı depoda iki desen bırakırdı; çatı yönergesi bunu açıkça yasaklıyor.
+
+---
+
+## 27. Başarım bölümü: 12. içerik türü
+
+**Karar:** Oyunun başarımları rehbere ayrı bir içerik türü olarak girer (~54 kayıt). Tür adı **platform taşımaz** — küme Steam, GOG ve PS5'te aynıdır, PS5 yalnızca "kupa" der.
+
+**Gerekçe:** Başarımlar karar 12'nin listesinde yoktu ama rehberin doğal bir tamamlayıcısı: "bunu nasıl alırım" sorusu build sorularıyla aynı yerde cevaplanır. Kaçırılabilir başarımlar, kalıcı güçlendirmelerdeki geri dönüşsüz seçim uyarısıyla aynı işlevi görür.
+
+**Adlandırma:** Ana sitedeki `başarılar` koleksiyonuyla karışmaz; Türkçe "başarı" (kişisel ödül) ile "başarım" (oyun içi hedef) ayrımını zaten yapıyor.
+
+**Tasarıma etkisi:** Başarım, `avantaj` ve `dezavantaj` taşımayan **tek** türdür. Bu, desenin zorunlu bir kalıp değil türlerin seçtiği bir menü olduğu tasarımını doğruladı.
+
+**Açık nokta:** Başarım metinlerinin kaynağı belirsiz. `.loca` dosyalarında bulunuyorsa mevcut hattan iki dilli gelir. Bulunmuyorsa tek yol Steam Web API'sidir; o da bir API anahtarı ister ve yalnızca İngilizce döner. Anahtar gerekiyorsa kaynak kararı yeniden açılır — statik derlemeye CI'da saklanan bir gizli değer eklemek karar 9'un öngörmediği bir bağımlılıktır. Faz 2'de çözülecek.
+
+---
+
+## 28. Çıkarma hattı: alan sahipliğiyle birleştiren Node betiği
+
+**Karar:** Faz 2'nin hattı dört kararla tanımlanır.
+
+**a) Üretim biçimi — alan sahipliğiyle birleştirme.** Kayıt başına tek JSON dosyası kalır. Betik dosyayı önce okur, yalnızca **sahibi olduğu** alanları günceller, kalanına dokunmaz. Sahiplik alan bazında sabittir ve betiğin içinde yazılıdır:
+
+| Sahip | Alanlar |
+| --- | --- |
+| Betik | `ad`, `özet`, `ikon`, `adresParçası`, `patchSürümü` ve türe özgü mekanik alanlar (`hitZarı`, `nadirlik`, `okul`, `seviye`, `eşyaTürü`, `hasarTürü` …) |
+| İnsan | `avantaj`, `dezavantaj`, `ilişkiler`, `nerede`, `nasılAlınır`, `koşullar`, `kaçırılabilir`, `bulunduğuAct` |
+
+**Gerekçe:** Şemamızdaki alanların yalnızca bir kısmı oyun dosyalarında var; rehberi veri dökümünden ayıran yorum alanları tamamen elle yazılıyor. Kaydın tek parça kalması Faz 1'in alan-öncelikli biçim gerekçesiyle aynı yere çıkar — 2000 kayıt elle doğrulanacak ve bir kaydı okumak için iki dosya arasında gezmek istemiyoruz.
+
+**Bilinen riski:** Birleştirme mantığındaki bir hata elle yazılmış yorumları sessizce silebilir. Bu risk iki şeyle karşılanır: birleştirme, betik teslim edilmeden **kasten bozularak** sınanır (Faz 1'de `.refine()` ve ilişki denetimi için yapıldığı gibi), ve her çalıştırma sonrası `git diff` denetlenir — betik hiçbir zaman commit atmaz.
+
+**Reddedilen:** _İki katman, iki dosya._ Betiğin yorumları silmesini fiziksel olarak imkânsız kılardı ama ~2000 kaydı 4000 dosyaya çıkarır, şemayı ikiye böler ve Astro tarafında birleştirme kodu gerektirirdi.
+
+**Reddedilen:** _Tek seferlik üretim._ Birleştirme riski sıfır olurdu ama yol haritasının "oyun güncellenirse yeniden çalıştırılabilmeli" koşulunu elle diff işine çevirirdi.
+
+**b) Betik dili — Node.js (`.mjs`).** Projede zaten Node var, `ilişkiDenetimi.mjs` aynı biçimde yazıldı, ek çalışma zamanı gerekmiyor. Betikler `src/BG3/Scripts/` altında yaşar; ayrılabilirlik izi büyümez.
+
+**Reddedilen:** _Python._ Metin ayrıştırmada daha rahat ama projeye ikinci bir çalışma zamanı ve bağımlılık yönetimi sokardı. **Reddedilen:** _C#._ LSLib'e doğrudan erişim verirdi ama Website'e derleme gerektiren bir proje eklerdi.
+
+**c) Ham veri — depo içinde, sürüm kontrolü dışında.** Oyundan çıkarılan dosyalar depo kökünde gitignore'lu bir klasörde durur. Betikler göreli yol kullanır, kurulum tek klasör açmaktan ibarettir.
+
+**Bedeli:** Birkaç GB ham veri depo klasörünün içinde durur ve gitignore satırı unutulursa kazara commit riski doğar. Klasör adı bu yüzden gitignore'a hattın ilk adımında yazılır, veri çıkarılmadan önce.
+
+**d) Kapsam — sınıf ailesi ve büyüler.** Faz 2 hattı 12 türün tamamında değil, sınıf/alt sınıf/seviye kaydı ile büyüler üzerinde kanıtlanır. Sınıf ailesi `.lsx` tarafını, büyüler stats tarafını temsil eder; iki format da sınanmış olur. Çıktı doğrudan Faz 3'ün girdisidir.
+
+**Reddedilen:** _12 türün hepsi._ Sonraki fazları saf veri doğrulamaya indirirdi ama daha tek tür sayfada görünmeden hattı sonuna kadar yazmak, yol haritasının dikey dilim yaklaşımına terstir.
+
+---
+
+## 29. Alt sınıf kayıt kimlikleri üst sınıfla öneklenir
+
+**Karar:** Alt sınıf JSON dosyalarının adı `<üstSınıf>-<altSınıf>` biçimindedir: `barbar-başıbozuk.json`, `dövüşçü-savaş-ustası.json`. Seviye kayıtları da bu öneki taşır: `barbar-başıbozuk-3.json`.
+
+**Gerekçe:** "Wild Magic" iki ayrı alt sınıfın adıdır — barbarın ve sihirbazın — ve resmî Türkçesi ikisinde de "Yabani Büyü"dür. Kimlik yalnızca addan türetildiğinde iki kayıt aynı dosyaya düştü ve üç seviye kaydı sessizce kayboldu; hata ancak dosya sayısı beklenenden az çıktığı için fark edildi.
+
+Koşullu bir çözüm (yalnızca çakışma olunca önek ekle) reddedildi: ileride yeni bir çakışma doğduğunda var olan bir kaydın kimliği sessizce değişir ve ona verilen tüm atıflar kırılır. Önek koşulsuzdur.
+
+**Yan etkisi:** Kimlik, kaydın üst sınıfını okunur kılar. `Levels/dövüşçü-mistik-şövalye-3.json` adı hangi sınıfın hangi alt sınıfının hangi seviyesi olduğunu tek bakışta söyler.
+
+**Kapsamı:** `adresParçası` önek taşımaz. Adres yapısı Faz 3'te kararlaştırılacaktır; alt sınıf adresleri sınıfın altına yuvalanırsa ayrım kendiliğinden doğar.
+
+**Korunma:** Üretici, aynı kimliğe iki kayıt düştüğünde ve aynı dosyaya ikinci kez yazıldığında hata verip durur. Sessiz üstyazma artık mümkün değildir.
+
+**Dosya adlarında Türkçe karakter:** Kayıt kimlikleri standart §10 gereği Türkçe `kebab-case`'dir ve Türkçe karakterleri korur (`dövüşçü.json`, `büyücü.json`). §9 asciileştirmeyi açıkça yasaklar. Faz 1 fixture'ları bu kurala aykırıydı (`buyucu.json`, `savasci.json`) ve üretimle birlikte kaldırıldı.
+
+---
+
+## 30. Çeviri çakışmasında kimliğe okul eklenir
+
+**Karar:** Resmî Türkçe çeviri iki farklı büyüye aynı adı verdiğinde, kimliklerine büyü okulu eklenir: `yıldırım-oku-yıkım` (Lightning Bolt) ve `yıldırım-oku-dönüşüm` (Lightning Arrow).
+
+**Gerekçe:** Kimlik tamamen Türkçe kalır. Ayrım okula dayandığı için kayıt sırasından bağımsızdır — aynı girdi her zaman aynı kimliği üretir.
+
+**Bilinen sınırı — karar 29'dan farkı:** Bu kural **koşulludur**; ek yalnızca çakışma olduğunda konur. Alt sınıflarda koşulsuz önek seçilmişti, çünkü orada koşullu bir kural ileride var olan bir kaydın kimliğini sessizce değiştirebilirdi. Büyülerde aynı risk vardır: yeni bir yama mevcut bir büyüyle aynı Türkçe adı taşıyan bir büyü eklerse, var olan kaydın kimliği okul ekli hâle geçer ve ona verilen atıflar kırılır.
+
+Risk iki şeyle karşılanır: üretici okul eki koyduğu her kimliği raporlar, ve kimlik değişimi `git diff`'te dosya adı değişikliği olarak görünür — sessiz değildir. Ayrıca aynı adı **ve** aynı okulu paylaşan iki büyü çıkarsa üretici hata verip durur.
+
+**Kapsamı:** Kural büyülere özgüdür. Eşya ve feat türlerinde çakışma çıkarsa aynı desen o türün ayırt edici alanıyla tekrarlanır; karar o fazda verilir.
+
+---
+
+## 31. Alt sınıf adresleri sınıfın altına yuvalanır, ilerleme tablosu orada birleşir
+
+**Karar:** Sınıf bölümünün adresleri üç kademelidir:
+
+```
+/tr/oyun-rehberleri/bg3/sınıflar
+/tr/oyun-rehberleri/bg3/sınıflar/barbar
+/tr/oyun-rehberleri/bg3/sınıflar/barbar/başıbozuk
+```
+
+**Gerekçe:** Karar 29 kayıt kimliklerini üst sınıfla öneklemişti çünkü "Yabani Büyü" hem barbarın hem sihirbazın alt sınıfının adıdır. Aynı çakışma adreste de vardır ve yuvalama onu **kendiliğinden** çözer — `adresParçası` alanına önek eklemeye gerek kalmaz. Adres ayrıca verinin hiyerarşisini yansıtır; okuyucu hangi sınıfın alt sınıfına baktığını adresten görür.
+
+Doğrulandı: `/sınıflar/barbar/yabani-büyü` ve `/sınıflar/sihirbaz/yabani-büyü` ayrı sayfalar üretiyor, İngilizce karşılıkları da (`/classes/barbarian/wild-magic`, `/classes/sorcerer/wild-magic`) ayrışıyor.
+
+**Reddedilen:** _Düz bölüm_ (`/alt-sınıflar/yabani-büyü`). Adresler kısalırdı ama çakışmayı çözmek için adres parçasına da önek eklemek gerekirdi ve okunaklılık kaybolurdu.
+
+**Reddedilen:** _Alt sınıfın kendi sayfası olmaması._ En az sayfayı verirdi ama Faz 1 şeması alt sınıfı "sayfalı tür" olarak tasarlamıştı ve 46 alt sınıf tek sayfaya yığılırdı.
+
+### İlerleme tablosu alt sınıf sayfasında birleşir
+
+Sınıf sayfası 1–12 arası **yalnızca sınıfın** kazanımlarını gösterir. Alt sınıf sayfası ikisini tek tabloda birleştirir; sınıf ve alt sınıf kazanımları ayrı sütunlardadır.
+
+**Gerekçe:** Alt sınıf kayıtları çok seyrektir — Başıbozuk 12 seviyede iki kazanım verir. Yalnız gösterildiğinde alt sınıf sayfası okuyucuya karakterinin tamamını anlatmaz. Birleşik tabloyla Başıbozuk oynayacak biri tek sayfada her şeyi görür.
+
+**Bedeli:** Sınıf satırları 46 alt sınıf sayfasında tekrarlanır. Bu yalnızca üretilen HTML boyutudur; tablo aynı veriden üretildiği için bakım maliyeti yoktur.
+
+**Reddedilen:** _Açılır kutuyla alt sınıf seçici._ Tek ekranda toplardı ama istemci JavaScript'i gerektirirdi — site tamamen statiktir — ve alt sınıfların paylaşılabilir kendi adresi olmazdı.
+
+### Adres parçaları konumun içinde taşınır
+
+`rehberKonumYolu` saf bir fonksiyondur ve içerik koleksiyonuna bakmaz. Kayıtların adres parçaları `getStaticPaths` sırasında okunup konum nesnesine gömülür. Böylece dil değiştirme bağlantısı ve `hreflang` etiketleri içerik erişimi gerektirmeden hesaplanır.
+
+---
+
 ## Açık kalan kararlar
 
 Aşağıdakiler henüz karara bağlanmadı ve ilgili faz başlamadan önce çözülmesi gerekir:
 
-| Konu                                 | Ne zaman gerekli        |
-| ------------------------------------ | ----------------------- |
-| "Build'e etki eder" ölçütü (10)      | Veri şeması tasarımında |
-| Ekran görüntüsü ve harita politikası | Görsel fazında          |
-| Veri şeması alan listeleri           | Bir sonraki adım        |
+| Konu                                     | Ne zaman gerekli |
+| ---------------------------------------- | ---------------- |
+| Ekran görüntüsü ve harita politikası     | Görsel fazında   |
+| Başarım metinlerinin kaynağı (27)        | Faz 2'de         |
+| Multiclass ilerleme kayıtlarının yeri    | Faz 8'de         |
+
+**Multiclass ilerleme kayıtları:** Oyun verisinde her sınıfın, o sınıfa multiclass ile girildiğinde uygulanan ayrı bir 1. seviye ilerlemesi var (13 kayıt, `IsMulticlass` işaretli). Şemadaki `seviyeKayıtları` bunları temsil edemiyor. Faz 8'in multiclass rehberi bu veriye ihtiyaç duyacak. Seçenek: mevcut türe bir bayrak eklemek ya da ayrı bir tür açmak. Karar Faz 8'e bırakıldı; veri o zamana kadar çıkarılmıyor. Ayrıntı `VeriŞeması.md`.

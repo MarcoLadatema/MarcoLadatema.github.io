@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Oluşturma",
+    "en": "Evocation"
+  },
+  "adresParçası": {
+    "tr": "oluşturma",
+    "en": "evocation"
+  },
+  "özet": {
+    "tr": "Oluşturma büyüleri, elemental enerjiyi odaklayarak güçlü saldırılara ve efsunlara dönüştürür. Bu okulda uzmanlaşanlara oluşturucu denir. Parşömenlerden Oluşturma büyüsü öğrenmek sana büyü seviyesi başına 50 yerine 25 altına mal olur.",
+    "en": "You are known as an evoker - striding unharmed through the unfettered chaos you call. Learning Evocation spells from scrolls only costs you 25g per spell level, not 50."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/büyücü-oluşturma.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

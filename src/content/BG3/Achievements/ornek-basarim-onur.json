@@ -1,0 +1,28 @@
+{
+  "ad": {
+    "tr": "Örnek Başarım — ornek-basarim-onur",
+    "en": "Sample Achievement — ornek-basarim-onur"
+  },
+  "adresParçası": {
+    "tr": "ornek-basarim-onur",
+    "en": "ornek-basarim-onur"
+  },
+  "özet": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "ikon": "/bg3/ikonlar/basarimlar/ornek-basarim-onur.png",
+  "patchSürümü": "patch-8",
+  "gizli": false,
+  "kaçırılabilir": false,
+  "bulunduğuAct": null,
+  "zorlukGerektirir": "onur",
+  "nasılAlınır": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "koşullar": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Avcı",
+    "en": "Hunter"
+  },
+  "adresParçası": {
+    "tr": "avcı",
+    "en": "hunter"
+  },
+  "özet": {
+    "tr": "Avcılar kadim ejderhalardan hortlak güruhlarına kadar Faerûn'daki en tehlikeli avları kovalar ve onları yok etmekte ustadırlar.",
+    "en": "You seek the most dangerous prey in Faerûn, from ancient dragons to massive hordes of undead, and excel at slaying them all."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/kolcu-avcı.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Dikenli Kamçı",
+    "en": "Thorn Whip"
+  },
+  "adresParçası": {
+    "tr": "dikenli-kamçı",
+    "en": "thorn-whip"
+  },
+  "özet": {
+    "tr": "Yaratığı 3 m yakınına çekersin.",
+    "en": "Pulls the creature 3 m closer to you."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/dikenli-kamçı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "9 m",
+    "en": "9 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "delici",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "druid",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

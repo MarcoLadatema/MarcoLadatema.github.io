@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/druid-yıldız-kümesi-10.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "druid",
+  "altSınıf": "druid-yıldız-kümesi",
+  "seviye": 10,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Parıldayan Takımyıldızlar",
+        "en": "Twinkling Constellations"
+      },
+      "açıklama": {
+        "tr": "Yıldızlı Formların gelişti. Okçu'nun hasarı ve Kadeh'in şifası 1z8 kadar arttı ve Ejderha 6 m hızında süzülüp Uçma yeteneği kazandı.",
+        "en": "Your Starry Forms are improved. The Archer's damage and the Chalice's healing are each increased by 1d8, and the Dragon gains the ability to hover and to Fly at a movement speed of 6 m."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

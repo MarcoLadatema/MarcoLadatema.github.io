@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Hükümran Düsturu",
+    "en": "Oath of the Crown"
+  },
+  "adresParçası": {
+    "tr": "hükümran-düsturu",
+    "en": "oath-of-the-crown"
+  },
+  "özet": {
+    "tr": "Kendini medeniyetin ideallerine, toplumu bir arada tutan yasalara hizmet etmeye ve yasaların oluşturduğu düzeni korumaya adarsın.",
+    "en": "You have sworn yourself to the ideals of civilisation, serving the laws that hold society together and preserving the order they command."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/paladin-hükümran-düsturu.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "paladin",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

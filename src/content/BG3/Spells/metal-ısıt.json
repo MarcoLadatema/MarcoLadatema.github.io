@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Metal Isıt",
+    "en": "Heat Metal"
+  },
+  "adresParçası": {
+    "tr": "metal-ısıt",
+    "en": "heat-metal"
+  },
+  "özet": {
+    "tr": "Metal bir silahın ya da zırhın sıcaktan ateş gibi parlamasını sağlarsın; hedefi silah ya da zırhını bırakmaya zorlarsın yoksa Saldırı Zarlarına ve Kabiliyet Denemelerine Dezavantaj alır.",
+    "en": "Cause a metal weapon or armour to glow red-hot and force the wearer to let go or receive Disadvantage on Attack Rolls and Ability Checks."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/metal-ısıt.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "ateş",
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d8 Ateş hasarı verir.",
+    "en": "Deals an additional 1d8 Fire damage per level."
+  },
+  "sınıflar": [
+    "druid",
+    "ozan"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

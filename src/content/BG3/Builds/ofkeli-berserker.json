@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Öfkeli Berserker",
+    "en": "Raging Berserker"
+  },
+  "adresParçası": {
+    "tr": "öfkeli-berserker",
+    "en": "raging-berserker"
+  },
+  "özet": {
+    "tr": "Ağır silahla tek hedefe yüklenen, tamamen hasar odaklı yakın dövüş build'i.",
+    "en": "A purely damage-focused melee build that pressures single targets with a heavy weapon."
+  },
+  "ikon": "/bg3/ikonlar/buildler/ofkeli-berserker.png",
+  "patchSürümü": "patch-8",
+  "sınıfDağılımı": [
+    {
+      "sınıf": "barbar",
+      "altSınıf": "barbar-başıbozuk",
+      "seviye": 12
+    }
+  ],
+  "ırk": "insan",
+  "geçmiş": "asker",
+  "anahtarEşyalar": [
+    "dev-gucu-iksiri"
+  ],
+  "anahtarFeatler": [
+    "agir-silah-ustasi"
+  ],
+  "oynanışTarzı": {
+    "tr": "Öfkelen, en yakın hedefe yüklen ve düşman ölünce bonus saldırıyı kullan.",
+    "en": "Rage, charge the nearest target, and use the bonus attack when an enemy dies."
+  },
+  "avantaj": {
+    "tr": [
+      "Kurması kolay",
+      "Erken oyunda güçlü"
+    ],
+    "en": [
+      "Easy to build",
+      "Strong in the early game"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Menzilli düşmanlara karşı çaresiz"
+    ],
+    "en": [
+      "Helpless against ranged enemies"
+    ]
+  }
+}

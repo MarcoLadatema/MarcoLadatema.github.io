@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Şifalı Yemiş",
+    "en": "Goodberry"
+  },
+  "adresParçası": {
+    "tr": "şifalı-yemiş",
+    "en": "goodberry"
+  },
+  "özet": {
+    "tr": "Kendi ya da bir yoldaşının envanterine dört büyülü meyve çağırırsın. Bu meyveleri yiyen yaratıklar 1d4 can puanı geri kazanır. Meyveler Uzun Dinlenme sonrasında kaybolur.",
+    "en": "Conjure four magical berries into your or a companion's inventory. Creatures who eat a berry regain 1d4 hit points. Berries disappear after Long Rest."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/şifalı-yemiş.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "soğuk",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "druid",
+    "kolcu"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

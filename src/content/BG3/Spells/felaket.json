@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Felaket",
+    "en": "Bane"
+  },
+  "adresParçası": {
+    "tr": "felaket",
+    "en": "bane"
+  },
+  "özet": {
+    "tr": "En fazla 3 yaratık Saldırı Zarlarına ve Kurtarma Atışlarına -1d4 ceza alır.",
+    "en": "Up to 3 creatures receive a -1d4 penalty to Attack Rolls and Saving Throws."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/felaket.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "9 m",
+    "en": "9 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "karizma",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan bir hedefi etkiler.",
+    "en": "Affect an additional target per level."
+  },
+  "sınıflar": [
+    "ozan",
+    "paladin",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

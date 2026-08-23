@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/druid-toprak-kümesi-10.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "druid",
+  "altSınıf": "druid-toprak-kümesi",
+  "seviye": 10,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Tabiatın Bekçisi",
+        "en": "Nature's Ward"
+      },
+      "açıklama": {
+        "tr": "Elementaller ve Feyler tarafından Cezbedilemez ya da Korkutulamazsın. Hastalık ve zehir artık seni etkilemez.",
+        "en": "You can't be Charmed or Frightened by elementals and fey. Disease and poison also no longer affect you."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

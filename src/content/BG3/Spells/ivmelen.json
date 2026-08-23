@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "İvmelen",
+    "en": "Haste"
+  },
+  "adresParçası": {
+    "tr": "ivmelen",
+    "en": "haste"
+  },
+  "özet": {
+    "tr": "Kendini ya da bir müttefikini hedef alırsın ve İvmelenirsiniz: Bir aksiyon kazanır, daha hızlı hareket eder ve Zırh Sınıfına +2 bonus alırsınız.",
+    "en": "Target yourself or an ally to become Hastened: gain an action, become faster and gain +2 to Armour Class."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/ivmelen.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "9 m",
+    "en": "9 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ozan",
+    "paladin",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "Muhafaza Glifi",
+    "en": "Glyph of Warding"
+  },
+  "adresParçası": {
+    "tr": "muhafaza-glifi",
+    "en": "glyph-of-warding"
+  },
+  "özet": {
+    "tr": "Zemine mistik gliflerden oluşan bir çember çizersin. Bir düşman adım attığında seçilen büyülü etki tetiklenir.",
+    "en": "Inscribe a circle of arcane glyphs on the ground. When stepped on by an enemy, the selected magical effect will trigger."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/muhafaza-glifi.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "9 m",
+    "en": "9 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "ozan",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

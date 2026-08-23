@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Gölge Gezer",
+    "en": "Gloom Stalker"
+  },
+  "adresParçası": {
+    "tr": "gölge-gezer",
+    "en": "gloom-stalker"
+  },
+  "özet": {
+    "tr": "Karanlık ve gölgeden fırlayan korkunç bir nimet misali, daha onlar çığlık atamadan hasımlarına pusu kurup imha ediyorsun.",
+    "en": "Emerging like a horrible gift from the envelope of darkness and shadow, you ambush and put down your foes before they can even scream."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/kolcu-gölge-gezer.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

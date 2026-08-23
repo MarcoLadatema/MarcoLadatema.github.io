@@ -1,0 +1,35 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ozan-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ozan",
+  "altSınıf": null,
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    },
+    {
+      "ad": {
+        "tr": "2 yetenekte uzman ol",
+        "en": "Gain expertise in 2 skills"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yeterlilik"
+    }
+  ],
+  "büyüYuvaları": [
+    4,
+    2
+  ]
+}

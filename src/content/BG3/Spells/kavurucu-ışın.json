@@ -1,0 +1,62 @@
+{
+  "ad": {
+    "tr": "Kavurucu Işın",
+    "en": "Scorching Ray"
+  },
+  "adresParçası": {
+    "tr": "kavurucu-ışın",
+    "en": "scorching-ray"
+  },
+  "özet": {
+    "tr": "3 ateş ışını fırlatırsın. Her ışın 2d6 Ateş hasarı verir.",
+    "en": "Hurl 3 rays of fire. Each ray deals 2d6 Fire damage."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kavurucu-ışın.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "ateş",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Seviye başına ekstra bir ışın ateşlersin.",
+    "en": "Hurl an additional ray per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "keşiş",
+    "ozan",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Agathys Zırhı",
+    "en": "Armour of Agathys"
+  },
+  "adresParçası": {
+    "tr": "agathys-zırhı",
+    "en": "armour-of-agathys"
+  },
+  "özet": {
+    "tr": "5 geçici can puanı kazanırsın ve sana yakın dövüş saldırısıyla vuran her yaratığa 5 Soğuk hasarı verirsin.",
+    "en": "Gain 5 temporary hit points and deal 5 Cold damage to any creature that hits you with a melee attack."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/agathys-zırhı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 5 geçici can puanı kazanır ve fazladan 5 Soğuk hasarı verirsin.",
+    "en": "Gain an additional 5 temporary hit points and deal an additional 5 Cold damage per level."
+  },
+  "sınıflar": [
+    "ozan",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

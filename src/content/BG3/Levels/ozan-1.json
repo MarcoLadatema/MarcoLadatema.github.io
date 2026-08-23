@@ -1,0 +1,56 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ozan-1.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ozan",
+  "altSınıf": null,
+  "seviye": 1,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Ozan İlhamı",
+        "en": "Bardic Inspiration"
+      },
+      "açıklama": {
+        "tr": "Ozan İlhamı kullanabilir.",
+        "en": "Can use Bardic Inspiration."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "3 yetenek seç",
+        "en": "Choose 3 skills"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yeterlilik"
+    },
+    {
+      "ad": {
+        "tr": "2 bazbüyü seç",
+        "en": "Choose 2 cantrips"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    },
+    {
+      "ad": {
+        "tr": "4 büyü seç",
+        "en": "Choose 4 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": [
+    2
+  ]
+}

@@ -14,6 +14,50 @@
     "hazırlanıyorMetin": "Şu an yalnızca iskelet kurulu. İçerik bölümleri sırayla yayına alınacak.",
     "sürüm": "Baz sürüm: Patch 8 / Hotfix #36"
   },
+  "sınıflar": {
+    "başlık": "Sınıflar",
+    "giriş": "Oyundaki 12 sınıf ve 46 alt sınıf. Her sayfa seviye seviye ilerlemeyi gösterir.",
+    "altSınıfSayısı": "alt sınıf",
+    "hitZarı": "Sağlık Zarı",
+    "birincilYetenek": "Ana Kabiliyet",
+    "kurtarma": "Kurtarma Atışları",
+    "zırh": "Zırh Yeterliliği",
+    "silah": "Silah Yeterliliği",
+    "büyüYeteneği": "Büyü Kullanma Kabiliyeti",
+    "altSınıfSeçimi": "Alt Sınıf Seçimi",
+    "altSınıfSeçimiDeğer": "{seviye}. seviye",
+    "altSınıflar": "Alt sınıflar",
+    "büyüYok": "Büyü yapmaz",
+    "büyüYokAltSınıfVar": "Sınıfın kendisi yapmaz; bazı alt sınıflar sağlar",
+    "üstSınıf": "Sınıf"
+  },
+  "ilerleme": {
+    "başlık": "Seviye ilerlemesi",
+    "seviye": "Seviye",
+    "kazanımlar": "Kazanımlar",
+    "altSınıfKazanımları": "Alt sınıf",
+    "büyüYuvaları": "Büyü yuvaları",
+    "boş": "—",
+    "birleşikNot": "Tablo hem sınıfın hem alt sınıfın kazanımlarını gösterir."
+  },
+  "yorum": {
+    "avantaj": "Avantajlar",
+    "dezavantaj": "Dezavantajlar"
+  },
+  "yetenekler": {
+    "güç": "Kuvvet",
+    "çeviklik": "Çeviklik",
+    "dayanıklılık": "Dayanıklılık",
+    "zeka": "Zekâ",
+    "bilgelik": "İrfan",
+    "karizma": "Karizma"
+  },
+  "zırhTürleri": {
+    "hafif": "Hafif Zırh",
+    "orta": "Orta Zırh",
+    "ağır": "Ağır Zırh",
+    "kalkan": "Kalkan"
+  },
   "lisans": {
     "özet": "Resmî olmayan hayran içeriği. Baldur's Gate 3 Larian Studios'a, D&D içeriği Wizards of the Coast'a aittir.",
     "bağlantı": "Lisans",

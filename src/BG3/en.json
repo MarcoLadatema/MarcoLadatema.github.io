@@ -14,6 +14,50 @@
     "hazırlanıyorMetin": "Only the skeleton is in place for now. Content sections will go live one by one.",
     "sürüm": "Base version: Patch 8 / Hotfix #36"
   },
+  "sınıflar": {
+    "başlık": "Classes",
+    "giriş": "The game's 12 classes and 46 subclasses. Each page lays out progression level by level.",
+    "altSınıfSayısı": "subclasses",
+    "hitZarı": "Hit Dice",
+    "birincilYetenek": "Primary Ability",
+    "kurtarma": "Saving Throws",
+    "zırh": "Armour Proficiency",
+    "silah": "Weapon Proficiency",
+    "büyüYeteneği": "Spellcasting Ability",
+    "altSınıfSeçimi": "Subclass Choice",
+    "altSınıfSeçimiDeğer": "Level {seviye}",
+    "altSınıflar": "Subclasses",
+    "büyüYok": "No spellcasting",
+    "büyüYokAltSınıfVar": "Not from the class itself; some subclasses grant it",
+    "üstSınıf": "Class"
+  },
+  "ilerleme": {
+    "başlık": "Level progression",
+    "seviye": "Level",
+    "kazanımlar": "Features",
+    "altSınıfKazanımları": "Subclass",
+    "büyüYuvaları": "Spell slots",
+    "boş": "—",
+    "birleşikNot": "The table shows both the class and the subclass features."
+  },
+  "yorum": {
+    "avantaj": "Strengths",
+    "dezavantaj": "Weaknesses"
+  },
+  "yetenekler": {
+    "güç": "Strength",
+    "çeviklik": "Dexterity",
+    "dayanıklılık": "Constitution",
+    "zeka": "Intelligence",
+    "bilgelik": "Wisdom",
+    "karizma": "Charisma"
+  },
+  "zırhTürleri": {
+    "hafif": "Light Armour",
+    "orta": "Medium Armour",
+    "ağır": "Heavy Armour",
+    "kalkan": "Shields"
+  },
   "lisans": {
     "özet": "Unofficial Fan Content. Baldur's Gate 3 is owned by Larian Studios; D&D content by Wizards of the Coast.",
     "bağlantı": "License",

@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Suni Yaşam",
+    "en": "False Life"
+  },
+  "adresParçası": {
+    "tr": "suni-yaşam",
+    "en": "false-life"
+  },
+  "özet": {
+    "tr": "7 geçici can puanı kazanırsın.",
+    "en": "Gain 7 temporary hit points."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/suni-yaşam.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 5 geçici can puanı kazanırsın.",
+    "en": "Gain an additional 5 temporary hit points per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

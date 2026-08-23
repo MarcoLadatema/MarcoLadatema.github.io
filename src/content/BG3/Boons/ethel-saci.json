@@ -1,0 +1,51 @@
+{
+  "ad": {
+    "tr": "Ethel'in Saçı",
+    "en": "auntie ethels hair"
+  },
+  "adresParçası": {
+    "tr": "ethel-in-saçı",
+    "en": "auntie-ethels-hair"
+  },
+  "özet": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "ikon": "/bg3/ikonlar/guclendirmeler/ethel-saci.png",
+  "patchSürümü": "patch-8",
+  "bulunduğuAct": 1,
+  "kaçırılabilir": true,
+  "nerede": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "nasılAlınır": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "koşullar": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "etki": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [
+      "Kalıcıdır ve hiçbir yuva işgal etmez"
+    ],
+    "en": [
+      "Permanent and occupies no equipment slot"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Geri dönüşü olmayan bir seçime bağlıdır"
+    ],
+    "en": [
+      "Tied to an irreversible choice"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-çelik-şakıtan-10.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": "büyücü-çelik-şakıtan",
+  "seviye": 10,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Müdafaa Şarkısı",
+        "en": "Song of Defence"
+      },
+      "açıklama": {
+        "tr": "Keskinsolon sırasında hasar aldığında bir büyü hanesi harcayarak büyü hanesinin seviyesi başına 5 hasarı düşebilirsin.",
+        "en": "When you take damage during your Bladesong, you can expend a spell slot to subtract 5 damage per spell slot."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 bazbüyü seç",
+        "en": "Choose 1 cantrip"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

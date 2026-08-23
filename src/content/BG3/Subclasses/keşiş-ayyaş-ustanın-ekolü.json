@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Ayyaş Ustanın Ekolü",
+    "en": "Way of the Drunken Master"
+  },
+  "adresParçası": {
+    "tr": "ayyaş-ustanın-ekolü",
+    "en": "way-of-the-drunken-master"
+  },
+  "özet": {
+    "tr": "Bir içkicinin öngörülemez yalpalamalarıyla savaş alanında hıçkırarak dolaşır, özenle gerçekleştirdiğin hareketlerini bir kabiliyetsizlik örtüsüyle gizleyerek düşmanlarını çileden çıkarırsın.",
+    "en": "With the unpredictable lurches of a tippler, you hiccup your way through battle, frustrating foes with carefully executed movements concealed beneath a façade of incompetence."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/keşiş-ayyaş-ustanın-ekolü.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "keşiş",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

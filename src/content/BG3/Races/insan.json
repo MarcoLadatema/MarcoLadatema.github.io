@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "İnsan",
+    "en": "Human"
+  },
+  "adresParçası": {
+    "tr": "insan",
+    "en": "human"
+  },
+  "özet": {
+    "tr": "Ek taşıma kapasitesi ve fazladan yeterlilik alan dengeli ırk.",
+    "en": "A balanced race with extra carrying capacity and an additional proficiency."
+  },
+  "ikon": "/bg3/ikonlar/irklar/insan.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": null,
+  "hız": 9,
+  "boyut": "orta",
+  "karanlıkGörüş": null,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Çok Yönlü",
+        "en": "Versatile"
+      },
+      "açıklama": {
+        "tr": "Bir beceri yeterliliği ve kalkan yeterliliği kazanır.",
+        "en": "Gains one skill proficiency and shield proficiency."
+      }
+    }
+  ],
+  "koşullar": {
+    "tr": "Yok",
+    "en": "None"
+  },
+  "avantaj": {
+    "tr": [
+      "Fazladan beceri yeterliliği",
+      "Yüksek taşıma kapasitesi"
+    ],
+    "en": [
+      "Extra skill proficiency",
+      "High carrying capacity"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Karanlık görüşü yok"
+    ],
+    "en": [
+      "No darkvision"
+    ]
+  }
+}

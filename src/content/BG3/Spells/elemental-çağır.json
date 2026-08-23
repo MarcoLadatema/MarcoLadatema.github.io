@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "Elemental Çağır",
+    "en": "Conjure Elemental"
+  },
+  "adresParçası": {
+    "tr": "elemental-çağır",
+    "en": "conjure-elemental"
+  },
+  "özet": {
+    "tr": "Düzlemler arasındaki bariyeri bükerek senin yanında savaşması için bir elemental müttefik getirirsin.",
+    "en": "Bend the barrier between the Planes until they disgorge an elemental ally to follow and fight for you."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/elemental-çağır.png",
+  "patchSürümü": "patch-8",
+  "seviye": 5,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ozan"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

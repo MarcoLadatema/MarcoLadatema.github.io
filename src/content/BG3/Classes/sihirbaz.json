@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Sihirbaz",
+    "en": "Sorcerer"
+  },
+  "adresParçası": {
+    "tr": "sihirbaz",
+    "en": "sorcerer"
+  },
+  "özet": {
+    "tr": "Sihirbazlar doğal büyü kullanıcılarıdır, bir nimetten ya da kanlarından miras aldıkları büyüyü kullanırlar.",
+    "en": "Sorcerers are natural spellcasters, drawing on inherent magic from a gift or bloodline."
+  },
+  "ikon": "/bg3/ikonlar/sınıflar/sihirbaz.png",
+  "patchSürümü": "patch-8",
+  "hitZarı": "d6",
+  "birincilYetenek": [
+    "karizma"
+  ],
+  "kurtarmaYeterlilikleri": [
+    "dayanıklılık",
+    "karizma"
+  ],
+  "zırhYeterlilikleri": [],
+  "silahYeterlilikleri": {
+    "tr": "Hançerler, Dövüş Sopaları, Hafif Arbaletler",
+    "en": "Daggers, Quarterstaffs, Light Crossbows"
+  },
+  "büyüYeteneği": "karizma",
+  "altSınıfSeviyesi": 1,
+  "sıra": 10,
+  "avantaj": {
+    "tr": [
+      "Üstbüyü, aynı büyüyü bambaşka bir araca dönüştürür",
+      "İkizlenmiş Büyü tek hedefli büyüleri iki katına çıkarır",
+      "Büyü yuvasını sihir puanına çevirerek kaynak yönetir"
+    ],
+    "en": [
+      "Metamagic turns the same spell into a different tool",
+      "Twinned Spell doubles single-target spells",
+      "Converting slots to sorcery points gives real resource control"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Öğrendiği büyü sayısı çok azdır ve seçimler kalıcıdır",
+      "Zırh yeterliliği yoktur; kırılgandır",
+      "Büyü listesi büyücününkine göre dardır"
+    ],
+    "en": [
+      "It learns very few spells and the choices are permanent",
+      "No armour proficiency at all",
+      "The spell list is narrow next to the wizard's"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ozan-11.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ozan",
+  "altSınıf": null,
+  "seviye": 11,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Ölüm Büyüsü",
+    "en": "Necromancy"
+  },
+  "adresParçası": {
+    "tr": "ölüm-büyüsü",
+    "en": "necromancy"
+  },
+  "özet": {
+    "tr": "Ölüm gölgesi vadisinde yürüyor ve orada birçok dost ediniyorsun. Parşömenlerden Ölüm Büyüsü öğrenmek sana büyü seviyesi başına 50 yerine 25 altına mal olur.",
+    "en": "You walk through the valley of the shadow of death, and make lots of friends there. Learning Necromancy spells from scrolls only costs you 25g per spell level, not 50."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/büyücü-ölüm-büyüsü.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

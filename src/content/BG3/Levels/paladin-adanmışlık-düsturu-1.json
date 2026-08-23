@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/paladin-adanmışlık-düsturu-1.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "paladin",
+  "altSınıf": "paladin-adanmışlık-düsturu",
+  "seviye": 1,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Adanmışlık Düsturu Doktrinleri",
+        "en": "Oath of Devotion Tenets"
+      },
+      "açıklama": {
+        "tr": "Adanmışlık Düsturu paladinleri şu doktrinleri takip eder: Cesaret. Korkusuzca aksiyon al. Merhamet. İhtiyatlı bir şekilde müsamaha göster ve muhtaçlara yardım elini uzat. Vazife. Sorumluluklarını bil, kanunlara uy ve sana emanet edilenlere gözün gibi bak.",
+        "en": "Oath of Devotion paladins abide by the following tenets: Courage. Stride dauntlessly into action. Compassion. Show clemency when prudent, and lend your arm to those in need. Duty. Tend your responsibilities, obey just laws, and support those entrusted to your care."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

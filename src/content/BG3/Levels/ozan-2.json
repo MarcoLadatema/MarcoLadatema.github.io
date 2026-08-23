@@ -1,0 +1,34 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ozan-2.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ozan",
+  "altSınıf": null,
+  "seviye": 2,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "On Parmağında On Marifet",
+        "en": "Jack of All Trades"
+      },
+      "açıklama": {
+        "tr": "Engin tecrübelerin her türlü girişimde başarılı olmanı sağlıyor. Yeterli olmadığın Kabiliyet Denemelerine Yeterlilik Bonusunun yarısını eklersin (aşağı yuvarlanır.)",
+        "en": "Your vast experiences make you more likely to succeed in any undertaking. Add half of your Proficiency Bonus (rounded down) to Ability Checks that you are not Proficient in."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": [
+    3
+  ]
+}

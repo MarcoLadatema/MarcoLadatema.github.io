@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sehhar-başfey-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sehhar",
+  "altSınıf": "sehhar-başfey",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Sisli Kaçış",
+        "en": "Misty Escape"
+      },
+      "açıklama": {
+        "tr": "Hasar aldığında reaksiyon kullanarak Görünmez olursun. Sonraki turunda Sis Sıçraması yapabilirsin ama bunu yapmak görünmezliğini bozar.",
+        "en": "Upon taking damage, become Invisible. On your next turn, you can cast Misty Step, though this will break your invisibility."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

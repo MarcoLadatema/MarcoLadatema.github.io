@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Uzun Bacak",
+    "en": "Longstrider"
+  },
+  "adresParçası": {
+    "tr": "uzun-bacak",
+    "en": "longstrider"
+  },
+  "özet": {
+    "tr": "Bir yaratığın hareket hızını 3 m artırırsın.",
+    "en": "Increase a creature's movement speed by 3 m."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/uzun-bacak.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": true,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan bir hedefi etkiler.",
+    "en": "Affect an additional target per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "kolcu",
+    "ozan"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "Hortlak Yarat",
+    "en": "Create Undead"
+  },
+  "adresParçası": {
+    "tr": "hortlak-yarat",
+    "en": "create-undead"
+  },
+  "özet": {
+    "tr": "Yanınızda savaşan iğrenç bir mumya hâlinde bir ceset kaldırırsın.",
+    "en": "Raise a corpse as a heinous mummy that fights by your side."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/hortlak-yarat.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "3 m",
+    "en": "3 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "ruhban",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

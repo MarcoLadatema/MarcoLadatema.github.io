@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Şampiyon",
+    "en": "Champion"
+  },
+  "adresParçası": {
+    "tr": "şampiyon",
+    "en": "champion"
+  },
+  "özet": {
+    "tr": "Savaşın doğurduğu kompleks sorunlara tek ve etkili bir çözümle yaklaşıyorsun: O sorunlara oldukça sert vuruyorsun.",
+    "en": "You approach the complex problems posed by combat with one distinctly effective solution - you hit those problems, really quite hard."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/dövüşçü-şampiyon.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "dövüşçü",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

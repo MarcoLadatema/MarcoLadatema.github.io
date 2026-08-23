@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-kehanet-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": "büyücü-kehanet",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Uzman Kehanet",
+        "en": "Expert Divination"
+      },
+      "açıklama": {
+        "tr": "Ekstra bir Alamet Zarı kazanabilirsin: Kısa Dinlenme yaparken bir Kehanet kazanırsın. Eksik Alamet Zarını yeniden kazanmak için kehaneti tamamla.",
+        "en": "You may gain an additional Portent Die: when taking a Short Rest you receive a Prophecy. Complete it to regain a missing Portent Die."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

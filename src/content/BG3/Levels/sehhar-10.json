@@ -1,0 +1,27 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sehhar-10.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sehhar",
+  "altSınıf": null,
+  "seviye": 10,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "1 bazbüyü seç",
+        "en": "Choose 1 cantrip"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": [
+    0,
+    0,
+    0,
+    0,
+    2
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sihirbaz-ejder-kökenli-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sihirbaz",
+  "altSınıf": "sihirbaz-ejder-kökenli",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Elemental Yakınlık: Hasar",
+        "en": "Elemental Affinity: Damage"
+      },
+      "açıklama": {
+        "tr": "Ejder soyunla aynı türde hasar veren bir büyü yaptığında Karizma Etkenini hasara ekleyebilirsin.",
+        "en": "When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your Charisma Modifier to the damage."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Elemental Yakınlık: Direnç",
+        "en": "Elemental Affinity: Resistance"
+      },
+      "açıklama": {
+        "tr": "Ejder soyunla aynı türde hasar veren bir büyü yaptığın zaman, o hasar tipine karşı Direnç kazanmak için 1 Sihir Puanı harcayabilirsin.",
+        "en": "When you cast a spell that deals damage of the type associated with your draconic ancestry, you can spend 1 Sorcery Point to gain Resistance to that damage type."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

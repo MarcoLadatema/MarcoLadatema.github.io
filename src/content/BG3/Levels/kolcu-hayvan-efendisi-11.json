@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/kolcu-hayvan-efendisi-11.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "altSınıf": "kolcu-hayvan-efendisi",
+  "seviye": 11,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Hayvani Hiddet",
+        "en": "Bestial Fury"
+      },
+      "açıklama": {
+        "tr": "Yoldaşınla aranızdaki bağ derinleşti, bu onun içsel Kuvvetlerini açığa çıkarır ve onlara Ekstra Saldırı sağlar.",
+        "en": "Your bond with your companion has deepened, unlocking their inner strength and giving them an Extra Attack."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

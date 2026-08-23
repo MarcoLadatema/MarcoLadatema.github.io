@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "İlahi Lütuf",
+    "en": "Divine Favour"
+  },
+  "adresParçası": {
+    "tr": "ilahi-lütuf",
+    "en": "divine-favour"
+  },
+  "özet": {
+    "tr": "Silah saldırıların ekstra 1d4 Işıltı hasarı verir.",
+    "en": "Your weapon attacks deal an additional 1d4 Radiant damage."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/ilahi-lütuf.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "yıkım",
+  "kullanımSüresi": "bonus-eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "paladin",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/düzenbaz-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "düzenbaz",
+  "altSınıf": null,
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "2 yetenekte uzman ol",
+        "en": "Gain expertise in 2 skills"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yeterlilik"
+    }
+  ],
+  "büyüYuvaları": null
+}

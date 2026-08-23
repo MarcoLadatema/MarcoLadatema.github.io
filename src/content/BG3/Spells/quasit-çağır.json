@@ -1,0 +1,55 @@
+{
+  "ad": {
+    "tr": "Quasit Çağır",
+    "en": "Summon Quasit"
+  },
+  "adresParçası": {
+    "tr": "quasit-çağır",
+    "en": "summon-quasit"
+  },
+  "özet": {
+    "tr": "Görünmez olabilen ve düşmanları Korkutabilen quasit formunda bir evcil çağırırsın.",
+    "en": "Summon a familiar with the form of a quasit that can turn Invisible and Scare enemies."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/quasit-çağır.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": true,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "psişik",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

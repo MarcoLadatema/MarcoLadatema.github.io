@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "Rehberlik",
+    "en": "Guidance"
+  },
+  "adresParçası": {
+    "tr": "rehberlik",
+    "en": "guidance"
+  },
+  "özet": {
+    "tr": "Hedef Kabiliyet Denemelerine +1z4 bonus kazanır.",
+    "en": "The target gains a +1d4 bonus to Ability Checks."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/rehberlik.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "kehanet",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "druid",
+    "dövüşçü",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

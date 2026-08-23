@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "İsabetli Vuruş",
+    "en": "True Strike"
+  },
+  "adresParçası": {
+    "tr": "isabetli-vuruş",
+    "en": "true-strike"
+  },
+  "özet": {
+    "tr": "Sonraki Saldırı Zarına Avantaj kazanırsın.",
+    "en": "Gain Advantage on your next Attack Roll."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/isabetli-vuruş.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "kehanet",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

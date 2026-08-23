@@ -1,0 +1,59 @@
+{
+  "ad": {
+    "tr": "Tasha'nın Çirkin Kahkahası",
+    "en": "Tasha's Hideous Laughter"
+  },
+  "adresParçası": {
+    "tr": "tashanın-çirkin-kahkahası",
+    "en": "tashas-hideous-laughter"
+  },
+  "özet": {
+    "tr": "Bir yaratığı gülmekten Düşürürsün ve kalkamaz.",
+    "en": "Leave a creature Prone with laughter, without the ability to get up."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/tashanın-çirkin-kahkahası.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

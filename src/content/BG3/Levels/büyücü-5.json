@@ -1,0 +1,13 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-5.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": null,
+  "seviye": 5,
+  "kazanımlar": [],
+  "büyüYuvaları": [
+    4,
+    3,
+    2
+  ]
+}

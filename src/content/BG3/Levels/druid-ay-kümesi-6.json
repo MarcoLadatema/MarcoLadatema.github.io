@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/druid-ay-kümesi-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "druid",
+  "altSınıf": "druid-ay-kümesi",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Primal Darbe",
+        "en": "Primal Strike"
+      },
+      "açıklama": {
+        "tr": "Hayvan formundayken saldırıların Direnç aşma ve büyülü olmayan hasara karşı Bağışıklık durumlarında büyülü sayılır.",
+        "en": "While in beast form, your attacks count as magical for the purpose of overcoming Resistance and Immunity to non-magical damage."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

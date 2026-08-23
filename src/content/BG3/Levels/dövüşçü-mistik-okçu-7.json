@@ -1,0 +1,43 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/dövüşçü-mistik-okçu-7.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "dövüşçü",
+  "altSınıf": "dövüşçü-mistik-okçu",
+  "seviye": 7,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Büyülü Ok",
+        "en": "Magic Arrow"
+      },
+      "açıklama": {
+        "tr": "Rakibin Direncini aşarken tüm menzilli saldırıların büyülü sayılır.",
+        "en": "All of your ranged attacks are considered magical to overcome Resistance."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Kavisli Atış",
+        "en": "Curving Shot"
+      },
+      "açıklama": {
+        "tr": "Büyülü bir menzilli saldırıyı ıskaladığında bonus aksiyon kullanarak aynı saldırıyla en yakındaki başka bir hedefe aynı saldırıyla saldırırsın.",
+        "en": "When you miss with any magical ranged attack, use a bonus action to attack the next closest target with the same attack."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 Mistik Atış seç",
+        "en": "Choose 1 Arcane Shot"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

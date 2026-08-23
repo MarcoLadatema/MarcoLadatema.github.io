@@ -1,0 +1,7 @@
+# Oyunun .pak arşivlerinden çıkarılan ham veri (karar 28c).
+# Birkaç GB tutar, oyuna aittir ve depoya girmez; hattın girdisidir, çıktısı değil.
+# Çıktı src/content/BG3/ altındaki JSON kayıtlarıdır ve sürüm kontrolündedir.
+RawData/
+
+# LSLib / divine.exe — üçüncü taraf araç, depoya girmez.
+Tools/

@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "İllüzyon",
+    "en": "Illusion"
+  },
+  "adresParçası": {
+    "tr": "illüzyon",
+    "en": "illusion"
+  },
+  "özet": {
+    "tr": "Gafilleri, ahmakları ve canavarları kandırmak için gerçekliğin kumaşını çözüp yeniden dikme konusunda uzmanlaşıyorsun. Parşömenlerden İllüzyon büyüsü öğrenmek sana büyü seviyesi başına 50 yerine 25 altına mal olur.",
+    "en": "You specialise in unravelling and restitching the fabric of reality to fool the unwary, the gullible, and the monstrous. Learning Illusion spells from scrolls only costs you 25g per spell level, not 50."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/büyücü-illüzyon.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

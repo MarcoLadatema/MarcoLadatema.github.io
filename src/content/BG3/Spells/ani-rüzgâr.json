@@ -1,0 +1,61 @@
+{
+  "ad": {
+    "tr": "Ani Rüzgâr",
+    "en": "Gust of Wind"
+  },
+  "adresParçası": {
+    "tr": "ani-rüzgâr",
+    "en": "gust-of-wind"
+  },
+  "özet": {
+    "tr": "Güçlü bir rüzgâr çağırıp tüm bulutları temizler ve tüm yaratıkları 5 m geri itip Dengelerini Kaybetmeye zorlarsın.",
+    "en": "Summon a strong wind that clears all clouds and pushes creatures back 5 m, forcing them Off Balance."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/ani-rüzgâr.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "güç",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "keşiş",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/düzenbaz-mistik-düzenbaz-5.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "düzenbaz",
+  "altSınıf": "düzenbaz-mistik-düzenbaz",
+  "seviye": 5,
+  "kazanımlar": [],
+  "büyüYuvaları": [
+    3
+  ]
+}

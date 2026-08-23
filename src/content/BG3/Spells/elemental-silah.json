@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Elemental Silah",
+    "en": "Elemental Weapon"
+  },
+  "adresParçası": {
+    "tr": "elemental-silah",
+    "en": "elemental-weapon"
+  },
+  "özet": {
+    "tr": "Bir silaha elemental güç aşılarsın. Saldırı Zarlarına +1 bonus alır ve istediğin bir hasar türünde ekstra 1z4 hasar verir.",
+    "en": "Imbue a weapon with elemental power. It receives a +1 bonus to Attack Rolls, and deals an additional 1d4 damage of your choice."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/elemental-silah.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "paladin",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

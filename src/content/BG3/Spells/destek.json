@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Destek",
+    "en": "Aid"
+  },
+  "adresParçası": {
+    "tr": "destek",
+    "en": "aid"
+  },
+  "özet": {
+    "tr": "Müttefiklerini iyileştirir ve sağlık puanlarını maksimum 5 can puanı artırır.",
+    "en": "Heal your allies and increase their hit point maximum by 5 hit points."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/destek.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 5 can puanı kazanırsın.",
+    "en": "Gain an additional 5 hit points per level."
+  },
+  "sınıflar": [
+    "paladin",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

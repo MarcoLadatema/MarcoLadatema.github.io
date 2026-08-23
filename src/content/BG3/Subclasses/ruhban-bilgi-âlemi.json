@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Bilgi Âlemi",
+    "en": "Knowledge Domain"
+  },
+  "adresParçası": {
+    "tr": "bilgi-âlemi",
+    "en": "knowledge-domain"
+  },
+  "özet": {
+    "tr": "Seçkin bilgilerle kaynayan entelektüel bir kap görevi gören hünerli zihnin her türlü dile ve yeteneğe adapte olabiliyor.",
+    "en": "Adaptable and adroit in all manner of languages and skills, your mind is an intellectual cup brimming with exquisite knowing."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/ruhban-bilgi-âlemi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

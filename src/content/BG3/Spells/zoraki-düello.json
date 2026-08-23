@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "Zoraki Düello",
+    "en": "Compelled Duel"
+  },
+  "adresParçası": {
+    "tr": "zoraki-düello",
+    "en": "compelled-duel"
+  },
+  "özet": {
+    "tr": "Bir düşmanı sadece sana saldırmaya zorlarsın, diğer hedeflere karşı Dezavantaj almasını sağlarsın.",
+    "en": "Force an enemy to attack only you, giving it Disadvantage against other targets."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/zoraki-düello.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "büyüleme",
+  "kullanımSüresi": "bonus-eylem",
+  "menzil": {
+    "tr": "9 m",
+    "en": "9 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "paladin"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

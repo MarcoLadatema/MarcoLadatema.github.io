@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Ruhani Silah",
+    "en": "Spiritual Weapon"
+  },
+  "adresParçası": {
+    "tr": "ruhani-silah",
+    "en": "spiritual-weapon"
+  },
+  "özet": {
+    "tr": "Yanındaki düşmanlarına saldıran, havada süzülen ruhani bir silah çağırırsın.",
+    "en": "Summon a floating, spectral weapon that attacks your enemies alongside you."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/ruhani-silah.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "yıkım",
+  "kullanımSüresi": "bonus-eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "güç",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Orijinal büyü seviyesinden yüksek her 2 büyü seviyesi için bu silah 8 can puanı kazanır ve ekstra 1d8 Güç hasarı verir.",
+    "en": "For every 2 spell levels higher than the original, the weapon gains 8 hit points and deals an additional 1d8 Force damage."
+  },
+  "sınıflar": [
+    "ozan",
+    "paladin",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

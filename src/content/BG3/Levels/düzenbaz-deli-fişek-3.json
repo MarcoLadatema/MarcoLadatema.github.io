@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/düzenbaz-deli-fişek-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "düzenbaz",
+  "altSınıf": "düzenbaz-deli-fişek",
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Havalı Ayak Oyunu",
+        "en": "Fancy Footwork"
+      },
+      "açıklama": {
+        "tr": "Bir hedefe karşı yakın dövüş saldırısı yaparsan o hedef senin turunun kalanı boyunca sana Fırsat Saldırısı yapamaz.",
+        "en": "If you make a melee attack against a target, that target can't make Opportunity Attacks against you for the rest of your turn."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Laubali Arsız",
+        "en": "Rakish Audacity"
+      },
+      "açıklama": {
+        "tr": "Öncelik zarlarına +[1] bonus kazanırsın. Bu, düzenbaz seviyene bağlı olarak artar. Hedefin 1.5 m yakınında olduğun ve Dezavantajlı olmadığın sürece Sinsi Saldırı tetiklemek için Avantajlı olmana gerek yoktur.",
+        "en": "You gain a +[1] bonus to Initiative rolls. This scales with your rogue level. You no longer need Advantage to trigger Sneak Attack as long as you are within 1.5 m of the target and don't have Disadvantage."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

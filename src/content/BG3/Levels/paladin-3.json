@@ -1,0 +1,23 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/paladin-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "paladin",
+  "altSınıf": null,
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İlahi Sağlık",
+        "en": "Divine Health"
+      },
+      "açıklama": {
+        "tr": "İçinde akan ilahi büyü seni hastalıklardan koruyor.",
+        "en": "The divine magic flowing within you prevents disease from affecting you."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": [
+    3
+  ]
+}

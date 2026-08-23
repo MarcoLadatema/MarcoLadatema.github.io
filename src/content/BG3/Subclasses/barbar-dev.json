@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Dev",
+    "en": "Giant"
+  },
+  "adresParçası": {
+    "tr": "dev",
+    "en": "giant"
+  },
+  "özet": {
+    "tr": "Devlerin yolundan yürür, onlarla aynı kadim güçleri kullanarak elemental kudretlerine ve cüsselerine sahip olursun.",
+    "en": "You walk the path of giants, invoking their elemental might and size by drawing strength from the same primal forces as them."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/barbar-dev.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "barbar",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

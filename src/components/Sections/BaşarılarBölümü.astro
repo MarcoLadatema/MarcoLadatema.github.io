@@ -56,8 +56,8 @@ const türetiketi: Record<string, string> = {
             <div class="zaman-tarih" style={`color: ${renk};`}>
               {veri.tarih}
             </div>
-            <div class="zaman-ad">{veri[dil].ad}</div>
-            <div class="zaman-aciklama">{veri[dil].açıklama}</div>
+            <div class="zaman-ad">{veri.ad[dil]}</div>
+            <div class="zaman-aciklama">{veri.açıklama[dil]}</div>
             <span
               class="zaman-rozet"
               style={`border-color: ${renk}40; color: ${renk}; background: ${renk}12;`}

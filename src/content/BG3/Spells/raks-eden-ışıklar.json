@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Raks Eden Işıklar",
+    "en": "Dancing Lights"
+  },
+  "adresParçası": {
+    "tr": "raks-eden-ışıklar",
+    "en": "dancing-lights"
+  },
+  "özet": {
+    "tr": "9 m yarıçapı aydınlatırsın.",
+    "en": "Illuminate a 9 m radius."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/raks-eden-ışıklar.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

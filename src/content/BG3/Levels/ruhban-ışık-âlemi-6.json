@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ruhban-ışık-âlemi-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "altSınıf": "ruhban-ışık-âlemi",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gelişkin Muhafaza Alevi",
+        "en": "Improved Warding Flare"
+      },
+      "açıklama": {
+        "tr": "Bir düşman bir müttefike saldırdığında, reaksiyonunu kullanarak düşmanın Saldırı Zarına Dezavantaj uygulayabilir ve bir ihtimal ıskalamasını sağlayabilirsin.",
+        "en": "When an enemy attacks an ally, you can use your reaction to impose Disadvantage on the Attack Roll, possibly causing their attack to miss."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

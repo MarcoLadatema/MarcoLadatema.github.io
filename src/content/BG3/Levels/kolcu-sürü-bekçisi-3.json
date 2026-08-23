@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/kolcu-sürü-bekçisi-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "altSınıf": "kolcu-sürü-bekçisi",
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Avın Kokusu",
+        "en": "Prey's Scent"
+      },
+      "açıklama": {
+        "tr": "Sürün Avcının Damgası ile damgalanan yaratıklara ekstra hasar verir.",
+        "en": "Your swarm deals additional damage to creatures marked by your Hunter's Mark."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 özellik seç",
+        "en": "Choose 1 feature"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

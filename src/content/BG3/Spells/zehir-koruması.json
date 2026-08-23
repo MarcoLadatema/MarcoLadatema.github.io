@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Zehir Koruması",
+    "en": "Protection from Poison"
+  },
+  "adresParçası": {
+    "tr": "zehir-koruması",
+    "en": "protection-from-poison"
+  },
+  "özet": {
+    "tr": "Bir yaratığa dokunup tüm zehirleri etkisiz hâle getirirsin ve ona zehirli etkilere karşı koruma bahşedersin.",
+    "en": "Touch a creature to neutralise all poisons affecting it, and grant it protection against poisonous influences."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/zehir-koruması.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "druid",
+    "kolcu",
+    "paladin",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

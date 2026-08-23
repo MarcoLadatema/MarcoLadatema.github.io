@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Düzlemsel Müttefik",
+    "en": "Planar Ally"
+  },
+  "adresParçası": {
+    "tr": "düzlemsel-müttefik",
+    "en": "planar-ally"
+  },
+  "özet": {
+    "tr": "Yardım için dünya dışı varlıklardan birine seslenirsin.",
+    "en": "Beseech one of these otherworldly entities for aid."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/düzlemsel-müttefik.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

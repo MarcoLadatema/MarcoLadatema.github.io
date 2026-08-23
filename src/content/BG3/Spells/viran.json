@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Viran",
+    "en": "Blight"
+  },
+  "adresParçası": {
+    "tr": "viran",
+    "en": "blight"
+  },
+  "özet": {
+    "tr": "Bitkiler bu büyüden maksimum hasar alırlar ve bu büyüye karşı yaptıkları Kurtarma Atışına Dezavantajlıdırlar.",
+    "en": "Plants take maximum damage from this spell, and have Disadvantage on the Saving Throw against it."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/viran.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "9 m",
+    "en": "9 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "nekrotik",
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d8 Çürüme hasarı verir.",
+    "en": "Deals an additional 1d8 Necrotic damage per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ozan",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

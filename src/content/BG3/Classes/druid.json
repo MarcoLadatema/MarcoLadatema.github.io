@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Druid",
+    "en": "Druid"
+  },
+  "adresParçası": {
+    "tr": "druid",
+    "en": "druid"
+  },
+  "özet": {
+    "tr": "Druidler doğanın elemental güçlerini yönlendirir ve hayvanlarla derin bir bağ paylaşırlar. Vahşi Suret yeteneğindeki ustalıkları, Diyarlar'ın dört bir köşesindeki hayvanlara dönüşmelerini sağlar.",
+    "en": "Druids channel the elemental forces of nature and share a deep kinship with animals. Mastery of Wild Shape allows them to transform into beasts from all over the Realms."
+  },
+  "ikon": "/bg3/ikonlar/sınıflar/druid.png",
+  "patchSürümü": "patch-8",
+  "hitZarı": "d8",
+  "birincilYetenek": [
+    "bilgelik"
+  ],
+  "kurtarmaYeterlilikleri": [
+    "bilgelik",
+    "zeka"
+  ],
+  "zırhYeterlilikleri": [
+    "hafif",
+    "orta",
+    "kalkan"
+  ],
+  "silahYeterlilikleri": {
+    "tr": "Sopalar, Hançerler, Ciritler, Gürzler, Dövüş Sopaları, Eğri Kılıçlar, Oraklar, Mızraklar",
+    "en": "Clubs, Daggers, Javelins, Maces, Quarterstaffs, Scimitars, Sickles, Spears"
+  },
+  "büyüYeteneği": "bilgelik",
+  "altSınıfSeviyesi": 2,
+  "sıra": 4,
+  "avantaj": {
+    "tr": [
+      "Vahşi Suret hem ikinci bir can havuzu hem keşif aracıdır",
+      "Alan kontrolü büyüleri çatışmanın şeklini değiştirir",
+      "Büyü listesi hem saldırı hem destek tarafını kapsar"
+    ],
+    "en": [
+      "Wild Shape is both a second pool of hit points and an exploration tool",
+      "Area control spells reshape a fight rather than just damaging it",
+      "The spell list covers both the offensive and the supporting side"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Vahşi Suretteyken büyü yapamaz; iki rolü aynı anda oynayamaz",
+      "Hayvan formlarının hasarı üst seviyelerde geride kalır",
+      "En güçlü büyülerinin çoğu konsantrasyon ister; aynı anda yalnızca biri tutulabilir"
+    ],
+    "en": [
+      "You cannot cast while shapeshifted, so the two roles never overlap",
+      "Animal form damage falls behind at higher levels",
+      "Most of its strongest spells need concentration, and only one can be held at a time"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Cadı Çarpması",
+    "en": "Witch Bolt"
+  },
+  "adresParçası": {
+    "tr": "cadı-çarpması",
+    "en": "witch-bolt"
+  },
+  "özet": {
+    "tr": "Kendini hedefe bir yıldırım okuyla bağlarsın. Her tur aktifleştirdiğinde ekstra 1d12 Yıldırım hasarı verirsin.",
+    "en": "Link yourself to a target with a bolt of lightning. Deal an additional 1d12 Lightning damage each turn by activating it."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/cadı-çarpması.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "yıldırım",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Başlangıç hasarı her seviyede 1d12 Yıldırım hasarı artar.",
+    "en": "The initial damage increases by 1d12 Lightning damage per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

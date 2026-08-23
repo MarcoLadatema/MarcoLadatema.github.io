@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Korku",
+    "en": "Fear"
+  },
+  "adresParçası": {
+    "tr": "korku",
+    "en": "fear"
+  },
+  "özet": {
+    "tr": "Düşman hedefler her şeylerini yere bırakır ve Korkuyla Dolarlar: Kabiliyet Denemelerine ve Saldırı Zarlarına Dezavantaj alırlar.",
+    "en": "Hostile targets drop everything and become Fearful: they have Disadvantage on Ability Checks and Attack Rolls."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/korku.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "yanılsama",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "kolcu",
+    "ozan",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

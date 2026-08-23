@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Acımasız Alay",
+    "en": "Vicious Mockery"
+  },
+  "adresParçası": {
+    "tr": "acımasız-alay",
+    "en": "vicious-mockery"
+  },
+  "özet": {
+    "tr": "Bir yaratığa hakaret edersin: Sonraki Saldırı Zarına Dezavantaj alır.",
+    "en": "Insult a creature: it has Disadvantage on its next Attack Roll."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/acımasız-alay.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": "psişik",
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "düzenbaz",
+    "ozan"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Vahşiyürek",
+    "en": "Wildheart"
+  },
+  "adresParçası": {
+    "tr": "vahşiyürek",
+    "en": "wildheart"
+  },
+  "özet": {
+    "tr": "Doğa ve hayvanlarla olan bağın, hiddetine ilham vererek seni doğaüstü bir kudretle dolduruyor.",
+    "en": "Your attunement with nature and its beasts inspires your rage, empowering you with supernatural might."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/barbar-vahşiyürek.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "barbar",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

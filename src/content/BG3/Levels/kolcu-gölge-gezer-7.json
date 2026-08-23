@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/kolcu-gölge-gezer-7.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "altSınıf": "kolcu-gölge-gezer",
+  "seviye": 7,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Demir Zihin",
+        "en": "Iron Mind"
+      },
+      "açıklama": {
+        "tr": "Avının zihin yöneten güçlerine karşı direnme kabiliyetini çok geliştirdin. İrfan ve Zekâ Kurtarma Atışlarında Yeterlilik sahibi olursun.",
+        "en": "You have honed your ability to resist the mind-altering powers of your prey. You gain Proficiency in Wisdom and Intelligence Saving Throws."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}
