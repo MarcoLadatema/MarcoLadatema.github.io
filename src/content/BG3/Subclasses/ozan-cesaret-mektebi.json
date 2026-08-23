@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Cesaret Mektebi",
+    "en": "College of Valour"
+  },
+  "adresParçası": {
+    "tr": "cesaret-mektebi",
+    "en": "college-of-valour"
+  },
+  "özet": {
+    "tr": "Topraklara yücelerin eylemlerine tanık olmak ve yakınlık duymak için, geçmişin kahramanlarının anısını ve geleceğin kahramanlarının ilham vericiliğini canlı tutmak için giriyorsun.",
+    "en": "You wander the land to witness and relate the deeds of the mighty, keeping alive the memory of heroes of the past and inspiring heroes of the future."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/ozan-cesaret-mektebi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ozan",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

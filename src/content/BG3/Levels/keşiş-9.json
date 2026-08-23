@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/keşiş-9.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "keşiş",
+  "altSınıf": null,
+  "seviye": 9,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gelişmiş Zırhsız Hareket",
+        "en": "Advanced Unarmoured Movement"
+      },
+      "açıklama": {
+        "tr": "Zorlu Arazi seni yavaşlatmaz ve zırh giymediğin veya kalkan kullanmadığın zamanlarda fazladan 6 m Sıçrama yapabilirsin.",
+        "en": "Difficult Terrain doesn't slow you down and you can Jump an additional 6 m while you are not wearing armour or using a shield."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Ozan",
+    "en": "Bard"
+  },
+  "adresParçası": {
+    "tr": "ozan",
+    "en": "bard"
+  },
+  "özet": {
+    "tr": "Müziğin zevkten fazlası olduğunu, bir güç olduğunu biliyorsun. Çalışmaların ve maceraların sayesinde şarkı, söz ve içindeki büyü konusunda uzmanlaştın.",
+    "en": "Bards know music is more than idle fancy - it is power. Through study and adventure, these travelling troubadours master song, speech, and the magic within."
+  },
+  "ikon": "/bg3/ikonlar/sınıflar/ozan.png",
+  "patchSürümü": "patch-8",
+  "hitZarı": "d8",
+  "birincilYetenek": [
+    "karizma"
+  ],
+  "kurtarmaYeterlilikleri": [
+    "çeviklik",
+    "karizma"
+  ],
+  "zırhYeterlilikleri": [
+    "hafif"
+  ],
+  "silahYeterlilikleri": {
+    "tr": "Basit Silahlar, El Arbaletleri, Uzun-Kılıçlar, Epe, Kısa-Kılıçlar, Müzik Aleti",
+    "en": "Simple Weapons, Hand Crossbows, Longswords, Rapiers, Shortswords, Musical Instrument"
+  },
+  "büyüYeteneği": "karizma",
+  "altSınıfSeviyesi": 3,
+  "sıra": 2,
+  "avantaj": {
+    "tr": [
+      "Oyundaki en güçlü ikna gücü; birçok çatışma hiç başlamadan biter",
+      "İlham müttefiklerin kaçırdığı kritik atışları kurtarır",
+      "Sihirli Sırlar ile başka sınıfların büyülerini alır"
+    ],
+    "en": [
+      "The strongest persuasion in the game; many fights end before they start",
+      "Inspiration rescues the critical rolls allies would otherwise miss",
+      "Magical Secrets borrows spells from other classes"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Doğrudan hasarı düşüktür; tek başına bir çatışmayı bitiremez",
+      "Can havuzu ve zırhı zayıf, ön safta duramaz",
+      "Gücü doğru anda doğru büyüyü seçmeye bağlı; hata affetmez"
+    ],
+    "en": [
+      "Direct damage is low; a bard alone rarely closes a fight",
+      "Fragile hit points and armour keep it out of the front line",
+      "Its power depends on picking the right spell at the right moment"
+    ]
+  }
+}

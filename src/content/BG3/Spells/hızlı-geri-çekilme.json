@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Hızlı Geri Çekilme",
+    "en": "Expeditious Retreat"
+  },
+  "adresParçası": {
+    "tr": "hızlı-geri-çekilme",
+    "en": "expeditious-retreat"
+  },
+  "özet": {
+    "tr": "Bu büyü sona erene kadar her tur bonus aksiyon olarak Depar kazanırsın.",
+    "en": "Gain Dash immediately and as a bonus action on each of your turns until this spell ends."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/hızlı-geri-çekilme.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "bonus-eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

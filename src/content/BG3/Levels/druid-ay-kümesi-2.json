@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/druid-ay-kümesi-2.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "druid",
+  "altSınıf": "druid-ay-kümesi",
+  "seviye": 2,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Ay İyileştirmesi",
+        "en": "Lunar Mend"
+      },
+      "açıklama": {
+        "tr": "Hayvan biçimindeyken kendini iyileştirmek için Büyü Hanelerini bir bonus aksiyon olarak kullanabilirsin. Büyü hanesi seviyesi başına 1d8 can puanı kazanırsın.",
+        "en": "As a bonus action in animal form, you can expend spell slots to heal yourself. You regain 1d8 hit points per spell slot level."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

@@ -1,0 +1,61 @@
+{
+  "ad": {
+    "tr": "İyiden ve Kötüden Koruma",
+    "en": "Protection from Evil and Good"
+  },
+  "adresParçası": {
+    "tr": "iyiden-ve-kötüden-koruma",
+    "en": "protection-from-evil-and-good"
+  },
+  "özet": {
+    "tr": "Bir müttefikini garabetlerin, semavilerin, elementallerin, feylerin, zebanilerin ve hortlakların saldırılarına ve güçlerine karşı korursun.",
+    "en": "Protect an ally against the attacks and powers of aberrations, celestials, elementals, fey, fiends, and undead."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/iyiden-ve-kötüden-koruma.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "paladin",
+    "ruhban",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

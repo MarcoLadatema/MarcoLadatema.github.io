@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/kolcu-hayvan-efendisi-7.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "altSınıf": "kolcu-hayvan-efendisi",
+  "seviye": 7,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İstisnai Eğitim",
+        "en": "Exceptional Training"
+      },
+      "açıklama": {
+        "tr": "Hayvan yoldaşın bonus aksiyon olarak Depar atabilir, Serbest Kalabilir ya da Yardım edebilir.",
+        "en": "Your animal companion can Dash, Disengage, and Help as a bonus action."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

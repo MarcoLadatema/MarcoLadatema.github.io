@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Suikastçı",
+    "en": "Assassin"
+  },
+  "adresParçası": {
+    "tr": "suikastçı",
+    "en": "assassin"
+  },
+  "özet": {
+    "tr": "Her seferinde tek bir hasmına yüce cezanı uygulamayı tercih ediyorsun. Ama düello yoluyla değil çünkü bir düello cesareti simgeler ve bu işi şeref için yapamayacak kadar meşgulsün.",
+    "en": "You prefer to deal sublime punishment to a single foe at a time - not in a duel, mind, because a duel implies chivalry, and you're too busy getting the job done for honour."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/düzenbaz-suikastçı.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "düzenbaz",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

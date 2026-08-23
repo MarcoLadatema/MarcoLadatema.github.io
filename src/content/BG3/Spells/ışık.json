@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Işık",
+    "en": "Light"
+  },
+  "adresParçası": {
+    "tr": "ışık",
+    "en": "light"
+  },
+  "özet": {
+    "tr": "Bir nesnenin içini ışık aurasıyla doldurursun.",
+    "en": "Infuse an object with an aura of light."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/ışık.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

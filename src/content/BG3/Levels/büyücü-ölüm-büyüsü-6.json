@@ -1,0 +1,54 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-ölüm-büyüsü-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": "büyücü-ölüm-büyüsü",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Hortlak Köle: Ölü Hareketlendir",
+        "en": "Undead Thralls: Animate Dead"
+      },
+      "açıklama": {
+        "tr": "Hâlihazırda sahip olmaman durumunda Ölü Hareketlendir büyüsünü elde edersin.",
+        "en": "You gain the Animate Dead spell, if you didn't have it already."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Hortlak Köle: Ek Hortlak",
+        "en": "Undead Thralls: Additional Undead"
+      },
+      "açıklama": {
+        "tr": "Ölü Hareketlendir büyüsünü kullanarak fazladan bir cesedi daha hareketlendirebilirsin.",
+        "en": "When you use Animate Dead, you can raise an additional corpse."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Hortlak Köle: Güçlendirilmiş Çağrı",
+        "en": "Undead Thralls: Better Summons"
+      },
+      "açıklama": {
+        "tr": "Ölü Hareketlendir büyüsü ile oluşturulan yaratıklar, büyücü seviyene eş ek sağlık puanı kazanırlar ve Yeterlilik Bonusu değerin hasarlarına eklenir.",
+        "en": "Creatures created with Animate Dead have additional hit points equal to your wizard level, and your Proficiency Bonus is added to their damage."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

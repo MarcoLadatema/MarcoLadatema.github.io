@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Sakin Duygular",
+    "en": "Calm Emotions"
+  },
+  "adresParçası": {
+    "tr": "sakin-duygular",
+    "en": "calm-emotions"
+  },
+  "özet": {
+    "tr": "İnsansılar Cezbedilemez, Korkutulamaz ya da hiddetlenemez.",
+    "en": "Humanoids can't be Charmed, Frightened, or become enraged."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/sakin-duygular.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "ozan",
+    "paladin",
+    "ruhban",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

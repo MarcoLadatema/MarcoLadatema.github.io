@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Lanet Kaldır",
+    "en": "Remove Curse"
+  },
+  "adresParçası": {
+    "tr": "lanet-kaldır",
+    "en": "remove-curse"
+  },
+  "özet": {
+    "tr": "Bir yaratığa ya da nesneye dokunup ona musallat olan tüm Nazarları kaldırırsın.",
+    "en": "Touch a creature or object to remove all Curses and Hexes affecting it."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/lanet-kaldır.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "ozan",
+    "paladin",
+    "ruhban",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

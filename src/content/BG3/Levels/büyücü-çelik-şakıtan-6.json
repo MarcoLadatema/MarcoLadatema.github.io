@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-çelik-şakıtan-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": "büyücü-çelik-şakıtan",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Ekstra Saldırı",
+        "en": "Extra Attack"
+      },
+      "açıklama": {
+        "tr": "Silahsız ya da silahlı bir saldırı yaptıktan sonra ek bir serbest saldırı daha yapabilir.",
+        "en": "Can make an additional free attack after making an unarmed or weapon attack. If you gain the Extra Attack feature from more than one class, they don't add together."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

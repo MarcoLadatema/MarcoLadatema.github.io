@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/barbar-yabani-büyü-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "barbar",
+  "altSınıf": "barbar-yabani-büyü",
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Yabani Büyü Taşkını",
+        "en": "Wild Magic Surge"
+      },
+      "açıklama": {
+        "tr": "İçinde, salıverilmeyi bekleyen büyülü bir enerji çalkalanıyor. bir Hiddet durumuna girdiğinde rastgele bir büyülü etki tetiklersin.",
+        "en": "A magical energy roils inside of you, ready to erupt. When you enter a Rage, you trigger a random magical effect."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

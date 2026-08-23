@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ruhban-doğa-âlemi-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "altSınıf": "ruhban-doğa-âlemi",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Elementleri Bastır",
+        "en": "Dampen Elements"
+      },
+      "açıklama": {
+        "tr": "Sen veya bir müttefikin Asit, Soğuk, Ateş, Yıldırım ya da Ses hasarı aldığında, saldırının hasarını yarıya indirmek için reaksiyonunu kullanabilirsin.",
+        "en": "When you or an ally gets hit with Acid, Cold, Fire, Lightning, or Thunder damage, you can use your reaction to halve the attack's damage."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

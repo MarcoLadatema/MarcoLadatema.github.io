@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Yıldırım Çağır",
+    "en": "Call Lightning"
+  },
+  "adresParçası": {
+    "tr": "yıldırım-çağır",
+    "en": "call-lightning"
+  },
+  "özet": {
+    "tr": "Menzil içindeki tüm hedeflere yıldırım saldırır. Sonra 10 tur boyunca bir büyü hanesi harcamadan tekrar yıldırım çağırabilirsin.",
+    "en": "Lightning strikes all targets within range. Then for 10 turns, you can call down lightning again without expending a spell slot."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/yıldırım-çağır.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "yıldırım",
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d10 Yıldırım hasarı verir.",
+    "en": "Deals an additional 1d10 Lightning damage per level."
+  },
+  "sınıflar": [
+    "druid",
+    "ozan",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

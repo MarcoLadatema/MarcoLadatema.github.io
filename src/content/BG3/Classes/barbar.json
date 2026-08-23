@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Barbar",
+    "en": "Barbarian"
+  },
+  "adresParçası": {
+    "tr": "barbar",
+    "en": "barbarian"
+  },
+  "özet": {
+    "tr": "İçlerindeki yabaniyi kucaklayan bu kudretli savaşçılar keskin içgüdülere, kaba bir kuvvete ve hepsinden öte dizginlenmemiş, bastırılamaz bir hiddete sahiptir.",
+    "en": "The strong embrace the wild that hides inside - keen instincts, primal physicality, and most of all, an unbridled, unquenchable rage."
+  },
+  "ikon": "/bg3/ikonlar/sınıflar/barbar.png",
+  "patchSürümü": "patch-8",
+  "hitZarı": "d12",
+  "birincilYetenek": [
+    "güç"
+  ],
+  "kurtarmaYeterlilikleri": [
+    "güç",
+    "dayanıklılık"
+  ],
+  "zırhYeterlilikleri": [
+    "hafif",
+    "orta",
+    "kalkan"
+  ],
+  "silahYeterlilikleri": {
+    "tr": "Basit Silahlar, Savaş Silahları",
+    "en": "Simple Weapons, Martial Weapons"
+  },
+  "büyüYeteneği": null,
+  "altSınıfSeviyesi": 3,
+  "sıra": 1,
+  "avantaj": {
+    "tr": [
+      "Oyundaki en yüksek can havuzu, üstüne Hiddet sırasında fiziksel hasara direnç",
+      "Zırhsız Savunma, zırh kuşanmadan yüksek zırh sınıfı verir",
+      "Pervasız Saldırı isabet şansını belirgin biçimde yükseltir"
+    ],
+    "en": [
+      "The highest hit point pool in the game, plus resistance to physical damage while raging",
+      "Unarmoured Defence gives a strong armour class without wearing any armour",
+      "Reckless Attack raises hit chance substantially"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Menzilli ve alan hasarı seçeneği yok denecek kadar az",
+      "Hiddet uzun dinlenmeye kadar sayılıdır; uzun günlerde tükenir",
+      "Zırhsız Savunma hem Dayanıklılık hem Çeviklik ister, yetenek dağıtımını zorlar"
+    ],
+    "en": [
+      "Almost no ranged or area damage options",
+      "Rage is limited per long rest and runs dry on long days",
+      "Unarmoured Defence wants both Constitution and Dexterity, straining the ability spread"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Mistik Patlama",
+    "en": "Eldritch Blast"
+  },
+  "adresParçası": {
+    "tr": "mistik-patlama",
+    "en": "eldritch-blast"
+  },
+  "özet": {
+    "tr": "Çatırdayan [1] enerji ışını çağırırsın.",
+    "en": "Conjure [1] beam(s) of crackling energy."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/mistik-patlama.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "güç",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "ozan",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

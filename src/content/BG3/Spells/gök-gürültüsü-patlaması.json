@@ -1,0 +1,62 @@
+{
+  "ad": {
+    "tr": "Gök Gürültüsü Patlaması",
+    "en": "Thunderwave"
+  },
+  "adresParçası": {
+    "tr": "gök-gürültüsü-patlaması",
+    "en": "thunderwave"
+  },
+  "özet": {
+    "tr": "Tüm yaratıkları ve nesneleri geri iten şiddetli bir ses dalgası açığa çıkarırsın.",
+    "en": "Release a wave of thunderous force that pushes away all creatures and objects."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/gök-gürültüsü-patlaması.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "gök-gürültüsü",
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d8 Ses hasarı verir.",
+    "en": "Deals an additional 1d8 Thunder damage per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "keşiş",
+    "ozan",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

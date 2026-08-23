@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Deli Fişek",
+    "en": "Swashbuckler"
+  },
+  "adresParçası": {
+    "tr": "deli-fişek",
+    "en": "swashbuckler"
+  },
+  "özet": {
+    "tr": "Kılıç sanatını âdeta yaşıyor ve soluyorsun. Hızlı ayakların ve atik zekân sayesinde teke tek çarpışmalarda ustalaşırsın.",
+    "en": "You live and breathe the art of the blade, excelling in single combat thanks to your quick feet and wits."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/düzenbaz-deli-fişek.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "düzenbaz",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

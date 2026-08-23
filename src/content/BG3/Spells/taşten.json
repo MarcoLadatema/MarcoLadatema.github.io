@@ -1,0 +1,55 @@
+{
+  "ad": {
+    "tr": "Taşten",
+    "en": "Stoneskin"
+  },
+  "adresParçası": {
+    "tr": "taşten",
+    "en": "stoneskin"
+  },
+  "özet": {
+    "tr": "Bir yaratığın etini taş kadar sert yaparsın. Tüm büyülü olmayan Ezme, Delme ve Kesme hasarlarından yarı hasar alır.",
+    "en": "Turn a creature's flesh hard as stone. It takes only half the damage of all non-magical Bludgeoning, Piercing, and Slashing damage."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/taşten.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

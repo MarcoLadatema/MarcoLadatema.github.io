@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sehhar-zebani-1.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sehhar",
+  "altSınıf": "sehhar-zebani",
+  "seviye": 1,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Karanlık Olanın Lütfu",
+        "en": "Dark One's Blessing"
+      },
+      "açıklama": {
+        "tr": "Düşman yaratığı 0 can puanı seviyesine düşürdüğünde, haminden gelen bir hediye sana [2] verir.",
+        "en": "When you reduce a hostile creature to 0 hit points, this gift from your patron grants you [2]."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

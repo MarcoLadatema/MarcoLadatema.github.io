@@ -1,0 +1,61 @@
+{
+  "ad": {
+    "tr": "Dövüşçü",
+    "en": "Fighter"
+  },
+  "adresParçası": {
+    "tr": "dövüşçü",
+    "en": "fighter"
+  },
+  "özet": {
+    "tr": "Dövüşçüler savaş sanatında ustalaşmıştır. Benzersiz bir yetenekle silah kuşanır, zırhlarını ikinci bir deri gibi giyerler.",
+    "en": "Fighters have mastered the art of combat, wielding weapons with unmatched skill and wearing armour like a second skin."
+  },
+  "ikon": "/bg3/ikonlar/sınıflar/dövüşçü.png",
+  "patchSürümü": "patch-8",
+  "hitZarı": "d10",
+  "birincilYetenek": [
+    "güç"
+  ],
+  "kurtarmaYeterlilikleri": [
+    "güç",
+    "dayanıklılık"
+  ],
+  "zırhYeterlilikleri": [
+    "hafif",
+    "orta",
+    "ağır",
+    "kalkan"
+  ],
+  "silahYeterlilikleri": {
+    "tr": "Basit Silahlar, Savaş Silahları",
+    "en": "Simple Weapons, Martial Weapons"
+  },
+  "büyüYeteneği": null,
+  "altSınıfSeviyesi": 3,
+  "sıra": 5,
+  "avantaj": {
+    "tr": [
+      "Eylem Hamlesi tek turda iki tam eylem verir; oyundaki en yüksek patlama hasarı",
+      "Bütün zırh ve silahlarda yeterlilik; ekipman seçimi tamamen serbest",
+      "Fazladan marifet seviyeleri build için geniş alan açar"
+    ],
+    "en": [
+      "Action Surge grants two full actions in one turn — the highest burst in the game",
+      "Proficiency in every armour and weapon leaves equipment choice wide open",
+      "Extra feat levels open more room for build ideas than any other class"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Sınıfın kendisi fayda sunmaz; gücü büyük ölçüde ekipmandan gelir",
+      "Çatışma dışında katkısı sınırlıdır",
+      "Alt sınıf 3. seviyede geldiği için başlangıç renksizdir"
+    ],
+    "en": [
+      "The class itself brings little utility; its power comes from equipment",
+      "Outside combat its contribution is limited",
+      "The subclass arrives at level 3, so the opening levels feel plain"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/dövüşçü-mistik-şövalye-7.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "dövüşçü",
+  "altSınıf": "dövüşçü-mistik-şövalye",
+  "seviye": 7,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Savaş Büyüsü",
+        "en": "War Magic"
+      },
+      "açıklama": {
+        "tr": "Vücudunu ve büyünü savaş uğruna geliştirdin. Bir bazbüyü yaptıktan sonra bir bonus aksiyon kullanarak bir silah saldırısı yapabilirsin.",
+        "en": "You have honed your body and magic for war. After you cast a cantrip, you can make a weapon attack using a bonus action."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": [
+    4,
+    2
+  ]
+}

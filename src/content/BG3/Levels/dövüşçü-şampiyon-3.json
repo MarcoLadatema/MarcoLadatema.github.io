@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/dövüşçü-şampiyon-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "dövüşçü",
+  "altSınıf": "dövüşçü-şampiyon",
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gelişkin Kritik Vuruş",
+        "en": "Improved Critical Hit"
+      },
+      "açıklama": {
+        "tr": "Saldırırken Kritik Vuruş yapman için gereken Zar sonucu 1 azalır. Bu etki birikebilir.",
+        "en": "The number you need to roll a Critical Hit while attacking is reduced by 1. This effect can stack."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

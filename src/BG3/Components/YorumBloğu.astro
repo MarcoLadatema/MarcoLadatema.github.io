@@ -1,0 +1,54 @@
+---
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { rehberÇevirisi } from "../çeviri";
+
+/**
+ * Avantaj ve dezavantaj listeleri. Rehberi veri dökümünden ayıran kısım
+ * budur; boş olduklarında hiç görünmezler, çünkü boş bir başlık okuyucuya
+ * "burada bir şey eksik" demekten başka bir iş yapmaz.
+ */
+
+interface ÇokDilliListe {
+  tr: string[];
+  en: string[];
+}
+
+interface Props {
+  dil: Dil;
+  avantaj: ÇokDilliListe;
+  dezavantaj: ÇokDilliListe;
+}
+
+const { dil, avantaj, dezavantaj } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const artılar = avantaj[dil];
+const eksiler = dezavantaj[dil];
+---
+
+{
+  (artılar.length > 0 || eksiler.length > 0) && (
+    <div class="yorum-bloğu">
+      {artılar.length > 0 && (
+        <section class="yorum yorum-artı">
+          <h2>{r.yorum.avantaj}</h2>
+          <ul>
+            {artılar.map((madde) => (
+              <li>{madde}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {eksiler.length > 0 && (
+        <section class="yorum yorum-eksi">
+          <h2>{r.yorum.dezavantaj}</h2>
+          <ul>
+            {eksiler.map((madde) => (
+              <li>{madde}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </div>
+  )
+}

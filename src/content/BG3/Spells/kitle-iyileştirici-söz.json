@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Kitle İyileştirici Söz",
+    "en": "Mass Healing Word"
+  },
+  "adresParçası": {
+    "tr": "kitle-iyileştirici-söz",
+    "en": "mass-healing-word"
+  },
+  "özet": {
+    "tr": "Yakındaki müttefiklerini iyileştirir.",
+    "en": "Heal your nearby allies."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kitle-iyileştirici-söz.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "yıkım",
+  "kullanımSüresi": "bonus-eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "ozan",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

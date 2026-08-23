@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Patlayan Sinirler",
+    "en": "Bursting Sinew"
+  },
+  "adresParçası": {
+    "tr": "patlayan-sinirler",
+    "en": "bursting-sinew"
+  },
+  "özet": {
+    "tr": "Bir cesedi patlatırsın, etrafındakileri deler.",
+    "en": "Explode a corpse, causing it to impale those around it."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/patlayan-sinirler.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "delici",
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

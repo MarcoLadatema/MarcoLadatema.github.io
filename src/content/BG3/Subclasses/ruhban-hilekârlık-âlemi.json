@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Hilekârlık Âlemi",
+    "en": "Trickery Domain"
+  },
+  "adresParçası": {
+    "tr": "hilekârlık-âlemi",
+    "en": "trickery-domain"
+  },
+  "özet": {
+    "tr": "Seçtiğin ilah sayesinde sıra dışı ilahi aldatmaca ve illüzyon araçlarını kuşanabiliyorsun.",
+    "en": "You wield the unorthodox divine tools of deceit and illusion in worship of your chosen deity."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/ruhban-hilekârlık-âlemi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

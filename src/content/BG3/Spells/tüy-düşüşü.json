@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Tüy Düşüşü",
+    "en": "Feather Fall"
+  },
+  "adresParçası": {
+    "tr": "tüy-düşüşü",
+    "en": "feather-fall"
+  },
+  "özet": {
+    "tr": "Sen ve yakınındaki müttefiklerin Düşme hasarına Bağışıklık kazanırsınız.",
+    "en": "You and nearby allies gain Immunity to Falling damage."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/tüy-düşüşü.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "bonus-eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": true,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

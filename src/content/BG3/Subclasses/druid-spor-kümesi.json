@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Spor Kümesi",
+    "en": "Circle of the Spores"
+  },
+  "adresParçası": {
+    "tr": "spor-kümesi",
+    "en": "circle-of-the-spores"
+  },
+  "özet": {
+    "tr": "Ölüm, çürüme, mantar ve sporla üremeyi hayatının yalnızca başka bir parçası olarak görüyor ve bu sporları kullanarak kendini güçlendirip hasımlarına zarar verebiliyorsun.",
+    "en": "Viewing death, necrosis, fungal growth, and sporulation as just another part of life, you can manipulate such spores to augment yourself and harm your foes."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/druid-spor-kümesi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "druid",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

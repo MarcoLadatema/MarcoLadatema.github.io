@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Hayvan Efendisi",
+    "en": "Beast Master"
+  },
+  "adresParçası": {
+    "tr": "hayvan-efendisi",
+    "en": "beast-master"
+  },
+  "özet": {
+    "tr": "Sana dövüşte ve dövüş dışında destek olabilecek güçlü bir hayvanla derin bir bağ kurarsın.",
+    "en": "You foster an intelligent bond with a powerful beast that can aid you in and out of combat."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/kolcu-hayvan-efendisi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

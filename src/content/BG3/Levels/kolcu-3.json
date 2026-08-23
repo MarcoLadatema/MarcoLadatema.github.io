@@ -1,0 +1,23 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/kolcu-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "altSınıf": null,
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": [
+    3
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Asit Püskürt",
+    "en": "Poison Spray"
+  },
+  "adresParçası": {
+    "tr": "asit-püskürt",
+    "en": "poison-spray"
+  },
+  "özet": {
+    "tr": "Zehirli bir gaz dumanı püskürtürsün.",
+    "en": "Project a puff of noxious gas."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/asit-püskürt.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "3 m",
+    "en": "3 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "zehir",
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

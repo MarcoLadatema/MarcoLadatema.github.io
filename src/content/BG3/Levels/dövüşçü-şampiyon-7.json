@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/dövüşçü-şampiyon-7.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "dövüşçü",
+  "altSınıf": "dövüşçü-şampiyon",
+  "seviye": 7,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Muazzam Atlet: Yeterlilik",
+        "en": "Remarkable Athlete: Proficiency"
+      },
+      "açıklama": {
+        "tr": "Kendi bedeninin efendisisin, atletik marifetin ortalamanın çok ötesinde. Yeterli olmadığın Kuvvet, Çeviklik ve Dayanıklılık Denemelerine Yeterlilik Bonusunun yarısını ekleyebilirsin.",
+        "en": "You're a master of your own body, your athletic prowess extended beyond the usual. You can add half of your Proficiency Bonus to any Strength, Dexterity, and Constitution Checks that you are not Proficient in."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Muazzam Atlet: Sıçrama",
+        "en": "Remarkable Athlete: Jump"
+      },
+      "açıklama": {
+        "tr": "Kendi bedeninin efendisisin, atletik marifetin ortalamanın çok ötesinde. Sıçrama mesafen 3 m artar.",
+        "en": "You're a master of your own body, your athletic prowess extended beyond the usual. Your Jump distance is increased by 3 m."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

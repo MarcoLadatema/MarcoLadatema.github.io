@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Kromatik Küre",
+    "en": "Chromatic Orb"
+  },
+  "adresParçası": {
+    "tr": "kromatik-küre",
+    "en": "chromatic-orb"
+  },
+  "özet": {
+    "tr": "3d8 Ses hasarı veren ve ihtimale bağlı olarak çarptığı yerde bir yüzey yaratan bir küre fırlatırsın. Alternatif olarak hasar türünü değiştirebilirsin.",
+    "en": "Hurl a sphere that deals 3d8 Thunder damage and possibly creates a surface on impact. Alternatively, choose a different type of damage."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kromatik-küre.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "keşiş",
+    "ozan",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

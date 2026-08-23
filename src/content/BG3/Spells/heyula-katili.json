@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Heyula Katili",
+    "en": "Phantasmal Killer"
+  },
+  "adresParçası": {
+    "tr": "heyula-katili",
+    "en": "phantasmal-killer"
+  },
+  "özet": {
+    "tr": "Bir yaratığa en korkunç kâbuslarını musallat edersin. Her tur 4d10 Psişik hasarı alır, hareket edemez, Kabiliyet Denemelerineve Saldırı Zarlarına Dezavantaj alır.",
+    "en": "Haunt a creature with its worst nightmares. It takes 4d10 Psychic damage per turn, cannot move, has Disadvantage on Ability Checks and Attack Rolls."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/heyula-katili.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "yanılsama",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "psişik",
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

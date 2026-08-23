@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Tıklat",
+    "en": "Knock"
+  },
+  "adresParçası": {
+    "tr": "tıklat",
+    "en": "knock"
+  },
+  "özet": {
+    "tr": "Sıradan bir kilitle kilitlenmiş bir nesneyi açarsın.",
+    "en": "Unlock an object that is held shut by a mundane lock."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/tıklat.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

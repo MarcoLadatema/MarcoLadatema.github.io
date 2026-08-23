@@ -1,0 +1,62 @@
+{
+  "ad": {
+    "tr": "Düşünce Sez",
+    "en": "Detect Thoughts"
+  },
+  "adresParçası": {
+    "tr": "düşünce-sez",
+    "en": "detect-thoughts"
+  },
+  "özet": {
+    "tr": "Belirli yaratıklarla konuşurken onların aklından geçenleri okumak için zihnini odaklarsın.",
+    "en": "Focus your mind to read the thoughts of certain creatures while talking to them."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/düşünce-sez.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "kehanet",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": true,
+  "ritüel": true,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

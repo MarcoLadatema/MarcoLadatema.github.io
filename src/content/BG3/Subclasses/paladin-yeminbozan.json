@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Yeminbozan",
+    "en": "Oathbreaker"
+  },
+  "adresParçası": {
+    "tr": "yeminbozan",
+    "en": "oathbreaker"
+  },
+  "özet": {
+    "tr": "Güç ve hırs peşinde kutsal düsturunu bozdun. Şu an seni güdüleyen tek şey karanlık.",
+    "en": "You have broken your sacred Oath in pursuit of power and ambition. Only darkness remains to fuel you now."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/paladin-yeminbozan.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "paladin",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Kabiliyet Geliştir",
+    "en": "Enhance Ability"
+  },
+  "adresParçası": {
+    "tr": "kabiliyet-geliştir",
+    "en": "enhance-ability"
+  },
+  "özet": {
+    "tr": "Bir müttefikine büyülü bir efsun bahşedersin. Seçtiği bir Kabiliyetle yapacağı Kabiliyet Denemelerine Avantaj kazanır.",
+    "en": "Bestow a magical enhancement upon an ally. They gain Advantage on Ability Checks with a chosen Ability."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kabiliyet-geliştir.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan bir hedefi etkiler.",
+    "en": "Affect an additional target per level."
+  },
+  "sınıflar": [
+    "druid",
+    "ozan",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "ad": {
+    "tr": "Büyüt/Küçült",
+    "en": "Enlarge/Reduce"
+  },
+  "adresParçası": {
+    "tr": "büyüt-küçült",
+    "en": "enlarge-reduce"
+  },
+  "özet": {
+    "tr": "Bir yaratığı daha büyük veya daha küçük yapıp silah hasarlarını, Kuvvet Denemelerini ve Kurtarma Atışlarını etkiler.",
+    "en": "Make a creature larger or smaller to affect their weapon damage and Strength Checks and Saving Throws."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/büyüt-küçült.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "9 m",
+    "en": "9 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

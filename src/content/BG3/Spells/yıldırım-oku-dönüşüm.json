@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Yıldırım Oku",
+    "en": "Lightning Arrow"
+  },
+  "adresParçası": {
+    "tr": "yıldırım-oku-dönüşüm",
+    "en": "lightning-arrow"
+  },
+  "özet": {
+    "tr": "Ok vurduktan sonra hedeften daha küçük oklar çıkarak yakındaki yaratıklara doğru ilerler.",
+    "en": "After the arrow hits, smaller bolts snake out from the target toward nearby creatures."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/yıldırım-oku-dönüşüm.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Menzilli silah menzili",
+    "en": "Ranged weapon range"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "yıldırım",
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "kolcu"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

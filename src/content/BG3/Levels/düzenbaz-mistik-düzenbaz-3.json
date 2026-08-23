@@ -1,0 +1,56 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/düzenbaz-mistik-düzenbaz-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "düzenbaz",
+  "altSınıf": "düzenbaz-mistik-düzenbaz",
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Büyücü Eli Hokkabazlığı",
+        "en": "Mage Hand Legerdemain"
+      },
+      "açıklama": {
+        "tr": "Büyücü Eli büyüsü yaptığında hayaletimsi el görünmezdir ve kalıcıdır.",
+        "en": "When you cast Mage Hand, the spectral hand is invisible and permanent."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 bazbüyü seç",
+        "en": "Choose 2 cantrips"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    },
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": [
+    2
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Zindelik Bekçisi",
+    "en": "Warden of Vitality"
+  },
+  "adresParçası": {
+    "tr": "zindelik-bekçisi",
+    "en": "warden-of-vitality"
+  },
+  "özet": {
+    "tr": "Bu aura devam ettiği sürece kendini ya da yakınındaki müttefiklerini iyileştirmek için bonus aksiyon olarak Zindelik Tazele büyüsünü yapabilirsin.",
+    "en": "While this aura lasts, you can cast Restore Vitality as a bonus action to heal yourself or nearby allies."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/zindelik-bekçisi.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "ozan",
+    "paladin"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

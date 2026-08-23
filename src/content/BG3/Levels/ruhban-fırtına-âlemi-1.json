@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ruhban-fırtına-âlemi-1.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "altSınıf": "ruhban-fırtına-âlemi",
+  "seviye": 1,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Fırtınanın Gazabı",
+        "en": "Wrath of the Storm"
+      },
+      "açıklama": {
+        "tr": "Bir reaksiyon vererek saldırmakta olan bir yaratığa misilleme yapıp 2d8 Yıldırım hasarı ya da 2d8 Ses hasarı verirsin. Hedef başarılı bir Kurtarma Atışında bile yarı hasar alır.",
+        "en": "As a reaction strike back at an attacking creature, dealing 2d8 Lightning damage or 2d8 Thunder damage. The target takes half damage on a successful Saving Throw."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

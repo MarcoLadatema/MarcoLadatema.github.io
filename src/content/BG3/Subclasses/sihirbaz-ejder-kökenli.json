@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Ejder Kökenli",
+    "en": "Draconic Bloodline"
+  },
+  "adresParçası": {
+    "tr": "ejder-kökenli",
+    "en": "draconic-bloodline"
+  },
+  "özet": {
+    "tr": "Damarlarında, güçlü bir ejderha atanın ejder kanı akıyor.",
+    "en": "Your veins carry draconic magic, the result of a powerful dragon ancestor."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/sihirbaz-ejder-kökenli.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sihirbaz",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Küçük İllüzyon",
+    "en": "Minor Illusion"
+  },
+  "adresParçası": {
+    "tr": "küçük-illüzyon",
+    "en": "minor-illusion"
+  },
+  "özet": {
+    "tr": "Yakındaki yaratıkları incelemeye iten bir illüzyon yaratırsın.",
+    "en": "Create an illusion that compels nearby creatures to investigate."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/küçük-illüzyon.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "yanılsama",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "keşiş",
+    "ozan",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

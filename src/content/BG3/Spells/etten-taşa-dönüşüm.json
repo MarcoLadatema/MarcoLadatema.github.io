@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "Etten Taşa Dönüşüm",
+    "en": "Flesh to Stone"
+  },
+  "adresParçası": {
+    "tr": "etten-taşa-dönüşüm",
+    "en": "flesh-to-stone"
+  },
+  "özet": {
+    "tr": "Bir düşmanı körelterek geçici süreliğine taşa dönüşene kadar onu Zapt Edersin.",
+    "en": "Atrophy a foe, Restraining them until they temporarily turn to stone."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/etten-taşa-dönüşüm.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/dövüşçü-mistik-şövalye-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "dövüşçü",
+  "altSınıf": "dövüşçü-mistik-şövalye",
+  "seviye": 6,
+  "kazanımlar": [],
+  "büyüYuvaları": [
+    3
+  ]
+}

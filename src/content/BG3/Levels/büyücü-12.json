@@ -1,0 +1,28 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-12.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": null,
+  "seviye": 12,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Marifet",
+        "en": "Feat"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yetenek-puanı"
+    }
+  ],
+  "büyüYuvaları": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1
+  ]
+}

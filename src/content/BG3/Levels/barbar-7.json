@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/barbar-7.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "barbar",
+  "altSınıf": null,
+  "seviye": 7,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Vahşi İçgüdü",
+        "en": "Feral Instinct"
+      },
+      "açıklama": {
+        "tr": "İçgüdülerini en üst mertebeye geliştirdin. +3 Öncelik bonusu kazanırsın ve Gafil Avlanamazsın.",
+        "en": "You have honed your instincts to the utmost degree. You gain a +3 bonus to Initiative and can't be Surprised."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

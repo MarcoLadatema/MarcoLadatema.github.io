@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Sehhar",
+    "en": "Warlock"
+  },
+  "adresParçası": {
+    "tr": "sehhar",
+    "en": "warlock"
+  },
+  "özet": {
+    "tr": "Çok kudretli bir hamiye bir paktla bağlanmış olan sehharlar, doğaüstü kabiliyetler ve eşsiz büyüler karşılığında sadakatlerini sunarlar.",
+    "en": "Bound by a pact to an all-powerful patron, warlocks trade their loyalty for supernatural abilities and unique magic."
+  },
+  "ikon": "/bg3/ikonlar/sınıflar/sehhar.png",
+  "patchSürümü": "patch-8",
+  "hitZarı": "d8",
+  "birincilYetenek": [
+    "karizma"
+  ],
+  "kurtarmaYeterlilikleri": [
+    "bilgelik",
+    "karizma"
+  ],
+  "zırhYeterlilikleri": [
+    "hafif"
+  ],
+  "silahYeterlilikleri": {
+    "tr": "Basit Silahlar",
+    "en": "Simple Weapons"
+  },
+  "büyüYeteneği": "karizma",
+  "altSınıfSeviyesi": 1,
+  "sıra": 11,
+  "avantaj": {
+    "tr": [
+      "Mistik Patlama oyunun en verimli bazbüyüsüdür ve kaynak harcamaz",
+      "Büyü yuvaları kısa dinlenmede yenilenir",
+      "Davetler büyü harcamadan kalıcı güç verir"
+    ],
+    "en": [
+      "Eldritch Blast is the most efficient cantrip in the game and costs nothing",
+      "Spell slots come back on a short rest",
+      "Invocations grant lasting power without spending spells"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Yuva sayısı çok azdır; uzun çatışmalarda seçenek kalmaz",
+      "Pakt seçimi oyun tarzını erkenden kilitler",
+      "İyileştirme ve grup desteği sunmaz"
+    ],
+    "en": [
+      "It has very few slots, so long fights leave it with nothing but cantrips",
+      "The pact choice locks in a playstyle early",
+      "It brings no healing and little party support"
+    ]
+  }
+}

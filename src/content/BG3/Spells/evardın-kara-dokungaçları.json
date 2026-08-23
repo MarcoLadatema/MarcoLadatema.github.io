@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Evard'ın Kara Dokungaçları",
+    "en": "Evard's Black Tentacles"
+  },
+  "adresParçası": {
+    "tr": "evardın-kara-dokungaçları",
+    "en": "evards-black-tentacles"
+  },
+  "özet": {
+    "tr": "Yerden dokunaçlar çıkar ve bölgeyi Zorlu Araziye dönüştürür, alanın içerisindeki yaratıklara saldırır ve onları Boğar.",
+    "en": "Tentacles sprout from the ground, turning the area into Difficult Terrain, attacking and Smothering creatures within."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/evardın-kara-dokungaçları.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "güç",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

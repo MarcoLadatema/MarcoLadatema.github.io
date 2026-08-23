@@ -1,0 +1,43 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-efsun-10.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": "büyücü-efsun",
+  "seviye": 10,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Seken Efsun",
+        "en": "Split Enchantment"
+      },
+      "açıklama": {
+        "tr": "Efsunlarına tamamen hâkimsin. Normalde sadece 1 varlığa hedef alan Efsun büyüleri ile artık 2 varlığı hedefleyebilirsin.",
+        "en": "You know your enchantments inside and out. You can target 2 creatures with Enchantment spells that would normally only target 1 creature."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 bazbüyü seç",
+        "en": "Choose 1 cantrip"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

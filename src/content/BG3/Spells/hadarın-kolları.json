@@ -1,0 +1,55 @@
+{
+  "ad": {
+    "tr": "Hadar'ın Kolları",
+    "en": "Arms of Hadar"
+  },
+  "adresParçası": {
+    "tr": "hadarın-kolları",
+    "en": "arms-of-hadar"
+  },
+  "özet": {
+    "tr": "Hedeflerin reaksiyon vermesini engeller.",
+    "en": "Prevent targets from using reactions."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/hadarın-kolları.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "nekrotik",
+  "kurtarmaZarı": "güç",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d6 Çürüme hasarı verir.",
+    "en": "Deals an additional 1d6 Necrotic damage per level."
+  },
+  "sınıflar": [
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

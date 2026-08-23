@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Orman Varlığı Çağır",
+    "en": "Conjure Woodland Being"
+  },
+  "adresParçası": {
+    "tr": "orman-varlığı-çağır",
+    "en": "conjure-woodland-being"
+  },
+  "özet": {
+    "tr": "Senin yanında savaşması için bir dryad çağırırsın. Tabiatın Adımını kullanabilir, düşmanları sarmaşıklara Dolandırabilir ve bir kara dal Çağırabilir.",
+    "en": "Conjure a dryad to fight alongside you. She can use Nature's Step, Entangle enemies, and Summon a wood woad."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/orman-varlığı-çağır.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "asit",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "druid"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "İyileştir",
+    "en": "Heal"
+  },
+  "adresParçası": {
+    "tr": "iyileştir",
+    "en": "heal"
+  },
+  "özet": {
+    "tr": "Bir hedefin yaralarını iyileştirir, Körlüğünü ve her hastalığını yok edersin.",
+    "en": "Heal a target's wounds and remove Blindness and any diseases."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/iyileştir.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "druid",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

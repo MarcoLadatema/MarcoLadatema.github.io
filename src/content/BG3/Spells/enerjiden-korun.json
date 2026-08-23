@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Enerjiden Korun",
+    "en": "Protection from Energy"
+  },
+  "adresParçası": {
+    "tr": "enerjiden-korun",
+    "en": "protection-from-energy"
+  },
+  "özet": {
+    "tr": "Bir yaratığa dokunarak Asit, Soğuk, Ateş, Yıldırım ya da Ses hasarı Direnci kazandırırsın.",
+    "en": "Touch a creature to grant it Resistance to Acid, Cold, Fire, Lightning, or Thunder damage."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/enerjiden-korun.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "kolcu",
+    "ozan",
+    "paladin",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

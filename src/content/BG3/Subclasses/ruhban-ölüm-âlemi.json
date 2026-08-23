@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Ölüm Âlemi",
+    "en": "Death Domain"
+  },
+  "adresParçası": {
+    "tr": "ölüm-âlemi",
+    "en": "death-domain"
+  },
+  "özet": {
+    "tr": "İnancın ölüleri yaratan ve hortlakları hortlatan güçlerden beslenir.",
+    "en": "You nourish your faith on the forces that create the dead and give rise to the undead."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/ruhban-ölüm-âlemi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Kehanet",
+    "en": "Divination"
+  },
+  "adresParçası": {
+    "tr": "kehanet",
+    "en": "divination"
+  },
+  "özet": {
+    "tr": "Zamanın bizzat kendisini inceleyip geleceği bir kil misali daha tercih edilebilir bir hâle gelecek şekilde şekillendirebiliyorsun. Parşömenlerden Kehanet büyüsü öğrenmek sana büyü seviyesi başına 50 yerine 25 altına mal olur.",
+    "en": "You peer through time itself and can sculpt the future, like temporal clay, into a more favourable form. Learning Divination spells from scrolls only costs you 25g per spell level, not 50."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/büyücü-kehanet.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Efsun",
+    "en": "Enchantment"
+  },
+  "adresParçası": {
+    "tr": "efsun",
+    "en": "enchantment"
+  },
+  "özet": {
+    "tr": "Büyün etrafındakilere nüfuz ediyor, onları ayartıyor, iradelerini ve ikna mekanizmalarını büküyor. Parşömenlerden Efsun büyüsü öğrenmek sana büyü seviyesi başına 50 yerine 25 altına mal olur.",
+    "en": "Your magic influences, beguiles, and bends the will and conviction of those around you. Learning Enchantment spells from scrolls only costs you 25g per spell level, not 50."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/büyücü-efsun.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

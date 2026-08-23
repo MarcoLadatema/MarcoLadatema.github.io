@@ -5,16 +5,17 @@ import { glob } from "astro/loaders";
 // aşağıdaki import ile koleksiyon listesindeki yayılım olmalıdır (karar 23).
 import { rehberKoleksiyonları } from "./BG3/şema";
 
-const çeviriMetni = z.object({
-  ad: z.string(),
-  açıklama: z.string(),
+/** Çok dilli metin alan-öncelikli tutulur: `ad: { tr, en }` (karar 26). */
+const çokDilliMetin = z.object({
+  tr: z.string(),
+  en: z.string(),
 });
 
 const projeler = defineCollection({
   loader: glob({ pattern: "**/*.json", base: "./src/content/Projects" }),
   schema: z.object({
-    tr: çeviriMetni,
-    en: çeviriMetni,
+    ad: çokDilliMetin,
+    açıklama: çokDilliMetin,
     kategori: z.enum(["oyun", "uygulama", "eklenti", "cihaz"]),
     durum: z.enum([
       "gelistiriliyor",
@@ -33,26 +34,16 @@ const projeler = defineCollection({
       )
       .optional(),
     bağlıBaşarılar: z.array(z.string()).optional(),
-    detaylıAçıklama: z
-      .object({
-        tr: z.string(),
-        en: z.string(),
-      })
-      .optional(),
+    detaylıAçıklama: çokDilliMetin.optional(),
     sıra: z.number().optional(),
   }),
-});
-
-const başarıçevirisi = z.object({
-  ad: z.string(),
-  açıklama: z.string(),
 });
 
 const başarılar = defineCollection({
   loader: glob({ pattern: "**/*.json", base: "./src/content/Achievements" }),
   schema: z.object({
-    tr: başarıçevirisi,
-    en: başarıçevirisi,
+    ad: çokDilliMetin,
+    açıklama: çokDilliMetin,
     tarih: z.string(),
     tür: z.enum(["ödül", "kilometre-taşı", "yayın"]),
     ikon: z.string(),

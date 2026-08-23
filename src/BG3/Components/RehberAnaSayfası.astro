@@ -1,7 +1,7 @@
 ---
 import { getEntry } from "astro:content";
 import type { Dil } from "../../i18n/çeviriAraçları";
-import { rehberlerYolu } from "../adresHaritası";
+import { rehberlerYolu, sınıfListesiYolu } from "../adresHaritası";
 import { rehberÇevirisi } from "../çeviri";
 import RehberDüzeni from "./RehberDüzeni.astro";
 
@@ -21,7 +21,7 @@ if (!rehber) throw new Error(`Rehber kaydı bulunamadı: ${kimlik}`);
   başlık={r.bg3.başlık}
   dil={dil}
   konum={{ tür: "rehberAna", kimlik }}
-  açıklama={rehber.data[dil].açıklama}
+  açıklama={rehber.data.açıklama[dil]}
 >
   <a class="rehber-üst-bağlantı" href={rehberlerYolu(dil)}>
     <i class="ti ti-arrow-left" aria-hidden="true"></i>
@@ -30,6 +30,15 @@ if (!rehber) throw new Error(`Rehber kaydı bulunamadı: ${kimlik}`);
 
   <h1>{r.bg3.başlık}</h1>
   <p class="rehber-giriş">{r.bg3.giriş}</p>
+
+  <ul class="bölüm-kılavuzu">
+    <li>
+      <a class="bölüm-kartı" href={sınıfListesiYolu(dil, kimlik)}>
+        <span class="bölüm-kartı-ad">{r.sınıflar.başlık}</span>
+        <span class="bölüm-kartı-özet">{r.sınıflar.giriş}</span>
+      </a>
+    </li>
+  </ul>
 
   <div class="rehber-bilgi-kutusu">
     <h2>{r.bg3.hazırlanıyorBaşlık}</h2>

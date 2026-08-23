@@ -1,0 +1,69 @@
+---
+import { getCollection } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { rehberAnaYolu, sınıfYolu } from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+}
+
+const { dil, kimlik } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const sınıflar = (await getCollection("sınıflar")).sort(
+  (önceki, sonraki) => önceki.data.sıra - sonraki.data.sıra,
+);
+const altSınıflar = await getCollection("altSınıflar");
+
+function altSınıfSayısı(sınıfKimliği: string): number {
+  return altSınıflar.filter((kayıt) => kayıt.data.sınıf.id === sınıfKimliği).length;
+}
+---
+
+<RehberDüzeni
+  başlık={`${r.sınıflar.başlık} — ${r.bg3.başlık}`}
+  dil={dil}
+  konum={{ tür: "sınıfListesi", kimlik }}
+  açıklama={r.sınıflar.giriş}
+>
+  <a class="rehber-üst-bağlantı" href={rehberAnaYolu(dil, kimlik)}>
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {r.bg3.başlık}
+  </a>
+
+  <h1>{r.sınıflar.başlık}</h1>
+  <p class="rehber-giriş">{r.sınıflar.giriş}</p>
+
+  <ul class="sınıf-kılavuzu">
+    {
+      sınıflar.map((sınıf) => (
+        <li>
+          <a
+            class="sınıf-kartı"
+            href={sınıfYolu(dil, kimlik, {
+              kimlik: sınıf.id,
+              adresParçası: sınıf.data.adresParçası,
+            })}
+          >
+            <span class="sınıf-kartı-ad">{sınıf.data.ad[dil]}</span>
+            <span class="sınıf-kartı-özet">{sınıf.data.özet[dil]}</span>
+            <span class="sınıf-kartı-künye">
+              <span class="künye-öğe">{sınıf.data.hitZarı}</span>
+              <span class="künye-öğe">
+                {sınıf.data.birincilYetenek
+                  .map((yetenek) => r.yetenekler[yetenek])
+                  .join(", ")}
+              </span>
+              <span class="künye-öğe">
+                {altSınıfSayısı(sınıf.id)} {r.sınıflar.altSınıfSayısı}
+              </span>
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</RehberDüzeni>

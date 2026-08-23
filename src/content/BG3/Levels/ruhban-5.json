@@ -1,0 +1,25 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ruhban-5.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "altSınıf": null,
+  "seviye": 5,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Hortlak Yok Et",
+        "en": "Destroy Undead"
+      },
+      "açıklama": {
+        "tr": "Bir hortlağı başarıyla Defettiğinde ayrıca 4d6 Işıltı hasarı alır.",
+        "en": "When you successfully Turn an undead creature, it also takes 4d6 Radiant damage."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": [
+    4,
+    3,
+    2
+  ]
+}

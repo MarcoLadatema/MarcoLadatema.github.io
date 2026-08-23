@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Mistik Okçu",
+    "en": "Arcane Archer"
+  },
+  "adresParçası": {
+    "tr": "mistik-okçu",
+    "en": "arcane-archer"
+  },
+  "özet": {
+    "tr": "Saldırılarına büyü aşılayarak okçuluğuna doğaüstü bir meziyet katarsın ve düşmanlarına korkmaları için bir sebep verirsin.",
+    "en": "You are capable of weaving magic into your attacks, giving your archery a supernatural quality - and your foes something to fear."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/dövüşçü-mistik-okçu.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "dövüşçü",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

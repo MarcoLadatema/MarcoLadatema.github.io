@@ -1,0 +1,45 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-1.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": null,
+  "seviye": 1,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "2 yetenek seç",
+        "en": "Choose 2 skills"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yeterlilik"
+    },
+    {
+      "ad": {
+        "tr": "3 bazbüyü seç",
+        "en": "Choose 3 cantrips"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    },
+    {
+      "ad": {
+        "tr": "6 büyü seç",
+        "en": "Choose 6 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": [
+    2
+  ]
+}

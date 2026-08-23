@@ -1,0 +1,61 @@
+{
+  "ad": {
+    "tr": "Büyük Sıçrama",
+    "en": "Enhance Leap"
+  },
+  "adresParçası": {
+    "tr": "büyük-sıçrama",
+    "en": "enhance-leap"
+  },
+  "özet": {
+    "tr": "Bir yaratığın sıçrama mesafesini üç katına çıkarırsın.",
+    "en": "Triple a creature's jumping distance."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/büyük-sıçrama.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": true,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "kolcu",
+    "ozan",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

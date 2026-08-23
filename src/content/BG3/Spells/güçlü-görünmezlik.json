@@ -1,0 +1,59 @@
+{
+  "ad": {
+    "tr": "Güçlü Görünmezlik",
+    "en": "Greater Invisibility"
+  },
+  "adresParçası": {
+    "tr": "güçlü-görünmezlik",
+    "en": "greater-invisibility"
+  },
+  "özet": {
+    "tr": "Bir yaratığı Görünmez yaparsın. Ona saldırmak Dezavantajlıdır. O ise Avantajlı saldırır.",
+    "en": "Turn a creature Invisible. Attacks against it have Disadvantage. It attacks with Advantage."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/güçlü-görünmezlik.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "yanılsama",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ozan",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ruhban-doğa-âlemi-1.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "altSınıf": "ruhban-doğa-âlemi",
+  "seviye": 1,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Tabiat Müridi",
+        "en": "Acolyte of Nature"
+      },
+      "açıklama": {
+        "tr": "Bir druid bazbüyüsü öğrenirsin ve Hayvan İdaresi, Tabiat ya da Yaban İrfanı konusunda Yeterli hâle gelirsin.",
+        "en": "You learn a druid cantrip, and become Proficient in Animal Handling, Nature, or Survival."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 yetenek seç",
+        "en": "Choose 1 skill"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yeterlilik"
+    },
+    {
+      "ad": {
+        "tr": "1 bazbüyü seç",
+        "en": "Choose 1 cantrip"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

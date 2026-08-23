@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Toprak Kümesi",
+    "en": "Circle of the Land"
+  },
+  "adresParçası": {
+    "tr": "toprak-kümesi",
+    "en": "circle-of-the-land"
+  },
+  "özet": {
+    "tr": "Bu Küme'nin druidleri toprakta akan ve tüm canlıları birbirine bağlayan güçlü büyüye bağlanırlar.",
+    "en": "You channel the natural arcana flowing through the earth and creatures atop it to cast powerful druidic magic."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/druid-toprak-kümesi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "druid",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

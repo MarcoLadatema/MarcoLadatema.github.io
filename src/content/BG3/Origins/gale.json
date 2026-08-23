@@ -1,0 +1,37 @@
+{
+  "ad": {
+    "tr": "Gale",
+    "en": "Gale"
+  },
+  "adresParçası": {
+    "tr": "gale",
+    "en": "gale"
+  },
+  "özet": {
+    "tr": "İnsan büyücü origin karakteri.",
+    "en": "A human wizard origin character."
+  },
+  "ikon": "/bg3/ikonlar/originler/gale.png",
+  "patchSürümü": "patch-8",
+  "ırk": "insan",
+  "başlangıçSınıfı": "büyücü",
+  "geçmiş": "bilge",
+  "benzersizÖzellik": null,
+  "oynanabilir": true,
+  "avantaj": {
+    "tr": [
+      "Grubun büyü kapsamını erken genişletir"
+    ],
+    "en": [
+      "Broadens the party spell coverage early"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Düşük can havuzu nedeniyle kırılgan"
+    ],
+    "en": [
+      "Fragile due to a low hit point pool"
+    ]
+  }
+}

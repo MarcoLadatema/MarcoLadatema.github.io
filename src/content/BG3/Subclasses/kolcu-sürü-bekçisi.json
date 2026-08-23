@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Sürü Bekçisi",
+    "en": "Swarmkeeper"
+  },
+  "adresParçası": {
+    "tr": "sürü-bekçisi",
+    "en": "swarmkeeper"
+  },
+  "özet": {
+    "tr": "Doğal çevrene derin bir şekilde bağlanır ve doğa ruhlarından oluşan bir sürüyle büyülü bir bağ kurarsın. Bu sürü sana yoldaşlık eder ve savaşta etkili bir güç sergiler.",
+    "en": "You have forged a deep connection with your natural surroundings and formed a magical bond with a swarm of nature spirits. This swarm serves as a helpful companion and a potent force in battle."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/kolcu-sürü-bekçisi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

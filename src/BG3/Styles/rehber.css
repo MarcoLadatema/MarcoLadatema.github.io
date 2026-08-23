@@ -169,3 +169,250 @@
 }
 
 /* #endregion */
+
+/* #region Bölüm ve sınıf kılavuzları */
+
+.bölüm-kılavuzu,
+.sınıf-kılavuzu {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1rem;
+  margin: 0 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.bölüm-kartı,
+.sınıf-kartı {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  height: 100%;
+  padding: 1.1rem 1.25rem;
+  background: var(--renk-yüzey);
+  border: 1px solid var(--renk-kenar);
+  border-radius: var(--yarıçap);
+  color: var(--renk-metin);
+  text-decoration: none;
+  transition:
+    border-color var(--geçiş),
+    transform var(--geçiş);
+}
+
+.bölüm-kartı:hover,
+.sınıf-kartı:hover {
+  border-color: var(--renk-vurgu);
+  transform: translateY(-2px);
+  color: var(--renk-metin);
+}
+
+.bölüm-kartı-ad,
+.sınıf-kartı-ad {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.bölüm-kartı-özet,
+.sınıf-kartı-özet {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--renk-metin-ikincil);
+}
+
+.sınıf-kartı-künye {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.35rem;
+}
+
+.künye-öğe {
+  padding: 0.15rem 0.6rem;
+  border: 1px solid var(--renk-kenar);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  color: var(--renk-metin-ikincil);
+}
+
+/* #endregion */
+
+/* #region Sınıf künyesi */
+
+.üst-tür {
+  margin: 0 0 0.25rem;
+  font-size: 0.85rem;
+  color: var(--renk-metin-ikincil);
+}
+
+.künye {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 0.75rem 1.5rem;
+  margin: 0 0 2rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--renk-yüzey);
+  border: 1px solid var(--renk-kenar);
+  border-radius: var(--yarıçap);
+}
+
+.künye-satır dt {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--renk-metin-ikincil);
+}
+
+.künye-satır dd {
+  margin: 0.15rem 0 0;
+  font-size: 0.95rem;
+}
+
+/* #endregion */
+
+/* #region Avantaj ve dezavantaj */
+
+.yorum-bloğu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.yorum {
+  padding: 1rem 1.25rem;
+  background: var(--renk-yüzey);
+  border: 1px solid var(--renk-kenar);
+  border-radius: var(--yarıçap);
+}
+
+.yorum h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.yorum ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--renk-metin-ikincil);
+}
+
+.yorum li + li {
+  margin-top: 0.3rem;
+}
+
+.yorum-artı {
+  border-left: 3px solid var(--renk-vurgu);
+}
+
+.yorum-eksi {
+  border-left: 3px solid var(--renk-kenar);
+}
+
+/* #endregion */
+
+/* #region Seviye ilerleme tablosu */
+
+.ilerleme {
+  margin-bottom: 2rem;
+}
+
+.ilerleme h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.2rem;
+}
+
+.ilerleme-not {
+  margin: 0 0 1rem;
+  font-size: 0.85rem;
+  color: var(--renk-metin-ikincil);
+}
+
+/* Tablo dar ekranda kendi içinde kaydırılır; sayfa gövdesi yatay taşmaz. */
+.ilerleme-kaydırma {
+  overflow-x: auto;
+  border: 1px solid var(--renk-kenar);
+  border-radius: var(--yarıçap);
+}
+
+.ilerleme-tablosu {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--renk-yüzey);
+  font-size: 0.9rem;
+}
+
+.ilerleme-tablosu th,
+.ilerleme-tablosu td {
+  padding: 0.7rem 1rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--renk-kenar);
+}
+
+.ilerleme-tablosu tbody tr:last-child th,
+.ilerleme-tablosu tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.ilerleme-tablosu thead th {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--renk-metin-ikincil);
+  white-space: nowrap;
+}
+
+.ilerleme-seviye {
+  width: 3.5rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.ilerleme-boş {
+  color: var(--renk-metin-ikincil);
+}
+
+.kazanım + .kazanım {
+  margin-top: 0.6rem;
+}
+
+.kazanım-ad {
+  display: block;
+  font-weight: 600;
+}
+
+.kazanım-açıklama {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--renk-metin-ikincil);
+}
+
+.ilerleme-yuvalar {
+  white-space: nowrap;
+}
+
+.yuva {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.2rem;
+  margin-right: 0.4rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.yuva-seviye {
+  font-size: 0.7rem;
+  color: var(--renk-metin-ikincil);
+}
+
+.yuva-adet {
+  font-weight: 600;
+}
+
+/* #endregion */
+
+/* Alt sınıf seçim seviyesi tabloda ayrı işaretlenir. */
+.kazanım-dönüm .kazanım-ad {
+  color: var(--renk-vurgu);
+}

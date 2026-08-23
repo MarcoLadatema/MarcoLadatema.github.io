@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Yağ",
+    "en": "Grease"
+  },
+  "adresParçası": {
+    "tr": "yağ",
+    "en": "grease"
+  },
+  "özet": {
+    "tr": "Zemini, üzerindeki yaratıkları yavaşlatan ve onları ihtimale bağlı olarak Düşüren bir yağ ile kaplarsın.",
+    "en": "Cover the ground in grease, slowing creatures within and possibly making them fall Prone."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/yağ.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

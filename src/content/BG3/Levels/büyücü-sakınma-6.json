@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-sakınma-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": "büyücü-sakınma",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Yansıtılmış Muhafaza",
+        "en": "Projected Ward"
+      },
+      "açıklama": {
+        "tr": "Yakındaki bir müttefik hasar aldığında ve Mistik Muhafazan aktifken, muhafazanı feda edip müttefikinin alacağı hasarı azaltabilirsin.",
+        "en": "When a nearby ally takes damage and you have an active Arcane Ward, you can sacrifice your ward to reduce the damage they take."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

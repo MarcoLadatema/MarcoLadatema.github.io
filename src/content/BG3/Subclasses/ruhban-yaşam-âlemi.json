@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Yaşam Âlemi",
+    "en": "Life Domain"
+  },
+  "adresParçası": {
+    "tr": "yaşam-âlemi",
+    "en": "life-domain"
+  },
+  "özet": {
+    "tr": "Yaşam Âlemi birçok iyi ilahın tezahürlerinden biridir. Zihni, bedeni ve ruhu koruyan ve tazeleyen büyüler sunar.",
+    "en": "Tasked with the holy edict of preserving the body, mind, and soul, your god grants you a plethora of healing magics."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/ruhban-yaşam-âlemi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/keşiş-ayyaş-ustanın-ekolü-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "keşiş",
+  "altSınıf": "keşiş-ayyaş-ustanın-ekolü",
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Arsız Sarhoş",
+        "en": "Cheeky Tipple"
+      },
+      "açıklama": {
+        "tr": "Sarhoşluğun negatif etkilerine Bağışıksın. Günde bir kez olmak üzere alkol içtiğinde Ki Puanlarının yarısını geri kazanırsın (küsurat aşağı yuvarlanır).",
+        "en": "You are Immune to the negative effects of being Drunk. Once per day, when you drink alcohol, you regain half your Ki Points (rounded down)."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Ayyaş Performansı",
+        "en": "Drunken Performance"
+      },
+      "açıklama": {
+        "tr": "Performans yeteneğinde Yeterlilik kazanırsın.",
+        "en": "You gain Proficiency in Performance."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

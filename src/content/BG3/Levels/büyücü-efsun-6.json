@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-efsun-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": "büyücü-efsun",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İçgüdüsel Cazibe",
+        "en": "Instinctive Charm"
+      },
+      "açıklama": {
+        "tr": "Sana saldıran bir düşmanı Cezbedersin. Reaksiyon verip mümkünse yeni bir hedefe saldırır.",
+        "en": "Charm an enemy attacking you. They will attack a new target if possible as a reaction."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

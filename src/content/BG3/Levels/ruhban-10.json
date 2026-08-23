@@ -1,0 +1,38 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ruhban-10.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "altSınıf": null,
+  "seviye": 10,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İlahi Müdahale",
+        "en": "Divine Intervention"
+      },
+      "açıklama": {
+        "tr": "Tanrının yardımını celbetmek için İlahi Müdahale büyüsünü yapabilirsin. Bir kere kullanıldıktan sonra bir daha asla kullanılamaz.",
+        "en": "You can cast Divine Intervention to invoke your God's aid. Once used, this can never be used again."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 bazbüyü seç",
+        "en": "Choose 1 cantrip"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": [
+    4,
+    3,
+    3,
+    3,
+    2
+  ]
+}

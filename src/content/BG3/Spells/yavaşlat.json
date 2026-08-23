@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Yavaşlat",
+    "en": "Slow"
+  },
+  "adresParçası": {
+    "tr": "yavaşlat",
+    "en": "slow"
+  },
+  "özet": {
+    "tr": "Maksimum 6 yaratığı hedef alırsın ve Yavaşlatırsın. Hareketleri ve aksiyonları etkilenir, ZS'leri ve Çeviklik Kurtarma Atışları 2 puan azalır.",
+    "en": "Target up to 6 creatures and Slow them. Movement and actions are affected, and their AC and Dexterity saves are reduced by 2."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/yavaşlat.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "ozan",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

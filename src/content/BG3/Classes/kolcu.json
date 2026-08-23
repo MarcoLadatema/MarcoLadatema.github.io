@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Kolcu",
+    "en": "Ranger"
+  },
+  "adresParçası": {
+    "tr": "kolcu",
+    "en": "ranger"
+  },
+  "özet": {
+    "tr": "Kolcular rakip tanımayan gözcü ve izcilerdir. Tercihli düşmanlarını avlamak için doğayla derin bir bağlantı kurarlar.",
+    "en": "Rangers are unrivalled scouts and trackers, honing a deep connection with nature in order to hunt their favoured prey."
+  },
+  "ikon": "/bg3/ikonlar/sınıflar/kolcu.png",
+  "patchSürümü": "patch-8",
+  "hitZarı": "d10",
+  "birincilYetenek": [
+    "çeviklik"
+  ],
+  "kurtarmaYeterlilikleri": [
+    "güç",
+    "çeviklik"
+  ],
+  "zırhYeterlilikleri": [
+    "hafif",
+    "orta",
+    "kalkan"
+  ],
+  "silahYeterlilikleri": {
+    "tr": "Basit Silahlar, Savaş Silahları",
+    "en": "Simple Weapons, Martial Weapons"
+  },
+  "büyüYeteneği": "bilgelik",
+  "altSınıfSeviyesi": 3,
+  "sıra": 8,
+  "avantaj": {
+    "tr": [
+      "Keşif ve arazi avantajlarında eşsizdir",
+      "Hem menzilli hem yakın dövüş buildlerine uyar",
+      "Hayvan yoldaşı fazladan bir eylem kaynağıdır"
+    ],
+    "en": [
+      "Unmatched at exploration and terrain advantages",
+      "Fits both ranged and melee builds",
+      "The animal companion is an extra source of actions"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Sınıf özellikleri diğerlerine kıyasla sönük kalır",
+      "Düşman ve arazi seçimleri çoğu oyunda hiç işe yaramaz",
+      "Büyü listesi dardır; büyücü rolünü dolduramaz"
+    ],
+    "en": [
+      "The class features feel muted next to other classes",
+      "Favoured enemy and terrain choices go unused in most playthroughs",
+      "The spell list is narrow and cannot fill a caster slot"
+    ]
+  }
+}

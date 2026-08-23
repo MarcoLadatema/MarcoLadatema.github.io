@@ -1,0 +1,13 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/paladin-9.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "paladin",
+  "altSınıf": null,
+  "seviye": 9,
+  "kazanımlar": [],
+  "büyüYuvaları": [
+    4,
+    3,
+    2
+  ]
+}

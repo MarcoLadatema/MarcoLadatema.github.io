@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Büyücü",
+    "en": "Wizard"
+  },
+  "adresParçası": {
+    "tr": "büyücü",
+    "en": "wizard"
+  },
+  "özet": {
+    "tr": "Büyücüler, birer büyü okulunda uzmanlaşarak mistik büyüde ustalaşırlar. Kadim büyüleri modern araştırmalarla birleştirirler.",
+    "en": "Wizards master the arcane by specialising in individual schools of magic, combining ancient spells with modern research."
+  },
+  "ikon": "/bg3/ikonlar/sınıflar/büyücü.png",
+  "patchSürümü": "patch-8",
+  "hitZarı": "d6",
+  "birincilYetenek": [
+    "zeka"
+  ],
+  "kurtarmaYeterlilikleri": [
+    "zeka",
+    "bilgelik"
+  ],
+  "zırhYeterlilikleri": [],
+  "silahYeterlilikleri": {
+    "tr": "Hançerler, Dövüş Sopaları, Hafif Arbaletler",
+    "en": "Daggers, Quarterstaffs, Light Crossbows"
+  },
+  "büyüYeteneği": "zeka",
+  "altSınıfSeviyesi": 2,
+  "sıra": 12,
+  "avantaj": {
+    "tr": [
+      "Oyundaki en geniş büyü listesi; parşömenlerle sürekli büyür",
+      "Ritüel büyüleri yuva harcamadan kullanır",
+      "Okul seçimi güçlü ve belirgin bir uzmanlaşma sağlar"
+    ],
+    "en": [
+      "The widest spell list in the game, and scrolls keep widening it",
+      "Ritual spells cost no slot",
+      "The school choice gives a sharp, distinctive specialisation"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Can havuzu ve zırhı oyundaki en düşük seviyededir",
+      "Bildiği büyü çoktur ama aynı anda hazırlayabildiği sayı sınırlıdır",
+      "Çatışma başladıktan sonra hazırlık değiştirilemez; yanlış kadroyla girmek turları boşa geçirtir"
+    ],
+    "en": [
+      "The lowest hit points and armour in the game",
+      "It knows many spells but can prepare only a few at a time",
+      "The loadout cannot change once a fight starts; entering with the wrong one wastes turns"
+    ]
+  }
+}

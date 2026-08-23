@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/düzenbaz-1.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "düzenbaz",
+  "altSınıf": null,
+  "seviye": 1,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "4 yetenek seç",
+        "en": "Choose 4 skills"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yeterlilik"
+    },
+    {
+      "ad": {
+        "tr": "2 yetenekte uzman ol",
+        "en": "Gain expertise in 2 skills"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yeterlilik"
+    }
+  ],
+  "büyüYuvaları": null
+}

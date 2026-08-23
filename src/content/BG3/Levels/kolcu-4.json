@@ -1,0 +1,23 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/kolcu-4.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "altSınıf": null,
+  "seviye": 4,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Marifet",
+        "en": "Feat"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yetenek-puanı"
+    }
+  ],
+  "büyüYuvaları": [
+    3
+  ]
+}

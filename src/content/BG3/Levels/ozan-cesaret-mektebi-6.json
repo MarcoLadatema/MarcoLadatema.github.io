@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ozan-cesaret-mektebi-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ozan",
+  "altSınıf": "ozan-cesaret-mektebi",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Ekstra Saldırı",
+        "en": "Extra Attack"
+      },
+      "açıklama": {
+        "tr": "Silahsız ya da silahlı bir saldırı yaptıktan sonra ek bir serbest saldırı daha yapabilir.",
+        "en": "Can make an additional free attack after making an unarmed or weapon attack. If you gain the Extra Attack feature from more than one class, they don't add together."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

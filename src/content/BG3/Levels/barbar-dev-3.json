@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/barbar-dev-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "barbar",
+  "altSınıf": "barbar-dev",
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Devin Hiddeti",
+        "en": "Giant's Rage"
+      },
+      "açıklama": {
+        "tr": "Hiddetliyken boyutun büyür. Fırlatma saldırılarında Hiddet hasar bonusun ikiye katlanır.",
+        "en": "While Raging, you increase in size. Your Rage damage bonus is doubled on Throw attacks."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Vaprak'ın Açgözlülüğü",
+        "en": "Vaprak's Greed"
+      },
+      "açıklama": {
+        "tr": "Taşıma kapasiten çeyreği kadar artar.",
+        "en": "Your carrying capacity is increased by a quarter."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

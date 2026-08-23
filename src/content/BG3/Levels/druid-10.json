@@ -1,0 +1,38 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/druid-10.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "druid",
+  "altSınıf": null,
+  "seviye": 10,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gelişkin Vahşi Darbe",
+        "en": "Improved Wild Strike"
+      },
+      "açıklama": {
+        "tr": "Hayvan Vahşi Suretindeyken bir Silahsız Saldırı yaptıktan sonra ekstra 2 Saldırı Zarı atabilirsin.",
+        "en": "You can make 2 additional Attack Rolls after making an Unarmed Strike while in an animal Wild Shape."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 bazbüyü seç",
+        "en": "Choose 1 cantrip"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": [
+    4,
+    3,
+    3,
+    3,
+    2
+  ]
+}

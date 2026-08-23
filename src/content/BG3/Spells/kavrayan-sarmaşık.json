@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Kavrayan Sarmaşık",
+    "en": "Grasping Vine"
+  },
+  "adresParçası": {
+    "tr": "kavrayan-sarmaşık",
+    "en": "grasping-vine"
+  },
+  "özet": {
+    "tr": "Yaratıkları kendine doğru sürükleyebilen dev bir sarmaşık çağırırsın.",
+    "en": "Summon a giant vine capable of dragging creatures toward itself."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kavrayan-sarmaşık.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "çağırma",
+  "kullanımSüresi": "bonus-eylem",
+  "menzil": {
+    "tr": "9 m",
+    "en": "9 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "asit",
+  "kurtarmaZarı": "güç",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "druid",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

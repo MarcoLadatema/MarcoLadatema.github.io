@@ -1,0 +1,65 @@
+{
+  "ad": {
+    "tr": "El Çabukluğu Eldivenleri",
+    "en": "Gloves of Dexterity"
+  },
+  "adresParçası": {
+    "tr": "el-çabukluğu-eldivenleri",
+    "en": "gloves-of-dexterity"
+  },
+  "özet": {
+    "tr": "Çeviklik puanını sabit bir değere ayarlayarak puan dağıtımını serbest bırakır.",
+    "en": "Sets Dexterity to a fixed value, freeing up point allocation."
+  },
+  "ikon": "/bg3/ikonlar/esyalar/el-cabuklugu-eldivenleri.png",
+  "patchSürümü": "patch-8",
+  "tür": "eldiven",
+  "nadirlik": "çok-nadir",
+  "bulunduğuAct": 2,
+  "nerede": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "nasılAlınır": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "koşullar": {
+    "tr": "Yok",
+    "en": "None"
+  },
+  "kaçırılabilir": false,
+  "etkiler": [
+    {
+      "tr": "Çeviklik puanını sabit bir değere ayarlar.",
+      "en": "Sets the Dexterity score to a fixed value."
+    }
+  ],
+  "ilişkiler": [
+    {
+      "tür": "feat",
+      "kimlik": "yetenek-gelistirme",
+      "ilişkiTürü": "alternatif",
+      "açıklama": {
+        "tr": "Çeviklik puanı bu eldivenden geldiğinde feat başka bir yeteneğe ayrılabilir.",
+        "en": "When Dexterity comes from these gloves, the feat can go to another ability."
+      }
+    }
+  ],
+  "avantaj": {
+    "tr": [
+      "Karakter oluştururken çevikliğe puan ayırma gereğini kaldırır"
+    ],
+    "en": [
+      "Removes the need to spend points on Dexterity at creation"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Çevikliği zaten yüksek karakterlerde puanı düşürebilir"
+    ],
+    "en": [
+      "Can lower the score for characters whose Dexterity is already high"
+    ]
+  }
+}

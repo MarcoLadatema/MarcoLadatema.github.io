@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Toplu Yaraları İyileştir",
+    "en": "Mass Cure Wounds"
+  },
+  "adresParçası": {
+    "tr": "toplu-yaraları-iyileştir",
+    "en": "mass-cure-wounds"
+  },
+  "özet": {
+    "tr": "Seni ve yakındaki müttefiklerini iyileştiren sakinleştirici bir enerji mırıltısını serbest bırakırsın.",
+    "en": "Unleash a soothing hum of energy that heals you and nearby allies."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/toplu-yaraları-iyileştir.png",
+  "patchSürümü": "patch-8",
+  "seviye": 5,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d8 can puanı iyileştirir.",
+    "en": "Heals an additional 1d8 hit points per level."
+  },
+  "sınıflar": [
+    "druid",
+    "ozan",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

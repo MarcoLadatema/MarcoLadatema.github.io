@@ -23,12 +23,12 @@ const bağlamSeçenekleri = [
   ...dilProjeler.map((p) => ({
     grup: t.iletişim.projeler,
     değer: `proje:${p.id}`,
-    etiket: p.data[dil].ad,
+    etiket: p.data.ad[dil],
   })),
   ...dilBaşarılar.map((b) => ({
     grup: t.iletişim.başarılar,
     değer: `başarı:${b.id}`,
-    etiket: b.data[dil].ad,
+    etiket: b.data.ad[dil],
   })),
   ...dilBlog.map((b) => ({
     grup: t.iletişim.blog,

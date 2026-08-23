@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Heyula Kuvveti",
+    "en": "Phantasmal Force"
+  },
+  "adresParçası": {
+    "tr": "heyula-kuvveti",
+    "en": "phantasmal-force"
+  },
+  "özet": {
+    "tr": "Her tur bir yaratığa hasar verir. Yaratık, turunun başlangıcında Psişik hasar alır. Sonrasında her ne türde hasar alırsa Heyula Kuvvetinin hasar türü de ona dönüşür.",
+    "en": "Deal damage to a creature each turn. At the start of its turn, it takes Psychic damage. Each subsequent time it takes damage, the damage type of Phantasmal Force changes to match that damage type."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/heyula-kuvveti.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "yanılsama",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "psişik",
+  "kurtarmaZarı": "zeka",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

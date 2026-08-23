@@ -1,0 +1,34 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sihirbaz-2.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sihirbaz",
+  "altSınıf": null,
+  "seviye": 2,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    },
+    {
+      "ad": {
+        "tr": "2 özellik seç",
+        "en": "Choose 2 features"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": [
+    3
+  ]
+}

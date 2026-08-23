@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Ruhban",
+    "en": "Cleric"
+  },
+  "adresParçası": {
+    "tr": "ruhban",
+    "en": "cleric"
+  },
+  "özet": {
+    "tr": "Ruhbanlar, iyi ya da kötü ilahi büyüler kuşanarak taptıkları tanrıların temsilciliğini yapan kişilerdir.",
+    "en": "Clerics are representatives of the gods they worship, wielding potent divine magic for good or ill."
+  },
+  "ikon": "/bg3/ikonlar/sınıflar/ruhban.png",
+  "patchSürümü": "patch-8",
+  "hitZarı": "d8",
+  "birincilYetenek": [
+    "bilgelik"
+  ],
+  "kurtarmaYeterlilikleri": [
+    "bilgelik",
+    "karizma"
+  ],
+  "zırhYeterlilikleri": [
+    "hafif",
+    "orta",
+    "kalkan"
+  ],
+  "silahYeterlilikleri": {
+    "tr": "Basit Silahlar, Çivili Topuzlar, Zincirli Topuzlar",
+    "en": "Simple Weapons, Morningstars, Flails"
+  },
+  "büyüYeteneği": "bilgelik",
+  "altSınıfSeviyesi": 1,
+  "sıra": 3,
+  "avantaj": {
+    "tr": [
+      "Orta zırh ve kalkanla ön safta durabilen tam kadro büyücü",
+      "Âlem seçimi sınıfı taban tabana zıt rollere sokabilir",
+      "İyileştirme ve ölümsüzlere karşı üstünlük tek pakette"
+    ],
+    "en": [
+      "A full caster that can hold the line in medium armour and a shield",
+      "The domain choice can push the class into completely opposite roles",
+      "Healing and power against the undead come in the same package"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Hasar çıktısı diğer tam kadro büyücülerin gerisinde kalır",
+      "Ağır zırh sınıfın kendisinden gelmez; yalnızca bazı âlemler açar",
+      "Âlem 1. seviyede seçilir; oyunu tanımadan karar vermek gerekir"
+    ],
+    "en": [
+      "Damage output trails the other full casters",
+      "Heavy armour does not come from the class itself — only some domains unlock it",
+      "The domain is chosen at level 1, before you know the game"
+    ]
+  }
+}

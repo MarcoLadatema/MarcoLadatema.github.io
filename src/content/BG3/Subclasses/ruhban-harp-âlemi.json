@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Harp Âlemi",
+    "en": "War Domain"
+  },
+  "adresParçası": {
+    "tr": "harp-âlemi",
+    "en": "war-domain"
+  },
+  "özet": {
+    "tr": "Haksız olduğuna karar verdiğin kişilere karşı, ilahi şevkle tahkim edilmiş bir şekilde kutsal vahşetten bir cephane kuşanıyorsun.",
+    "en": "Fortified by holy zeal, you brandish an arsenal of sacramental savagery to use against those you deem unrighteous."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/ruhban-harp-âlemi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

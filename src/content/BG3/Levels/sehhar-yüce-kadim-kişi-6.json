@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sehhar-yüce-kadim-kişi-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sehhar",
+  "altSınıf": "sehhar-yüce-kadim-kişi",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Entropik Muhafaza",
+        "en": "Entropic Ward"
+      },
+      "açıklama": {
+        "tr": "Reaksiyon olarak sana karşı atılan bir Saldırı Zarına Dezavantaj verebilirsin. Saldırı ıskalarsa 1 tur boyunca sana saldıran kişiye karşı atacağın bir sonraki Saldırı Zarın Avantajlı olur.",
+        "en": "As a reaction, you can impose Disadvantage on an Attack Roll against you. If the attack misses, you gain Advantage on your next Attack Roll against your attacker for 1 turn."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

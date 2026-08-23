@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Cenk Mektebi",
+    "en": "College of Swords"
+  },
+  "adresParçası": {
+    "tr": "cenk-mektebi",
+    "en": "college-of-swords"
+  },
+  "özet": {
+    "tr": "Çok iyi eğitimli ve yetenekli bir savaşçı olarak maharetini sözcükler ve silahlarla savaşmak için konuşturduğun gibi aynı oranda eğlendirirsin.",
+    "en": "A highly trained and skilled warrior, you use your prowess with words and weapons to fight and entertain in equal measure."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/ozan-cenk-mektebi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ozan",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

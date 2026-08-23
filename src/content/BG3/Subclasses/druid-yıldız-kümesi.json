@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Yıldız Kümesi",
+    "en": "Circle of the Stars"
+  },
+  "adresParçası": {
+    "tr": "yıldız-kümesi",
+    "en": "circle-of-the-stars"
+  },
+  "özet": {
+    "tr": "Kozmosun sonsuz gizemleri sana rehber olur. Druid büyülerinin potansiyeli yıldızları okuma yeteneğinle yükselir.",
+    "en": "You are guided by the infinite mysteries of the cosmos. It is through your understanding of the stars that your druidic magic gains its potency."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/druid-yıldız-kümesi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "druid",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

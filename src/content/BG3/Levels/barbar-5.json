@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/barbar-5.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "barbar",
+  "altSınıf": null,
+  "seviye": 5,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Ekstra Saldırı",
+        "en": "Extra Attack"
+      },
+      "açıklama": {
+        "tr": "Silahsız ya da silahlı bir saldırı yaptıktan sonra ek bir serbest saldırı daha yapabilir.",
+        "en": "Can make an additional free attack after making an unarmed or weapon attack. If you gain the Extra Attack feature from more than one class, they don't add together."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Hızlı Hareket",
+        "en": "Fast Movement"
+      },
+      "açıklama": {
+        "tr": "Ağır Zırh giyilmediğinde hareket hızı 3 m artar.",
+        "en": "Movement speed increased by 3 m while not wearing Heavy Armour."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

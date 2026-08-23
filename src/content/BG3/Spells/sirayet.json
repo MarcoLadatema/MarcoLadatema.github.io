@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Sirayet",
+    "en": "Contagion"
+  },
+  "adresParçası": {
+    "tr": "sirayet",
+    "en": "contagion"
+  },
+  "özet": {
+    "tr": "Bir yaratığı Zehirler ve ona ihtimale bağlı olarak seçtiğin bir hastalık verirsin.",
+    "en": "Poison a target and possibly afflict them with a disease of your choice."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/sirayet.png",
+  "patchSürümü": "patch-8",
+  "seviye": 5,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "druid",
+    "ozan",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

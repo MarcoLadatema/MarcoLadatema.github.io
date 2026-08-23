@@ -1,0 +1,63 @@
+{
+  "ad": {
+    "tr": "Sis Sıçraması",
+    "en": "Misty Step"
+  },
+  "adresParçası": {
+    "tr": "sis-sıçraması",
+    "en": "misty-step"
+  },
+  "özet": {
+    "tr": "Siyah bir sisle çevrelenerek, görebildiğin boş bir alana ışınlanırsın.",
+    "en": "Surrounded by silver mist, you teleport to an unoccupied space you can see."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/sis-sıçraması.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "çağırma",
+  "kullanımSüresi": "bonus-eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "keşiş",
+    "kolcu",
+    "ozan",
+    "paladin",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

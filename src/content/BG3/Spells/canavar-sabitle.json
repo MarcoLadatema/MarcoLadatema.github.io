@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Canavar Sabitle",
+    "en": "Hold Monster"
+  },
+  "adresParçası": {
+    "tr": "canavar-sabitle",
+    "en": "hold-monster"
+  },
+  "özet": {
+    "tr": "Bir yaratığı Felç Eder. Yaratık hareket edemez, aksiyon alamaz ya da reaksiyon veremez. 3 m içindeki saldırılar her zaman Kritik Vuruşa neden olur.",
+    "en": "Paralyse a creature. It can't move, act or react. Attacks from within 3 m are always Critical Hits."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/canavar-sabitle.png",
+  "patchSürümü": "patch-8",
+  "seviye": 5,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "ozan",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

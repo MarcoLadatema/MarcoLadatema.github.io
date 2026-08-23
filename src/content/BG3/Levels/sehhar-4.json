@@ -1,0 +1,24 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sehhar-4.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sehhar",
+  "altSınıf": null,
+  "seviye": 4,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Marifet",
+        "en": "Feat"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yetenek-puanı"
+    }
+  ],
+  "büyüYuvaları": [
+    0,
+    2
+  ]
+}

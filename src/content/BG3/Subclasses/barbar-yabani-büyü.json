@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Yabani Büyü",
+    "en": "Wild Magic"
+  },
+  "adresParçası": {
+    "tr": "yabani-büyü",
+    "en": "wild-magic"
+  },
+  "özet": {
+    "tr": "Büyünün vahşi tesiri seni dönüştürdü, seni içinde kaynayan ve salıverilmeyi bekleyen mistik bir güçle dolduruyor.",
+    "en": "The wild influence of magic has transformed you, suffusing you with an arcane power that churns within you, waiting to be released."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/barbar-yabani-büyü.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "barbar",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

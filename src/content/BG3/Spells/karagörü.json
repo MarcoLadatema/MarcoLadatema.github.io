@@ -1,0 +1,62 @@
+{
+  "ad": {
+    "tr": "Karagörü",
+    "en": "Darkvision"
+  },
+  "adresParçası": {
+    "tr": "karagörü",
+    "en": "darkvision"
+  },
+  "özet": {
+    "tr": "Bir yaratığa karanlıkta 12 m menzile kadar görme kabiliyeti verirsin.",
+    "en": "Grant a creature the ability to see in the dark out to a range of 12 m."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/karagörü.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "keşiş",
+    "kolcu",
+    "ozan",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

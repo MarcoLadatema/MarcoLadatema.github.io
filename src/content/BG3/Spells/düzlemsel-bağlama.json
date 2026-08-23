@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Düzlemsel Bağlama",
+    "en": "Planar Binding"
+  },
+  "adresParçası": {
+    "tr": "düzlemsel-bağlama",
+    "en": "planar-binding"
+  },
+  "özet": {
+    "tr": "Dünya dışı bir yaratığı hedef alıp bilincini kendi bilincine çapalarsın. Bir müttefik olarak seni takip eder ve senin için savaşır.",
+    "en": "Target an otherworldly creature and attach its consciousness to your own. It will follow and fight for you as an ally."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/düzlemsel-bağlama.png",
+  "patchSürümü": "patch-8",
+  "seviye": 5,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ozan",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

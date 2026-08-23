@@ -1,0 +1,118 @@
+---
+import { getCollection, getEntry } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { altSınıfYolu, sınıfListesiYolu, type KayıtAdresi } from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+import SeviyeTablosu from "./SeviyeTablosu.astro";
+import YorumBloğu from "./YorumBloğu.astro";
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+  sınıf: KayıtAdresi;
+}
+
+const { dil, kimlik, sınıf } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const kayıt = await getEntry("sınıflar", sınıf.kimlik);
+if (!kayıt) throw new Error(`Sınıf kaydı bulunamadı: ${sınıf.kimlik}`);
+const veri = kayıt.data;
+
+const altSınıflar = (await getCollection("altSınıflar"))
+  .filter((aday) => aday.data.sınıf.id === sınıf.kimlik)
+  .sort((önceki, sonraki) => önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil));
+
+const künye = [
+  { etiket: r.sınıflar.hitZarı, değer: veri.hitZarı },
+  {
+    etiket: r.sınıflar.birincilYetenek,
+    değer: veri.birincilYetenek.map((yetenek) => r.yetenekler[yetenek]).join(", "),
+  },
+  {
+    etiket: r.sınıflar.kurtarma,
+    değer: veri.kurtarmaYeterlilikleri.map((yetenek) => r.yetenekler[yetenek]).join(", "),
+  },
+  {
+    etiket: r.sınıflar.zırh,
+    değer: veri.zırhYeterlilikleri.map((tür) => r.zırhTürleri[tür]).join(", "),
+  },
+  { etiket: r.sınıflar.silah, değer: veri.silahYeterlilikleri[dil] },
+  {
+    etiket: r.sınıflar.büyüYeteneği,
+    // "Büyü yapmaz" tek başına yanıltıcı: Mistik Şövalye ve Mistik Düzenbaz
+    // büyü yapmayan sınıflara büyü kazandırır.
+    değer: veri.büyüYeteneği
+      ? r.yetenekler[veri.büyüYeteneği]
+      : altSınıflar.some((aday) => aday.data.büyüYeteneği !== null)
+        ? r.sınıflar.büyüYokAltSınıfVar
+        : r.sınıflar.büyüYok,
+  },
+  {
+    etiket: r.sınıflar.altSınıfSeçimi,
+    değer: r.sınıflar.altSınıfSeçimiDeğer.replace(
+      "{seviye}",
+      String(veri.altSınıfSeviyesi),
+    ),
+  },
+].filter((satır) => satır.değer !== "");
+---
+
+<RehberDüzeni
+  başlık={`${veri.ad[dil]} — ${r.bg3.başlık}`}
+  dil={dil}
+  konum={{ tür: "sınıf", kimlik, sınıf }}
+  açıklama={veri.özet[dil]}
+>
+  <a class="rehber-üst-bağlantı" href={sınıfListesiYolu(dil, kimlik)}>
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {r.sınıflar.başlık}
+  </a>
+
+  <h1>{veri.ad[dil]}</h1>
+  <p class="rehber-giriş">{veri.özet[dil]}</p>
+
+  <dl class="künye">
+    {
+      künye.map((satır) => (
+        <div class="künye-satır">
+          <dt>{satır.etiket}</dt>
+          <dd>{satır.değer}</dd>
+        </div>
+      ))
+    }
+  </dl>
+
+  <YorumBloğu dil={dil} avantaj={veri.avantaj} dezavantaj={veri.dezavantaj} />
+
+  {
+    altSınıflar.length > 0 && (
+      <section class="alt-sınıf-bölümü">
+        <h2>{r.sınıflar.altSınıflar}</h2>
+        <ul class="sınıf-kılavuzu">
+          {altSınıflar.map((altSınıf) => (
+            <li>
+              <a
+                class="sınıf-kartı"
+                href={altSınıfYolu(dil, kimlik, sınıf, {
+                  kimlik: altSınıf.id,
+                  adresParçası: altSınıf.data.adresParçası,
+                })}
+              >
+                <span class="sınıf-kartı-ad">{altSınıf.data.ad[dil]}</span>
+                <span class="sınıf-kartı-özet">{altSınıf.data.özet[dil]}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  <SeviyeTablosu
+    dil={dil}
+    sınıfKimliği={sınıf.kimlik}
+    altSınıfSeviyesi={veri.altSınıfSeviyesi}
+  />
+</RehberDüzeni>

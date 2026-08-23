@@ -1,0 +1,37 @@
+{
+  "ad": {
+    "tr": "Astarion",
+    "en": "Astarion"
+  },
+  "adresParçası": {
+    "tr": "astarion",
+    "en": "astarion"
+  },
+  "özet": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "ikon": "/bg3/ikonlar/originler/astarion.png",
+  "patchSürümü": "patch-8",
+  "ırk": "elf",
+  "başlangıçSınıfı": "dövüşçü",
+  "geçmiş": "sarlatan",
+  "benzersizÖzellik": null,
+  "oynanabilir": true,
+  "avantaj": {
+    "tr": [
+      "Yüksek çeviklik temelli beceri kontrolleri"
+    ],
+    "en": [
+      "Strong Dexterity-based skill checks"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Doğrudan çatışmada kırılgan"
+    ],
+    "en": [
+      "Fragile in direct confrontation"
+    ]
+  }
+}

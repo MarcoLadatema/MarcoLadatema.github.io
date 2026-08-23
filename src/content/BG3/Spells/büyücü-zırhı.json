@@ -1,0 +1,59 @@
+{
+  "ad": {
+    "tr": "Büyücü Zırhı",
+    "en": "Mage Armour"
+  },
+  "adresParçası": {
+    "tr": "büyücü-zırhı",
+    "en": "mage-armour"
+  },
+  "özet": {
+    "tr": "Bir hedefi saldırılardan korur: Hedefin Zırh Sınıfını 13 + Çeviklik etkenine yükseltir.",
+    "en": "Protect a target from attacks: increase its Armour Class to 13 + its Dexterity modifier."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/büyücü-zırhı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

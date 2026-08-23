@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "İnanç Muhafızı",
+    "en": "Guardian of Faith"
+  },
+  "adresParçası": {
+    "tr": "inanç-muhafızı",
+    "en": "guardian-of-faith"
+  },
+  "özet": {
+    "tr": "Yakındaki düşmanlara saldıran ilahi bir muhafız çağırırsın. Her hasar verdiğinde muhafız aynı miktarda sağlık puanı kaybeder.",
+    "en": "Call forth a divine guardian that attacks nearby enemies. Every time it deals damage, the guardian loses an equal amount of hit points."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/inanç-muhafızı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "9 m",
+    "en": "9 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": "ışıma",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "ozan",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

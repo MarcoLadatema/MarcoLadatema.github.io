@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Cazibe Mektebi",
+    "en": "College of Glamour"
+  },
+  "adresParçası": {
+    "tr": "cazibe-mektebi",
+    "en": "college-of-glamour"
+  },
+  "özet": {
+    "tr": "Fey yaratıklarının himayesinde sanatında ustalaşırsın. Artık cezbedici fey büyüleri içinde bir girdap gibi dönerek salıverilmeyi bekliyor.",
+    "en": "You mastered your craft under the tutelage of fey creatures, whose captivating magic swirls within you, ready to be released."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/ozan-cazibe-mektebi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ozan",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

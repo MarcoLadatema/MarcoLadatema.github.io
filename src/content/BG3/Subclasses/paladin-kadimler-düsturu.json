@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Kadimler Düsturu",
+    "en": "Oath of the Ancients"
+  },
+  "adresParçası": {
+    "tr": "kadimler-düsturu",
+    "en": "oath-of-the-ancients"
+  },
+  "özet": {
+    "tr": "Hayatın kutsallığını ve doğanın güzelliğini korumak için karanlığa karşı verilen kozmik mücadelede ışığın tarafında savaşıyorsun.",
+    "en": "You fight on the side of light in the cosmic struggle against darkness to preserve the sanctity of life and the beauty of nature."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/paladin-kadimler-düsturu.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "paladin",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

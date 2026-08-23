@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sihirbaz-yabani-büyü-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sihirbaz",
+  "altSınıf": "sihirbaz-yabani-büyü",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Şans Bük",
+        "en": "Bend Luck"
+      },
+      "açıklama": {
+        "tr": "Gördüğün bir yaratık bir Saldırı Zarı, Kabiliyet Denemesi ya da Kurtarma Atışı yaptığında reaksiyonunu kullanık 2 Sihir Puanı kullanarak 1z4 atarsın, buradan çıkan sonucu seçtiğin bir yaratığın zarına bonus ya da ceza olarak eklersin.",
+        "en": "When a creature you can see makes an Attack Roll, Ability Check, or a Saving Throws, you can use your reaction and spend 2 Sorcery Point to roll 1d4, applying the number rolled as a bonus or penalty (your choice) to the creature's roll."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

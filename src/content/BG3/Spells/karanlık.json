@@ -1,0 +1,62 @@
+{
+  "ad": {
+    "tr": "Karanlık",
+    "en": "Darkness"
+  },
+  "adresParçası": {
+    "tr": "karanlık",
+    "en": "darkness"
+  },
+  "özet": {
+    "tr": "İçindeki yaratıkları Tam Perdeleyen ve Kör Eden karanlık bir örtü yaratırsın. Yaratıkların örtünün içine ya da içinden dışına menzilli saldırı yapamaz.",
+    "en": "Create a dark shroud that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of it."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/karanlık.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "keşiş",
+    "ozan",
+    "paladin",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/paladin-intikam-düsturu-7.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "paladin",
+  "altSınıf": "paladin-intikam-düsturu",
+  "seviye": 7,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Acımasız İntikamcı",
+        "en": "Relentless Avenger"
+      },
+      "açıklama": {
+        "tr": "Bir düşmana Fırsat Saldırısı ile vurursan Hareket Hızın sonraki tur 4.5 m artar.",
+        "en": "If you hit an enemy with an Opportunity Attack, your movement speed increases by 4.5 m on your next turn."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

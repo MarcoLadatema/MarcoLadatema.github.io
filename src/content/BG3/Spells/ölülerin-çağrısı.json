@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Ölülerin Çağrısı",
+    "en": "Toll the Dead"
+  },
+  "adresParçası": {
+    "tr": "ölülerin-çağrısı",
+    "en": "toll-the-dead"
+  },
+  "özet": {
+    "tr": "Yaklaşmakta olan felaketin habercisi olursun. Hedefin sağlık puanı fulse [1] verirsin.",
+    "en": "Ring the bell of impending doom. If the target is at full health, you deal [1] instead."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/ölülerin-çağrısı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "nekrotik",
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ruhban",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Mistik Düzenbaz",
+    "en": "Arcane Trickster"
+  },
+  "adresParçası": {
+    "tr": "mistik-düzenbaz",
+    "en": "arcane-trickster"
+  },
+  "özet": {
+    "tr": "Mistik Düzenbazlar, büyüye ustaca dokunabilen düzenbazlardır. İllüzyonlar ve efsunlar kullanarak rakiplerini köşeye sıkıştırırlar.",
+    "en": "As quick with a spell as you are with a lockpick, your illusions and enchantments keep opponents on the back foot."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/düzenbaz-mistik-düzenbaz.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "düzenbaz",
+  "büyüYeteneği": "zeka",
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,11 +1,11 @@
 {
-  "tr": {
-    "ad": "DersTakip",
-    "açıklama": "Üniversite derslerini ve devamsızlıkları takip eden Android uygulaması."
+  "ad": {
+    "tr": "DersTakip",
+    "en": "DersTakip"
   },
-  "en": {
-    "ad": "DersTakip",
-    "açıklama": "An Android app for tracking university courses and attendance."
+  "açıklama": {
+    "tr": "Üniversite derslerini ve devamsızlıkları takip eden Android uygulaması.",
+    "en": "An Android app for tracking university courses and attendance."
   },
   "kategori": "uygulama",
   "durum": "gelistiriliyor",

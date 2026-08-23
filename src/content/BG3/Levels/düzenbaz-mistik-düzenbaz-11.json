@@ -1,0 +1,24 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/düzenbaz-mistik-düzenbaz-11.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "düzenbaz",
+  "altSınıf": "düzenbaz-mistik-düzenbaz",
+  "seviye": 11,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": [
+    6,
+    2
+  ]
+}

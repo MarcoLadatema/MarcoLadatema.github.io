@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Bilge",
+    "en": "Sage"
+  },
+  "adresParçası": {
+    "tr": "bilge",
+    "en": "sage"
+  },
+  "özet": {
+    "tr": "Gizemler ve tarih üzerine kurulu, bilgi odaklı geçmiş.",
+    "en": "A knowledge-focused background built on arcana and history."
+  },
+  "ikon": "/bg3/ikonlar/gecmisler/bilge.png",
+  "patchSürümü": "patch-8",
+  "beceriYeterlilikleri": [
+    "gizemler",
+    "tarih"
+  ],
+  "ilhamHedefleri": [
+    {
+      "ad": {
+        "tr": "Bilgi Arayışı",
+        "en": "Pursuit of Knowledge"
+      },
+      "açıklama": {
+        "tr": "Hedef tamamlandığında ilham puanı kazandırır.",
+        "en": "Grants an inspiration point when completed."
+      }
+    }
+  ],
+  "koşullar": {
+    "tr": "Yok",
+    "en": "None"
+  },
+  "avantaj": {
+    "tr": [
+      "Büyü yapan sınıflarla doğrudan uyumlu"
+    ],
+    "en": [
+      "Directly compatible with spellcasting classes"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Sosyal kontrollerde katkısı sınırlı"
+    ],
+    "en": [
+      "Limited contribution to social checks"
+    ]
+  }
+}

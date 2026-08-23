@@ -1,0 +1,34 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/paladin-2.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "paladin",
+  "altSınıf": null,
+  "seviye": 2,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İlahi Çarpma",
+        "en": "Divine Smite"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 özellik seç",
+        "en": "Choose 1 feature"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": [
+    2
+  ]
+}

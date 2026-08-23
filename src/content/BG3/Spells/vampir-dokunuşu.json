@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Vampir Dokunuşu",
+    "en": "Vampiric Touch"
+  },
+  "adresParçası": {
+    "tr": "vampir-dokunuşu",
+    "en": "vampiric-touch"
+  },
+  "özet": {
+    "tr": "Bir düşmana dokunup yaşam enerjisini sönümlersin ve bunun yarısı kadar sağlık puanı kazanırsın.",
+    "en": "Touch an enemy to siphon their life force and regain half as many hit points."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/vampir-dokunuşu.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "nekrotik",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ozan",
+    "ruhban",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

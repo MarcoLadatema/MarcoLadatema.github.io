@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Ölüm Muhafazası",
+    "en": "Death Ward"
+  },
+  "adresParçası": {
+    "tr": "ölüm-muhafazası",
+    "en": "death-ward"
+  },
+  "özet": {
+    "tr": "Bir yaratığı ölümden kurtarır. Sonraki sefere hasar aldığında Sağlık Puanı 0'a düşer, bilinçli hâlde kalır ve sağlık puanı 1 olur.",
+    "en": "Protect a creature from death. The next time damage would reduce it to 0 hit points, it remains conscious with 1 hit point left."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/ölüm-muhafazası.png",
+  "patchSürümü": "patch-8",
+  "seviye": 4,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "ozan",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

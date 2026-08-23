@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Emir",
+    "en": "Command"
+  },
+  "adresParçası": {
+    "tr": "emir",
+    "en": "command"
+  },
+  "özet": {
+    "tr": "Bir yaratığa kaçmasını, yaklaşmasını, durmasını, yere düşmesini ya da silahını düşürmesini emredersin.",
+    "en": "Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/emir.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan bir hedefi etkiler.",
+    "en": "Affect an additional target per level."
+  },
+  "sınıflar": [
+    "ozan",
+    "paladin",
+    "ruhban",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

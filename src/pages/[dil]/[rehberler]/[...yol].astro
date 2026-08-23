@@ -7,6 +7,9 @@ import {
 import RehberListesi from "../../../BG3/Components/RehberListesi.astro";
 import RehberAnaSayfası from "../../../BG3/Components/RehberAnaSayfası.astro";
 import LisansSayfası from "../../../BG3/Components/LisansSayfası.astro";
+import SınıfListesi from "../../../BG3/Components/SınıfListesi.astro";
+import SınıfSayfası from "../../../BG3/Components/SınıfSayfası.astro";
+import AltSınıfSayfası from "../../../BG3/Components/AltSınıfSayfası.astro";
 
 /**
  * Rehberin TEK rota dosyası (karar 21). Yakalayıcı parametre, liste
@@ -14,8 +17,8 @@ import LisansSayfası from "../../../BG3/Components/LisansSayfası.astro";
  * yalnızca yolu bileşene bağlar, gövde `src/BG3/` altındadır.
  */
 
-export function getStaticPaths() {
-  return rehberYolları();
+export async function getStaticPaths() {
+  return await rehberYolları();
 }
 
 interface Props {
@@ -35,5 +38,21 @@ const { dil, konum } = Astro.props;
 {
   konum.tür === "rehberLisansı" && (
     <LisansSayfası dil={dil} kimlik={konum.kimlik} />
+  )
+}
+{konum.tür === "sınıfListesi" && <SınıfListesi dil={dil} kimlik={konum.kimlik} />}
+{
+  konum.tür === "sınıf" && (
+    <SınıfSayfası dil={dil} kimlik={konum.kimlik} sınıf={konum.sınıf} />
+  )
+}
+{
+  konum.tür === "altSınıf" && (
+    <AltSınıfSayfası
+      dil={dil}
+      kimlik={konum.kimlik}
+      sınıf={konum.sınıf}
+      altSınıf={konum.altSınıf}
+    />
   )
 }

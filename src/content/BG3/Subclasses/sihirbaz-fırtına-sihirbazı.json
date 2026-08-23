@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Fırtına Sihirbazı",
+    "en": "Storm Sorcery"
+  },
+  "adresParçası": {
+    "tr": "fırtına-sihirbazı",
+    "en": "storm-sorcery"
+  },
+  "özet": {
+    "tr": "Kadim tufanların enerjisiyle çatırdayıp bora ve kasırgalarla delinen soyun, bir fırtına tarafından karmaşık bir şekilde örülmüş tuhaf bir goblene benziyor.",
+    "en": "Whether crackling with the energy of ancient deluges or pierced by gales and hurricanes, your lineage is a strange tapestry scrawled by a tempest."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/sihirbaz-fırtına-sihirbazı.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sihirbaz",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

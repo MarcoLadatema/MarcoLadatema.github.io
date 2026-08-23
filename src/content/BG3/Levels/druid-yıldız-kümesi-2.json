@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/druid-yıldız-kümesi-2.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "druid",
+  "altSınıf": "druid-yıldız-kümesi",
+  "seviye": 2,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Yıldızlı Form",
+        "en": "Starry Form"
+      },
+      "açıklama": {
+        "tr": "Bir Vahşi Suret Şarjı harcayıp bir hayvana dönüşmek yerine Yıldızlı Forma bürünebilirsin. Yıldızlı Form: Okçu, Yıldızlı Form: Kadeh ya da Yıldızlı Form: Ejderha.",
+        "en": "You can expend a Wild Shape Charge to take on a Starry Form rather than transforming into a beast. You can take on Starry Form: Archer, Starry Form: Chalice, or Starry Form: Dragon."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

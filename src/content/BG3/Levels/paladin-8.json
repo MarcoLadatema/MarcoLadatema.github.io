@@ -1,0 +1,24 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/paladin-8.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "paladin",
+  "altSınıf": null,
+  "seviye": 8,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Marifet",
+        "en": "Feat"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yetenek-puanı"
+    }
+  ],
+  "büyüYuvaları": [
+    4,
+    3
+  ]
+}

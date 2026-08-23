@@ -1,0 +1,25 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/paladin-11.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "paladin",
+  "altSınıf": null,
+  "seviye": 11,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gelişkin İlahi Çarpma",
+        "en": "Improved Divine Smite"
+      },
+      "açıklama": {
+        "tr": "Saldırıların ilahi kudretle kaplı. Yakın dövüş silah saldırıların ekstra 1d8 Işıltı hasarı verir.",
+        "en": "Your attacks are suffused with divine might. Melee weapon attacks deal an additional 1d8 Radiant damage."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": [
+    4,
+    3,
+    3
+  ]
+}

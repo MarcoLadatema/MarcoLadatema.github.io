@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/düzenbaz-hırsız-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "düzenbaz",
+  "altSınıf": "düzenbaz-hırsız",
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Çabuk Eller",
+        "en": "Fast Hands"
+      },
+      "açıklama": {
+        "tr": "Fazladan bir bonus aksiyon kazanırsın.",
+        "en": "Gain an additional bonus action."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Üst Kat İşler: Düşme",
+        "en": "Second-Story Work: Falling"
+      },
+      "açıklama": {
+        "tr": "Düşme sanatında ustalaştın ve Düşme hasarına karşı direnç kazandın.",
+        "en": "You've mastered the art of falling and gain resistance to Falling damage."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

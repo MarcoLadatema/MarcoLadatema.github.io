@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Çağırma",
+    "en": "Conjuration"
+  },
+  "adresParçası": {
+    "tr": "çağırma",
+    "en": "conjuration"
+  },
+  "özet": {
+    "tr": "Şekil ve hareketle güdülenerek yaratık ve nesneleri çağırmayı, onların yerini değiştirmeyi içeren mistik tarzı benimsiyorsun. Parşömenlerden Çağırma büyüsü öğrenmek sana büyü seviyesi başına 50 yerine 25 altına mal olur.",
+    "en": "Compelled by shape and motion, your favoured arcane style involves summoning creatures and objects, as well as displacing them in space. Learning Conjuration spells from scrolls only costs you 25g per spell level, not 50."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/büyücü-çağırma.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

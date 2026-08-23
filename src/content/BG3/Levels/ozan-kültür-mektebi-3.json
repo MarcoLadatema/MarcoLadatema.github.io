@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ozan-kültür-mektebi-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ozan",
+  "altSınıf": "ozan-kültür-mektebi",
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İğneli Sözler",
+        "en": "Cutting Words"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığın dikkatini dağıtmak için zekânı kullan ve öz güvenini kır.",
+        "en": "Use your wit to distract a creature and sap its confidence."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "3 yetenek seç",
+        "en": "Choose 3 skills"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yeterlilik"
+    }
+  ],
+  "büyüYuvaları": null
+}

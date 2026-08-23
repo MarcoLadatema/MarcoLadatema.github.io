@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Gaz Formu",
+    "en": "Gaseous Form"
+  },
+  "adresParçası": {
+    "tr": "gaz-formu",
+    "en": "gaseous-form"
+  },
+  "özet": {
+    "tr": "Kendini ya da bir müttefikini küçük bir gaz bulutuna dönüştürürsün. Düşemezsiniz ve küçük açıklıklardan geçebilirsiniz. Hasar almanız çok zordur.",
+    "en": "Transform yourself or an ally into a tiny gas cloud. It can't fall, and fits through small openings. It is very hard to damage."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/gaz-formu.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "kolcu",
+    "ozan",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

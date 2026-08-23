@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Kültür Mektebi",
+    "en": "College of Lore"
+  },
+  "adresParçası": {
+    "tr": "kültür-mektebi",
+    "en": "college-of-lore"
+  },
+  "özet": {
+    "tr": "Güzelliğin ve gerçeğin peşinde, akademik ciltlerden köylü masallarına kadar tüm bilgileri topluyor ve yeteneklerini hem dinleyicilerini hem de düşmanlarını kontrol altında tutmak için kullanıyorsun.",
+    "en": "You pursue beauty and truth, collecting knowledge from scholarly tomes to peasants' tales, and use your gifts to hold both audiences and enemies spellbound."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/ozan-kültür-mektebi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ozan",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/druid-spor-kümesi-10.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "druid",
+  "altSınıf": "druid-spor-kümesi",
+  "seviye": 10,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Yaylım Sporları",
+        "en": "Spreading Spores"
+      },
+      "açıklama": {
+        "tr": "Simbiyotik Varlık aktifken, bir Yaylım Sporları bulutu oluşturabilirsin.",
+        "en": "While Symbiotic Entity is active, you can create a cloud of Spreading Spores."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

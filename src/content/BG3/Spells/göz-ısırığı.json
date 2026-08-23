@@ -1,0 +1,55 @@
+{
+  "ad": {
+    "tr": "Göz Isırığı",
+    "en": "Eyebite"
+  },
+  "adresParçası": {
+    "tr": "göz-ısırığı",
+    "en": "eyebite"
+  },
+  "özet": {
+    "tr": "Dişlerle kaplı siyah koridorlara dönmüş olan gözlerinin bakışları, korku ve hastalık vermeye ya da yaratıkları uyutmaya muktedirdir.",
+    "en": "Your eyes become black corridors walled in teeth, your gaze capable of inflicting dread, sickness, or putting creatures to sleep."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/göz-ısırığı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "ozan",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

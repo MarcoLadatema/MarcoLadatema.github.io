@@ -1,0 +1,62 @@
+{
+  "ad": {
+    "tr": "Ayna Suret",
+    "en": "Mirror Image"
+  },
+  "adresParçası": {
+    "tr": "ayna-suret",
+    "en": "mirror-image"
+  },
+  "özet": {
+    "tr": "Saldırganların dikkatini dağıtan 3 illüzyon kopyanı oluşturursun. Her kopya Zırh Sınıfını 3 artırır.",
+    "en": "Create 3 illusory duplicates of yourself that distract attackers. Each duplicate increases your Armour Class by 3."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/ayna-suret.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "yanılsama",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

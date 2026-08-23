@@ -1,0 +1,46 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/kolcu-8.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "altSınıf": null,
+  "seviye": 8,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Diyarı Aşmak: Zorlu Arazi",
+        "en": "Land's Stride: Difficult Terrain"
+      },
+      "açıklama": {
+        "tr": "Yabanda hareket etme konusunda biz uzman oldun. Zorlu Arazi artık seni yavaşlatmaz.",
+        "en": "You have become an expert at moving through the wilderness. Difficult Terrain no longer slows you down."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Diyarı Aşmak: Bitkiler",
+        "en": "Land's Stride: Plants"
+      },
+      "açıklama": {
+        "tr": "Yabanda hareket etme konusunda biz uzman oldun. Dikenli, iğneli ya da benzer tehlikeler artık sana zarar vermez.",
+        "en": "You have become an expert at moving through the wilderness. Plant-based surfaces with thorns, spines, or similar hazards no longer harm you."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Marifet",
+        "en": "Feat"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "yetenek-puanı"
+    }
+  ],
+  "büyüYuvaları": [
+    4,
+    3
+  ]
+}

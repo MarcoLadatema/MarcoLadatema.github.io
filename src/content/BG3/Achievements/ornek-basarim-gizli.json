@@ -1,0 +1,28 @@
+{
+  "ad": {
+    "tr": "Örnek Başarım — ornek-basarim-gizli",
+    "en": "Sample Achievement — ornek-basarim-gizli"
+  },
+  "adresParçası": {
+    "tr": "ornek-basarim-gizli",
+    "en": "ornek-basarim-gizli"
+  },
+  "özet": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "ikon": "/bg3/ikonlar/basarimlar/ornek-basarim-gizli.png",
+  "patchSürümü": "patch-8",
+  "gizli": true,
+  "kaçırılabilir": true,
+  "bulunduğuAct": null,
+  "zorlukGerektirir": null,
+  "nasılAlınır": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "koşullar": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  }
+}

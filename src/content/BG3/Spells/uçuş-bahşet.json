@@ -1,0 +1,59 @@
+{
+  "ad": {
+    "tr": "Uçuş Bahşet",
+    "en": "Grant Flight"
+  },
+  "adresParçası": {
+    "tr": "uçuş-bahşet",
+    "en": "grant-flight"
+  },
+  "özet": {
+    "tr": "Kendine ya da bir müttefikine Uçma yeteneği bahşedersin.",
+    "en": "Bestow the ability to Fly upon yourself or an ally."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/uçuş-bahşet.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan bir hedefi etkiler.",
+    "en": "Affect an additional target per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ozan",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

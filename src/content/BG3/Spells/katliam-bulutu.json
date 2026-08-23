@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Katliam Bulutu",
+    "en": "Cloudkill"
+  },
+  "adresParçası": {
+    "tr": "katliam-bulutu",
+    "en": "cloudkill"
+  },
+  "özet": {
+    "tr": "Her tur 5d8 Zehir hasarı veren büyük bir bulut yaratırsın. Her tur bulutun yerini değiştirebilirsin.",
+    "en": "Craft a large cloud that inflicts 5d8 Poison damage per turn. You can reposition the cloud every turn."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/katliam-bulutu.png",
+  "patchSürümü": "patch-8",
+  "seviye": 5,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "zehir",
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d8 Zehir hasarı verir.",
+    "en": "Deals an additional 1d8 Poison damage per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

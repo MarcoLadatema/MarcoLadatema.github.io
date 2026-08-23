@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Başıbozuk",
+    "en": "Berserker"
+  },
+  "adresParçası": {
+    "tr": "başıbozuk",
+    "en": "berserker"
+  },
+  "özet": {
+    "tr": "Şiddet hem araç hem de hedeftir. Savaşın kaosunun tadını çıkarırken kısıtlanmamış, kanla ıslanmış bir öfkeyle yolunu takip ediyorsun.",
+    "en": "Violence is both a means and an end. You follow a path of untrammelled fury, slick with blood, as you thrill in the chaos of battle, heedless of your own well-being."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/barbar-başıbozuk.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "barbar",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

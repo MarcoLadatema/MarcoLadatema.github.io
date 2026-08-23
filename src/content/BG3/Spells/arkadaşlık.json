@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Arkadaşlık",
+    "en": "Friends"
+  },
+  "adresParçası": {
+    "tr": "arkadaşlık",
+    "en": "friends"
+  },
+  "özet": {
+    "tr": "Düşman olmayan bir yaratığa karşı yaptığın Karizma Denemelerine Avantaj kazanırsın.",
+    "en": "Gain Advantage on Charisma Checks against a non-hostile creature."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/arkadaşlık.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "9 m",
+    "en": "9 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

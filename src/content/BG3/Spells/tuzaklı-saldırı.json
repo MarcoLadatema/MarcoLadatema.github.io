@@ -1,0 +1,55 @@
+{
+  "ad": {
+    "tr": "Tuzaklı Saldırı",
+    "en": "Ensnaring Strike"
+  },
+  "adresParçası": {
+    "tr": "tuzaklı-saldırı",
+    "en": "ensnaring-strike"
+  },
+  "özet": {
+    "tr": "Saldırın hedefini ihtimale bağlı olarak Tuzağa Düşüren dikenli sarmaşıklar çağırır.",
+    "en": "Your attack summons thorny vines that possibly Ensnare your target."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/tuzaklı-saldırı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Menzilli silah menzili",
+    "en": "Ranged weapon range"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "güç",
+  "üstSeviyeEtkisi": {
+    "tr": "Tuzağa Düşürülmüş durumu her seviyede fazladan 1d6 Delme hasarı verir.",
+    "en": "Ensnared condition deals an additional 1d6 Piercing damage per level."
+  },
+  "sınıflar": [
+    "kolcu",
+    "paladin"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

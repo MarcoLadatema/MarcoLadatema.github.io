@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Asker",
+    "en": "Soldier"
+  },
+  "adresParçası": {
+    "tr": "asker",
+    "en": "soldier"
+  },
+  "özet": {
+    "tr": "Orduda hizmet etmiş karakterler için atletizm ve sindirme geçmişi.",
+    "en": "An athletics and intimidation background for characters who served in an army."
+  },
+  "ikon": "/bg3/ikonlar/gecmisler/asker.png",
+  "patchSürümü": "patch-8",
+  "beceriYeterlilikleri": [
+    "atletizm",
+    "sindirme"
+  ],
+  "ilhamHedefleri": [
+    {
+      "ad": {
+        "tr": "Cesaret Gösterisi",
+        "en": "Show of Valour"
+      },
+      "açıklama": {
+        "tr": "Hedef tamamlandığında ilham puanı kazandırır.",
+        "en": "Grants an inspiration point when completed."
+      }
+    }
+  ],
+  "koşullar": {
+    "tr": "Yok",
+    "en": "None"
+  },
+  "avantaj": {
+    "tr": [
+      "Yakın dövüş sınıflarıyla doğrudan uyumlu"
+    ],
+    "en": [
+      "Directly compatible with melee classes"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Bilgi temelli becerisi yok"
+    ],
+    "en": [
+      "Provides no knowledge-based skill"
+    ]
+  }
+}

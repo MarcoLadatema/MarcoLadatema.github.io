@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Rüzgârda Yürü",
+    "en": "Wind Walk"
+  },
+  "adresParçası": {
+    "tr": "rüzgârda-yürü",
+    "en": "wind-walk"
+  },
+  "özet": {
+    "tr": "Kendini ve yakınındaki tüm parti üyelerini saldırılardan kaçınmak için küçük bir sis bulutuna dönüştürürsün.",
+    "en": "Transform yourself and all nearby party members into tiny clouds of mist to avoid attacks."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/rüzgârda-yürü.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "druid"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

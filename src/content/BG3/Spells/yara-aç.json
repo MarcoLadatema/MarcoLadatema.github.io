@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Yara Aç",
+    "en": "Inflict Wounds"
+  },
+  "adresParçası": {
+    "tr": "yara-aç",
+    "en": "inflict-wounds"
+  },
+  "özet": {
+    "tr": "Ellerini dolduran çürüme enerjisi ile bir yaratığı çürütürsün.",
+    "en": "Putrefy a creature with the necrotic energy filling your hands."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/yara-aç.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "nekrotik",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d10 Çürüme hasarı verir.",
+    "en": "Deals an additional 1d10 Necrotic damage per level."
+  },
+  "sınıflar": [
+    "paladin",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "ad": {
+    "tr": "Gazap Dolu Çarpma",
+    "en": "Wrathful Smite"
+  },
+  "adresParçası": {
+    "tr": "gazap-dolu-çarpma",
+    "en": "wrathful-smite"
+  },
+  "özet": {
+    "tr": "Hedefini ihtimale bağlı olarak Korkutur. Kabiliyet Denemelerine ve Saldırı Zarlarına Dezavantaj verir ve hareket edemez.",
+    "en": "Possibly Frighten your target. They'll have Disadvantage on Ability Checks and Attack Rolls and be unable to move."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/gazap-dolu-çarpma.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Yakın dövüş silahı menzili",
+    "en": "Melee weapon range"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": "psişik",
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "paladin",
+    "sehhar"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "Diken Sağanağı",
+    "en": "Hail of Thorns"
+  },
+  "adresParçası": {
+    "tr": "diken-sağanağı",
+    "en": "hail-of-thorns"
+  },
+  "özet": {
+    "tr": "Dikenler hedefe [1] verir ve sonra patlar. Patlama, o hedefe ve etrafındaki yaratıklara ekstra 1d10 Delme hasarı verir.",
+    "en": "The thorns deal [1] to the target and then explode. The explosion deals an additional 1d10 Piercing damage to the target and surrounding creatures."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/diken-sağanağı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "çağırma",
+  "kullanımSüresi": "bonus-eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": "delici",
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": {
+    "tr": "Patlama her seviyede fazladan 1d10 Delme hasarı verir.",
+    "en": "The explosion deals an additional 1d10 Piercing damage per level."
+  },
+  "sınıflar": [
+    "kolcu"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

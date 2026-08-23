@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Gün Işığı",
+    "en": "Daylight"
+  },
+  "adresParçası": {
+    "tr": "gün-ışığı",
+    "en": "daylight"
+  },
+  "özet": {
+    "tr": "Bir eşyayı efsunlayıp güneş gibi parlamasını sağlarsın ya da etrafındaki tüm karanlığı defeden bir güneş ışığı küresi çağırırsın.",
+    "en": "Enchant an item to shine like the sun or summon a sphere of sunlight that dispels all darkness around it."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/gün-ışığı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "druid",
+    "kolcu",
+    "ozan",
+    "paladin",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

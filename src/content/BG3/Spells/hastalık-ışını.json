@@ -1,0 +1,59 @@
+{
+  "ad": {
+    "tr": "Hastalık Işını",
+    "en": "Ray of Sickness"
+  },
+  "adresParçası": {
+    "tr": "hastalık-ışını",
+    "en": "ray-of-sickness"
+  },
+  "özet": {
+    "tr": "İhtimale bağlı olarak hedefi Zehirler.",
+    "en": "Possibly Poisons the target."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/hastalık-ışını.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "zehir",
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d8 Zehir hasarı verir.",
+    "en": "Deals an additional 1d8 Poison damage per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ruhban",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

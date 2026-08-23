@@ -1,0 +1,60 @@
+{
+  "ad": {
+    "tr": "Buz Hançeri",
+    "en": "Ice Knife"
+  },
+  "adresParçası": {
+    "tr": "buz-hançeri",
+    "en": "ice-knife"
+  },
+  "özet": {
+    "tr": "1d10 Delme hasarı veren bir buz parçası fırlatırsın. Patlar ve yakındaki herkese 2d6 Soğuk hasarı verir. Bir buz yüzeyi bırakır.",
+    "en": "Throw a shard of ice that deals 1d10 Piercing damage. It explodes and deals 2d6 Cold damage to anyone nearby. It leaves an ice surface."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/buz-hançeri.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "hareket"
+  ],
+  "hasarTürü": "soğuk",
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": {
+    "tr": "Patlama her seviyede fazladan 1d6 Soğuk hasarı verir.",
+    "en": "The explosion deals an additional 1d6 Cold damage per level."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "keşiş",
+    "ozan",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

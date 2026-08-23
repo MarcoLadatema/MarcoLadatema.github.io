@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Telekinezi",
+    "en": "Telekinesis"
+  },
+  "adresParçası": {
+    "tr": "telekinezi",
+    "en": "telekinesis"
+  },
+  "özet": {
+    "tr": "Bir yaratığı ya da nesneyi düşünce gücünle 18 m fırlatırsın. Her tur büyü hanesi harcamadan tekrar Telekinezi kullanabilirsin.",
+    "en": "Throw a creature or object up to 18 m with a thought. Once per turn, you can use Telekinesis again without expending a spell slot."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/telekinezi.png",
+  "patchSürümü": "patch-8",
+  "seviye": 5,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "ezici",
+  "kurtarmaZarı": "güç",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Pırpır",
+    "en": "Blink"
+  },
+  "adresParçası": {
+    "tr": "pırpır",
+    "en": "blink"
+  },
+  "özet": {
+    "tr": "Turunun sonunda 1z20 atarsın. 11 ve daha üstü bir sonuç gelirse Geçegen Düzleme geçip kaybolursun. Oradayken zarar göremez ve bu dünyada görülemezsin.",
+    "en": "At the end of your turn, roll a d20. On 11 or higher, you vanish into the Ethereal Plane. While there, you can't be harmed or seen in this world."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/pırpır.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "ozan",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

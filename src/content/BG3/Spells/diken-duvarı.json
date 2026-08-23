@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Diken Duvarı",
+    "en": "Wall of Thorns"
+  },
+  "adresParçası": {
+    "tr": "diken-duvarı",
+    "en": "wall-of-thorns"
+  },
+  "özet": {
+    "tr": "Bükülmüş, çarpık, Dolanan sarmaşıklarla çevirili bir duvar yaratırsın.",
+    "en": "Create a wall of pliable, twisted thorns surrounded by Entangling vines."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/diken-duvarı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "druid"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

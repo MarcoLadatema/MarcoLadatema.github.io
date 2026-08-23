@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Ay Kümesi",
+    "en": "Circle of the Moon"
+  },
+  "adresParçası": {
+    "tr": "ay-kümesi",
+    "en": "circle-of-the-moon"
+  },
+  "özet": {
+    "tr": "Ay yeminli druidler, ayın değişken doğasından güç çekerek devasa yaratıklara ve temel elementallere dönüşürler.",
+    "en": "Your form is mutable as the mercurial moon, letting you shift your form into massive beasts and even primal elementals."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/druid-ay-kümesi.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "druid",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

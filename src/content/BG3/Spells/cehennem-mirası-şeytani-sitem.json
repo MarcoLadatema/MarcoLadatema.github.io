@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Cehennem Mirası: Şeytani Sitem",
+    "en": "Infernal Legacy: Hellish Rebuke"
+  },
+  "adresParçası": {
+    "tr": "cehennem-mirası-şeytani-sitem",
+    "en": "infernal-legacy-hellish-rebuke"
+  },
+  "özet": {
+    "tr": "Sonraki saldırganına 3d10 Ateş hasarı veren alevlerle tepki verirsin.",
+    "en": "React to your next attacker with flames that deal 3d10 Fire damage."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/cehennem-mirası-şeytani-sitem.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "ateş",
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d10 Ateş hasarı verir.",
+    "en": "Deals an additional 1d10 Fire damage per level."
+  },
+  "sınıflar": [],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

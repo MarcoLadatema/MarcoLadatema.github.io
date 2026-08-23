@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-oluşturma-2.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": "büyücü-oluşturma",
+  "seviye": 2,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Şekillendirme Büyüleri",
+        "en": "Sculpt Spells"
+      },
+      "açıklama": {
+        "tr": "Oluşturma büyülerin için bir güvenlik cebi yaratırsın. Müttefikler bu büyülere karşı yaptıkları Kurtarma Atışlarında otomatik olarak başarılı olur ve bu büyülerden hasar almaz.",
+        "en": "Create pockets of safety within your Evocation spells. Allies automatically succeed their Saving Throws against these spells and take no damage from them."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/keşiş-3.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "keşiş",
+  "altSınıf": null,
+  "seviye": 3,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Mermileri Savuştur",
+        "en": "Deflect Missiles"
+      },
+      "açıklama": {
+        "tr": "Reaksiyonunu kullanıp menzilli bir silah saldırısının hasarını 1z10 + Çeviklik Etkenin + keşiş seviyen kadar azaltırsın. Hasar 0'a düşerse bir Ki Puanı kullanıp Mermi Savuşturabilirsin.",
+        "en": "Use your reaction to reduce the damage from a ranged weapon attack by 1d10 + your Dexterity Modifier + your monk level. If the damage is reduced to 0, you use a Ki Point to Deflect the Missile."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

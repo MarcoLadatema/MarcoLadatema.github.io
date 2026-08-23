@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Din Adamı",
+    "en": "Acolyte"
+  },
+  "adresParçası": {
+    "tr": "din-adamı",
+    "en": "acolyte"
+  },
+  "özet": {
+    "tr": "Tapınakta yetişmiş karakterler için sezgi ve din odaklı geçmiş.",
+    "en": "An insight and religion focused background for temple-raised characters."
+  },
+  "ikon": "/bg3/ikonlar/gecmisler/din-adami.png",
+  "patchSürümü": "patch-8",
+  "beceriYeterlilikleri": [
+    "sezgi",
+    "din"
+  ],
+  "ilhamHedefleri": [
+    {
+      "ad": {
+        "tr": "Kutsal Bağ",
+        "en": "Sacred Bond"
+      },
+      "açıklama": {
+        "tr": "Hedef tamamlandığında ilham puanı kazandırır.",
+        "en": "Grants an inspiration point when completed."
+      }
+    }
+  ],
+  "koşullar": {
+    "tr": "Yok",
+    "en": "None"
+  },
+  "avantaj": {
+    "tr": [
+      "Büyü yapan sınıflarla uyumlu beceriler"
+    ],
+    "en": [
+      "Skills that pair well with spellcasting classes"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Savaş dışı ikna seçeneği vermez"
+    ],
+    "en": [
+      "Offers no persuasion option outside combat"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "Ölüm Çemberi",
+    "en": "Circle of Death"
+  },
+  "adresParçası": {
+    "tr": "ölüm-çemberi",
+    "en": "circle-of-death"
+  },
+  "özet": {
+    "tr": "Bir yaratığın etrafında devasa bir entropik enerji küresi oluşturursun. Hedefi ve çevresindeki tüm canlıları yok edersin.",
+    "en": "Sculpt a massive sphere of entropic energy around a creature. Devastate the target and all surrounding creatures."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/ölüm-çemberi.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "nekrotik",
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

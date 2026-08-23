@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Şer",
+    "en": "Harm"
+  },
+  "adresParçası": {
+    "tr": "şer",
+    "en": "harm"
+  },
+  "özet": {
+    "tr": "Bir hedefin maksimum sağlık puanını düşürür. Ama asla 1 sağlık puanının altına inmez.",
+    "en": "Reduce a target's maximum hit points, but never below 1."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/şer.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "ölü-büyüsü",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "nekrotik",
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

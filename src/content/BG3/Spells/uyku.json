@@ -1,0 +1,62 @@
+{
+  "ad": {
+    "tr": "Uyku",
+    "en": "Sleep"
+  },
+  "adresParçası": {
+    "tr": "uyku",
+    "en": "sleep"
+  },
+  "özet": {
+    "tr": "Yaratıkları büyülü bir uykuya sokarsın. Maksimum 24 can puanı olacak şekilde hedef seç.",
+    "en": "Put creatures into a magical slumber. Select targets up to a combined 24 hit points."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/uyku.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "büyüleme",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Yüksek seviyelerde daha fazla sağlık puanına sahip yaratıkları etkiler.",
+    "en": "Affect creatures with more hit points at higher levels."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "paladin",
+    "ruhban",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

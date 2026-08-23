@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "Manevracı Savaşçı",
+    "en": "Manoeuvre Fighter"
+  },
+  "adresParçası": {
+    "tr": "manevracı-savaşçı",
+    "en": "manoeuvre-fighter"
+  },
+  "özet": {
+    "tr": "Savaş manevralarıyla hem hasar veren hem düşmanı kontrol eden dengeli build.",
+    "en": "A balanced build that deals damage and controls enemies with battle manoeuvres."
+  },
+  "ikon": "/bg3/ikonlar/buildler/manevraci-savasci.png",
+  "patchSürümü": "patch-8",
+  "sınıfDağılımı": [
+    {
+      "sınıf": "dövüşçü",
+      "altSınıf": "dövüşçü-savaş-ustası",
+      "seviye": 12
+    }
+  ],
+  "ırk": "cuce",
+  "geçmiş": "asker",
+  "anahtarEşyalar": [
+    "el-cabuklugu-eldivenleri"
+  ],
+  "anahtarFeatler": [
+    "agir-silah-ustasi",
+    "yetenek-gelistirme"
+  ],
+  "oynanışTarzı": {
+    "tr": "Manevraları en tehlikeli düşmana sakla, kalan saldırıları hasara ayır.",
+    "en": "Save manoeuvres for the most dangerous enemy and spend the rest on damage."
+  },
+  "avantaj": {
+    "tr": [
+      "Her savaşta işe yarar",
+      "Savaş dışı kullanım imkânı"
+    ],
+    "en": [
+      "Useful in every fight",
+      "Usable outside combat"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Manevra sayısı kısa dinlenmeyle sınırlı"
+    ],
+    "en": [
+      "Manoeuvre count is limited by short rests"
+    ]
+  }
+}

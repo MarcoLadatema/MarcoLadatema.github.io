@@ -1,0 +1,62 @@
+---
+import { getEntry } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { sınıfYolu, type KayıtAdresi } from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+import SeviyeTablosu from "./SeviyeTablosu.astro";
+import YorumBloğu from "./YorumBloğu.astro";
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+  sınıf: KayıtAdresi;
+  altSınıf: KayıtAdresi;
+}
+
+const { dil, kimlik, sınıf, altSınıf } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const kayıt = await getEntry("altSınıflar", altSınıf.kimlik);
+if (!kayıt) throw new Error(`Alt sınıf kaydı bulunamadı: ${altSınıf.kimlik}`);
+const veri = kayıt.data;
+
+const üstKayıt = await getEntry("sınıflar", sınıf.kimlik);
+if (!üstKayıt) throw new Error(`Alt sınıfın sınıfı bulunamadı: ${sınıf.kimlik}`);
+---
+
+<RehberDüzeni
+  başlık={`${veri.ad[dil]} — ${üstKayıt.data.ad[dil]}`}
+  dil={dil}
+  konum={{ tür: "altSınıf", kimlik, sınıf, altSınıf }}
+  açıklama={veri.özet[dil]}
+>
+  <a class="rehber-üst-bağlantı" href={sınıfYolu(dil, kimlik, sınıf)}>
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {üstKayıt.data.ad[dil]}
+  </a>
+
+  <p class="üst-tür">{r.sınıflar.üstSınıf}: {üstKayıt.data.ad[dil]}</p>
+  <h1>{veri.ad[dil]}</h1>
+  <p class="rehber-giriş">{veri.özet[dil]}</p>
+
+  {
+    veri.büyüYeteneği !== null && (
+      <dl class="künye">
+        <div class="künye-satır">
+          <dt>{r.sınıflar.büyüYeteneği}</dt>
+          <dd>{r.yetenekler[veri.büyüYeteneği]}</dd>
+        </div>
+      </dl>
+    )
+  }
+
+  <YorumBloğu dil={dil} avantaj={veri.avantaj} dezavantaj={veri.dezavantaj} />
+
+  <SeviyeTablosu
+    dil={dil}
+    sınıfKimliği={sınıf.kimlik}
+    altSınıfKimliği={altSınıf.kimlik}
+    altSınıfSeviyesi={üstKayıt.data.altSınıfSeviyesi}
+  />
+</RehberDüzeni>

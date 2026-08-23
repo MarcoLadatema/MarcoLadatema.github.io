@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Hipnotik Desen",
+    "en": "Hypnotic Pattern"
+  },
+  "adresParçası": {
+    "tr": "hipnotik-desen",
+    "en": "hypnotic-pattern"
+  },
+  "özet": {
+    "tr": "Deseni görebilen yaratıkları Hipnotize eder. Sana saldıramazlar. Hareket edemez ya da aksiyon alamazlar.",
+    "en": "Hypnotise creatures that can see the pattern. They cannot attack you. They cannot move or act."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/hipnotik-desen.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "yanılsama",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "bilgelik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "ozan",
+    "paladin",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

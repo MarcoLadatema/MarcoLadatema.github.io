@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sihirbaz-gölge-büyüsü-1.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sihirbaz",
+  "altSınıf": "sihirbaz-gölge-büyüsü",
+  "seviye": 1,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Karanlığın Gözleri",
+        "en": "Eyes of the Dark"
+      },
+      "açıklama": {
+        "tr": "Karanlıkta 24 m uzaklığa kadar görebilirsin.",
+        "en": "You can see in the dark up to 24 m."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Mezarın Kuvveti",
+        "en": "Strength of the Grave"
+      },
+      "açıklama": {
+        "tr": "0 Sağlık Puanına erişirsen Yığılmak yerine 1 kazanırsın.",
+        "en": "If you reach 0 hit points, you regain 1 instead of becoming Downed."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

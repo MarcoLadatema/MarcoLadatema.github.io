@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Kalkan",
+    "en": "Shield"
+  },
+  "adresParçası": {
+    "tr": "kalkan",
+    "en": "shield"
+  },
+  "özet": {
+    "tr": "Bir düşman tarafından darbe almak üzereyken Zırh Sınıfını 5 artırırsın. Büyü Oklarından hiç hasar almazsın.",
+    "en": "When you are about to be hit by an enemy, increase your Armour Class by 5. You take no damage from Magic Missile."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/kalkan.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "koruma",
+  "kullanımSüresi": "tepki",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

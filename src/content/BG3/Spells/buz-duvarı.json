@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Buz Duvarı",
+    "en": "Wall of Ice"
+  },
+  "adresParçası": {
+    "tr": "buz-duvarı",
+    "en": "wall-of-ice"
+  },
+  "özet": {
+    "tr": "Önünde duran herkese 10d6 Soğuk hasarı veren bir buzdan duvar yükseltirsin.",
+    "en": "Raise a wall of solid ice that deals 10d6 Cold damage to anyone standing in its way."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/buz-duvarı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

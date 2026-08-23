@@ -1,0 +1,67 @@
+{
+  "ad": {
+    "tr": "Tepe Devi Gücü İksiri",
+    "en": "Elixir of Hill Giant Strength"
+  },
+  "adresParçası": {
+    "tr": "tepe-devi-gücü-iksiri",
+    "en": "elixir-of-hill-giant-strength"
+  },
+  "özet": {
+    "tr": "Güç puanını sabitleyerek build'in tamamını değiştiren tüketilebilir.",
+    "en": "A consumable that fixes the Strength score and reshapes an entire build."
+  },
+  "ikon": "/bg3/ikonlar/esyalar/dev-gucu-iksiri.png",
+  "patchSürümü": "patch-8",
+  "tür": "tüketilebilir",
+  "nadirlik": "nadir-olmayan",
+  "bulunduğuAct": 1,
+  "nerede": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "nasılAlınır": {
+    "tr": "Faz 2'de oyun verisinden doldurulacak.",
+    "en": "To be filled from game data in Phase 2."
+  },
+  "koşullar": {
+    "tr": "Etki uzun dinlenmeye kadar sürer.",
+    "en": "The effect lasts until a long rest."
+  },
+  "kaçırılabilir": false,
+  "etkiler": [
+    {
+      "tr": "Güç puanını sabit bir değere ayarlar.",
+      "en": "Sets the Strength score to a fixed value."
+    }
+  ],
+  "ilişkiler": [
+    {
+      "tür": "sınıf",
+      "kimlik": "büyücü",
+      "ilişkiTürü": "sinerji",
+      "açıklama": {
+        "tr": "Güç puanı iksirden geldiğinde büyü yapan sınıflar ağır zırh build'ine yönelebilir.",
+        "en": "With Strength from an elixir, casters can pivot to a heavy armour build."
+      }
+    }
+  ],
+  "avantaj": {
+    "tr": [
+      "Güç puanına hiç yatırım yapmadan yakın dövüş build'i kurmayı sağlar"
+    ],
+    "en": [
+      "Enables a melee build with zero investment in Strength"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Her uzun dinlenmede yeniden içilmesi gerekir",
+      "Stok tükenebilir"
+    ],
+    "en": [
+      "Must be drunk again after every long rest",
+      "Supply can run out"
+    ]
+  }
+}

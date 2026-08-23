@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "İnanç Kalkanı",
+    "en": "Shield of Faith"
+  },
+  "adresParçası": {
+    "tr": "inanç-kalkanı",
+    "en": "shield-of-faith"
+  },
+  "özet": {
+    "tr": "Bir yaratığı saldırılardan korursun: Yaratığın Zırh Sınıfını 2 artırırsın.",
+    "en": "Protect a creature from attacks: increase its Armour Class by 2."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/inanç-kalkanı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "koruma",
+  "kullanımSüresi": "bonus-eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "paladin",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

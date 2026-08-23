@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ruhban-fırtına-âlemi-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "altSınıf": "ruhban-fırtına-âlemi",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gök Gürültüsü Darbesi",
+        "en": "Thunderbolt Strike"
+      },
+      "açıklama": {
+        "tr": "Büyük veya daha küçük bir varlığa Yıldırım veya Ses hasarı verdiğinde hedefi aynı zamanda 3 m kadar ittirebilirsin.",
+        "en": "When you deal Lightning or Thunder damage to a creature that is Large or smaller, you can also push it up to 3 m."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

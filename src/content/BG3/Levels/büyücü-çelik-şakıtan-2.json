@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/büyücü-çelik-şakıtan-2.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "büyücü",
+  "altSınıf": "büyücü-çelik-şakıtan",
+  "seviye": 2,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Cenk Ederiz Şarkıyla",
+        "en": "Training in War and Song"
+      },
+      "açıklama": {
+        "tr": "Hafif Zırhlarla ve Performans yeteneğiyle Yeterlilik kazanırsın. Aynı zamanda Hançer, Orak, Kısa-Kılıç, Epe, Eğri Kılıç ve Uzun-Kılıçlarla Yeterlilik kazanırsın.",
+        "en": "You gain Proficiency with Light Armour and in the Performance skill. You also gain Proficiency with Daggers, Sickles, Shortswords, Rapiers, Scimitars, and Longswords."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

@@ -31,8 +31,8 @@ const sıralıRehberler = rehberler.sort((a, b) => a.data.sıra - b.data.sıra);
         <a class="rehber-kartı" href={rehberAnaYolu(dil, rehber.id)}>
           <i class={`ti ${rehber.data.ikon}`} aria-hidden="true" />
           <div class="rehber-kartı-gövde">
-            <h2>{rehber.data[dil].ad}</h2>
-            <p>{rehber.data[dil].açıklama}</p>
+            <h2>{rehber.data.ad[dil]}</h2>
+            <p>{rehber.data.açıklama[dil]}</p>
           </div>
           <span class="rehber-durumu" data-durum={rehber.data.durum}>
             {r.durum[rehber.data.durum]}

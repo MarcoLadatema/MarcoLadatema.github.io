@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Karşı Büyü",
+    "en": "Counterspell"
+  },
+  "adresParçası": {
+    "tr": "karşı-büyü",
+    "en": "counterspell"
+  },
+  "özet": {
+    "tr": "Bir büyünün yapılmasını durdurmaya çalışırsın.",
+    "en": "Try to stop a spell being cast."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/karşı-büyü.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "koruma",
+  "kullanımSüresi": "tepki",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "ozan",
+    "paladin",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

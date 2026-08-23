@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "Sarmaştır",
+    "en": "Entangle"
+  },
+  "adresParçası": {
+    "tr": "sarmaştır",
+    "en": "entangle"
+  },
+  "özet": {
+    "tr": "Bir sarmaşık yüzeyi yaratırsın, yaratıkları yavaşlatırsın, ihtimale bağlı olarak onları Dolarsın.",
+    "en": "Create a vine surface, slowing down creatures, possibly Entangling them."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/sarmaştır.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "güç",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "druid",
+    "ozan"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

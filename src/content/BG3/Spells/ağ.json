@@ -1,0 +1,61 @@
+{
+  "ad": {
+    "tr": "Ağ",
+    "en": "Web"
+  },
+  "adresParçası": {
+    "tr": "ağ",
+    "en": "web"
+  },
+  "özet": {
+    "tr": "Bir alanı, içerisindeki yaratıkları yavaşlatan ve ihtimale bağlı olarak onları Ağa Saran kalın, tutuşabilir bir ağ ile kaplarsın.",
+    "en": "Cover an area in thick, flammable webbing that slows creatures within and possibly Enwebs them."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/ağ.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "büyücü",
+    "druid",
+    "dövüşçü",
+    "düzenbaz",
+    "kolcu",
+    "ozan",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

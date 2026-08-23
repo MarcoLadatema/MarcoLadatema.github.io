@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/ruhban-harp-âlemi-1.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "ruhban",
+  "altSınıf": "ruhban-harp-âlemi",
+  "seviye": 1,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Savaş Rahibi",
+        "en": "War Priest"
+      },
+      "açıklama": {
+        "tr": "Silahsız bir saldırı ya da silah saldırısı yaptığında, bonus aksiyon kullanıp bir Savaş Rahibi Şarjı harcayarak ekstra bir saldırı yapabilirsin.",
+        "en": "When you make an unarmed or weapon attack, you can spend a War Priest Charge to make an additional attack as a bonus action."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

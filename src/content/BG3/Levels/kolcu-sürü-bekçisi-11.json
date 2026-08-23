@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/kolcu-sürü-bekçisi-11.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "kolcu",
+  "altSınıf": "kolcu-sürü-bekçisi",
+  "seviye": 11,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Kudretli Sürü",
+        "en": "Mighty Swarm"
+      },
+      "açıklama": {
+        "tr": "Sürün güçlendi. Sürünün normal saldırısı artık 1z8 hasar verir, özel saldırısının ek bir özelliği açılır ve sürünle ışınlanmak artık raundun sonuna kadar Zırh Sınıfını artırır.",
+        "en": "Your swarm has grown stronger. The swarm's regular attack now deals 1d8 damage, its special attack has one additional feature, and teleporting with your swarm now also increases your Armour Class for the rest of the round."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "Yıkıcı Dalga",
+    "en": "Destructive Wave"
+  },
+  "adresParçası": {
+    "tr": "yıkıcı-dalga",
+    "en": "destructive-wave"
+  },
+  "özet": {
+    "tr": "İlahi ya da lanetli gök gürültüsünden bir şok dalgası yaratıp yakındaki yaratıklara hasar verir ve ihtimale bağlı olarak onları Düşürürsün.",
+    "en": "Create a shockwave of either divine or malevolent thunder that damages nearby creatures and possibly knocks them Prone."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/yıkıcı-dalga.png",
+  "patchSürümü": "patch-8",
+  "seviye": 5,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "sınıflar": [
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

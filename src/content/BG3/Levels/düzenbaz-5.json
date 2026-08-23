@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/düzenbaz-5.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "düzenbaz",
+  "altSınıf": null,
+  "seviye": 5,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Sıra Dışı Kaçınma",
+        "en": "Uncanny Dodge"
+      },
+      "açıklama": {
+        "tr": "Kendini korumak için yıldırım hızındaki reflekslerini kullanırsın. Bir saldırı sana isabet ettiğinde normal hasarın yalnızca yarısını alırsın.",
+        "en": "Use your lightning-quick reflexes to protect yourself. When an attack hits you, you only take half the usual damage."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

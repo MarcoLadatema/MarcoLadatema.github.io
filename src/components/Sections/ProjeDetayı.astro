@@ -37,9 +37,9 @@ const bağlıBaşarılar = veri.bağlıBaşarılar
 ---
 
 <TemelDüzen
-  başlık={veri[dil].ad}
+  başlık={veri.ad[dil]}
   dil={dil}
-  açıklama={veri[dil].açıklama}
+  açıklama={veri.açıklama[dil]}
   ogGörsel={veri.görseller?.find((g) => g.kapak)?.yol}
 >
   <div class="proje-detay">
@@ -48,8 +48,8 @@ const bağlıBaşarılar = veri.bağlıBaşarılar
     >
 
     <div class="proje-detay-içerik">
-      <h1 class="proje-detay-ad">{veri[dil].ad}</h1>
-      <p class="proje-detay-açıklama">{veri[dil].açıklama}</p>
+      <h1 class="proje-detay-ad">{veri.ad[dil]}</h1>
+      <p class="proje-detay-açıklama">{veri.açıklama[dil]}</p>
 
       <div class="proje-karti-etiketler">
         <span
@@ -73,7 +73,7 @@ const bağlıBaşarılar = veri.bağlıBaşarılar
             {bağlıBaşarılar.map((başarı) => (
               <div class="proje-başarı-rozeti">
                 <i class={`ti ${başarı!.data.ikon}`} aria-hidden="true" />
-                <span>{başarı!.data[dil].ad}</span>
+                <span>{başarı!.data.ad[dil]}</span>
               </div>
             ))}
           </div>
@@ -88,7 +88,7 @@ const bağlıBaşarılar = veri.bağlıBaşarılar
               <div class="proje-galeri-ana" id="galeri-ana">
                 <img
                   src={detayGörseller[0].yol}
-                  alt={veri[dil].ad}
+                  alt={veri.ad[dil]}
                   id="galeri-ana-gorsel"
                 />
               </div>
@@ -105,7 +105,7 @@ const bağlıBaşarılar = veri.bağlıBaşarılar
                     {detayGörseller.map((gorsel, i) => (
                       <img
                         src={gorsel.yol}
-                        alt={veri[dil].ad}
+                        alt={veri.ad[dil]}
                         class={i === 0 ? "secili" : ""}
                         data-index={i}
                         data-yol={gorsel.yol}

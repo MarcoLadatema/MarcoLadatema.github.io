@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Adanmışlık Düsturu",
+    "en": "Oath of Devotion"
+  },
+  "adresParçası": {
+    "tr": "adanmışlık-düsturu",
+    "en": "oath-of-devotion"
+  },
+  "özet": {
+    "tr": "Cesur şövalyelerin ideallerini takip ederek yüce iyilik yolunda şerefle ve erdemle hareket ediyorsun.",
+    "en": "Following the ideal of the knight in shining armour, you act with honour and virtue to protect the weak and pursue the greater good."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/paladin-adanmışlık-düsturu.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "paladin",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

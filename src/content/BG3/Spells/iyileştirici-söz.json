@@ -1,0 +1,56 @@
+{
+  "ad": {
+    "tr": "İyileştirici Söz",
+    "en": "Healing Word"
+  },
+  "adresParçası": {
+    "tr": "iyileştirici-söz",
+    "en": "healing-word"
+  },
+  "özet": {
+    "tr": "Görebildiğin bir yaratığı iyileştirirsin.",
+    "en": "Heal a creature you can see."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/iyileştirici-söz.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "yıkım",
+  "kullanımSüresi": "bonus-eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d4 can puanı iyileştirir.",
+    "en": "Heals an additional 1d4 hit points per level."
+  },
+  "sınıflar": [
+    "druid",
+    "ozan",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

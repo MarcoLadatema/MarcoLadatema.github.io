@@ -1,0 +1,32 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/dövüşçü-savaş-ustası-10.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "dövüşçü",
+  "altSınıf": "dövüşçü-savaş-ustası",
+  "seviye": 10,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gelişkin Dövüş Üstünlüğü",
+        "en": "Improved Combat Superiority"
+      },
+      "açıklama": {
+        "tr": "Üstünlük Zarın 1z10 boyutuna ulaşır.",
+        "en": "The size of your Superiority Dice increases to 1d10."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "2 özellik seç",
+        "en": "Choose 2 features"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

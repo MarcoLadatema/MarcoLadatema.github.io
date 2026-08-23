@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Dokunulmazlık Küresi",
+    "en": "Globe of Invulnerability"
+  },
+  "adresParçası": {
+    "tr": "dokunulmazlık-küresi",
+    "en": "globe-of-invulnerability"
+  },
+  "özet": {
+    "tr": "İçerisindeki yaratıkları ve nesneleri tüm hasara karşı Bağışık kılan bir bariyer yaratırsın.",
+    "en": "Create a barrier that makes creatures and objects inside it Immune to all damage."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/dokunulmazlık-küresi.png",
+  "patchSürümü": "patch-8",
+  "seviye": 6,
+  "okul": "koruma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "3 m",
+    "en": "3 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "büyücü",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

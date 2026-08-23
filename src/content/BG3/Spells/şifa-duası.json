@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "Şifa Duası",
+    "en": "Prayer of Healing"
+  },
+  "adresParçası": {
+    "tr": "şifa-duası",
+    "en": "prayer-of-healing"
+  },
+  "özet": {
+    "tr": "Görebildiğin tüm müttefiklerini iyileştirirsin.",
+    "en": "Heal all allies you can see."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/şifa-duası.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d8 can puanı iyileştirir.",
+    "en": "Heals an additional 1d8 hit points per level."
+  },
+  "sınıflar": [
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

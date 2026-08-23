@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Gölge Ekolü",
+    "en": "Way of Shadow"
+  },
+  "adresParçası": {
+    "tr": "gölge-ekolü",
+    "en": "way-of-shadow"
+  },
+  "özet": {
+    "tr": "Gizlilik ve düzenbazlık sanatı senin için önemli, habersiz saldırmak için gölgeleri iradene göre büküyorsun.",
+    "en": "You value the arts of stealth and subterfuge, bending the shadows to your will to strike without warning."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/keşiş-gölge-ekolü.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "keşiş",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

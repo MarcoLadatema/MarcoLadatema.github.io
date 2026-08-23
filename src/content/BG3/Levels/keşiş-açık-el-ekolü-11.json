@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/keşiş-açık-el-ekolü-11.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "keşiş",
+  "altSınıf": "keşiş-açık-el-ekolü",
+  "seviye": 11,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Sükûnet",
+        "en": "Tranquillity"
+      },
+      "açıklama": {
+        "tr": "Uzun Dinlenmeler seni bir huzur aurasıyla kaplayıp sana Sığınak verir.",
+        "en": "Long Rests surround you with an aura of peace, granting you Sanctuary."
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

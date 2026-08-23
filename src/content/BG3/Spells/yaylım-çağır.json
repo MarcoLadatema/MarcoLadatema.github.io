@@ -1,0 +1,52 @@
+{
+  "ad": {
+    "tr": "Yaylım Çağır",
+    "en": "Conjure Barrage"
+  },
+  "adresParçası": {
+    "tr": "yaylım-çağır",
+    "en": "conjure-barrage"
+  },
+  "özet": {
+    "tr": "Silahının özünü kanalize edip geniş, yıkıcı bir yaylım ateşine dönüştürürsün.",
+    "en": "Channel your weapon's essence into a destructive, widespread volley."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/yaylım-çağır.png",
+  "patchSürümü": "patch-8",
+  "seviye": 3,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": null,
+  "sınıflar": [
+    "kolcu"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

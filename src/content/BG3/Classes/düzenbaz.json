@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Düzenbaz",
+    "en": "Rogue"
+  },
+  "adresParçası": {
+    "tr": "düzenbaz",
+    "en": "rogue"
+  },
+  "özet": {
+    "tr": "Gizlilik, yetenek ve olağanüstü reflekslere sahip olan düzenbazın çok yönlülüğü, neredeyse her durumda avantajlı olmasını sağlar.",
+    "en": "With stealth, skill, and uncanny reflexes, rogues' versatility lets them get the upper hand in almost any situation."
+  },
+  "ikon": "/bg3/ikonlar/sınıflar/düzenbaz.png",
+  "patchSürümü": "patch-8",
+  "hitZarı": "d8",
+  "birincilYetenek": [
+    "çeviklik"
+  ],
+  "kurtarmaYeterlilikleri": [
+    "çeviklik",
+    "zeka"
+  ],
+  "zırhYeterlilikleri": [
+    "hafif"
+  ],
+  "silahYeterlilikleri": {
+    "tr": "Basit Silahlar, El Arbaletleri, Uzun-Kılıçlar, Epe, Kısa-Kılıçlar",
+    "en": "Simple Weapons, Hand Crossbows, Longswords, Rapiers, Shortswords"
+  },
+  "büyüYeteneği": null,
+  "altSınıfSeviyesi": 3,
+  "sıra": 9,
+  "avantaj": {
+    "tr": [
+      "Sinsi Saldırı tek hedefe karşı istikrarlı ve yüksek hasar verir",
+      "Uzmanlık beceri kontrollerinde açık ara öne çıkarır",
+      "Bonus eylemle saklanma ve çekilme esnekliği sağlar"
+    ],
+    "en": [
+      "Sneak Attack gives steady, high single-target damage",
+      "Expertise puts it far ahead on skill checks",
+      "Bonus-action hiding and disengaging give unusual freedom"
+    ]
+  },
+  "dezavantaj": {
+    "tr": [
+      "Avantaj koşulu sağlanmazsa hasarı çöker",
+      "Can havuzu ve zırhı düşüktür",
+      "Alan hasarı ve grup desteği sunmaz"
+    ],
+    "en": [
+      "Without the condition for advantage, its damage collapses",
+      "Low hit points and armour",
+      "It offers neither area damage nor party support"
+    ]
+  }
+}

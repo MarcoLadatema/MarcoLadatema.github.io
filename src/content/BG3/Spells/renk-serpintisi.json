@@ -1,0 +1,59 @@
+{
+  "ad": {
+    "tr": "Renk Serpintisi",
+    "en": "Colour Spray"
+  },
+  "adresParçası": {
+    "tr": "renk-serpintisi",
+    "en": "colour-spray"
+  },
+  "özet": {
+    "tr": "Sayıları toplam 33 can puanı olacak şekilde yaratıkları Kör Eder.",
+    "en": "Blind creatures up to a combined 33 hit points."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/renk-serpintisi.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "yanılsama",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Yüksek seviyelerde daha fazla sağlık puanına sahip yaratıkları etkiler.",
+    "en": "Affect creatures with more hit points at higher levels."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "ozan",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

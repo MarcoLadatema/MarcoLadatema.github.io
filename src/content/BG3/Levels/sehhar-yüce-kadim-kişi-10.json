@@ -1,0 +1,43 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/sehhar-yüce-kadim-kişi-10.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "sehhar",
+  "altSınıf": "sehhar-yüce-kadim-kişi",
+  "seviye": 10,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Düşünce Kalkanı: Psişik Direnç",
+        "en": "Thought Shield: Psychic Resistance"
+      },
+      "açıklama": {
+        "tr": "Kadim varlıklar zihnini koruyor. Psişik hasara karşı Direnç kazanıyorsun.",
+        "en": "An elder being shields your brain. You gain Resistance to Psychic damage."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "Düşünce Kalkanı: Psişik Yansıtma",
+        "en": "Thought Shield: Psychic Reflection"
+      },
+      "açıklama": {
+        "tr": "Hamin, zihnine karşı yapılan saldırı girişimlerini hazzetmiyor. Psişik hasar aldığın zaman, saldıran varlık da aynı hasarı alır.",
+        "en": "Your patron doesn't appreciate attempts to attack your mind. When you take Psychic damage, your attacker takes the same damage."
+      },
+      "tür": "özellik"
+    },
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "büyü"
+    }
+  ],
+  "büyüYuvaları": null
+}

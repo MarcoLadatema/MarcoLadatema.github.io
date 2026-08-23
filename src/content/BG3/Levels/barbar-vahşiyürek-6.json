@@ -1,0 +1,21 @@
+{
+  "ikon": "/bg3/ikonlar/seviyeler/barbar-vahşiyürek-6.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "barbar",
+  "altSınıf": "barbar-vahşiyürek",
+  "seviye": 6,
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "1 özellik seç",
+        "en": "Choose 1 feature"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik"
+    }
+  ],
+  "büyüYuvaları": null
+}

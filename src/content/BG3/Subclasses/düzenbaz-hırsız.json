@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Hırsız",
+    "en": "Thief"
+  },
+  "adresParçası": {
+    "tr": "hırsız",
+    "en": "thief"
+  },
+  "özet": {
+    "tr": "Hırsızlar, üçüncü kattaki bir pencere ya da kadim bir harabenin derinliklerinde istediklerini elde etmek için gizlilik ve soygun yeteneklerini kullanır.",
+    "en": "Your quick hands and mastery of the larcenous arts make stealing second nature - be it from a third floor window or a forgotten ruin."
+  },
+  "ikon": "/bg3/ikonlar/alt-sınıflar/düzenbaz-hırsız.png",
+  "patchSürümü": "patch-8",
+  "sınıf": "düzenbaz",
+  "büyüYeteneği": null,
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

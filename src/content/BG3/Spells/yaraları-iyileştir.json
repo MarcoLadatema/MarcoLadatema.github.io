@@ -1,0 +1,58 @@
+{
+  "ad": {
+    "tr": "Yaraları İyileştir",
+    "en": "Cure Wounds"
+  },
+  "adresParçası": {
+    "tr": "yaraları-iyileştir",
+    "en": "cure-wounds"
+  },
+  "özet": {
+    "tr": "Dokunabildiğin bir yaratığı iyileştirirsin.",
+    "en": "Heal a creature you can touch."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/yaraları-iyileştir.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürü": null,
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d8 can puanı iyileştirir.",
+    "en": "Heals an additional 1d8 hit points per level."
+  },
+  "sınıflar": [
+    "druid",
+    "kolcu",
+    "ozan",
+    "paladin",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "koşullar": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}
