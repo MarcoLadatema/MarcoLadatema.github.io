@@ -4,6 +4,56 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-adanmışlık-düsturu",
   "seviye": 3,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Kutsal Silah",
+        "en": "Sacred Weapon"
+      },
+      "açıklama": {
+        "tr": "Silahını Kutsal Silaha dönüştürürsün. Vurma ihtimali daha yüksektir ve parlak ışık yayar.",
+        "en": "Turn your weapon into a Sacred Weapon. It has a higher chance of hitting, and emits a bright light."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Melun Defet",
+        "en": "Turn the Unholy"
+      },
+      "açıklama": {
+        "tr": "Yakındaki hortlakları ve zebanileri Defedersin. Kaçmaya zorlanırlar ve sana yaklaşamazlar.",
+        "en": "Turn nearby undead and fiends. They are forced to flee and cannot come close to you."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İyiden ve Kötüden Koruma",
+        "en": "Protection from Evil and Good"
+      },
+      "açıklama": {
+        "tr": "Bir müttefikini garabetlerin, semavilerin, elementallerin, feylerin, zebanilerin ve hortlakların saldırılarına ve güçlerine karşı korursun.",
+        "en": "Protect an ally against the attacks and powers of aberrations, celestials, elementals, fey, fiends, and undead."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Barınak",
+        "en": "Sanctuary"
+      },
+      "açıklama": {
+        "tr": "Sen bir düşmana saldırana ya da zarar verene kadar sen ya da bir müttefikin hedef alınamazsınız. Yine de alan büyülerinden hasar alabilirsin.",
+        "en": "You or an ally cannot be targeted until you attack or harm a creature. You can still take damage from area spells."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

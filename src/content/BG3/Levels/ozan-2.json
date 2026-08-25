@@ -14,7 +14,20 @@
         "tr": "Engin tecrübelerin her türlü girişimde başarılı olmanı sağlıyor. Yeterli olmadığın Kabiliyet Denemelerine Yeterlilik Bonusunun yarısını eklersin (aşağı yuvarlanır.)",
         "en": "Your vast experiences make you more likely to succeed in any undertaking. Add half of your Proficiency Bonus (rounded down) to Ability Checks that you are not Proficient in."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Dinlenme Şarkısı",
+        "en": "Song of Rest"
+      },
+      "açıklama": {
+        "tr": "Sen ve müttefiklerin Kısa Dinlenme yapmış gibi tazelenirsiniz.",
+        "en": "You and your allies are revitalised as though you would have taken a Short Rest."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,10 +38,81 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Hayvan Dostluğu",
+          "en": "Animal Friendship"
+        },
+        {
+          "tr": "Felaket",
+          "en": "Bane"
+        },
+        {
+          "tr": "Kişi Cezbet",
+          "en": "Charm Person"
+        },
+        {
+          "tr": "Yaraları İyileştir",
+          "en": "Cure Wounds"
+        },
+        {
+          "tr": "Kılık Değiştir",
+          "en": "Disguise Self"
+        },
+        {
+          "tr": "Ahenksiz Fısıltılar",
+          "en": "Dissonant Whispers"
+        },
+        {
+          "tr": "Peri Ateşi",
+          "en": "Faerie Fire"
+        },
+        {
+          "tr": "Tüy Düşüşü",
+          "en": "Feather Fall"
+        },
+        {
+          "tr": "İyileştirici Söz",
+          "en": "Healing Word"
+        },
+        {
+          "tr": "Kahramanlık",
+          "en": "Heroism"
+        },
+        {
+          "tr": "Uzun Bacak",
+          "en": "Longstrider"
+        },
+        {
+          "tr": "Uyku",
+          "en": "Sleep"
+        },
+        {
+          "tr": "Hayvanlarla Konuş",
+          "en": "Speak with Animals"
+        },
+        {
+          "tr": "Tasha'nın Çirkin Kahkahası",
+          "en": "Tasha's Hideous Laughter"
+        },
+        {
+          "tr": "Gök Gürültüsü Patlaması",
+          "en": "Thunderwave"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
     3
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Ozan İlhamı",
+        "en": "Bardic Inspiration"
+      },
+      "toplam": 3
+    }
   ]
 }

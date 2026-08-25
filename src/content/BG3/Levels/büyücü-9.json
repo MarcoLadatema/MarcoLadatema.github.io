@@ -11,5 +11,14 @@
     3,
     3,
     1
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Mistik Toparlanma Kullanımı",
+        "en": "Arcane Recovery Charge"
+      },
+      "toplam": 5
+    }
   ]
 }

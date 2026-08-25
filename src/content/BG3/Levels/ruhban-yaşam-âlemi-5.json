@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-yaşam-âlemi",
   "seviye": 5,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Diriltme",
+        "en": "Revivify"
+      },
+      "açıklama": {
+        "tr": "Bir yoldaşı diriltirsin. 1 sağlık puanıyla hayata geri dönerler.",
+        "en": "Revive a companion. They return to life with 1 hit point."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Umut Işığı",
+        "en": "Beacon of Hope"
+      },
+      "açıklama": {
+        "tr": "Müttefiklerin iyileştirildiklerinde olabilecek maksimum Sağlık Puanını kazanırlar ve İrfan Kurtarma Atışlarında ve Ölüm Kurtarma Atışlarında Avantaj kazanırlar.",
+        "en": "Your allies will regain the maximum hit points possible when healed. They also gain Advantage on Wisdom Saving Throws and Death Saving Throws."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

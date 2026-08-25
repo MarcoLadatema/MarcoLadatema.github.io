@@ -7,6 +7,18 @@
   "kazanımlar": [
     {
       "ad": {
+        "tr": "Karşı Cezbetme",
+        "en": "Countercharm"
+      },
+      "açıklama": {
+        "tr": "Sen ve 9 m yakınındaki tüm müttefiklerin Cezbedilme ya da Korkma durumlarına karşı attığınız Kurtarma Atışlarına Avantaj kazanırsınız.",
+        "en": "You and any allies within 9 m have Advantage on Saving Throws against being Charmed or Frightened."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
         "tr": "1 büyü seç",
         "en": "Choose 1 spell"
       },
@@ -14,12 +26,179 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Lanet Bahşet",
+          "en": "Bestow Curse"
+        },
+        {
+          "tr": "Korku",
+          "en": "Fear"
+        },
+        {
+          "tr": "Ölü Taklidi",
+          "en": "Feign Death"
+        },
+        {
+          "tr": "Muhafaza Glifi",
+          "en": "Glyph of Warding"
+        },
+        {
+          "tr": "Hipnotik Desen",
+          "en": "Hypnotic Pattern"
+        },
+        {
+          "tr": "Bitki Büyüt",
+          "en": "Plant Growth"
+        },
+        {
+          "tr": "Ölülerle Konuş",
+          "en": "Speak with Dead"
+        },
+        {
+          "tr": "Kokuşmuş Bulut",
+          "en": "Stinking Cloud"
+        },
+        {
+          "tr": "Körlük",
+          "en": "Blindness"
+        },
+        {
+          "tr": "Sakin Duygular",
+          "en": "Calm Emotions"
+        },
+        {
+          "tr": "Hançer Bulutu",
+          "en": "Cloud of Daggers"
+        },
+        {
+          "tr": "Delilik Tacı",
+          "en": "Crown of Madness"
+        },
+        {
+          "tr": "Düşünce Sez",
+          "en": "Detect Thoughts"
+        },
+        {
+          "tr": "Kabiliyet Geliştir",
+          "en": "Enhance Ability"
+        },
+        {
+          "tr": "Köleleştir",
+          "en": "Enthrall"
+        },
+        {
+          "tr": "Metal Isıt",
+          "en": "Heat Metal"
+        },
+        {
+          "tr": "Kişi Sabitle",
+          "en": "Hold Person"
+        },
+        {
+          "tr": "Görünmezlik",
+          "en": "Invisibility"
+        },
+        {
+          "tr": "Tıklat",
+          "en": "Knock"
+        },
+        {
+          "tr": "Zayıf Onarım",
+          "en": "Lesser Restoration"
+        },
+        {
+          "tr": "Heyula Kuvveti",
+          "en": "Phantasmal Force"
+        },
+        {
+          "tr": "Görünmezi Gör",
+          "en": "See Invisibility"
+        },
+        {
+          "tr": "Parçala",
+          "en": "Shatter"
+        },
+        {
+          "tr": "Sessizlik",
+          "en": "Silence"
+        },
+        {
+          "tr": "Hayvan Dostluğu",
+          "en": "Animal Friendship"
+        },
+        {
+          "tr": "Felaket",
+          "en": "Bane"
+        },
+        {
+          "tr": "Kişi Cezbet",
+          "en": "Charm Person"
+        },
+        {
+          "tr": "Yaraları İyileştir",
+          "en": "Cure Wounds"
+        },
+        {
+          "tr": "Kılık Değiştir",
+          "en": "Disguise Self"
+        },
+        {
+          "tr": "Ahenksiz Fısıltılar",
+          "en": "Dissonant Whispers"
+        },
+        {
+          "tr": "Peri Ateşi",
+          "en": "Faerie Fire"
+        },
+        {
+          "tr": "Tüy Düşüşü",
+          "en": "Feather Fall"
+        },
+        {
+          "tr": "İyileştirici Söz",
+          "en": "Healing Word"
+        },
+        {
+          "tr": "Kahramanlık",
+          "en": "Heroism"
+        },
+        {
+          "tr": "Uzun Bacak",
+          "en": "Longstrider"
+        },
+        {
+          "tr": "Uyku",
+          "en": "Sleep"
+        },
+        {
+          "tr": "Hayvanlarla Konuş",
+          "en": "Speak with Animals"
+        },
+        {
+          "tr": "Tasha'nın Çirkin Kahkahası",
+          "en": "Tasha's Hideous Laughter"
+        },
+        {
+          "tr": "Gök Gürültüsü Patlaması",
+          "en": "Thunderwave"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
     4,
     3,
     3
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Ozan İlhamı",
+        "en": "Bardic Inspiration"
+      },
+      "toplam": 4
+    }
   ]
 }

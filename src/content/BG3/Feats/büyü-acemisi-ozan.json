@@ -1,0 +1,163 @@
+{
+  "ad": {
+    "tr": "Büyü Acemisi: Ozan",
+    "en": "Magic Initiate: Bard"
+  },
+  "adresParçası": {
+    "tr": "büyü-acemisi-ozan",
+    "en": "magic-initiate-bard"
+  },
+  "özet": {
+    "tr": "Ozan büyü listesinden iki Bazbüyü ve bir adet 1. Seviye büyü öğrenirsin. 1. Seviye büyüyü her Uzun Dinlenme başına bir kez yapabilirsin. Bu 3 büyü için Büyü Kullanma Etkeni Karizmadır.",
+    "en": "You learn 2 cantrips and a Level 1 spell from the bard spell list. You can cast the Level 1 spell once per Long Rest. Your Spellcasting Ability for all 3 spells is Charisma."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/büyü-acemisi-ozan.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [
+    {
+      "ad": {
+        "tr": "2 bazbüyü seç",
+        "en": "Choose 2 cantrips"
+      },
+      "seçenekler": [
+        {
+          "tr": "Acımasız Alay",
+          "en": "Vicious Mockery"
+        },
+        {
+          "tr": "Silah Muhafazası",
+          "en": "Blade Ward"
+        },
+        {
+          "tr": "Büyücü Eli",
+          "en": "Mage Hand"
+        },
+        {
+          "tr": "İsabetli Vuruş",
+          "en": "True Strike"
+        },
+        {
+          "tr": "Arkadaşlık",
+          "en": "Friends"
+        },
+        {
+          "tr": "Raks Eden Işıklar",
+          "en": "Dancing Lights"
+        },
+        {
+          "tr": "Işık",
+          "en": "Light"
+        },
+        {
+          "tr": "Küçük İllüzyon",
+          "en": "Minor Illusion"
+        }
+      ]
+    },
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "seçenekler": [
+        {
+          "tr": "Hayvan Dostluğu",
+          "en": "Animal Friendship"
+        },
+        {
+          "tr": "Felaket",
+          "en": "Bane"
+        },
+        {
+          "tr": "Kişi Cezbet",
+          "en": "Charm Person"
+        },
+        {
+          "tr": "Yaraları İyileştir",
+          "en": "Cure Wounds"
+        },
+        {
+          "tr": "Kılık Değiştir",
+          "en": "Disguise Self"
+        },
+        {
+          "tr": "Ahenksiz Fısıltılar",
+          "en": "Dissonant Whispers"
+        },
+        {
+          "tr": "Peri Ateşi",
+          "en": "Faerie Fire"
+        },
+        {
+          "tr": "Tüy Düşüşü",
+          "en": "Feather Fall"
+        },
+        {
+          "tr": "İyileştirici Söz",
+          "en": "Healing Word"
+        },
+        {
+          "tr": "Kahramanlık",
+          "en": "Heroism"
+        },
+        {
+          "tr": "Uzun Bacak",
+          "en": "Longstrider"
+        },
+        {
+          "tr": "Uyku",
+          "en": "Sleep"
+        },
+        {
+          "tr": "Hayvanlarla Konuş",
+          "en": "Speak with Animals"
+        },
+        {
+          "tr": "Tasha'nın Çirkin Kahkahası",
+          "en": "Tasha's Hideous Laughter"
+        },
+        {
+          "tr": "Gök Gürültüsü Patlaması",
+          "en": "Thunderwave"
+        }
+      ]
+    }
+  ],
+  "aile": [
+    {
+      "marifet": "büyü-acemisi-büyücü",
+      "bağ": "kardeş"
+    },
+    {
+      "marifet": "büyü-acemisi-druid",
+      "bağ": "kardeş"
+    },
+    {
+      "marifet": "büyü-acemisi-ruhban",
+      "bağ": "kardeş"
+    },
+    {
+      "marifet": "büyü-acemisi-sehhar",
+      "bağ": "kardeş"
+    },
+    {
+      "marifet": "büyü-acemisi-sihirbaz",
+      "bağ": "kardeş"
+    }
+  ],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

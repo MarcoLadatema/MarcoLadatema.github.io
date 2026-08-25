@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Büyük Silah Ustası",
+    "en": "Great Weapon Master"
+  },
+  "adresParçası": {
+    "tr": "büyük-silah-ustası",
+    "en": "great-weapon-master"
+  },
+  "özet": {
+    "tr": "Kritik Vuruş yaptığında ya da bir hedefi yakın dövüş saldırısı ile öldürdüğünde, o tur bonus aksiyonla başka bir yakın dövüş saldırısı yapabilirsin. Yeterli olduğun yakın dövüş silahlarını iki elle kuşanıp yaptığın saldırıların Saldırı Zarlarına -5 ceza alır ama ekstra 10 hasar verirsin. (Bu özelliği açıp kapatabilirsin.)",
+    "en": "When you land a Critical Hit or kill a target with a melee weapon attack, you can make another melee weapon attack as a bonus action that turn. Attacks with melee weapons you are Proficient with, and are wielding in both hands, can deal an additional 10 damage at the cost of a -5 Attack Roll penalty. (You can toggle this on and off.)"
+  },
+  "ikon": "/bg3/ikonlar/marifetler/büyük-silah-ustası.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

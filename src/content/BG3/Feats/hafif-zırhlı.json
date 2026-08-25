@@ -1,0 +1,55 @@
+{
+  "ad": {
+    "tr": "Hafif Zırhlı",
+    "en": "Lightly Armoured"
+  },
+  "adresParçası": {
+    "tr": "hafif-zırhlı",
+    "en": "lightly-armoured"
+  },
+  "özet": {
+    "tr": "Hafif Zırhlarda Zırh Yeterliliği kazanırsın ve Kuvvet ya da Çeviklik puanından birini, maksimum 20 olacak şekilde 1 puan artırırsın.",
+    "en": "You gain Armour Proficiency with Light Armour and your Strength or Dexterity increases by 1, to a maximum of 20."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/hafif-zırhlı.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": true,
+  "tekrarlanabilir": false,
+  "seçimler": [
+    {
+      "ad": {
+        "tr": "1 kabiliyet artır",
+        "en": "Increase 1 ability"
+      },
+      "seçenekler": [
+        {
+          "tr": "Kuvvet",
+          "en": "Strength"
+        },
+        {
+          "tr": "Çeviklik",
+          "en": "Dexterity"
+        }
+      ]
+    }
+  ],
+  "aile": [
+    {
+      "marifet": "ortalama-zırhlı",
+      "bağ": "açar"
+    }
+  ],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

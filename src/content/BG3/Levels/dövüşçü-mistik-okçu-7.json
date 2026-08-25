@@ -14,7 +14,8 @@
         "tr": "Rakibin Direncini aşarken tüm menzilli saldırıların büyülü sayılır.",
         "en": "All of your ranged attacks are considered magical to overcome Resistance."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,7 +26,8 @@
         "tr": "Büyülü bir menzilli saldırıyı ıskaladığında bonus aksiyon kullanarak aynı saldırıyla en yakındaki başka bir hedefe aynı saldırıyla saldırırsın.",
         "en": "When you miss with any magical ranged attack, use a bonus action to attack the next closest target with the same attack."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -36,8 +38,51 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Mistik Atış: Kovuşturan Ok",
+          "en": "Arcane Shot: Banishing Arrow"
+        },
+        {
+          "tr": "Mistik Atış: Ayartan Ok",
+          "en": "Arcane Shot: Beguiling Arrow"
+        },
+        {
+          "tr": "Mistik Atış: Patlayan Ok",
+          "en": "Arcane Shot: Bursting Arrow"
+        },
+        {
+          "tr": "Mistik Atış: Acizleştiren Ok",
+          "en": "Arcane Shot: Enfeebling Arrow"
+        },
+        {
+          "tr": "Mistik Atış: Kavrayan Ok",
+          "en": "Arcane Shot: Grasping Arrow"
+        },
+        {
+          "tr": "Mistik Atış: Güdümlü Ok",
+          "en": "Arcane Shot: Seeking Arrow"
+        },
+        {
+          "tr": "Mistik Atış: Gölge Ok",
+          "en": "Arcane Shot: Shadow Arrow"
+        },
+        {
+          "tr": "Mistik Atış: Delici Ok",
+          "en": "Arcane Shot: Piercing Arrow"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Mistik Ok",
+        "en": "Arcane Arrow"
+      },
+      "toplam": 7
+    }
+  ]
 }

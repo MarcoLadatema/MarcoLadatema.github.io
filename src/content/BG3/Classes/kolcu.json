@@ -14,7 +14,7 @@
   "ikon": "/bg3/ikonlar/sınıflar/kolcu.png",
   "patchSürümü": "patch-8",
   "hitZarı": "d10",
-  "birincilYetenek": [
+  "birincilKabiliyet": [
     "çeviklik"
   ],
   "kurtarmaYeterlilikleri": [
@@ -30,8 +30,16 @@
     "tr": "Basit Silahlar, Savaş Silahları",
     "en": "Simple Weapons, Martial Weapons"
   },
-  "büyüYeteneği": "bilgelik",
+  "büyüKabiliyeti": "bilgelik",
   "altSınıfSeviyesi": 3,
+  "önerilenDağıtım": {
+    "güç": 12,
+    "çeviklik": 15,
+    "dayanıklılık": 13,
+    "zeka": 8,
+    "bilgelik": 14,
+    "karizma": 10
+  },
   "sıra": 8,
   "avantaj": {
     "tr": [

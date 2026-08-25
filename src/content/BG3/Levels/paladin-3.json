@@ -14,10 +14,27 @@
         "tr": "İçinde akan ilahi büyü seni hastalıklardan koruyor.",
         "en": "The divine magic flowing within you prevents disease from affecting you."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
   "büyüYuvaları": [
     3
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Kutsal Eller Kullanımları",
+        "en": "Lay on Hands Charge(s)"
+      },
+      "toplam": 3
+    },
+    {
+      "ad": {
+        "tr": "Düstur Aktarımı Kullanımı",
+        "en": "Channel Oath Charge"
+      },
+      "toplam": 1
+    }
   ]
 }

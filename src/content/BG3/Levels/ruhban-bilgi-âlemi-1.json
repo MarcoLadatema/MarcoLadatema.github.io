@@ -7,6 +7,30 @@
   "kazanımlar": [
     {
       "ad": {
+        "tr": "Emir",
+        "en": "Command"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa kaçmasını, yaklaşmasını, durmasını, yere düşmesini ya da silahını düşürmesini emredersin.",
+        "en": "Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Uyku",
+        "en": "Sleep"
+      },
+      "açıklama": {
+        "tr": "Yaratıkları büyülü bir uykuya sokarsın. Maksimum 24 can puanı olacak şekilde hedef seç.",
+        "en": "Put creatures into a magical slumber. Select targets up to a combined 24 hit points."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
         "tr": "2 yetenekte uzman ol",
         "en": "Gain expertise in 2 skills"
       },
@@ -14,8 +38,27 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yeterlilik"
+      "tür": "yeterlilik",
+      "seçenekler": [
+        {
+          "tr": "Mistik Kültür",
+          "en": "Arcana"
+        },
+        {
+          "tr": "Tarih Bilgisi",
+          "en": "History"
+        },
+        {
+          "tr": "Tabiat",
+          "en": "Nature"
+        },
+        {
+          "tr": "Din Kültürü",
+          "en": "Religion"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

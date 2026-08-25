@@ -1,0 +1,38 @@
+{
+  "ad": {
+    "tr": "Ağır Zırh Ustası",
+    "en": "Heavy Armour Master"
+  },
+  "adresParçası": {
+    "tr": "ağır-zırh-ustası",
+    "en": "heavy-armour-master"
+  },
+  "özet": {
+    "tr": "Kuvvet puanın maksimum 20 olacak şekilde 1 puan artar. Ağır zırh giyerken büyülü olmayan saldırılardan alacağın hasar 3 puan düşer.",
+    "en": "Your Strength increases by 1, to a maximum of 20. Incoming damage from non-magical attacks also decreases by 3 while you're wearing heavy armour."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/ağır-zırh-ustası.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "Ağır Zırh Yeterliliği",
+    "en": "Heavy Armour Proficiency"
+  },
+  "kabiliyetPuanıVerir": true,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [
+    {
+      "marifet": "ağır-zırhlı",
+      "bağ": "önkoşul"
+    }
+  ],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

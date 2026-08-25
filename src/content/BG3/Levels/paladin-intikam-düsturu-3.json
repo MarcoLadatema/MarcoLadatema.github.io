@@ -4,6 +4,56 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-intikam-düsturu",
   "seviye": 3,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Düşmanı Reddet",
+        "en": "Abjure Enemy"
+      },
+      "açıklama": {
+        "tr": "Bir düşmanı Korkutur. Kabiliyet Denemelerine ve Saldırı Zarlarına Dezavantaj alırlar ve hareket edemezler.",
+        "en": "Frighten an enemy. They'll have Disadvantage on Ability Checks and Attack Rolls, and they cannot move."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hasımlık Yemini",
+        "en": "Vow of Enmity"
+      },
+      "açıklama": {
+        "tr": "Bir düşmana karşı attığın Saldırı Zarlarına Avantaj kazanırsın.",
+        "en": "Gain Advantage on Attack Rolls against an enemy."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Felaket",
+        "en": "Bane"
+      },
+      "açıklama": {
+        "tr": "En fazla 3 yaratık Saldırı Zarlarına ve Kurtarma Atışlarına -1d4 ceza alır.",
+        "en": "Up to 3 creatures receive a -1d4 penalty to Attack Rolls and Saving Throws."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Avcının Damgası",
+        "en": "Hunter's Mark"
+      },
+      "açıklama": {
+        "tr": "Ona yaptığın her silahlı saldırıda fazladan 1d6 silah hasarı vermek için bir yaratığı avın olarak damgalarsın.",
+        "en": "Mark a creature as your quarry to deal an additional 1d6 weapon damage whenever you hit it with a weapon attack."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

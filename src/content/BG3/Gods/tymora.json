@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Tymora",
+    "en": "Tymora"
+  },
+  "adresParçası": {
+    "tr": "tymora",
+    "en": "tymora"
+  },
+  "özet": {
+    "tr": "Tymora şansın parlak yüzlü tanrıçasıdır. Yetenekle ve cesaretle kumar oynayanları ve maceraya çıkanları gözetir.",
+    "en": "Tymora is the bright-faced goddess of fortune, who favours those who gamble - and set out on adventure - with the utmost skill and daring."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/tymora.png",
+  "patchSürümü": "patch-8"
+}

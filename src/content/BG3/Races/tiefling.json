@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Tiefling",
+    "en": "Tiefling"
+  },
+  "adresParçası": {
+    "tr": "tiefling",
+    "en": "tiefling"
+  },
+  "özet": {
+    "tr": "Dokuz Cehennem şeytanlarının soyundan gelen tieflingler, Faerûn'un her yerinde kuşkuyla karşılanır. Neyse ki mistik kabiliyetleri onları hayatta tutuyor.",
+    "en": "Descended from devils of the Nine Hells, tieflings face constant suspicion in Faerûn. Thankfully, their arcane abilities make them natural survivors."
+  },
+  "ikon": "/bg3/ikonlar/ırklar/tiefling.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": null,
+  "hız": 9,
+  "boyut": "orta",
+  "karanlıkGörüş": 12,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Karagörü",
+        "en": "Darkvision"
+      },
+      "açıklama": {
+        "tr": "Karanlıkta 12 m uzaklığa kadar görebilirsin.",
+        "en": "You can see in the dark up to 12 m."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Şeytani Direnç",
+        "en": "Hellish Resistance"
+      },
+      "açıklama": {
+        "tr": "Ateş hasarına karşı dirençlisin, yalnızca yarı hasar alırsın.",
+        "en": "You have resistance to Fire damage, taking only half damage from it."
+      },
+      "seviye": 1
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

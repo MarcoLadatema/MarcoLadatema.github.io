@@ -1,0 +1,132 @@
+---
+import { getCollection, getEntry } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { marifetListesiYolu, marifetYolu, type KayıtAdresi } from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+import YorumBloğu from "./YorumBloğu.astro";
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+  marifet: KayıtAdresi;
+}
+
+const { dil, kimlik, marifet } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const kayıt = await getEntry("marifetler", marifet.kimlik);
+if (!kayıt) throw new Error(`Marifet kaydı bulunamadı: ${marifet.kimlik}`);
+const veri = kayıt.data;
+
+/**
+ * Künye yalnızca DOĞRU olan bayrakları gösterir. "Hayır" satırı bilgi
+ * taşımaz; kırk bir marifetin yirmi dokuzunda iki satır birden "Hayır"
+ * olurdu ve sayfa boş bir tabloya dönerdi.
+ */
+const künye = [
+  veri.kabiliyetPuanıVerir ? { etiket: r.marifetler.kabiliyetPuanıVerir } : null,
+  veri.tekrarlanabilir ? { etiket: r.marifetler.tekrarlanabilir } : null,
+].filter((satır) => satır !== null);
+
+const tümMarifetler = await getCollection("marifetler");
+const adres = (marifetKimliği: string): KayıtAdresi | null => {
+  const aday = tümMarifetler.find((kayıt) => kayıt.id === marifetKimliği);
+  return aday ? { kimlik: aday.id, adresParçası: aday.data.adresParçası } : null;
+};
+const adı = (marifetKimliği: string): string =>
+  tümMarifetler.find((kayıt) => kayıt.id === marifetKimliği)?.data.ad[dil] ?? marifetKimliği;
+
+/** Aile bağları türe göre gruplanır; her grubun kendi başlığı vardır. */
+const bağBaşlıkları = {
+  önkoşul: r.marifetler.önkoşul,
+  açar: r.marifetler.açar,
+  kardeş: r.marifetler.kardeş,
+} as const;
+
+const gruplar = (["önkoşul", "açar", "kardeş"] as const)
+  .map((bağ) => ({
+    başlık: bağBaşlıkları[bağ],
+    üyeler: veri.aile.filter((halka) => halka.bağ === bağ),
+  }))
+  .filter((grup) => grup.üyeler.length > 0);
+---
+
+<RehberDüzeni
+  başlık={`${veri.ad[dil]} — ${r.bg3.başlık}`}
+  dil={dil}
+  konum={{ tür: "marifet", kimlik, marifet }}
+  açıklama={veri.özet[dil]}
+>
+  <a class="rehber-üst-bağlantı" href={marifetListesiYolu(dil, kimlik)}>
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {r.marifetler.başlık}
+  </a>
+
+  <h1>{veri.ad[dil]}</h1>
+  <p class="rehber-giriş">{veri.özet[dil]}</p>
+
+  {
+    (künye.length > 0 || veri.gereklilikler[dil] !== "") && (
+      <dl class="künye">
+        {veri.gereklilikler[dil] !== "" && (
+          <div class="künye-satır">
+            <dt>{r.marifetler.gereklilikler}</dt>
+            <dd>{veri.gereklilikler[dil]}</dd>
+          </div>
+        )}
+        {künye.length > 0 && (
+          <div class="künye-satır">
+            <dt>{r.marifetler.özellikBaşlığı}</dt>
+            <dd>{künye.map((satır) => satır!.etiket).join(" · ")}</dd>
+          </div>
+        )}
+      </dl>
+    )
+  }
+
+  {
+    veri.seçimler.length > 0 && (
+      <section class="alt-kayıt-bölümü">
+        <h2>{r.marifetler.seçimler}</h2>
+        <dl class="künye">
+          {veri.seçimler.map((seçim) => (
+            <div class="künye-satır">
+              <dt>{seçim.ad[dil]}</dt>
+              <dd>{seçim.seçenekler.map((seçenek) => seçenek[dil]).join(", ")}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    )
+  }
+
+  <YorumBloğu dil={dil} avantaj={veri.avantaj} dezavantaj={veri.dezavantaj} />
+
+  {
+    gruplar.length > 0 && (
+      <section class="alt-kayıt-bölümü">
+        <h2>{r.marifetler.ilgiliMarifetler}</h2>
+        {gruplar.map((grup) => (
+          <section class="marifet-bağ-grubu">
+            <h3>{grup.başlık}</h3>
+            <ul class="kart-kılavuzu">
+              {grup.üyeler.map((halka) => {
+                const hedef = adres(halka.marifet.id);
+                return (
+                  hedef && (
+                    <li>
+                      <a class="içerik-kartı" href={marifetYolu(dil, kimlik, hedef)}>
+                        <span class="içerik-kartı-ad">{adı(halka.marifet.id)}</span>
+                      </a>
+                    </li>
+                  )
+                );
+              })}
+            </ul>
+          </section>
+        ))}
+      </section>
+    )
+  }
+</RehberDüzeni>

@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-ışık-âlemi",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Alev Sütunu",
+        "en": "Flame Strike"
+      },
+      "açıklama": {
+        "tr": "İlahi bir ateş sütunu, hakarete uğramış meleklerin gazabı gibi göklerden kükreyerek yağar.",
+        "en": "Make a pillar of divine fire roar down from the heavens like the wrath of affronted angels."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Yıkıcı Dalga",
+        "en": "Destructive Wave"
+      },
+      "açıklama": {
+        "tr": "İlahi ya da lanetli gök gürültüsünden bir şok dalgası yaratıp yakındaki yaratıklara hasar verir ve ihtimale bağlı olarak onları Düşürürsün.",
+        "en": "Create a shockwave of either divine or malevolent thunder that damages nearby creatures and possibly knocks them Prone."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

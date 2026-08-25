@@ -1,0 +1,50 @@
+{
+  "ad": {
+    "tr": "Atlet",
+    "en": "Athlete"
+  },
+  "adresParçası": {
+    "tr": "atlet",
+    "en": "athlete"
+  },
+  "özet": {
+    "tr": "Kuvvet ya da Çeviklik puanın maksimum 20 olacak şekilde 1 puan artar. Düştüğünde ayağa kalkmak daha az hareket harcar. Sıçrama mesafen de %50 artar.",
+    "en": "Your Strength or Dexterity increases by 1, to a maximum of 20. When you are Prone, standing up uses significantly less movement. Your Jump distance also increases by 50%."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/atlet.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": true,
+  "tekrarlanabilir": false,
+  "seçimler": [
+    {
+      "ad": {
+        "tr": "1 kabiliyet artır",
+        "en": "Increase 1 ability"
+      },
+      "seçenekler": [
+        {
+          "tr": "Kuvvet",
+          "en": "Strength"
+        },
+        {
+          "tr": "Çeviklik",
+          "en": "Dexterity"
+        }
+      ]
+    }
+  ],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

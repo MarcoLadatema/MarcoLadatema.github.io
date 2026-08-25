@@ -1,0 +1,79 @@
+{
+  "ad": {
+    "tr": "Duergar",
+    "en": "Duergar"
+  },
+  "adresParçası": {
+    "tr": "duergar",
+    "en": "duergar"
+  },
+  "özet": {
+    "tr": "Bir zamanlar mistik zihinyüzenler tarafından köleleştirilen duergarlar, acımasız bir pratiklikle özgürlüğe adapte oldular. Soğuk tavırları ve gizlilik yetenekleri tüm Karanlıkaltı'nda oldukça iyi bilinir.",
+    "en": "Once enslaved by the eldritch mind flayers, duergar adapted to freedom with harsh practicality. Their cold demeanours and gift of stealth are well-known throughout the Underdark."
+  },
+  "ikon": "/bg3/ikonlar/alt-ırklar/cüce-duergar.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": "cüce",
+  "hız": 7.5,
+  "boyut": "orta",
+  "karanlıkGörüş": 24,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Üstün Karagörü",
+        "en": "Superior Darkvision"
+      },
+      "açıklama": {
+        "tr": "Karanlıkta 24 m uzaklığa kadar görebilirsin.",
+        "en": "You can see in the dark up to 24 m."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Duergar Dayanıklılığı",
+        "en": "Duergar Resilience"
+      },
+      "açıklama": {
+        "tr": "İllüzyonlara ve Cezbedilmeye ya da Felç Olma durumlarına karşı attığın Kurtarma Atışlarında Avantaj kazanırsın.",
+        "en": "You have Advantage on Saving Throws against illusions and against being Charmed or Paralysed."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Büyüt",
+        "en": "Enlarge"
+      },
+      "açıklama": {
+        "tr": "Daha kuvvetli olmak için boyutunu büyütürsün.",
+        "en": "Grow in size to become stronger."
+      },
+      "seviye": 3
+    },
+    {
+      "ad": {
+        "tr": "Görünmezlik",
+        "en": "Invisibility"
+      },
+      "açıklama": {
+        "tr": "Görünmez olursun.",
+        "en": "Become Invisible."
+      },
+      "seviye": 5
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

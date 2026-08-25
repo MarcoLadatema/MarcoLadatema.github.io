@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Garl Parlakaltın",
+    "en": "Garl Glittergold"
+  },
+  "adresParçası": {
+    "tr": "garl-parlakaltın",
+    "en": "garl-glittergold"
+  },
+  "özet": {
+    "tr": "Uyanık Koruyucu, gnom tanrılarının kralıdır ve mizah, mücevher zanaatı, koruma ve düzenbazlığın ilahıdır.",
+    "en": "The Watchful Protector is the king of gnomish gods - a deity of humour, gem-cutting, protection, and trickery."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/garl-parlakaltın.png",
+  "patchSürümü": "patch-8"
+}

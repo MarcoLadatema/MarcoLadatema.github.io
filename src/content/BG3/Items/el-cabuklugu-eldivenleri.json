@@ -24,7 +24,7 @@
     "tr": "Faz 2'de oyun verisinden doldurulacak.",
     "en": "To be filled from game data in Phase 2."
   },
-  "koşullar": {
+  "gereklilikler": {
     "tr": "Yok",
     "en": "None"
   },
@@ -37,11 +37,11 @@
   ],
   "ilişkiler": [
     {
-      "tür": "feat",
-      "kimlik": "yetenek-gelistirme",
+      "tür": "marifet",
+      "kimlik": "kabiliyet-artırımı",
       "ilişkiTürü": "alternatif",
       "açıklama": {
-        "tr": "Çeviklik puanı bu eldivenden geldiğinde feat başka bir yeteneğe ayrılabilir.",
+        "tr": "Çeviklik puanı bu eldivenden geldiğinde marifet başka bir kabiliyete ayrılabilir.",
         "en": "When Dexterity comes from these gloves, the feat can go to another ability."
       }
     }

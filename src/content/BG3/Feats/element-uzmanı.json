@@ -1,0 +1,62 @@
+{
+  "ad": {
+    "tr": "Element Uzmanı",
+    "en": "Elemental Adept"
+  },
+  "adresParçası": {
+    "tr": "element-uzmanı",
+    "en": "elemental-adept"
+  },
+  "özet": {
+    "tr": "Büyülerin ve saldırıların, seçtiğin bir hasar türünün Direncini görmezden gelir. O hasar türünde büyüler yaptığında zar sonucun 1 gelemez.",
+    "en": "Your spells and attacks ignore Resistance to a damage type of your choice. When you cast spells of that type, you cannot roll a 1."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/element-uzmanı.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": true,
+  "seçimler": [
+    {
+      "ad": {
+        "tr": "1 özellik seç",
+        "en": "Choose 1 feature"
+      },
+      "seçenekler": [
+        {
+          "tr": "Element Uzmanı: Asit",
+          "en": "Elemental Adept: Acid"
+        },
+        {
+          "tr": "Element Uzmanı: Soğuk",
+          "en": "Elemental Adept: Cold"
+        },
+        {
+          "tr": "Element Uzmanı: Ateş",
+          "en": "Elemental Adept: Fire"
+        },
+        {
+          "tr": "Element Uzmanı: Yıldırım",
+          "en": "Elemental Adept: Lightning"
+        },
+        {
+          "tr": "Element Uzmanı: Ses",
+          "en": "Elemental Adept: Thunder"
+        }
+      ]
+    }
+  ],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

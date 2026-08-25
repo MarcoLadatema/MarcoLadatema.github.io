@@ -1,0 +1,151 @@
+{
+  "ad": {
+    "tr": "Büyü Acemisi: Ruhban",
+    "en": "Magic Initiate: Cleric"
+  },
+  "adresParçası": {
+    "tr": "büyü-acemisi-ruhban",
+    "en": "magic-initiate-cleric"
+  },
+  "özet": {
+    "tr": "Ruhban büyü listesinden iki Bazbüyü ve bir adet 1. Seviye büyü öğrenirsin. 1. Seviye büyüyü her Uzun Dinlenme başına bir kez yapabilirsin. Bu 3 büyü için Büyü Kullanma Etkeni İrfandır.",
+    "en": "You learn 2 cantrips and a Level 1 spell from the cleric spell list. You can cast the Level 1 spell once per Long Rest. Your Spellcasting Ability for all 3 spells is Wisdom."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/büyü-acemisi-ruhban.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [
+    {
+      "ad": {
+        "tr": "2 bazbüyü seç",
+        "en": "Choose 2 cantrips"
+      },
+      "seçenekler": [
+        {
+          "tr": "Silah Muhafazası",
+          "en": "Blade Ward"
+        },
+        {
+          "tr": "Patlayan Sinirler",
+          "en": "Bursting Sinew"
+        },
+        {
+          "tr": "Rehberlik",
+          "en": "Guidance"
+        },
+        {
+          "tr": "Işık",
+          "en": "Light"
+        },
+        {
+          "tr": "Alev Yarat",
+          "en": "Produce Flame"
+        },
+        {
+          "tr": "Direnç",
+          "en": "Resistance"
+        },
+        {
+          "tr": "Kutsal Alev",
+          "en": "Sacred Flame"
+        },
+        {
+          "tr": "Gözbağı",
+          "en": "Thaumaturgy"
+        },
+        {
+          "tr": "Ölülerin Çağrısı",
+          "en": "Toll the Dead"
+        }
+      ]
+    },
+    {
+      "ad": {
+        "tr": "1 büyü seç",
+        "en": "Choose 1 spell"
+      },
+      "seçenekler": [
+        {
+          "tr": "Yaraları İyileştir",
+          "en": "Cure Wounds"
+        },
+        {
+          "tr": "İlahi Sille",
+          "en": "Guiding Bolt"
+        },
+        {
+          "tr": "İyileştirici Söz",
+          "en": "Healing Word"
+        },
+        {
+          "tr": "Yara Aç",
+          "en": "Inflict Wounds"
+        },
+        {
+          "tr": "İnanç Kalkanı",
+          "en": "Shield of Faith"
+        },
+        {
+          "tr": "Felaket",
+          "en": "Bane"
+        },
+        {
+          "tr": "Kutsama",
+          "en": "Bless"
+        },
+        {
+          "tr": "Emir",
+          "en": "Command"
+        },
+        {
+          "tr": "Su Yarat veya Yok Et",
+          "en": "Create or Destroy Water"
+        },
+        {
+          "tr": "İyiden ve Kötüden Koruma",
+          "en": "Protection from Evil and Good"
+        },
+        {
+          "tr": "Barınak",
+          "en": "Sanctuary"
+        }
+      ]
+    }
+  ],
+  "aile": [
+    {
+      "marifet": "büyü-acemisi-büyücü",
+      "bağ": "kardeş"
+    },
+    {
+      "marifet": "büyü-acemisi-druid",
+      "bağ": "kardeş"
+    },
+    {
+      "marifet": "büyü-acemisi-ozan",
+      "bağ": "kardeş"
+    },
+    {
+      "marifet": "büyü-acemisi-sehhar",
+      "bağ": "kardeş"
+    },
+    {
+      "marifet": "büyü-acemisi-sihirbaz",
+      "bağ": "kardeş"
+    }
+  ],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

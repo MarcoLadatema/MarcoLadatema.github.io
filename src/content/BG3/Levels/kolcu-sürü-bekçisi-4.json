@@ -4,6 +4,33 @@
   "sınıf": "kolcu",
   "altSınıf": "kolcu-sürü-bekçisi",
   "seviye": 4,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "1 özelliği değiştir",
+        "en": "Replace 1 feature"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Arı Lejyonu",
+          "en": "Legion of Bees"
+        },
+        {
+          "tr": "Denizanası Sürüsü",
+          "en": "Cloud of Jellyfish"
+        },
+        {
+          "tr": "Güve Sürüsü",
+          "en": "Flurry of Moths"
+        }
+      ]
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

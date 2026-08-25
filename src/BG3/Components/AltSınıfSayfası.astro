@@ -41,11 +41,11 @@ if (!üstKayıt) throw new Error(`Alt sınıfın sınıfı bulunamadı: ${sını
   <p class="rehber-giriş">{veri.özet[dil]}</p>
 
   {
-    veri.büyüYeteneği !== null && (
+    veri.büyüKabiliyeti !== null && (
       <dl class="künye">
         <div class="künye-satır">
-          <dt>{r.sınıflar.büyüYeteneği}</dt>
-          <dd>{r.yetenekler[veri.büyüYeteneği]}</dd>
+          <dt>{r.sınıflar.büyüKabiliyeti}</dt>
+          <dd>{r.kabiliyetler[veri.büyüKabiliyeti]}</dd>
         </div>
       </dl>
     )
@@ -55,6 +55,7 @@ if (!üstKayıt) throw new Error(`Alt sınıfın sınıfı bulunamadı: ${sını
 
   <SeviyeTablosu
     dil={dil}
+    rehberKimliği={kimlik}
     sınıfKimliği={sınıf.kimlik}
     altSınıfKimliği={altSınıf.kimlik}
     altSınıfSeviyesi={üstKayıt.data.altSınıfSeviyesi}

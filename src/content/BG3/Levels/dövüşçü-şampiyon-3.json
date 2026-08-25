@@ -14,8 +14,10 @@
         "tr": "Saldırırken Kritik Vuruş yapman için gereken Zar sonucu 1 azalır. Bu etki birikebilir.",
         "en": "The number you need to roll a Critical Hit while attacking is reduced by 1. This effect can stack."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

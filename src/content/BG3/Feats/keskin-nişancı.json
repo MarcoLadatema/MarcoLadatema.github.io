@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Keskin Nişancı",
+    "en": "Sharpshooter"
+  },
+  "adresParçası": {
+    "tr": "keskin-nişancı",
+    "en": "sharpshooter"
+  },
+  "özet": {
+    "tr": "Menzilli silah saldırıların Yüksek Zemin Kurallarından ceza almaz. Yeterli olduğun silahlarla yaptığın menzilli silah saldırıların Saldırı Zarlarına -5 ceza alır ama ekstra 10 hasar verir. (Bu özelliği açıp kapatabilirsin.)",
+    "en": "Your ranged weapon attacks do not receive penalties from High Ground Rules. Ranged weapon attacks with weapons you are Proficient with have a -5 penalty to their Attack Roll, but deal an additional 10 damage. (You can toggle this on or off.)"
+  },
+  "ikon": "/bg3/ikonlar/marifetler/keskin-nişancı.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

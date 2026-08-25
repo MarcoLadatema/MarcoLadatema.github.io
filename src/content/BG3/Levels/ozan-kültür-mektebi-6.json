@@ -14,8 +14,207 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Ölü Hareketlendir",
+          "en": "Animate Dead"
+        },
+        {
+          "tr": "Zindelik Bekçisi",
+          "en": "Warden of Vitality"
+        },
+        {
+          "tr": "Yıldırım Çağır",
+          "en": "Call Lightning"
+        },
+        {
+          "tr": "Karşı Büyü",
+          "en": "Counterspell"
+        },
+        {
+          "tr": "Seferci Gömleği",
+          "en": "Crusader's Mantle"
+        },
+        {
+          "tr": "Gün Işığı",
+          "en": "Daylight"
+        },
+        {
+          "tr": "Ateş Topu",
+          "en": "Fireball"
+        },
+        {
+          "tr": "Uçuş Bahşet",
+          "en": "Grant Flight"
+        },
+        {
+          "tr": "Gaz Formu",
+          "en": "Gaseous Form"
+        },
+        {
+          "tr": "İvmelen",
+          "en": "Haste"
+        },
+        {
+          "tr": "Hadar'ın Açlığı",
+          "en": "Hunger of Hadar"
+        },
+        {
+          "tr": "Yıldırım Oku",
+          "en": "Lightning Bolt"
+        },
+        {
+          "tr": "Kitle İyileştirici Söz",
+          "en": "Mass Healing Word"
+        },
+        {
+          "tr": "Lanet Kaldır",
+          "en": "Remove Curse"
+        },
+        {
+          "tr": "Diriltme",
+          "en": "Revivify"
+        },
+        {
+          "tr": "Sulusepken Fırtınası",
+          "en": "Sleet Storm"
+        },
+        {
+          "tr": "Yavaşlat",
+          "en": "Slow"
+        },
+        {
+          "tr": "Ruh Muhafızlar",
+          "en": "Spirit Guardians"
+        },
+        {
+          "tr": "Vampir Dokunuşu",
+          "en": "Vampiric Touch"
+        },
+        {
+          "tr": "Mistik Kilit",
+          "en": "Arcane Lock"
+        },
+        {
+          "tr": "Bulanıklaşma",
+          "en": "Blur"
+        },
+        {
+          "tr": "Karanlık",
+          "en": "Darkness"
+        },
+        {
+          "tr": "Karagörü",
+          "en": "Darkvision"
+        },
+        {
+          "tr": "Sis Sıçraması",
+          "en": "Misty Step"
+        },
+        {
+          "tr": "İz Bırakmadan Geç",
+          "en": "Pass Without Trace"
+        },
+        {
+          "tr": "Zayıflatma Işını",
+          "en": "Ray of Enfeeblement"
+        },
+        {
+          "tr": "Kavurucu Işın",
+          "en": "Scorching Ray"
+        },
+        {
+          "tr": "Kazık Çıkar",
+          "en": "Spike Growth"
+        },
+        {
+          "tr": "Ruhani Silah",
+          "en": "Spiritual Weapon"
+        },
+        {
+          "tr": "Ağ",
+          "en": "Web"
+        },
+        {
+          "tr": "Agathys Zırhı",
+          "en": "Armour of Agathys"
+        },
+        {
+          "tr": "Kutsama",
+          "en": "Bless"
+        },
+        {
+          "tr": "Kromatik Küre",
+          "en": "Chromatic Orb"
+        },
+        {
+          "tr": "Emir",
+          "en": "Command"
+        },
+        {
+          "tr": "Sarmaştır",
+          "en": "Entangle"
+        },
+        {
+          "tr": "Suni Yaşam",
+          "en": "False Life"
+        },
+        {
+          "tr": "İlahi Sille",
+          "en": "Guiding Bolt"
+        },
+        {
+          "tr": "Şeytani Sitem",
+          "en": "Hellish Rebuke"
+        },
+        {
+          "tr": "Nazar",
+          "en": "Hex"
+        },
+        {
+          "tr": "Avcının Damgası",
+          "en": "Hunter's Mark"
+        },
+        {
+          "tr": "Buz Hançeri",
+          "en": "Ice Knife"
+        },
+        {
+          "tr": "Büyü Okları",
+          "en": "Magic Missile"
+        },
+        {
+          "tr": "Barınak",
+          "en": "Sanctuary"
+        },
+        {
+          "tr": "Gök Gürültülü Çarpma",
+          "en": "Thunderous Smite"
+        },
+        {
+          "tr": "Kemik Ürpert",
+          "en": "Bone Chill"
+        },
+        {
+          "tr": "Mistik Patlama",
+          "en": "Eldritch Blast"
+        },
+        {
+          "tr": "Alev Oku",
+          "en": "Fire Bolt"
+        },
+        {
+          "tr": "Dondurma Işını",
+          "en": "Ray of Frost"
+        },
+        {
+          "tr": "Kutsal Alev",
+          "en": "Sacred Flame"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

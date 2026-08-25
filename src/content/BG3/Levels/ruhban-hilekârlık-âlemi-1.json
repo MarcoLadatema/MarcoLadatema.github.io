@@ -4,6 +4,44 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-hilekârlık-âlemi",
   "seviye": 1,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Düzenbazın Lütfu",
+        "en": "Blessing of the Trickster"
+      },
+      "açıklama": {
+        "tr": "Başka bir yaratığa Gizlilik Denemelerinde Avantaj sağlarsın.",
+        "en": "Grant another creature Advantage on Stealth Checks."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kişi Cezbet",
+        "en": "Charm Person"
+      },
+      "açıklama": {
+        "tr": "Bir insansıyı Cezbedip sana saldırmasını önlersin. Diyalog sırasında Karizma Denemelerine Avantaj kazanırsın.",
+        "en": "Charm a humanoid to prevent it from attacking you. You gain Advantage on Charisma Checks in dialogue."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kılık Değiştir",
+        "en": "Disguise Self"
+      },
+      "açıklama": {
+        "tr": "Görünüşünün tüm yönlerini büyülü bir şekilde değiştirirsin.",
+        "en": "Magically change all aspects of your appearance."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

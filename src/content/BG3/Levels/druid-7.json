@@ -4,11 +4,145 @@
   "sınıf": "druid",
   "altSınıf": null,
   "seviye": 7,
-  "kazanımlar": [],
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Viran",
+        "en": "Blight"
+      },
+      "açıklama": {
+        "tr": "Bitkiler bu büyüden maksimum hasar alırlar ve bu büyüye karşı yaptıkları Kurtarma Atışına Dezavantajlıdırlar.",
+        "en": "Plants take maximum damage from this spell, and have Disadvantage on the Saving Throw against it."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Afallama",
+        "en": "Confusion"
+      },
+      "açıklama": {
+        "tr": "Bir grup yaratığı Afallatarak rastgele saldırmalarına, amaçsızca dolanmalarına ve sersemlik içinde turlarını atlamalarına neden olursun.",
+        "en": "Confuse a group of creatures, causing them to attack at random, wander around aimlessly, and occasionally skip turns in the stupor."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Küçük Elemental Çağır",
+        "en": "Conjure Minor Elemental"
+      },
+      "açıklama": {
+        "tr": "Senin yanında savaşması için bir küçük elemental çağırırsın.",
+        "en": "Conjure a minor elemental to fight alongside you."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Orman Varlığı Çağır",
+        "en": "Conjure Woodland Being"
+      },
+      "açıklama": {
+        "tr": "Senin yanında savaşması için bir dryad çağırırsın. Tabiatın Adımını kullanabilir, düşmanları sarmaşıklara Dolandırabilir ve bir kara dal Çağırabilir.",
+        "en": "Conjure a dryad to fight alongside you. She can use Nature's Step, Entangle enemies, and Summon a wood woad."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hayvana Hükmet",
+        "en": "Dominate Beast"
+      },
+      "açıklama": {
+        "tr": "Bir hayvanın yanında savaşmasını sağlarsın. Hayvan her hasar aldığında senin hâkimiyetine karşı İrfan Kurtarma Atışı yapar.",
+        "en": "Make a beast fight alongside you. Every time the beast takes damage, it makes a Wisdom Saving Throw against your domination."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hareket Serbestliği",
+        "en": "Freedom of Movement"
+      },
+      "açıklama": {
+        "tr": "Bir müttefikini Sersemlikten çıkarırsın. Zorlu Arazi onu yavaşlatamaz ve büyüyle Felç Edilemez ya da Zapt Edilemez.",
+        "en": "Snap an ally out of any Stun. Difficult Terrain can't slow them down, and they can't be magically Paralysed or Restrained."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kavrayan Sarmaşık",
+        "en": "Grasping Vine"
+      },
+      "açıklama": {
+        "tr": "Yaratıkları kendine doğru sürükleyebilen dev bir sarmaşık çağırırsın.",
+        "en": "Summon a giant vine capable of dragging creatures toward itself."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Buz Fırtınası",
+        "en": "Ice Storm"
+      },
+      "açıklama": {
+        "tr": "Gökyüzünden dolu ve buz fırtınası püskürtürsün, yeri kaplarsın ve menzil içindeki tüm nesnelere ve yaratıklara hasar verirsin.",
+        "en": "Impel a storm of hail and ice to crash from the sky, covering the ground and striking all objects and creatures within range."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Şekil Değiştir",
+        "en": "Polymorph"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı zararsız bir koyuna dönüştürürsün.",
+        "en": "Transform a creature into a harmless sheep."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Taşten",
+        "en": "Stoneskin"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığın etini taş kadar sert yaparsın. Tüm büyülü olmayan Ezme, Delme ve Kesme hasarlarından yarı hasar alır.",
+        "en": "Turn a creature's flesh hard as stone. It takes only half the damage of all non-magical Bludgeoning, Piercing, and Slashing damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ateş Duvarı",
+        "en": "Wall of Fire"
+      },
+      "açıklama": {
+        "tr": "Çok yaklaşan herkesi yakan, alaz alaz yanan bir ateş duvarı yaratırsın.",
+        "en": "Create a blazing wall of fire, burning anyone who dares stand too close."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
   "büyüYuvaları": [
     4,
     3,
     3,
     1
-  ]
+  ],
+  "kaynaklar": null
 }

@@ -4,6 +4,40 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-harp-âlemi",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Alev Sütunu",
+        "en": "Flame Strike"
+      },
+      "açıklama": {
+        "tr": "İlahi bir ateş sütunu, hakarete uğramış meleklerin gazabı gibi göklerden kükreyerek yağar.",
+        "en": "Make a pillar of divine fire roar down from the heavens like the wrath of affronted angels."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Canavar Sabitle",
+        "en": "Hold Monster"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı Felç Eder. Yaratık hareket edemez, aksiyon alamaz ya da reaksiyon veremez. 3 m içindeki saldırılar her zaman Kritik Vuruşa neden olur.",
+        "en": "Paralyse a creature. It can't move, act or react. Attacks from within 3 m are always Critical Hits."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Savaş Ruhbanı Ekstra Saldırı Şarjı",
+        "en": "War Priest Extra Attack Charge(s)"
+      },
+      "toplam": 5
+    }
+  ]
 }

@@ -1,0 +1,563 @@
+{
+  "ad": {
+    "tr": "Şarlatan",
+    "en": "Charlatan"
+  },
+  "adresParçası": {
+    "tr": "şarlatan",
+    "en": "charlatan"
+  },
+  "özet": {
+    "tr": "Manipülasyon konusunda uzmansın, mübalağaya meyillisin ve bundan çıkar sağlamaktan hoşlanıyorsun. Gerçeği kırılıncaya kadar bükmek ve müttefiklerini birbirine düşürmek, seyahatlerin sırasında sana büyük başarılar kazandırır.",
+    "en": "You're an expert in manipulation, prone to exaggeration and more than happy to profit from it. Bending the truth and turning allies against each other will lead to greater success down the road."
+  },
+  "ikon": "/bg3/ikonlar/geçmişler/şarlatan.png",
+  "patchSürümü": "patch-8",
+  "yetenekYeterlilikleri": [
+    "aldatma",
+    "el-çabukluğu"
+  ],
+  "ilhamHedefleri": [
+    {
+      "ad": {
+        "tr": "Esnek Diplomasi",
+        "en": "Flexible Diplomacy"
+      },
+      "açıklama": {
+        "tr": "Lae'zel'ı serbest bırakmaya ikna ettikten sonra tieflinglere ihanet et.",
+        "en": "Betray the tieflings after convincing them to free Lae'zel."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Yolunu Hileyle Aç",
+        "en": "Cheese Your Way Through"
+      },
+      "açıklama": {
+        "tr": "Haydutları konuşarak ikna et ve şapele gir.",
+        "en": "Talk your way past the bandits and enter the chapel."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Alkollü",
+        "en": "Spiked"
+      },
+      "açıklama": {
+        "tr": "Goblin kampındaki biraya zehir kat.",
+        "en": "Poison the beer in the goblin camp."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Ayna Ustası",
+        "en": "Mirror Master"
+      },
+      "açıklama": {
+        "tr": "Thay kilerindeki büyülü aynayı kandır.",
+        "en": "Trick the magic mirror in the Thayan cellar."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Çok Önemli Parazit",
+        "en": "Very Important Parasite"
+      },
+      "açıklama": {
+        "tr": "Goblin kampındaki muhafızlardan birini kandır.",
+        "en": "Deceive any of the guards in the goblin camp."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Daha İyi Bir Teklif",
+        "en": "A Better Offer"
+      },
+      "açıklama": {
+        "tr": "Çukur örümceklerini goblinlere saldırmaya ikna et.",
+        "en": "Convince the pit spiders to attack the goblins."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Her Şey Kâr İçin",
+        "en": "Anything for a Profit"
+      },
+      "açıklama": {
+        "tr": "Kemikkıran'dan ayak parmağı yüzüğünü yakalanmadan çal.",
+        "en": "Steal the toe ring from Crusher without getting caught."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Şeytanın Avukatı",
+        "en": "Devil's Advocate"
+      },
+      "açıklama": {
+        "tr": "Dikkat çekmeden ölü zihinyüzeni sorguya çek.",
+        "en": "Interrogate the dead mind flayer without drawing suspicion."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Yalnızca Geçiyordum",
+        "en": "Just Passing Through"
+      },
+      "açıklama": {
+        "tr": "Ay Sığınağı'ndaki goblinleri kandır.",
+        "en": "Trick the goblins in Moonhaven."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Bizden Biri",
+        "en": "One of Us"
+      },
+      "açıklama": {
+        "tr": "Kocakarının kölelerinden barışçıl bir şekilde geçmek için kocakarının maskesini kullan.",
+        "en": "Use the hag's mask to peacefully bypass her thralls."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Örgütlenmenin Önemi",
+        "en": "The Importance of Networking"
+      },
+      "açıklama": {
+        "tr": "Zhentarim sığınağına kişileri ikna ederek gir.",
+        "en": "Talk your way into the Zhentarim hideout."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Savaş Çığırtkanı",
+        "en": "Warmonger"
+      },
+      "açıklama": {
+        "tr": "Glut'un darbe yapmasını sağla ve bir taraf seç.",
+        "en": "Cause Glut to stage a coup - then pick a side."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Tatlı Dil Yılanı Deliğinden Çıkarır",
+        "en": "Silver Blades, Silver Tongue"
+      },
+      "açıklama": {
+        "tr": "Kith'rak Voss'u şiddete yönelmeden gitmeye ikna et.",
+        "en": "Convince Kith'rak Voss to leave without violence."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Herkesin Dostu",
+        "en": "A Friend to All"
+      },
+      "açıklama": {
+        "tr": "Sal devriyesine yalan söyleyerek Zalimocak'a savaşmadan eriş.",
+        "en": "Gain access to Grymforge peacefully by lying to the raft patrol."
+      },
+      "act": "act1",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Fareli Köyün Kavalcısı",
+        "en": "Pied Piper"
+      },
+      "açıklama": {
+        "tr": "Gnolleri, kurtulmaları veya hizmet etmeye devam etmeleri için başarılı bir şekilde etkile.",
+        "en": "Successfully influence the gnolls, either to break free or continue being subservient."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "İlk Seferim Değil",
+        "en": "Not My First Time"
+      },
+      "açıklama": {
+        "tr": "Jaheira'yla konuşurken doğruluk serumuna diren.",
+        "en": "Resist the truth serum when talking to Jaheira."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "İribaş Dayanışması",
+        "en": "Tadpole Solidarity"
+      },
+      "açıklama": {
+        "tr": "Marcus'un planına uy.",
+        "en": "Go along with Marcus' plan."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Merak Etmeyin, İznim Var",
+        "en": "Not to Worry, I Have a Permit"
+      },
+      "açıklama": {
+        "tr": "Ay Doğumu mahkûmlarıyla olan konuşmalarının ters tepmesinden kaçın.",
+        "en": "Evade repercussions when speaking to the Moonrise prisoners."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Rahat Vicdan",
+        "en": "Clear Conscience"
+      },
+      "açıklama": {
+        "tr": "Goblinler'in kaderi hakkında Z'rell'e başarılı şekilde yalan söyle.",
+        "en": "Successfully lie to Z'rell about the fate of the goblins."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Tahtayı Karıştırmak",
+        "en": "Shuffling the Board"
+      },
+      "açıklama": {
+        "tr": "Kargı Tahtası oyununda şike yap.",
+        "en": "Rig the game of lanceboard."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Yalancı Birine Her zaman Güven",
+        "en": "Always Trust a Dishonest Person"
+      },
+      "açıklama": {
+        "tr": "Marcus'u Arpçılar'a ifşala.",
+        "en": "Expose Marcus to the Harpers."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Kişi Kendinden Bilir İşi",
+        "en": "Takes One to Know One"
+      },
+      "açıklama": {
+        "tr": "Vergi tahsildarının altın zırhını çıkararak gerçek formunu ortaya çıkar.",
+        "en": "Expose the true form of the toll collector by removing all her gold armour."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Küçük Beyaz Yalanlar",
+        "en": "Little White Lies"
+      },
+      "açıklama": {
+        "tr": "Arabella'ya ailesinin kaderi hakkında yalan söyle.",
+        "en": "Lie to Arabella about the fate of her parents."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Müşterilerini Tanımak",
+        "en": "Know thy Clientele"
+      },
+      "açıklama": {
+        "tr": "Z'rell'i, Saltık'tan aldığı hediyeleri göstermeye teşvik et.",
+        "en": "Instigate Z'rell into showing off her gifts from the Absolute."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Ticaretin Hileleri",
+        "en": "Tricks of the Trade"
+      },
+      "açıklama": {
+        "tr": "Başarılı bir şekilde bira bardaklarından içiyormuş gibi yap.",
+        "en": "Successfully pretend to drink from the steins of ale."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Ahlaki Açıdan Şüpheli",
+        "en": "Morally Grey"
+      },
+      "açıklama": {
+        "tr": "Ay Doğumu veya Son Işık'ın güvenine ihanet et.",
+        "en": "Betray the trust of Moonrise or Last Light."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Şeytan Ayrıntıda Gizlidir",
+        "en": "The Devil's in the Details"
+      },
+      "açıklama": {
+        "tr": "Orthon'un Raphael'le yaptığı sözleşmedeki yarı gerçeği açığa çıkar.",
+        "en": "Expose a half-truth in the orthon's contract with Raphael."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Dolaptaki Ayıcıklar",
+        "en": "Stuffed Bears in the Closet"
+      },
+      "açıklama": {
+        "tr": "Tüccara şantaj yap",
+        "en": "Blackmail the merchant."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Dürüst Birine Asla Güvenme",
+        "en": "Never Trust an Honest Person"
+      },
+      "açıklama": {
+        "tr": "Yalan söyleyerek büyük ahıra gir.",
+        "en": "Lie to make your way into the big barn."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Her Şey Satılıktır",
+        "en": "Nothing's Not for Sale"
+      },
+      "açıklama": {
+        "tr": "Alazlı Yumruk levazım subayını, seninle ticaret yapmaya ikna et.",
+        "en": "Convince the Flaming Fist quartermaster to trade with you."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Lavanta ve Kekik İzleri",
+        "en": "Seams of Lavender and Thyme"
+      },
+      "açıklama": {
+        "tr": "Hile hurdayla Sirk'e gir.",
+        "en": "Deceive your way into the circus."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Tereciye Tere Satmak",
+        "en": "Cheating the Cheater"
+      },
+      "açıklama": {
+        "tr": "Cinin numarasının kaynağını bul ve al.",
+        "en": "Find the source of the genie's trick and take it."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Alçak Yerlerdeki Arkadaşlar",
+        "en": "Friends in Low Places"
+      },
+      "açıklama": {
+        "tr": "Mahzenaltı'na Tusgront üzerinden erişim kazan.",
+        "en": "Gain access to the Undercellar through Tusgront."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Dost Bir Hikâye Anlatıcıyı Kurtarmak",
+        "en": "Saving a Fellow Tale-Spinner"
+      },
+      "açıklama": {
+        "tr": "Volo'yu zamansız ölümden kurtar.",
+        "en": "Save Volo from an untimely death."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Mezar Arayıcı",
+        "en": "Grave Prospector"
+      },
+      "açıklama": {
+        "tr": "Bugthimble'dan mezar altınlarını al.",
+        "en": "Retrieve the grave's gold from Bugthimble."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "O Kadar Hatasız Değilmiş",
+        "en": "Not so Infallible After All"
+      },
+      "açıklama": {
+        "tr": "Bir Çelikkolcu tarafından tutuklanmaktan kaçın.",
+        "en": "Evade being arrested by a Steel Watcher."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Sapasağlam Şahit",
+        "en": "Rock-Solid Alibi"
+      },
+      "açıklama": {
+        "tr": "Alazlı Yumruk'u, Ejder Kayası'na girmene izin vermeye ikna et.",
+        "en": "Manage to convince the Flaming Fist to let you into Wyrm's Rock."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Tatlı Dil Tüm Anahtarlardan İyidir.",
+        "en": "Silver-Tongue's Better Than Any Key"
+      },
+      "açıklama": {
+        "tr": "Avery'nin Atölyesi'ne gir.",
+        "en": "Gain access to Avery's workshop."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Ticaretin Faydaları",
+        "en": "Perks of the Trade"
+      },
+      "açıklama": {
+        "tr": "Elfşarkısı Meyhanesi'ndeki odan için indirim kazan.",
+        "en": "Obtain a rebate for your room at the Elfsong Tavern."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Yaptıklarım Haberlerde Çok Abartılmış",
+        "en": "The News of My Deeds Was Greatly Exaggerated"
+      },
+      "açıklama": {
+        "tr": "Baldur'un Sesi'nin baskı makinesini boz.",
+        "en": "Rig the Baldur's Mouth printing press."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Kanatlı Altın İblisi",
+        "en": "Winged Serpent of Gold"
+      },
+      "açıklama": {
+        "tr": "Dokuz Parmak'a karşı Zhentarimin tarafını tut.",
+        "en": "Side with the Zhentarim against Nine-Fingers."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Sözünün Eri Kadın",
+        "en": "Woman of Her Word"
+      },
+      "açıklama": {
+        "tr": "Zhentarime karşı Dokuz Parmak'ın tarafını tut",
+        "en": "Side with the Nine-Fingers against the Zhentarim."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Yalancı Birine Her zaman Güven",
+        "en": "Always Trust a Dishonest Person"
+      },
+      "açıklama": {
+        "tr": "Yeni kurduğun bir ittifaka ihanet et.",
+        "en": "Betray a recently forged alliance."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Acımasız",
+        "en": "Merciless"
+      },
+      "açıklama": {
+        "tr": "Flind'i kendini yemeye ikna et.",
+        "en": "Manipulate the Flind into eating itself."
+      },
+      "act": "uygulanmamış",
+      "tecrübePuanı": 30
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Arbalet Uzmanı",
+    "en": "Crossbow Expert"
+  },
+  "adresParçası": {
+    "tr": "arbalet-uzmanı",
+    "en": "crossbow-expert"
+  },
+  "özet": {
+    "tr": "Yakın dövüş menzili içinde arbalet saldırısı yaptığında Saldırı Zarı Dezavantaj almaz. Delici Atışın aynı zamanda iki katı süre Açık Yaraya neden olur.",
+    "en": "When you make crossbow attacks within melee range, the Attack Rolls do not have Disadvantage. Your Piercing Shot also inflicts Gaping Wounds for twice as long."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/arbalet-uzmanı.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

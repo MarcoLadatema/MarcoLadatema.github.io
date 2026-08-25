@@ -20,14 +20,14 @@
       "seviye": 12
     }
   ],
-  "ırk": "cuce",
+  "ırk": "cüce",
   "geçmiş": "asker",
   "anahtarEşyalar": [
     "el-cabuklugu-eldivenleri"
   ],
-  "anahtarFeatler": [
-    "agir-silah-ustasi",
-    "yetenek-gelistirme"
+  "anahtarMarifetler": [
+    "büyük-silah-ustası",
+    "kabiliyet-artırımı"
   ],
   "oynanışTarzı": {
     "tr": "Manevraları en tehlikeli düşmana sakla, kalan saldırıları hasara ayır.",

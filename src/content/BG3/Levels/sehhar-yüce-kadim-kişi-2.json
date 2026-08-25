@@ -14,8 +14,51 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Agathys Zırhı",
+          "en": "Armour of Agathys"
+        },
+        {
+          "tr": "Hadar'ın Kolları",
+          "en": "Arms of Hadar"
+        },
+        {
+          "tr": "Kişi Cezbet",
+          "en": "Charm Person"
+        },
+        {
+          "tr": "Ahenksiz Fısıltılar",
+          "en": "Dissonant Whispers"
+        },
+        {
+          "tr": "Hızlı Geri Çekilme",
+          "en": "Expeditious Retreat"
+        },
+        {
+          "tr": "Şeytani Sitem",
+          "en": "Hellish Rebuke"
+        },
+        {
+          "tr": "Nazar",
+          "en": "Hex"
+        },
+        {
+          "tr": "İyiden ve Kötüden Koruma",
+          "en": "Protection from Evil and Good"
+        },
+        {
+          "tr": "Tasha'nın Çirkin Kahkahası",
+          "en": "Tasha's Hideous Laughter"
+        },
+        {
+          "tr": "Cadı Çarpması",
+          "en": "Witch Bolt"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

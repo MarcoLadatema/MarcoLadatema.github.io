@@ -1,0 +1,68 @@
+{
+  "ad": {
+    "tr": "Cüce",
+    "en": "Dwarf"
+  },
+  "adresParçası": {
+    "tr": "cüce",
+    "en": "dwarf"
+  },
+  "özet": {
+    "tr": "Taştan evleri kadar sağlam ve inatçı olan cüceler, Faerûn'un en iyi savaşçıları, madencileri ve demircileri arasındadır.",
+    "en": "As durable and unyielding as their homes of stone, dwarves are some of the finest warriors, miners, and smiths of Faerûn."
+  },
+  "ikon": "/bg3/ikonlar/ırklar/cüce.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": null,
+  "hız": 7.5,
+  "boyut": "orta",
+  "karanlıkGörüş": 12,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Cüce Dövüş Eğitimi",
+        "en": "Dwarven Combat Training"
+      },
+      "açıklama": {
+        "tr": "Savaş Baltası, El Baltası, Hafif Balta ve Savaş Çekici silahlarında Yeterliliğe sahipsin.",
+        "en": "You have Proficiency with the Battleaxe, Handaxe, Light Hammer, and Warhammer."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Karagörü",
+        "en": "Darkvision"
+      },
+      "açıklama": {
+        "tr": "Karanlıkta 12 m uzaklığa kadar görebilirsin.",
+        "en": "You can see in the dark up to 12 m."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Cüce Dayanıklılığı",
+        "en": "Dwarven Resilience"
+      },
+      "açıklama": {
+        "tr": "Zehirlenmeye karşı Kurtarma Atışlarında Avantaj sahibi ve Zehir hasarına karşı dirençli olursun.",
+        "en": "You have Advantage on Saving Throws against Poison, and you have Resistance against Poison damage."
+      },
+      "seviye": 1
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

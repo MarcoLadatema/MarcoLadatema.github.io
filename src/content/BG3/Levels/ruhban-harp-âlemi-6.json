@@ -14,8 +14,18 @@
         "tr": "Yakındaki bir müttefike, Saldırı Zarına +10 bonus vermek için tanrının ihtişamını bahşedersin.",
         "en": "Endow a nearby ally with the glory of your god to grant them a +10 bonus to their Attack Roll."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Savaş Ruhbanı Ekstra Saldırı Şarjı",
+        "en": "War Priest Extra Attack Charge(s)"
+      },
+      "toplam": 4
+    }
+  ]
 }

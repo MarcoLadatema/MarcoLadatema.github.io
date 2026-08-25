@@ -7,6 +7,174 @@
   "kazanımlar": [
     {
       "ad": {
+        "tr": "Buz Hançeri",
+        "en": "Ice Knife"
+      },
+      "açıklama": {
+        "tr": "1d10 Delme hasarı veren bir buz parçası fırlatırsın. Patlar ve yakındaki herkese 2d6 Soğuk hasarı verir. Bir buz yüzeyi bırakır.",
+        "en": "Throw a shard of ice that deals 1d10 Piercing damage. It explodes and deals 2d6 Cold damage to anyone nearby. It leaves an ice surface."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Gök Gürültüsü Patlaması",
+        "en": "Thunderwave"
+      },
+      "açıklama": {
+        "tr": "Tüm yaratıkları ve nesneleri geri iten şiddetli bir ses dalgası açığa çıkarırsın.",
+        "en": "Release a wave of thunderous force that pushes away all creatures and objects."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Yaraları İyileştir",
+        "en": "Cure Wounds"
+      },
+      "açıklama": {
+        "tr": "Dokunabildiğin bir yaratığı iyileştirirsin.",
+        "en": "Heal a creature you can touch."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İyileştirici Söz",
+        "en": "Healing Word"
+      },
+      "açıklama": {
+        "tr": "Görebildiğin bir yaratığı iyileştirirsin.",
+        "en": "Heal a creature you can see."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Büyük Sıçrama",
+        "en": "Enhance Leap"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığın sıçrama mesafesini üç katına çıkarırsın.",
+        "en": "Triple a creature's jumping distance."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hayvanlarla Konuş",
+        "en": "Speak with Animals"
+      },
+      "açıklama": {
+        "tr": "Hayvanları anlama ve onlarla iletişim kurma yeteneği kazanırsın.",
+        "en": "Gain the ability to comprehend and communicate with beasts."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hayvan Dostluğu",
+        "en": "Animal Friendship"
+      },
+      "açıklama": {
+        "tr": "Bir hayvanı sana saldırmamaya ikna edersin.",
+        "en": "Convince a beast not to attack you."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kişi Cezbet",
+        "en": "Charm Person"
+      },
+      "açıklama": {
+        "tr": "Bir insansıyı Cezbedip sana saldırmasını önlersin. Diyalog sırasında Karizma Denemelerine Avantaj kazanırsın.",
+        "en": "Charm a humanoid to prevent it from attacking you. You gain Advantage on Charisma Checks in dialogue."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Sarmaştır",
+        "en": "Entangle"
+      },
+      "açıklama": {
+        "tr": "Bir sarmaşık yüzeyi yaratırsın, yaratıkları yavaşlatırsın, ihtimale bağlı olarak onları Dolarsın.",
+        "en": "Create a vine surface, slowing down creatures, possibly Entangling them."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Sis Bulutu",
+        "en": "Fog Cloud"
+      },
+      "açıklama": {
+        "tr": "Bulut, içindeki yaratıkları Kör Eder ve Tam Perdeler.",
+        "en": "The cloud Blinds and Heavily Obscures creatures within it."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Su Yarat veya Yok Et",
+        "en": "Create or Destroy Water"
+      },
+      "açıklama": {
+        "tr": "Yağmur yağdırır veya su bazlı bir yüzeyi yok edersin.",
+        "en": "Call forth rain or destroy a water-based surface."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Uzun Bacak",
+        "en": "Longstrider"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığın hareket hızını 3 m artırırsın.",
+        "en": "Increase a creature's movement speed by 3 m."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Peri Ateşi",
+        "en": "Faerie Fire"
+      },
+      "açıklama": {
+        "tr": "Işığın içindeki hedefler görünür hâle gelir ve onlara karşı atılan Saldırı Zarları Avantajlıdır.",
+        "en": "All targets within the light turn visible, and Attack Rolls against them have Advantage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Şifalı Yemiş",
+        "en": "Goodberry"
+      },
+      "açıklama": {
+        "tr": "Kendi ya da bir yoldaşının envanterine dört büyülü meyve çağırırsın. Bu meyveleri yiyen yaratıklar 1d4 can puanı geri kazanır. Meyveler Uzun Dinlenme sonrasında kaybolur.",
+        "en": "Conjure four magical berries into your or a companion's inventory. Creatures who eat a berry regain 1d4 hit points. Berries disappear after Long Rest."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
         "tr": "2 yetenek seç",
         "en": "Choose 2 skills"
       },
@@ -14,7 +182,41 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yeterlilik"
+      "tür": "yeterlilik",
+      "seçenekler": [
+        {
+          "tr": "Mistik Kültür",
+          "en": "Arcana"
+        },
+        {
+          "tr": "Hayvan İdaresi",
+          "en": "Animal Handling"
+        },
+        {
+          "tr": "Sezgi",
+          "en": "Insight"
+        },
+        {
+          "tr": "Sıhhiye",
+          "en": "Medicine"
+        },
+        {
+          "tr": "Tabiat",
+          "en": "Nature"
+        },
+        {
+          "tr": "Tespit",
+          "en": "Perception"
+        },
+        {
+          "tr": "Din Kültürü",
+          "en": "Religion"
+        },
+        {
+          "tr": "Yaban İrfanı",
+          "en": "Survival"
+        }
+      ]
     },
     {
       "ad": {
@@ -25,10 +227,37 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Rehberlik",
+          "en": "Guidance"
+        },
+        {
+          "tr": "Asit Püskürt",
+          "en": "Poison Spray"
+        },
+        {
+          "tr": "Alev Yarat",
+          "en": "Produce Flame"
+        },
+        {
+          "tr": "Direnç",
+          "en": "Resistance"
+        },
+        {
+          "tr": "Şilelag",
+          "en": "Shillelagh"
+        },
+        {
+          "tr": "Dikenli Kamçı",
+          "en": "Thorn Whip"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
     2
-  ]
+  ],
+  "kaynaklar": null
 }

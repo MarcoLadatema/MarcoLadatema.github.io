@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-doğa-âlemi",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Böcek Sürüsü",
+        "en": "Insect Plague"
+      },
+      "açıklama": {
+        "tr": "Çekirgeler menzilleri içerisindeki herkese saldırırlar, bölgeyi Zorlu Arazi hâline getirirler ve Tespit Denemelerine Dezavantaj verirler.",
+        "en": "Locusts attack everyone within range, make the area Difficult Terrain, and impose Disadvantage on Perception Checks."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Taş Duvarı",
+        "en": "Wall of Stone"
+      },
+      "açıklama": {
+        "tr": "Büyüsüz, sağlam taştan bir duvar yükseltirsin.",
+        "en": "Raise a wall of non-magical, solid stone."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

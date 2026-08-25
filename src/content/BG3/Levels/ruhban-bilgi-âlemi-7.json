@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-bilgi-âlemi",
   "seviye": 7,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Afallama",
+        "en": "Confusion"
+      },
+      "açıklama": {
+        "tr": "Bir grup yaratığı Afallatarak rastgele saldırmalarına, amaçsızca dolanmalarına ve sersemlik içinde turlarını atlamalarına neden olursun.",
+        "en": "Confuse a group of creatures, causing them to attack at random, wander around aimlessly, and occasionally skip turns in the stupor."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Otiluke'un Dirençli Küresi",
+        "en": "Otiluke's Resilient Sphere"
+      },
+      "açıklama": {
+        "tr": "Bir hedefi parlak bir güç küresinin içine hapsedersin, ona hedeflenen her türlü hasarı ve büyülü etkiyi engellersin.",
+        "en": "Enclose a target in a sphere of shimmering force, blocking all incoming damage and spell effects."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

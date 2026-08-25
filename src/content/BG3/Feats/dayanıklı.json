@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Dayanıklı",
+    "en": "Durable"
+  },
+  "adresParçası": {
+    "tr": "dayanıklı",
+    "en": "durable"
+  },
+  "özet": {
+    "tr": "Dayanıklılık puanın maksimum 20 olacak şekilde 1 puan artar. Her Kısa Dinlenme yaptığında tam sağlık puanı kazanırsın.",
+    "en": "Your Constitution increases by 1, to a maximum of 20. You regain full hit points each time you take a Short Rest."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/dayanıklı.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": true,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

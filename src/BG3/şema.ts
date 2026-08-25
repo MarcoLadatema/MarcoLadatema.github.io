@@ -38,7 +38,7 @@ const çokDilliListe = z
  */
 const patchSürümü = z.enum(["patch-8"]);
 
-const yetenek = z.enum([
+const kabiliyet = z.enum([
   "güç",
   "çeviklik",
   "dayanıklılık",
@@ -47,7 +47,12 @@ const yetenek = z.enum([
   "karizma",
 ]);
 
-const beceri = z.enum([
+/**
+ * Oyunun "Skill" karşılığı **Yetenek**'tir, "Ability" karşılığı
+ * **Kabiliyet**. İkisi karıştırılmamalıdır; enum adları oyunun terimlerini
+ * izler.
+ */
+const yetenek = z.enum([
   "akrobasi",
   "hayvan-idaresi",
   "gizemler",
@@ -135,7 +140,8 @@ const kazanımTürü = z.enum([
   "özellik",
   "büyü",
   "yeterlilik",
-  "yetenek-puanı",
+  "marifet",
+  "ekipman",
 ]);
 
 const ilişkiTürü = z.enum(["sinerji", "alternatif"]);
@@ -143,7 +149,7 @@ const ilişkiTürü = z.enum(["sinerji", "alternatif"]);
 const türAdı = z.enum([
   "sınıf",
   "alt-sınıf",
-  "feat",
+  "marifet",
   "büyü",
   "eşya",
   "güçlendirme",
@@ -217,12 +223,27 @@ const sınıflar = koleksiyon(
     ...sayfalıTaban,
     ...artıEksi,
     hitZarı,
-    birincilYetenek: z.array(yetenek),
-    kurtarmaYeterlilikleri: z.array(yetenek),
+    birincilKabiliyet: z.array(kabiliyet),
+    kurtarmaYeterlilikleri: z.array(kabiliyet),
     zırhYeterlilikleri: z.array(zırhTürü),
     silahYeterlilikleri: çokDilliMetin,
-    büyüYeteneği: yetenek.nullable(),
+    büyüKabiliyeti: kabiliyet.nullable(),
     altSınıfSeviyesi: z.number(),
+    /**
+     * Oyunun karakter yaratımında bu sınıf için önerdiği kabiliyet dağıtımı
+     * (karar 55). Puan alım sisteminin çıktısıdır; ırk ve geçmişten gelen
+     * +2/+1 buna **eklenir**, burada yer almaz.
+     */
+    önerilenDağıtım: z
+      .object({
+        güç: z.number(),
+        çeviklik: z.number(),
+        dayanıklılık: z.number(),
+        zeka: z.number(),
+        bilgelik: z.number(),
+        karizma: z.number(),
+      })
+      .nullable(),
     sıra: z.number(),
   }),
 );
@@ -236,10 +257,10 @@ const altSınıflar = koleksiyon(
     /**
      * Alt sınıf kendi büyü yeteneğini getirebilir. Mistik Şövalye ve Mistik
      * Düzenbaz, büyü yapmayan sınıflara Zekâ ile büyü kazandırır; sınıf
-     * kaydındaki `büyüYeteneği` bu durumda `null`'dır ve alt sınıf onu
+     * kaydındaki `büyüKabiliyeti` bu durumda `null`'dır ve alt sınıf onu
      * geçersiz kılar.
      */
-    büyüYeteneği: yetenek.nullable(),
+    büyüKabiliyeti: kabiliyet.nullable(),
     ilişkiler: z.array(ilişki),
   }),
 );
@@ -258,21 +279,64 @@ const seviyeKayıtları = koleksiyon(
         ad: çokDilliMetin,
         açıklama: çokDilliMetin,
         tür: kazanımTürü,
+        /*
+         * Seçim kazanımlarında oyuncunun önüne çıkan liste. "4 yetenek seç"
+         * demek yetmiyordu; hangi dörtten seçileceği burada durur. Seçim
+         * olmayan kazanımlarda boştur.
+         */
+        seçenekler: z.array(çokDilliMetin).default([]),
       }),
     ),
     büyüYuvaları: z.array(z.number()).nullable(),
+    kaynaklar: z
+      .array(z.object({ ad: çokDilliMetin, toplam: z.number() }))
+      .nullable(),
   }),
 );
 
-const featler = koleksiyon(
+/**
+ * Tanrılar. Ruhban karakter yaratımında 1. seviyede bir tanrı seçer, bu
+ * yüzden yaratım verisinin parçasıdırlar (karar 55).
+ *
+ * `artıEksi` taşımazlar: tanrı seçiminin mekanik bir avantajı yoktur, seçim
+ * hikâye ve diyalog düzeyinde sonuç doğurur. Detay sayfaları da yoktur —
+ * kayıt yalnızca ad ve açıklama taşır, ikisi de liste sayfasına sığar.
+ */
+const tanrılar = koleksiyon("Gods", z.object({ ...sayfalıTaban }));
+
+const marifetler = koleksiyon(
   "Feats",
   z.object({
     ...sayfalıTaban,
     ...artıEksi,
-    koşullar: çokDilliMetin,
-    nasılAlınır: çokDilliMetin,
-    yetenekPuanıVerir: z.boolean(),
+    /*
+     * Oyunun `Requirements` alanından çözülür (karar 54). `nasılAlınır`
+     * kaldırıldı: marifet edinme kuralı bütün marifetlerde aynıdır
+     * (4., 8., 12. seviye; Dövüşçü ayrıca 6., Düzenbaz ayrıca 10.) ve
+     * kayıt başına tekrarlanacak bir bilgi değildir — liste sayfasında durur.
+     */
+    gereklilikler: çokDilliMetin,
+    kabiliyetPuanıVerir: z.boolean(),
     tekrarlanabilir: z.boolean(),
+    /** Marifetin seçtirdikleri: hangi listeden kaç tane (karar 54). */
+    seçimler: z.array(
+      z.object({ ad: çokDilliMetin, seçenekler: z.array(çokDilliMetin) }),
+    ),
+    /**
+     * Marifetler arası **mekanik** bağ; betik üretir. Zırh zinciri oyunun
+     * `Requirements` alanından, aynı marifetin sınıfa göre değişen biçimleri
+     * ortak ad önekinden çıkarılır.
+     *
+     * `ilişkiler` alanından ayrıdır ve olmalıdır: orası insanın yazdığı
+     * editoryal bağı taşır (marifet ↔ eşya, marifet ↔ büyü) ve betik ona
+     * dokunmaz (karar 28a).
+     */
+    aile: z.array(
+      z.object({
+        marifet: reference("marifetler"),
+        bağ: z.enum(["önkoşul", "açar", "kardeş"]),
+      }),
+    ),
     ilişkiler: z.array(ilişki),
   }),
 );
@@ -290,11 +354,11 @@ const büyüler = koleksiyon(
     ritüel: z.boolean(),
     bileşenler: z.array(bileşen),
     hasarTürü: hasarTürü.nullable(),
-    kurtarmaZarı: yetenek.nullable(),
+    kurtarmaZarı: kabiliyet.nullable(),
     üstSeviyeEtkisi: çokDilliMetin.nullable(),
     sınıflar: z.array(reference("sınıflar")),
     nasılAlınır: çokDilliMetin,
-    koşullar: çokDilliMetin,
+    gereklilikler: çokDilliMetin,
     ilişkiler: z.array(ilişki),
   }),
 );
@@ -309,7 +373,7 @@ const eşyalar = koleksiyon(
     bulunduğuAct: z.number().min(1).max(3),
     nerede: çokDilliMetin,
     nasılAlınır: çokDilliMetin,
-    koşullar: çokDilliMetin,
+    gereklilikler: çokDilliMetin,
     kaçırılabilir: z.boolean(),
     etkiler: z.array(çokDilliMetin),
     ilişkiler: z.array(ilişki),
@@ -325,7 +389,7 @@ const güçlendirmeler = koleksiyon(
     kaçırılabilir: z.boolean(),
     nerede: çokDilliMetin,
     nasılAlınır: çokDilliMetin,
-    koşullar: çokDilliMetin,
+    gereklilikler: çokDilliMetin,
     etki: çokDilliMetin,
     ilişkiler: z.array(ilişki),
   }),
@@ -341,9 +405,15 @@ const ırklar = koleksiyon(
     boyut,
     karanlıkGörüş: z.number().nullable(),
     özellikler: z.array(
-      z.object({ ad: çokDilliMetin, açıklama: çokDilliMetin }),
+      z.object({
+        ad: çokDilliMetin,
+        açıklama: çokDilliMetin,
+        /* Irk özellikleri tek seferde gelmez: Drow'un Karanlık'ı 5. seviyededir. */
+        seviye: z.number().min(1).max(12),
+      }),
     ),
-    koşullar: çokDilliMetin,
+    hikâyeyeÖzgü: z.boolean(),
+    gereklilikler: çokDilliMetin,
   }),
 );
 
@@ -352,11 +422,30 @@ const geçmişler = koleksiyon(
   z.object({
     ...sayfalıTaban,
     ...artıEksi,
-    beceriYeterlilikleri: z.array(beceri),
+    yetenekYeterlilikleri: z.array(yetenek),
+    /**
+     * `ödülSeviyesi` oyunun `RewardLevel` alanıdır ve 2–12 arasında değişir.
+     * Temel geçmişlerin her biri 42–47 hedef taşır; seviyeye göre gruplamadan
+     * liste okunmaz hâle gelir.
+     */
     ilhamHedefleri: z.array(
-      z.object({ ad: çokDilliMetin, açıklama: çokDilliMetin }),
+      z.object({
+        ad: çokDilliMetin,
+        açıklama: çokDilliMetin,
+        /*
+         * Hedefin yapılabildiği Act. Oyun verisinde doğrudan yazmaz; hikâye
+         * betiğindeki kayıt adı ve kaydın bulunduğu dosyadan birlikte okunur.
+         * `genel` her yerde yapılabilenler, `uygulanmamış` ise tanımlı olduğu
+         * hâlde hiçbir betikte kaydı olmayan ve bu yüzden oyunda hiç
+         * tetiklenemeyen dört hedeftir (karar 53).
+         */
+        act: z.enum(["act1", "act2", "act3", "genel", "uygulanmamış"]),
+        /* Hedefin verdiği tecrübe puanı. İlham puanı her hedefte 1'dir. */
+        tecrübePuanı: z.number().nullable(),
+      }),
     ),
-    koşullar: çokDilliMetin,
+    hikâyeyeÖzgü: z.boolean(),
+    gereklilikler: çokDilliMetin,
   }),
 );
 
@@ -390,7 +479,7 @@ const buildÖnerileri = koleksiyon(
     ırk: reference("ırklar"),
     geçmiş: reference("geçmişler"),
     anahtarEşyalar: z.array(reference("eşyalar")),
-    anahtarFeatler: z.array(reference("featler")),
+    anahtarMarifetler: z.array(reference("marifetler")),
     oynanışTarzı: çokDilliMetin,
   }),
 );
@@ -405,7 +494,7 @@ const başarımlar = koleksiyon(
     bulunduğuAct: z.number().min(1).max(3).nullable(),
     zorlukGerektirir: zorluk.nullable(),
     nasılAlınır: çokDilliMetin,
-    koşullar: çokDilliMetin,
+    gereklilikler: çokDilliMetin,
   }),
 );
 
@@ -416,12 +505,13 @@ export const rehberKoleksiyonları = {
   sınıflar,
   altSınıflar,
   seviyeKayıtları,
-  featler,
+  marifetler,
   büyüler,
   eşyalar,
   güçlendirmeler,
   ırklar,
   geçmişler,
+  tanrılar,
   originKarakterler,
   buildÖnerileri,
   başarımlar,

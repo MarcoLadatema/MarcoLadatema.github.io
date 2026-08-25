@@ -14,8 +14,10 @@
         "tr": "Hayvan yoldaşın bonus aksiyon olarak Depar atabilir, Serbest Kalabilir ya da Yardım edebilir.",
         "en": "Your animal companion can Dash, Disengage, and Help as a bonus action."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

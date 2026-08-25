@@ -14,7 +14,37 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yeterlilik"
+      "tür": "yeterlilik",
+      "seçenekler": [
+        {
+          "tr": "Mistik Kültür",
+          "en": "Arcana"
+        },
+        {
+          "tr": "Aldatma",
+          "en": "Deception"
+        },
+        {
+          "tr": "Tarih Bilgisi",
+          "en": "History"
+        },
+        {
+          "tr": "Gözdağı",
+          "en": "Intimidation"
+        },
+        {
+          "tr": "İnceleme",
+          "en": "Investigation"
+        },
+        {
+          "tr": "Tabiat",
+          "en": "Nature"
+        },
+        {
+          "tr": "Din Kültürü",
+          "en": "Religion"
+        }
+      ]
     },
     {
       "ad": {
@@ -25,10 +55,53 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Silah Muhafazası",
+          "en": "Blade Ward"
+        },
+        {
+          "tr": "Gürültülü Kılıç",
+          "en": "Booming Blade"
+        },
+        {
+          "tr": "Kemik Ürpert",
+          "en": "Bone Chill"
+        },
+        {
+          "tr": "Mistik Patlama",
+          "en": "Eldritch Blast"
+        },
+        {
+          "tr": "Arkadaşlık",
+          "en": "Friends"
+        },
+        {
+          "tr": "Büyücü Eli",
+          "en": "Mage Hand"
+        },
+        {
+          "tr": "Küçük İllüzyon",
+          "en": "Minor Illusion"
+        },
+        {
+          "tr": "Asit Püskürt",
+          "en": "Poison Spray"
+        },
+        {
+          "tr": "Ölülerin Çağrısı",
+          "en": "Toll the Dead"
+        },
+        {
+          "tr": "İsabetli Vuruş",
+          "en": "True Strike"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
     1
-  ]
+  ],
+  "kaynaklar": null
 }

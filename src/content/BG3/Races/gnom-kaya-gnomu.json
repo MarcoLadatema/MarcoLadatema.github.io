@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Kaya Gnomu",
+    "en": "Rock Gnome"
+  },
+  "adresParçası": {
+    "tr": "kaya-gnomu",
+    "en": "rock-gnome"
+  },
+  "özet": {
+    "tr": "Faerûn yüzeyinde en sık görülen gnomlardan olan kaya gnomları, isimlerini dayanıklılıklarından ve metallere olan yatkınlıklarından almışlardır.",
+    "en": "The most commonly seen gnomes on Faerûn's surface, rock gnomes are named as such for their hardiness and affinity for metal."
+  },
+  "ikon": "/bg3/ikonlar/alt-ırklar/gnom-kaya-gnomu.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": "gnom",
+  "hız": 7.5,
+  "boyut": "küçük",
+  "karanlıkGörüş": 12,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Karagörü",
+        "en": "Darkvision"
+      },
+      "açıklama": {
+        "tr": "Karanlıkta 12 m uzaklığa kadar görebilirsin.",
+        "en": "You can see in the dark up to 12 m."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Zanaatkâr İrfanı",
+        "en": "Artificer's Lore"
+      },
+      "açıklama": {
+        "tr": "Tarih Denemelerine Yeterlilik Bonusunun iki katını eklersin.",
+        "en": "Add twice your Proficiency Bonus to History Checks."
+      },
+      "seviye": 1
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

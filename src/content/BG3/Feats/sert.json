@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Sert",
+    "en": "Tough"
+  },
+  "adresParçası": {
+    "tr": "sert",
+    "en": "tough"
+  },
+  "özet": {
+    "tr": "Maksimum sağlık puanın seviye başı 2 puan artar.",
+    "en": "Your hit point maximum increases by 2 for every level you have gained."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/sert.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

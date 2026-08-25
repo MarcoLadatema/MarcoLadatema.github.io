@@ -4,6 +4,20 @@
   "sınıf": "dövüşçü",
   "altSınıf": null,
   "seviye": 2,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Aksiyon Taşkını",
+        "en": "Action Surge"
+      },
+      "açıklama": {
+        "tr": "Bu tur kullanılmak üzere anında ekstra bir aksiyon kazanırsın.",
+        "en": "Immediately gain an extra action to use this turn."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

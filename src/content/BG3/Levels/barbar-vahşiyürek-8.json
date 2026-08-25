@@ -14,7 +14,8 @@
         "tr": "Yabanda hareket etme konusunda biz uzman oldun. Zorlu Arazi artık seni yavaşlatmaz.",
         "en": "You have become an expert at moving through the wilderness. Difficult Terrain no longer slows you down."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,7 +26,8 @@
         "tr": "Yabanda hareket etme konusunda biz uzman oldun. Dikenli, iğneli ya da benzer tehlikeler artık sana zarar vermez.",
         "en": "You have become an expert at moving through the wilderness. Plant-based surfaces with thorns, spines, or similar hazards no longer harm you."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -36,8 +38,43 @@
         "tr": "Yabanda ilerlemek konusunda bir uzman hâline geldin. Senin hareketini kısıtlamak için büyü yoluyla yaratılmış bitkilere karşı attığın Kurtarma Atışlarında Avantaj sahibisin.",
         "en": "You have become an expert at moving through the wilderness. You have Advantage on Saving Throws against plants that are magically created to impede your movement."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "1 özelliği değiştir",
+        "en": "Replace 1 feature"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Ayı Kalbi",
+          "en": "Bear Heart"
+        },
+        {
+          "tr": "Kartal Kalbi",
+          "en": "Eagle Heart"
+        },
+        {
+          "tr": "Geyik Kalbi",
+          "en": "Elk Heart"
+        },
+        {
+          "tr": "Kaplan Kalbi",
+          "en": "Tiger Heart"
+        },
+        {
+          "tr": "Kurt Kalbi",
+          "en": "Wolf Heart"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

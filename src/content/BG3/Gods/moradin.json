@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Moradin",
+    "en": "Moradin"
+  },
+  "adresParçası": {
+    "tr": "moradin",
+    "en": "moradin"
+  },
+  "özet": {
+    "tr": "Saf-Çekiç, demircilerin, zanaatkârların ve madencilerin taptığı cüce tanrısıdır. O ve Laduguer sürekli anlaşmazlık içindedir.",
+    "en": "The All-Hammer is a dwarven god worshipped by smiths, artisans, and miners alike. He and Laduguer are constantly at odds."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/moradin.png",
+  "patchSürümü": "patch-8"
+}

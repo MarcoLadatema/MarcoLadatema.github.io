@@ -14,8 +14,22 @@
         "tr": "Kadimler Düsturu paladinleri şu doktrinleri takip eder: Işığı Yak. Nezaket yoluyla en kasvetli çaresizliklerde umut ışığı yak. Işığı Koru. Sevgi çiçeğinin açtığı yerde kökünü sökmeye çalışan şeytanlığa karşı dur. Kendi Işığını Baki Kıl. Kendi yüreğindeki ışığı korumak için kültürlerden ve küçük şeylerden keyif al.",
         "en": "Oath of the Ancients paladins abide by the following tenets: Kindle the Light. Through acts of kindness, enkindle the light of hope in the bleakest hollows of despair. Shelter the Light. Where love blooms, stand against the devilry that would snip its stem. Preserve Your Own Light. Delight in culture and small joys to preserve the light in your own heart."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İyileştiren Işıltı",
+        "en": "Healing Radiance"
+      },
+      "açıklama": {
+        "tr": "Kendini ve yakınındaki müttefiklerini Paladin seviyen + Karizma Etkeni + Yeterlilik Bonusu kadar can puanı iyileştirirsin. Sonraki tur Paladin seviyen + Karizma Etkeni + Yeterlilik Bonusu kadar can puanı daha kazanırsın.",
+        "en": "Heal yourself and all nearby allies for your Paladin level + Charisma Modifier + Proficiency Bonus hit points. Regain another your Paladin level + Charisma Modifier + Proficiency Bonus hit points next turn."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

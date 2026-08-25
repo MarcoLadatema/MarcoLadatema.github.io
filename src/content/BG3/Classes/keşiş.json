@@ -14,7 +14,7 @@
   "ikon": "/bg3/ikonlar/sınıflar/keşiş.png",
   "patchSürümü": "patch-8",
   "hitZarı": "d8",
-  "birincilYetenek": [
+  "birincilKabiliyet": [
     "çeviklik"
   ],
   "kurtarmaYeterlilikleri": [
@@ -26,8 +26,16 @@
     "tr": "Basit Silahlar, Kısa-Kılıçlar",
     "en": "Simple Weapons, Shortswords"
   },
-  "büyüYeteneği": null,
+  "büyüKabiliyeti": null,
   "altSınıfSeviyesi": 3,
+  "önerilenDağıtım": {
+    "güç": 12,
+    "çeviklik": 15,
+    "dayanıklılık": 13,
+    "zeka": 8,
+    "bilgelik": 14,
+    "karizma": 10
+  },
   "sıra": 6,
   "avantaj": {
     "tr": [
@@ -43,7 +51,7 @@
   },
   "dezavantaj": {
     "tr": [
-      "Üç yeteneğe birden ihtiyaç duyar; yetenek dağıtımı en dar sınıftır",
+      "Üç kabiliyete birden ihtiyaç duyar; puan dağıtımı en dar sınıftır",
       "Zırh kuşanamaz; erken seviyelerde kırılgandır",
       "Menzilli seçenekleri neredeyse yoktur"
     ],

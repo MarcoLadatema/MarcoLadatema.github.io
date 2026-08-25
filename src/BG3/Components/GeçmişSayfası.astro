@@ -1,0 +1,102 @@
+---
+import { getEntry } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { geçmişListesiYolu, type KayıtAdresi } from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+import YorumBloğu from "./YorumBloğu.astro";
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+  geçmiş: KayıtAdresi;
+}
+
+const { dil, kimlik, geçmiş } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const kayıt = await getEntry("geçmişler", geçmiş.kimlik);
+if (!kayıt) throw new Error(`Geçmiş kaydı bulunamadı: ${geçmiş.kimlik}`);
+const veri = kayıt.data;
+
+/**
+ * Temel geçmişlerin her biri 42–47 ilham hedefi taşır. Düz liste okunmaz;
+ * hedefler **yapılabildikleri Act'a** göre gruplanır.
+ *
+ * Eskiden `RewardLevel` alanı seviye sanılıp başlık olarak kullanılıyordu.
+ * O alan bir seviye şartı değil, verilecek tecrübe puanını seçen satır
+ * numarasıdır (karar 53); artık puanın kendisi hedefin yanında durur.
+ */
+const ACT_SIRASI = ["act1", "act2", "act3", "genel", "uygulanmamış"] as const;
+
+const gruplar = ACT_SIRASI.map((act) => ({
+  act,
+  hedefler: veri.ilhamHedefleri.filter((hedef) => hedef.act === act),
+})).filter((grup) => grup.hedefler.length > 0);
+---
+
+<RehberDüzeni
+  başlık={`${veri.ad[dil]} — ${r.bg3.başlık}`}
+  dil={dil}
+  konum={{ tür: "geçmiş", kimlik, geçmiş }}
+  açıklama={veri.özet[dil]}
+>
+  <a class="rehber-üst-bağlantı" href={geçmişListesiYolu(dil, kimlik)}>
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {r.geçmişler.başlık}
+  </a>
+
+  <h1>{veri.ad[dil]}</h1>
+  <p class="rehber-giriş">{veri.özet[dil]}</p>
+
+  {
+    veri.yetenekYeterlilikleri.length > 0 && (
+      <dl class="künye">
+        <div class="künye-satır">
+          <dt>{r.geçmişler.yetenekYeterlilikleri}</dt>
+          <dd>
+            {veri.yetenekYeterlilikleri.map((yetenek) => r.yetenekler[yetenek]).join(", ")}
+          </dd>
+        </div>
+      </dl>
+    )
+  }
+
+  <YorumBloğu dil={dil} avantaj={veri.avantaj} dezavantaj={veri.dezavantaj} />
+
+  <section class="alt-kayıt-bölümü">
+    <h2>{r.geçmişler.ilhamHedefleri}</h2>
+    {
+      gruplar.length > 0 ? (
+        <>
+          <p class="rehber-giriş">{r.geçmişler.hedefAçıklama}</p>
+          {gruplar.map((grup) => (
+            <section class="hedef-grubu">
+              <h3>{r.geçmişler.actBaşlıkları[grup.act]}</h3>
+              {grup.act === "uygulanmamış" && (
+                <p class="rehber-giriş">{r.geçmişler.uygulanmamışNot}</p>
+              )}
+              <dl class="künye">
+                {grup.hedefler.map((hedef) => (
+                  <div class="künye-satır">
+                    <dt>
+                      {hedef.ad[dil]}
+                      {hedef.tecrübePuanı !== null && (
+                        <span class="hedef-tecrübe">
+                          {r.geçmişler.tecrübe.replace("{puan}", String(hedef.tecrübePuanı))}
+                        </span>
+                      )}
+                    </dt>
+                    <dd>{hedef.açıklama[dil]}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          ))}
+        </>
+      ) : (
+        <p class="rehber-giriş">{r.geçmişler.hedefYok}</p>
+      )
+    }
+  </section>
+</RehberDüzeni>

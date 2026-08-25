@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Kelemvor",
+    "en": "Kelemvor"
+  },
+  "adresParçası": {
+    "tr": "kelemvor",
+    "en": "kelemvor"
+  },
+  "özet": {
+    "tr": "Adil ama mesafeli Kelemvor, ölenleri sonraki hayatları için uygun düzleme götürür. Ruhban sınıfı, Faerûn'da son duaları okur ve aynı zamanda Kelemvor'un hükmünden kaçan hortlakları da yok eder.",
+    "en": "Fair but distant, Kelemvor guides the dead to their appropriate plane in the afterlife. His clergy provides last rites across Faerûn, but also destroy undead that have escaped Kelemvor's judgement."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/kelemvor.png",
+  "patchSürümü": "patch-8"
+}

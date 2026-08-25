@@ -5,6 +5,7 @@ import {
   öznitelik,
   statKayıtları,
   tanıtıcı,
+  yerTutucuVarMı,
   çeviriDeposu,
 } from "./oyunVerisi.mjs";
 import { tooltipÇözücüsü } from "./tooltipMetni.mjs";
@@ -28,10 +29,10 @@ const PATCH_SÜRÜMÜ = "patch-8";
 const EN_YÜKSEK_SEVİYE = 12;
 
 /** `PrimaryAbility` / `SpellCastingAbility` sayısal enum'u. 0 = yok. */
-const YETENEK_SIRASI = [null, "güç", "çeviklik", "dayanıklılık", "zeka", "bilgelik", "karizma"];
+const KABİLİYET_SIRASI = [null, "güç", "çeviklik", "dayanıklılık", "zeka", "bilgelik", "karizma"];
 
 /** `Boosts` içindeki kurtarma atışı adları İngilizcedir. */
-const İNGİLİZCE_YETENEKLER = {
+const İNGİLİZCE_KABİLİYETLER = {
   Strength: "güç",
   Dexterity: "çeviklik",
   Constitution: "dayanıklılık",
@@ -114,6 +115,24 @@ const SEÇİM_KALIPLARI = {
     enTekil: "Gain expertise in {adet} skill",
     enÇoğul: "Gain expertise in {adet} skills",
   },
+  /*
+   * Sürü Bekçisi ve Totem Savaşçısı 4. seviyeden itibaren her seviyede daha
+   * önce seçtikleri bir özelliği başkasıyla **değiştirebilir**. Oyuncunun
+   * gerçek bir kararıdır ve 18 seviye kaydında hiç görünmüyordu.
+   */
+  ReplacePassives: {
+    tür: "özellik",
+    tr: "{adet} özelliği değiştir",
+    enTekil: "Replace {adet} feature",
+    enÇoğul: "Replace {adet} features",
+  },
+  /* Ozan 1. seviyede enstrümanını, Çelik Şakıtan 2. seviyede ekipmanını seçer. */
+  SelectEquipment: {
+    tür: "ekipman",
+    tr: "{adet} ekipman seç",
+    enTekil: "Choose {adet} piece of equipment",
+    enÇoğul: "Choose {adet} pieces of equipment",
+  },
 };
 
 /**
@@ -141,6 +160,7 @@ const ÖZEL_SEÇİM_ETİKETLERİ = {
   ArcaneShot: { tr: "Mistik Atış", enTekil: "Arcane Shot", enÇoğul: "Arcane Shots" },
   MysticArcanum: { tr: "Mistik Muamma", enTekil: "Mystic Arcanum", enÇoğul: "Mystic Arcana" },
   Reaper: { tr: "Hasatçı", enTekil: "Reaper", enÇoğul: "Reapers" },
+  BardInstrument: { tr: "Enstrüman", enTekil: "Instrument", enÇoğul: "Instruments" },
 };
 
 // #endregion
@@ -178,8 +198,8 @@ const büyüListeleri = new Map(
  * büyü yapar ama Ki puanı harcar. Yuvaya bakan bir ölçüt onu büyü yapmayan
  * bir alt sınıf sanar.
  *
- * Öte yandan sınıf yetenekleri de motorda büyü olarak tanımlıdır: Keşiş'in
- * Sabırlı Savunma ve Rüzgâr Adımı yetenekleri büyü listesinde durur. Onları
+ * Öte yandan sınıf kabiliyetleri de motorda büyü olarak tanımlıdır: Keşiş'in
+ * Sabırlı Savunma ve Rüzgâr Adımı kabiliyetleri büyü listesinde durur. Onları
  * ayıran şey `Level` ve `SpellSchool` alanlarının **boş** olmasıdır.
  */
 function gerçekBüyüListesiMi(listeKimliği) {
@@ -206,7 +226,7 @@ function gerçekBüyüListesiMi(listeKimliği) {
  *
  * `AddSpells` sayılmaz. Aradaki fark oyuncu açısından gerçektir: Vahşiyürek
  * barbar 3. seviyede Hayvanlarla Konuş büyüsünü **verilir** ve başka büyü
- * almaz — bu bir yetenek, dağarcık değil. Dört Element Ekolü ise 3'ten 12'ye
+ * almaz — bu bir kabiliyet, dağarcık değil. Dört Element Ekolü ise 3'ten 12'ye
  * her seviyede listeden büyü **seçer**. İkisi de gerçek büyü kazandırır ama
  * yalnızca ikincisi büyü yapan bir alt sınıftır.
  */
@@ -256,9 +276,36 @@ const sınıfTanımları = birleşikLsxKayıtları(
     adTanıtıcısı: tanıtıcı(gövde, "DisplayName"),
     açıklamaTanıtıcısı: tanıtıcı(gövde, "Description"),
     canPuanı: Number(öznitelik(gövde, "BaseHp")),
-    birincilYetenek: Number(öznitelik(gövde, "PrimaryAbility")),
-    büyüYeteneği: Number(öznitelik(gövde, "SpellCastingAbility")),
+    birincilKabiliyet: Number(öznitelik(gövde, "PrimaryAbility")),
+    büyüKabiliyeti: Number(öznitelik(gövde, "SpellCastingAbility")),
   }),
+);
+
+/**
+ * Oyunun karakter yaratımında önerdiği kabiliyet dağıtımı. Sınıf seçildiğinde
+ * puanlar bu değerlere göre dolar; oyuncunun ekranda gördüğü ilk sayılar
+ * bunlardır ve rehberde hiç yoktu.
+ *
+ * Değerler puan alım sisteminin çıktısıdır: 27 puan, 8–15 aralığı. Irk ve
+ * geçmişten gelen +2/+1 bunlara **eklenir**, burada yer almaz.
+ */
+const önerilenDağıtımlar = new Map(
+  birleşikLsxKayıtları(
+    "CharacterCreationPresets/AbilityDistributionPresets.lsx",
+    "AbilityDistributionPreset",
+    ({ gövde }) => ({
+      kimlik: öznitelik(gövde, "UUID"),
+      sınıf: öznitelik(gövde, "ClassUUID"),
+      dağıtım: {
+        güç: Number(öznitelik(gövde, "Strength")),
+        çeviklik: Number(öznitelik(gövde, "Dexterity")),
+        dayanıklılık: Number(öznitelik(gövde, "Constitution")),
+        zeka: Number(öznitelik(gövde, "Intelligence")),
+        bilgelik: Number(öznitelik(gövde, "Wisdom")),
+        karizma: Number(öznitelik(gövde, "Charisma")),
+      },
+    }),
+  ).map((ön) => [ön.sınıf, ön.dağıtım]),
 );
 
 const ilerlemeKayıtları = birleşikLsxKayıtları(
@@ -331,10 +378,10 @@ function yeterlilikler(boosts) {
   return [...boosts.matchAll(/(?:^|;)Proficiency\((\w+)\)/g)].map((eş) => eş[1]);
 }
 
-/** `ProficiencyBonus(SavingThrow,X)` çağrılarındaki yetenekleri toplar. */
+/** `ProficiencyBonus(SavingThrow,X)` çağrılarındaki kabiliyetleri toplar. */
 function kurtarmaAtışları(boosts) {
   return [...boosts.matchAll(/ProficiencyBonus\(SavingThrow,(\w+)\)/g)]
-    .map((eş) => İNGİLİZCE_YETENEKLER[eş[1]])
+    .map((eş) => İNGİLİZCE_KABİLİYETLER[eş[1]])
     .filter(Boolean);
 }
 
@@ -381,6 +428,75 @@ function birikmişYuvalar(kayıtlar, seviye) {
   while (sonuç.length > 0 && sonuç[sonuç.length - 1] === 0) sonuç.pop();
   return sonuç.length > 0 ? sonuç : null;
 }
+
+/**
+ * Kaynak adı → oyunun gösterdiği ad. `ActionResource(KiPoint,2,0)` boost'u
+ * kaynağın iç adını taşır; oyuncunun gördüğü "Ki" adı burada durur.
+ *
+ * Bu dosya uzun süre hiç çıkarılmıyordu ve sınıfların kaynak ilerlemesi —
+ * Ki puanı, Hiddet, Ozan İlhamı, Kutsal El şarjı — rehberde hiç yoktu.
+ *
+ * **Oyunun kendi görünürlük kararına uyulur.** Tanımlı 87 kaynağın 59'u
+ * `ShowOnActionResourcePanel="false"` taşır: bunlar oyuncuya gösterilen bir
+ * kaynak değil, kural işleten iç sayaçlardır. `SneakAttack_Charge` böyledir
+ * — tur başına bir Sinsi Saldırı kuralını uygular ama oyunda hiçbir yerde
+ * "1 yükün var" diye görünmez. Rehberde kaynak sütununda göstermek oyuncuya
+ * olmayan bir mekanik anlatır.
+ */
+const kaynakAdları = new Map(
+  birleşikLsxKayıtları(
+    "ActionResourceDefinitions/ActionResourceDefinitions.lsx",
+    "ActionResourceDefinition",
+    ({ gövde }) => ({
+      kimlik: öznitelik(gövde, "UUID"),
+      oyunAdı: öznitelik(gövde, "Name"),
+      panelde: öznitelik(gövde, "ShowOnActionResourcePanel") === "true",
+      adTanıtıcısı: tanıtıcı(gövde, "DisplayName"),
+    }),
+  )
+    .filter((tanım) => tanım.panelde)
+    .map((tanım) => [tanım.oyunAdı, çeviri.metin(tanım.adTanıtıcısı)])
+    // Geliştirici yer tutucusu taşıyan tanımlar oyuncuya gösterilmez.
+    .filter(([, ad]) => ad !== null && !ad.en.includes("%%%") && !ad.tr.includes("%%%")),
+);
+
+/** Büyü yuvaları kendi sütununda gösterilir; kaynak listesine girmezler. */
+const YUVA_KAYNAĞI = /SpellSlot$/;
+
+/**
+ * Verilen seviyeye kadar biriken kaynakları döndürür. Yuvalarda olduğu gibi
+ * oyun artış yazar, rehber toplamı gösterir; `ActionResourceOverride` ise
+ * değeri artırmaz **atar**.
+ */
+function birikmişKaynaklar(kayıtlar, seviye) {
+  const toplam = new Map();
+
+  for (const kayıt of kayıtlar) {
+    if (kayıt.seviye > seviye) break;
+
+    const desen = /ActionResource(Override)?\((\w+),([\d.]+)/g;
+    for (const eş of kayıt.boosts.matchAll(desen)) {
+      const oyunAdı = eş[2];
+      if (YUVA_KAYNAĞI.test(oyunAdı) || oyunAdı === "Movement") continue;
+
+      // Panelde görünmeyen kaynaklar sessizce atlanır; hata değildir.
+      const ad = kaynakAdları.get(oyunAdı);
+      if (!ad) continue;
+
+      const değer = Number(eş[3]);
+      toplam.set(oyunAdı, {
+        ad,
+        toplam: eş[1] !== undefined ? değer : (toplam.get(oyunAdı)?.toplam ?? 0) + değer,
+      });
+    }
+  }
+
+  const sonuç = [...toplam.values()]
+    .filter((kaynak) => kaynak.toplam > 0)
+    .map((kaynak) => ({ ad: { tr: kaynak.ad.tr, en: kaynak.ad.en }, toplam: kaynak.toplam }));
+  return sonuç.length > 0 ? sonuç : null;
+}
+
 
 /**
  * Oyunun kendi seviye ekranında gizlediği pasifler.
@@ -442,8 +558,217 @@ function pasifMetni(pasifAdı) {
     ad: { tr: ad.tr, en: ad.en },
     açıklama: açıklama ?? { tr: "", en: "" },
     tür: "özellik",
+    seçenekler: [],
   };
 }
+
+/** Büyü adı dokuz dosyanın herhangi birinde olabilir; hepsine sırayla sorulur. */
+function büyüAlanı(büyüAdı, alanAdı) {
+  for (const okuyucu of büyüOkuyucuları) {
+    if (!okuyucu.varMı(büyüAdı)) continue;
+    const değer = okuyucu.alan(büyüAdı, alanAdı);
+    if (değer !== null) return değer;
+  }
+  return null;
+}
+
+/** Büyü adından iki dilli `{ ad, açıklama }`; gösterilemiyorsa `null`. */
+function büyüMetni(büyüAdı) {
+  const parametreler = büyüAlanı(büyüAdı, "DescriptionParams");
+  const ad = tooltip.metin(büyüAlanı(büyüAdı, "DisplayName"), büyüAdı, parametreler);
+  if (!ad) return null;
+
+  const açıklama = tooltip.metin(büyüAlanı(büyüAdı, "Description"), büyüAdı, parametreler);
+  return {
+    ad: { tr: ad.tr, en: ad.en },
+    açıklama: açıklama ?? { tr: "", en: "" },
+    tür: "büyü",
+    seçenekler: [],
+  };
+}
+
+/**
+ * `AddSpells(listeUUID, …)` seçim değil **kazanımdır**: listedeki her şey
+ * doğrudan verilir. `SelectSpells` ile karıştırılmamalıdır — o seçtirir.
+ *
+ * Üretici bu yönergeyi uzun süre tanımadı ve yalnızca "tanınmayan seçim
+ * yönergesi" diye raporladı. Bedeli büyüktü: 177 sınıf ve alt sınıf seviyesi
+ * toplam 442 kazanımını kaybediyordu. Paladin'in 1. seviyesi yalnızca
+ * "2 yetenek seç" diyordu — Elle Şifa, Kutsal Sezgi ve Yemin Kanalı orada
+ * verilir; 6. ve 10. seviyeler ise büsbütün boştu (Koruma ve Cesaret Aurası).
+ */
+function verilenBüyüKazanımları(seçimler) {
+  const sonuç = [];
+  const görülen = new Set();
+
+  for (const eş of seçimler.matchAll(/AddSpells\(([0-9a-f-]{36})/g)) {
+    for (const büyüAdı of büyüListeleri.get(eş[1]) ?? []) {
+      if (görülen.has(büyüAdı)) continue;
+      görülen.add(büyüAdı);
+
+      const metin = büyüMetni(büyüAdı);
+      if (metin) sonuç.push(metin);
+    }
+  }
+  return sonuç;
+}
+
+/**
+ * Boost'a ad veren açıklamalar. Kapsam kuralı ırk üreticisindekiyle aynıdır
+ * (karar 45): kayıt → tablo → genel. Sınıf tarafında bu okuma hiç yoktu ve
+ * sekiz Büyücü okulunun Savant özelliği ile Ejder Kökenli'nin ek canı
+ * sayfalarda görünmüyordu.
+ */
+const ilerlemeAçıklamaları = birleşikLsxKayıtları(
+  "Progressions/ProgressionDescriptions.lsx",
+  "ProgressionDescription",
+  ({ gövde }) => ({
+    kimlik: öznitelik(gövde, "UUID"),
+    ilerleme: öznitelik(gövde, "ProgressionId"),
+    ilerlemeTablosu: öznitelik(gövde, "ProgressionTableId"),
+    eşleşme: öznitelik(gövde, "ExactMatch"),
+    gizli: öznitelik(gövde, "Hidden") === "true",
+    adTanıtıcısı: tanıtıcı(gövde, "DisplayName"),
+    açıklamaTanıtıcısı: tanıtıcı(gövde, "Description"),
+  }),
+);
+
+function ifadeAnahtarı(ifade) {
+  return (ifade ?? "").replace(/\s+/g, "");
+}
+
+const kayıdaBağlıAçıklamalar = new Map();
+const tabloyaBağlıAçıklamalar = new Map();
+const genelAçıklamalar = new Map();
+
+for (const açıklama of ilerlemeAçıklamaları) {
+  const anahtar = ifadeAnahtarı(açıklama.eşleşme);
+  if (!anahtar) continue;
+
+  if (açıklama.ilerleme) kayıdaBağlıAçıklamalar.set(`${açıklama.ilerleme}|${anahtar}`, açıklama);
+  else if (açıklama.ilerlemeTablosu)
+    tabloyaBağlıAçıklamalar.set(`${açıklama.ilerlemeTablosu}|${anahtar}`, açıklama);
+  else if (!genelAçıklamalar.has(anahtar)) genelAçıklamalar.set(anahtar, açıklama);
+}
+
+/**
+ * Sayfanın başka bir yerinde zaten gösterilen boost'lar kazanım listesine
+ * girmez: yeterlilikler sınıf künyesinde, büyü yuvaları kendi sütununda,
+ * kaynaklar `kaynaklar` alanında durur.
+ */
+const BAŞKA_YERDE_GÖSTERİLEN_BOOSTLAR = /^(Proficiency|ProficiencyBonus|ActionResource|ActionResourceOverride|Tag)\(/;
+
+/** Boost'tan ad kazanan seviye kazanımları — Savant, ek can bonusu gibi. */
+function boostKazanımları(kayıt) {
+  const sonuç = [];
+  for (const boost of kayıt.boosts.split(";").map((b) => b.trim()).filter(Boolean)) {
+    if (BAŞKA_YERDE_GÖSTERİLEN_BOOSTLAR.test(boost)) continue;
+
+    const anahtar = ifadeAnahtarı(boost);
+    const açıklama =
+      kayıdaBağlıAçıklamalar.get(`${kayıt.kimlik}|${anahtar}`) ??
+      tabloyaBağlıAçıklamalar.get(`${kayıt.tabloKimliği}|${anahtar}`) ??
+      genelAçıklamalar.get(anahtar);
+    if (!açıklama || açıklama.gizli) continue;
+
+    const ad = çeviri.metin(açıklama.adTanıtıcısı);
+    if (!ad) continue;
+
+    const gövde = çeviri.metin(açıklama.açıklamaTanıtıcısı);
+    const kullanılır = gövde !== null && !yerTutucuVarMı(gövde.tr) && !yerTutucuVarMı(gövde.en);
+
+    sonuç.push({
+      ad: { tr: ad.tr, en: ad.en },
+      açıklama: kullanılır ? { tr: gövde.tr, en: gövde.en } : { tr: "", en: "" },
+      tür: "özellik",
+      seçenekler: [],
+    });
+  }
+  return sonuç;
+}
+
+// #region Seçim listeleri
+
+/**
+ * "4 yetenek seç" demek yetmiyordu — okuyucunun asıl sorusu **hangi dörtten**
+ * seçileceğiydi. Seçim yönergelerinin ilk argümanı bir listenin kimliğidir ve
+ * o listeler ham veride hazır duruyordu; üretici hiçbirini açmıyordu.
+ */
+const pasifListeleri = new Map(
+  birleşikLsxKayıtları("Lists/PassiveLists.lsx", "PassiveList", ({ gövde }) => ({
+    kimlik: öznitelik(gövde, "UUID"),
+    pasifler: (öznitelik(gövde, "Passives") ?? "").split(",").map((p) => p.trim()).filter(Boolean),
+  })).map((liste) => [liste.kimlik, liste.pasifler]),
+);
+
+const yetenekListeleri = new Map(
+  birleşikLsxKayıtları("Lists/SkillLists.lsx", "SkillList", ({ gövde }) => ({
+    kimlik: öznitelik(gövde, "UUID"),
+    yetenekler: (öznitelik(gövde, "Skills") ?? "").split(",").map((y) => y.trim()).filter(Boolean),
+  })).map((liste) => [liste.kimlik, liste.yetenekler]),
+);
+
+/**
+ * Yetenek kimlikleri bitişik yazılır; oyunun sözlüğünde ise ayrık dururlar.
+ * Ad, sözlükten İngilizce karşılık üzerinden bulunur — karar 6.
+ */
+const YETENEK_İNGİLİZCESİ = {
+  Acrobatics: "Acrobatics",
+  AnimalHandling: "Animal Handling",
+  Arcana: "Arcana",
+  Athletics: "Athletics",
+  Deception: "Deception",
+  History: "History",
+  Insight: "Insight",
+  Intimidation: "Intimidation",
+  Investigation: "Investigation",
+  Medicine: "Medicine",
+  Nature: "Nature",
+  Perception: "Perception",
+  Performance: "Performance",
+  Persuasion: "Persuasion",
+  Religion: "Religion",
+  SleightOfHand: "Sleight of Hand",
+  Stealth: "Stealth",
+  Survival: "Survival",
+};
+
+const çözülemeyenSeçenekler = new Set();
+
+function yetenekAdı(kimlik) {
+  const ingilizce = YETENEK_İNGİLİZCESİ[kimlik];
+  if (!ingilizce) return null;
+
+  const ad = çeviri.metin(çeviri.ingilizceMetinden(ingilizce));
+  return ad ? { tr: ad.tr, en: ad.en } : null;
+}
+
+/** Seçim yönergesinin listesindeki seçenekleri iki dilli adlara çevirir. */
+function seçenekler(yönergeAdı, listeKimliği) {
+  const adlar = [];
+
+  if (yönergeAdı === "SelectSpells") {
+    for (const büyü of büyüListeleri.get(listeKimliği) ?? []) {
+      const metin = büyüMetni(büyü);
+      if (metin) adlar.push(metin.ad);
+    }
+  } else if (yönergeAdı === "SelectPassives" || yönergeAdı === "ReplacePassives") {
+    for (const pasif of pasifListeleri.get(listeKimliği) ?? []) {
+      const metin = pasifMetni(pasif);
+      if (metin) adlar.push(metin.ad);
+    }
+  } else if (yönergeAdı === "SelectSkills" || yönergeAdı === "SelectSkillsExpertise") {
+    for (const yetenek of yetenekListeleri.get(listeKimliği) ?? []) {
+      const ad = yetenekAdı(yetenek);
+      if (ad) adlar.push(ad);
+      else çözülemeyenSeçenekler.add(yetenek);
+    }
+  }
+
+  return adlar;
+}
+
+// #endregion
 
 const tanınmayanSeçimler = new Set();
 
@@ -463,7 +788,10 @@ function seçimKazanımları(seçimler) {
     let kalıp = SEÇİM_KALIPLARI[eş[1]];
     if (!kalıp) {
       // Marifet seviyesi zaten ayrı işaretleniyor; onun seçicisi gürültüdür.
-      if (eş[1] !== "SelectAbilityBonus") tanınmayanSeçimler.add(eş[1]);
+      // `AddSpells` seçim değil kazanımdır ve ayrıca çözülür.
+      if (eş[1] !== "SelectAbilityBonus" && eş[1] !== "AddSpells") {
+        tanınmayanSeçimler.add(eş[1]);
+      }
       continue;
     }
 
@@ -475,8 +803,16 @@ function seçimKazanımları(seçimler) {
       kalıp = BAZBÜYÜ_KALIBI;
     }
 
-    // Etiket büyü olmayan bir kaynağı gösteriyorsa kendi adıyla yazılır.
-    const özelEtiket = ÖZEL_SEÇİM_ETİKETLERİ[(argümanlar[3] ?? "").trim()];
+    /*
+     * Etiket büyü olmayan bir kaynağı gösteriyorsa kendi adıyla yazılır.
+     * Etiketin yeri yönergeye göre değişir: `SelectSpells` onu dördüncü
+     * argümanda taşır, `SelectEquipment` üçüncüde. İkisine de bakılır.
+     */
+    const özelEtiket =
+      ÖZEL_SEÇİM_ETİKETLERİ[(argümanlar[3] ?? "").trim()] ??
+      ÖZEL_SEÇİM_ETİKETLERİ[(argümanlar[2] ?? "").trim()];
+    const seçilebilirler = seçenekler(eş[1], argümanlar[0].trim());
+
     if (özelEtiket) {
       sonuç.push({
         ad: {
@@ -485,6 +821,7 @@ function seçimKazanımları(seçimler) {
         },
         açıklama: { tr: "", en: "" },
         tür: "özellik",
+        seçenekler: seçilebilirler,
       });
       continue;
     }
@@ -497,6 +834,7 @@ function seçimKazanımları(seçimler) {
       },
       açıklama: { tr: "", en: "" },
       tür: kalıp.tür,
+      seçenekler: seçilebilirler,
     });
   }
   return sonuç;
@@ -598,12 +936,13 @@ anaSınıflar.forEach((tanım, sıra) => {
     ikon: `/bg3/ikonlar/sınıflar/${kimlik}.png`,
     patchSürümü: PATCH_SÜRÜMÜ,
     hitZarı: CAN_ZARLARI[tanım.canPuanı] ?? "d8",
-    birincilYetenek: [YETENEK_SIRASI[tanım.birincilYetenek]].filter(Boolean),
+    birincilKabiliyet: [KABİLİYET_SIRASI[tanım.birincilKabiliyet]].filter(Boolean),
     kurtarmaYeterlilikleri: kurtarmaAtışları(birinciSeviye?.boosts ?? ""),
     zırhYeterlilikleri: tümYeterlilikler.map((ad) => ZIRH_YETERLİLİKLERİ[ad]).filter(Boolean),
     silahYeterlilikleri: silahMetni(tümYeterlilikler.filter((ad) => !(ad in ZIRH_YETERLİLİKLERİ))),
-    büyüYeteneği: yuvaKazanıyorMu ? YETENEK_SIRASI[tanım.büyüYeteneği] : null,
+    büyüKabiliyeti: yuvaKazanıyorMu ? KABİLİYET_SIRASI[tanım.büyüKabiliyeti] : null,
     altSınıfSeviyesi: kayıtlar.find((kayıt) => kayıt.altSınıfAçarMı)?.seviye ?? 1,
+    önerilenDağıtım: önerilenDağıtımlar.get(tanım.kimlik) ?? null,
   };
 
   const durum = kaydıBirleştir({
@@ -617,8 +956,8 @@ anaSınıflar.forEach((tanım, sıra) => {
     },
     alanSırası: [
       "ad", "adresParçası", "özet", "ikon", "patchSürümü",
-      "hitZarı", "birincilYetenek", "kurtarmaYeterlilikleri", "zırhYeterlilikleri",
-      "silahYeterlilikleri", "büyüYeteneği", "altSınıfSeviyesi", "sıra",
+      "hitZarı", "birincilKabiliyet", "kurtarmaYeterlilikleri", "zırhYeterlilikleri",
+      "silahYeterlilikleri", "büyüKabiliyeti", "altSınıfSeviyesi", "önerilenDağıtım", "sıra",
       "avantaj", "dezavantaj",
     ],
   });
@@ -658,7 +997,7 @@ for (const tanım of altSınıflar) {
     ikon: `/bg3/ikonlar/alt-sınıflar/${kimlik}.png`,
     patchSürümü: PATCH_SÜRÜMÜ,
     sınıf: üstKimlik,
-    büyüYeteneği: yuvaKazandırıyorMu ? YETENEK_SIRASI[tanım.büyüYeteneği] : null,
+    büyüKabiliyeti: yuvaKazandırıyorMu ? KABİLİYET_SIRASI[tanım.büyüKabiliyeti] : null,
   };
 
   const durum = kaydıBirleştir({
@@ -672,7 +1011,7 @@ for (const tanım of altSınıflar) {
     },
     alanSırası: [
       "ad", "adresParçası", "özet", "ikon", "patchSürümü",
-      "sınıf", "büyüYeteneği", "ilişkiler", "avantaj", "dezavantaj",
+      "sınıf", "büyüKabiliyeti", "ilişkiler", "avantaj", "dezavantaj",
     ],
   });
   sayaçlaraEkle(sayaçlar.altSınıflar, durum);
@@ -691,6 +1030,8 @@ function seviyeKayıtlarınıÜret(kayıtlar, sınıfKimliği, altSınıfKimliğ
     if (kayıt.seviye < 1 || kayıt.seviye > EN_YÜKSEK_SEVİYE) continue;
 
     const kazanımlar = kayıt.pasifler.map(pasifMetni).filter(Boolean);
+    kazanımlar.push(...boostKazanımları(kayıt));
+    kazanımlar.push(...verilenBüyüKazanımları(kayıt.seçimler));
     kazanımlar.push(...seçimKazanımları(kayıt.seçimler));
     if (kayıt.marifetVerirMi) {
       const marifet = çeviri.metin(çeviri.ingilizceMetinden(MARİFET_METNİ));
@@ -698,10 +1039,23 @@ function seviyeKayıtlarınıÜret(kayıtlar, sınıfKimliği, altSınıfKimliğ
         kazanımlar.push({
           ad: { tr: marifet.tr, en: marifet.en },
           açıklama: { tr: "", en: "" },
-          tür: "yetenek-puanı",
+          tür: "marifet",
+          seçenekler: [],
         });
       }
     }
+
+    /*
+     * Aynı kazanım iki kaynaktan gelebilir: Kutsal Vuruş hem pasiftir hem
+     * `AddSpells` ile verilen bir eylemdir. Okuyucu için tek şeydir; ada
+     * göre teklenir ve ilk görülen kalır.
+     */
+    const görülenAdlar = new Set();
+    const tekilKazanımlar = kazanımlar.filter((kazanım) => {
+      if (görülenAdlar.has(kazanım.ad.tr)) return false;
+      görülenAdlar.add(kazanım.ad.tr);
+      return true;
+    });
 
     const üretilen = {
       ikon: `/bg3/ikonlar/seviyeler/${dosyaÖneki}-${kayıt.seviye}.png`,
@@ -709,8 +1063,9 @@ function seviyeKayıtlarınıÜret(kayıtlar, sınıfKimliği, altSınıfKimliğ
       sınıf: sınıfKimliği,
       altSınıf: altSınıfKimliği,
       seviye: kayıt.seviye,
-      kazanımlar,
+      kazanımlar: tekilKazanımlar,
       büyüYuvaları: birikmişYuvalar(kayıtlar, kayıt.seviye),
+      kaynaklar: birikmişKaynaklar(kayıtlar, kayıt.seviye),
     };
 
     const durum = kaydıBirleştir({
@@ -720,7 +1075,7 @@ function seviyeKayıtlarınıÜret(kayıtlar, sınıfKimliği, altSınıfKimliğ
       yeniKayıtEki: {},
       alanSırası: [
         "ikon", "patchSürümü", "sınıf", "altSınıf", "seviye",
-        "kazanımlar", "büyüYuvaları",
+        "kazanımlar", "büyüYuvaları", "kaynaklar",
       ],
     });
     sayaçlaraEkle(sayaçlar.seviyeler, durum);

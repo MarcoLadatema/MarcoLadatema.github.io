@@ -1,0 +1,38 @@
+{
+  "ad": {
+    "tr": "Orta Zırh Ustası",
+    "en": "Medium Armour Master"
+  },
+  "adresParçası": {
+    "tr": "orta-zırh-ustası",
+    "en": "medium-armour-master"
+  },
+  "özet": {
+    "tr": "Orta Zırh giymek Gizlilik Denemelerine Dezavantaj vermez. Zırh Sınıfına bonus olarak aldığın Çeviklik Etkenin +2 yerine +3 olur.",
+    "en": "When you wear Medium Armour, it doesn't impose Disadvantage on Stealth Checks. The bonus to Armour Class you can gain from your Dexterity Modifier also becomes +3 instead of +2."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/orta-zırh-ustası.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "Orta Zırhlar Yeterliliği",
+    "en": "Medium Armour Proficiency"
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [
+    {
+      "marifet": "ortalama-zırhlı",
+      "bağ": "önkoşul"
+    }
+  ],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

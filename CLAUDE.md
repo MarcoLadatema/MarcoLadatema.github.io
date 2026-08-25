@@ -47,6 +47,45 @@ Rehberler bu projeye entegre edilir ama ileride temiz ayrılabilmelidir. Tek yö
 
 `TemelDüzen`, `Gezinti` ve `AltBilgi`'nin rehber için kazandığı isteğe bağlı prop ve slot GERİ ALINMAZ — bunlar rehbere özgü değildir, düzenin "her sayfa bir ana site bölümüdür" varsayımını kaldırır (karar 20).
 
+## Terminoloji — oyunun sözlüğü tek kaynaktır
+
+Oyun rehberlerinde ekranda görünen **hiçbir terim uydurulmaz.** Oyunun resmî yerelleştirmesi elimizdedir; bir terimin Türkçesi yazılmadan önce oradan doğrulanır.
+
+Bu kural üç kez çiğnendi ve üçünde de yanlış terim yayına girdi:
+
+| Uydurulan | Oyunun terimi |
+| --- | --- |
+| Yetenek (kabiliyet anlamında) | **Kabiliyet** |
+| Featler | **Marifetler** |
+| Beceri Yeterlilikleri | **Yetenek Yeterlilikleri** |
+| Karanlıkta Görüş | **Karagörü** |
+| Koşullar | **Gereklilikler** |
+| Karakter Oluşturma | **Karakter Yaratımı** |
+
+Hepsinin oyunda karşılığı vardı; hiçbiri aranmamıştı.
+
+**Uygulama:**
+
+```bash
+node src/BG3/Scripts/terimDenetimi.mjs
+```
+
+Betik `tr.json` ve `en.json`'daki her kısa etiketi oyunun `.loca` sözlüğüne karşı sınar. **KESİN** bulgu varsa çıkış kodu 1'dir — düzeltilmeden ilerlenmez. **ŞÜPHELİ** bulgular rehbere özgü ifadelerdir ve elle gözden geçirilir; doğrulananlar betikteki istisna listesine eklenir.
+
+Yeni arayüz metni eklendiğinde bu betik çalıştırılır. Enum değerleri iç kimliktir ve denetim dışıdır — ama onlar da oyunun terimini izlemelidir, çünkü kodu okuyan kişi aynı karışıklığa düşer.
+
+**İkinci denetim — içerik kayıtları:**
+
+```bash
+node src/BG3/Scripts/metinDenetimi.mjs
+```
+
+`terimDenetimi` yalnızca arayüz etiketlerine bakar. Bu betik **içerik kayıtlarındaki** her Türkçe metni oyunun sözlüğünde arar; bulamazsa terim eşlemesini geri alıp yeniden arar. Geri alınmış hâli sözlükte varsa metni bozan bizizdir. **BOZUK** bulgu varsa çıkış kodu 1'dir.
+
+Bu denetim, terim kaydırmasının oyunun kendi cümlelerinin içine girdiği dokuz kaydı yakaladı — `becerikli` sözcüğü iki kez kaydırılıp `kabiliyetkli` olmuştu. Terim değiştiren her işten sonra çalıştırılır.
+
+Ayrıntı: `Documentation/Decisions/ProjeKararları.md` karar 6, 36 ve 39.
+
 ## Lisans zorunluluğu
 
 Oyun rehberi sayfaları fan içeriğidir ve üç katmanlı bir politikaya tabidir. Alt bilgide WotC/Larian bildirimi **zorunlu**; bağış, reklam veya Patreon bağlantısı **yasak**. bg3.wiki'den metin kopyalanmaz — bilgi doğrulanır, cümle bize aittir.

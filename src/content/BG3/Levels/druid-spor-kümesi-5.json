@@ -4,6 +4,40 @@
   "sınıf": "druid",
   "altSınıf": "druid-spor-kümesi",
   "seviye": 5,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Ölü Hareketlendir",
+        "en": "Animate Dead"
+      },
+      "açıklama": {
+        "tr": "Bir cesetten hortlak bir hizmetkâr yaratırsın.",
+        "en": "Create an undead servant from a corpse."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Gaz Formu",
+        "en": "Gaseous Form"
+      },
+      "açıklama": {
+        "tr": "Kendini ya da bir müttefikini küçük bir gaz bulutuna dönüştürürsün. Düşemezsiniz ve küçük açıklıklardan geçebilirsiniz. Hasar almanız çok zordur.",
+        "en": "Transform yourself or an ally into a tiny gas cloud. It can't fall, and fits through small openings. It is very hard to damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    }
+  ]
 }

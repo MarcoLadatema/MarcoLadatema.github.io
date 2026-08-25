@@ -14,7 +14,8 @@
         "tr": "Vücudunu ve büyünü savaş uğruna geliştirdin. Bir bazbüyü yaptıktan sonra bir bonus aksiyon kullanarak bir silah saldırısı yapabilirsin.",
         "en": "You have honed your body and magic for war. After you cast a cantrip, you can make a weapon attack using a bonus action."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,11 +26,66 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Melf'in Asit Oku",
+          "en": "Melf's Acid Arrow"
+        },
+        {
+          "tr": "Mistik Kilit",
+          "en": "Arcane Lock"
+        },
+        {
+          "tr": "Karanlık",
+          "en": "Darkness"
+        },
+        {
+          "tr": "Ani Rüzgâr",
+          "en": "Gust of Wind"
+        },
+        {
+          "tr": "Kavurucu Işın",
+          "en": "Scorching Ray"
+        },
+        {
+          "tr": "Parçala",
+          "en": "Shatter"
+        },
+        {
+          "tr": "Yakan Eller",
+          "en": "Burning Hands"
+        },
+        {
+          "tr": "Kromatik Küre",
+          "en": "Chromatic Orb"
+        },
+        {
+          "tr": "Büyücü Zırhı",
+          "en": "Mage Armour"
+        },
+        {
+          "tr": "İyiden ve Kötüden Koruma",
+          "en": "Protection from Evil and Good"
+        },
+        {
+          "tr": "Kalkan",
+          "en": "Shield"
+        },
+        {
+          "tr": "Gök Gürültüsü Patlaması",
+          "en": "Thunderwave"
+        },
+        {
+          "tr": "Cadı Çarpması",
+          "en": "Witch Bolt"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
     4,
     2
-  ]
+  ],
+  "kaynaklar": null
 }

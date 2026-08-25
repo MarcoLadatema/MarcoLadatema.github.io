@@ -17,7 +17,7 @@ const İÇERİK_KÖKÜ = "src/content/BG3";
 const türKlasörleri = {
   sınıf: "Classes",
   "alt-sınıf": "Subclasses",
-  feat: "Feats",
+  marifet: "Feats",
   büyü: "Spells",
   eşya: "Items",
   güçlendirme: "Boons",

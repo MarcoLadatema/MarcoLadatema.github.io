@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Defansif Düellocu",
+    "en": "Defensive Duellist"
+  },
+  "adresParçası": {
+    "tr": "defansif-düellocu",
+    "en": "defensive-duellist"
+  },
+  "özet": {
+    "tr": "Yeterli olduğun bir Hünerli Silahı kuşanırken saldırıya uğradığında bir reaksiyon kullanıp Zırh Sınıfını 2 puan artırabilir, saldırının ıskalama ihtimalini artırabilirsin.",
+    "en": "When attacked while wielding a Finesse Weapon you're Proficient with, you can use a reaction to add your Proficiency Bonus to your Armour Class, possibly causing the attack to miss."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/defansif-düellocu.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "Çeviklik 13 veya üzeri",
+    "en": "Dexterity 13 or higher"
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

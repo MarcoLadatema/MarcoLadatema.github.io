@@ -5,5 +5,28 @@
   "altSınıf": "druid-yıldız-kümesi",
   "seviye": 9,
   "kazanımlar": [],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    },
+    {
+      "ad": {
+        "tr": "Yıldız Haritası",
+        "en": "Star Map"
+      },
+      "toplam": 4
+    },
+    {
+      "ad": {
+        "tr": "Kozmik Alamet",
+        "en": "Cosmic Omen"
+      },
+      "toplam": 4
+    }
+  ]
 }

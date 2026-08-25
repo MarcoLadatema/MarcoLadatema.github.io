@@ -14,8 +14,10 @@
         "tr": "Yaptığın büyüler Çürüme hasarı Direncini görmezden gelir.",
         "en": "Spells you cast ignore Resistance to Necrotic damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

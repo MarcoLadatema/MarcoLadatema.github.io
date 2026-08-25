@@ -14,8 +14,22 @@
         "tr": "Sarhoş Eden Darbe her vurduğunda keşiş Parti Hayatı kazanır, bu da Zırh Sınıfını ve Saldırı Zarlarını Sarhoş hedeflere karşı artırır.",
         "en": "Every time Intoxicating Strike hits, the monk gains Life of the Party, which increases Armour Class and Attack Rolls against Drunk targets."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Sarhoş Eden Darbe",
+        "en": "Intoxicating Strike"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa çıplak yumruklarınla vurursun ve ihtimale bağlı olarak Sarhoş edersin.",
+        "en": "Hit a creature with your bare fists and possibly get them Drunk."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

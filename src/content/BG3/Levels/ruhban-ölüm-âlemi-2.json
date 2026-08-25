@@ -14,8 +14,10 @@
         "tr": "Bir yaratığa yakın dövüş saldırısıyla vurduğunda İlahi Aktarımını kullanarak ekstra Çürüme Hasarı verirsin.",
         "en": "When you hit a creature with a melee attack, you can use your Channel Divinity to deal extra Necrotic damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

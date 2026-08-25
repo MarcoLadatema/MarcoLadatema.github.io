@@ -4,6 +4,20 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-ışık-âlemi",
   "seviye": 2,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Şafak Işıkları",
+        "en": "Radiance of the Dawn"
+      },
+      "açıklama": {
+        "tr": "Güneşin ilahi gücü her türlü büyülü karanlığı defeder.",
+        "en": "The sun's divine power dispels any magical darkness."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

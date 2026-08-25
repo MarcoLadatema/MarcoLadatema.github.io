@@ -14,11 +14,88 @@
         "tr": "Silahsız ya da silahlı bir saldırı yaptıktan sonra ek bir serbest saldırı daha yapabilir.",
         "en": "Can make an additional free attack after making an unarmed or weapon attack. If you gain the Extra Attack feature from more than one class, they don't add together."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Destek",
+        "en": "Aid"
+      },
+      "açıklama": {
+        "tr": "Müttefiklerini iyileştirir ve sağlık puanlarını maksimum 5 can puanı artırır.",
+        "en": "Heal your allies and increase their hit point maximum by 5 hit points."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Damgalayan Çarpma",
+        "en": "Branding Smite"
+      },
+      "açıklama": {
+        "tr": "İhtimale bağlı olarak hedefini ışıkla damgalar, Görünmez olmasını engeller.",
+        "en": "Possibly marks your target with light, preventing it from turning Invisible."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Zayıf Onarım",
+        "en": "Lesser Restoration"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığın hastalığını, zehirlenmesini, felcini ya da körlüğünü tedavi edersin.",
+        "en": "Cure a creature from disease, poison, paralysis or blindness."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Büyülü Silah",
+        "en": "Magic Weapon"
+      },
+      "açıklama": {
+        "tr": "Bir silaha mistik enerji aşılarsın. Silah büyülü olur, Saldırı Zarlarına ve Hasar Zarlarına +1 bonus alır.",
+        "en": "Infuse a weapon with arcane energy. The weapon becomes magical, receiving a +1 bonus to Attack and Damage Rolls."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Zehir Koruması",
+        "en": "Protection from Poison"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa dokunup tüm zehirleri etkisiz hâle getirirsin ve ona zehirli etkilere karşı koruma bahşedersin.",
+        "en": "Touch a creature to neutralise all poisons affecting it, and grant it protection against poisonous influences."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
   "büyüYuvaları": [
     4,
     2
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Kutsal Eller Kullanımları",
+        "en": "Lay on Hands Charge(s)"
+      },
+      "toplam": 4
+    },
+    {
+      "ad": {
+        "tr": "Düstur Aktarımı Kullanımı",
+        "en": "Channel Oath Charge"
+      },
+      "toplam": 1
+    }
   ]
 }

@@ -14,7 +14,8 @@
         "tr": "Çevikliğin, belirli büyülerin yolundan kaçınmanı sağlıyor. Bir büyü ya da etki başarılı bir Çeviklik Kurtarma Atışı sonrasında yarı hasar verecek olursa başarılı olduğunda hiç hasar vermez ve başarısız olduğunda yarı hasar verir.",
         "en": "Your agility lets you dodge out of the way of certain spells. When a spell or effect would deal half damage on a successful Dexterity Saving Throw, it deals no damage if you succeed, and only half damage if you fail."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,18 @@
         "tr": "Cezbedilmiş ya da Korkmuşsan otomatik olarak bu durumu kaldırmak için Zihin Dinginliği büyüsünü yaparsın.",
         "en": "If you are Charmed or Frightened, you automatically cast Stillness of Mind to remove the condition."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Ki Puanları",
+        "en": "Ki Point(s)"
+      },
+      "toplam": 8
+    }
+  ]
 }

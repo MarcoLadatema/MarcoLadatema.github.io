@@ -14,8 +14,10 @@
         "tr": "Hiddetin her şeyini tüketip dış etmenleri geri püskürtür. Çıldırmış durumdayken Cezbedilemez ya da Korkutulamazsın ve Sakin Duygular artık hiddetini sonlandıramaz.",
         "en": "Your rage becomes all-consuming, repelling outside influence. While Frenzied, you can't be Charmed or Frightened, and Calm Emotions no longer ends your rage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

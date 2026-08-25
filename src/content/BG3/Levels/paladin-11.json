@@ -14,12 +14,29 @@
         "tr": "Saldırıların ilahi kudretle kaplı. Yakın dövüş silah saldırıların ekstra 1d8 Işıltı hasarı verir.",
         "en": "Your attacks are suffused with divine might. Melee weapon attacks deal an additional 1d8 Radiant damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
   "büyüYuvaları": [
     4,
     3,
     3
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Kutsal Eller Kullanımları",
+        "en": "Lay on Hands Charge(s)"
+      },
+      "toplam": 5
+    },
+    {
+      "ad": {
+        "tr": "Düstur Aktarımı Kullanımı",
+        "en": "Channel Oath Charge"
+      },
+      "toplam": 1
+    }
   ]
 }

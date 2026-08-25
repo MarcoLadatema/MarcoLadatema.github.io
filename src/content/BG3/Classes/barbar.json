@@ -14,7 +14,7 @@
   "ikon": "/bg3/ikonlar/sınıflar/barbar.png",
   "patchSürümü": "patch-8",
   "hitZarı": "d12",
-  "birincilYetenek": [
+  "birincilKabiliyet": [
     "güç"
   ],
   "kurtarmaYeterlilikleri": [
@@ -30,8 +30,16 @@
     "tr": "Basit Silahlar, Savaş Silahları",
     "en": "Simple Weapons, Martial Weapons"
   },
-  "büyüYeteneği": null,
+  "büyüKabiliyeti": null,
   "altSınıfSeviyesi": 3,
+  "önerilenDağıtım": {
+    "güç": 15,
+    "çeviklik": 13,
+    "dayanıklılık": 14,
+    "zeka": 8,
+    "bilgelik": 12,
+    "karizma": 10
+  },
   "sıra": 1,
   "avantaj": {
     "tr": [
@@ -49,7 +57,7 @@
     "tr": [
       "Menzilli ve alan hasarı seçeneği yok denecek kadar az",
       "Hiddet uzun dinlenmeye kadar sayılıdır; uzun günlerde tükenir",
-      "Zırhsız Savunma hem Dayanıklılık hem Çeviklik ister, yetenek dağıtımını zorlar"
+      "Zırhsız Savunma hem Dayanıklılık hem Çeviklik ister, kabiliyet dağıtımını zorlar"
     ],
     "en": [
       "Almost no ranged or area damage options",

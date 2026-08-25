@@ -4,6 +4,32 @@
   "sınıf": "keşiş",
   "altSınıf": "keşiş-gölge-ekolü",
   "seviye": 11,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gölge Vuruşu",
+        "en": "Shadow Strike"
+      },
+      "açıklama": {
+        "tr": "Gizli bir konumdan bir düşmana ışınlanırsın ve ona ürpertici, gölgelerin psişik gaddarlığıyla dolu bir darbe indirirsin.",
+        "en": "Teleport to a foe from a hidden position, striking them with the creeping, psychic ferocity of the shadows themselves."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Gölge Vuruşu: Silahsız",
+        "en": "Shadow Strike: Unarmed"
+      },
+      "açıklama": {
+        "tr": "Gizli bir konumdan bir düşmana ışınlanırsın ve ona ürpertici, gölgelerin psişik gaddarlığıyla dolu bir darbe indirirsin.",
+        "en": "Teleport to a foe from a hidden position, striking them with the creeping, psychic ferocity of the shadows themselves."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

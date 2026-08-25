@@ -4,6 +4,20 @@
   "sınıf": "düzenbaz",
   "altSınıf": "düzenbaz-suikastçı",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Sızma Uzmanlığı",
+        "en": "Infiltration Expertise"
+      },
+      "açıklama": {
+        "tr": "Yeni bir kimliğe bürünür, suretini değiştirirsin.",
+        "en": "Adopt a new identity, changing your appearance."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

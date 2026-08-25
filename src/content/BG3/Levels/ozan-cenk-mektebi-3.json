@@ -7,6 +7,78 @@
   "kazanımlar": [
     {
       "ad": {
+        "tr": "Kesici Jest (Yakın Dövüş)",
+        "en": "Slashing Flourish (Melee)"
+      },
+      "açıklama": {
+        "tr": "Aynı anda 2 düşmana saldırırsın.",
+        "en": "Attack up to 2 enemies at once."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Defansif Jest (Yakın Dövüş)",
+        "en": "Defensive Flourish (Melee)"
+      },
+      "açıklama": {
+        "tr": "Savunmada kalarak saldırırsın, vurursan Zırh Sınıfını 4 artırırsın.",
+        "en": "Attack defensively, increasing your Armour Class by 4 if you hit."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Defansif Jest (Menzilli)",
+        "en": "Defensive Flourish (Ranged)"
+      },
+      "açıklama": {
+        "tr": "Savunmada kalarak saldırırsın, vurursan Zırh Sınıfını 4 artırırsın.",
+        "en": "Attack defensively, increasing your Armour Class by 4 if you hit."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hareketli Jest (Yakın Dövüş)",
+        "en": "Mobile Flourish (Melee)"
+      },
+      "açıklama": {
+        "tr": "Hedefini 6 m geri itmek için silahını büyük bir güçle saplarsın. Sonrasında hedefine Işınlanırsın.",
+        "en": "Thrust your weapon with enough force to push your target back 6 m. Afterwards, you can Teleport to the target."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hareketli Jest (Menzilli)",
+        "en": "Mobile Flourish (Ranged)"
+      },
+      "açıklama": {
+        "tr": "Hedefini 6 m geri itmek için büyük bir güçle okunu ateşlersin. Sonrasında hedefine Işınlanabilirsin.",
+        "en": "Shoot a target with enough force to push it back 6 m. Afterwards, you can Teleport to the target."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kesici Jest (Menzilli)",
+        "en": "Slashing Flourish (Ranged)"
+      },
+      "açıklama": {
+        "tr": "Aynı anda 2 düşmana saldırırsın.",
+        "en": "Attack up to 2 enemies at once."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
         "tr": "1 özellik seç",
         "en": "Choose 1 feature"
       },
@@ -14,8 +86,19 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Düello",
+          "en": "Duelling"
+        },
+        {
+          "tr": "Çifte Silahlı Dövüş",
+          "en": "Two-Weapon Fighting"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -1,0 +1,63 @@
+{
+  "ad": {
+    "tr": "Ortalama Zırhlı",
+    "en": "Moderately Armoured"
+  },
+  "adresParçası": {
+    "tr": "ortalama-zırhlı",
+    "en": "moderately-armoured"
+  },
+  "özet": {
+    "tr": "Orta Zırhlarla ve kalkanlarla Zırh Yeterliliği kazanırsın ve Kuvvet ya da Çeviklik puanından birini, maksimum 20 olacak şekilde 1 puan artırırsın.",
+    "en": "You gain Armour Proficiency with Medium Armour and shields, and your Strength or Dexterity increases by 1, to a maximum of 20."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/ortalama-zırhlı.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "Hafif Zırh Yeterliliği",
+    "en": "Light Armour Proficiency"
+  },
+  "kabiliyetPuanıVerir": true,
+  "tekrarlanabilir": false,
+  "seçimler": [
+    {
+      "ad": {
+        "tr": "1 kabiliyet artır",
+        "en": "Increase 1 ability"
+      },
+      "seçenekler": [
+        {
+          "tr": "Kuvvet",
+          "en": "Strength"
+        },
+        {
+          "tr": "Çeviklik",
+          "en": "Dexterity"
+        }
+      ]
+    }
+  ],
+  "aile": [
+    {
+      "marifet": "ağır-zırhlı",
+      "bağ": "açar"
+    },
+    {
+      "marifet": "orta-zırh-ustası",
+      "bağ": "açar"
+    },
+    {
+      "marifet": "hafif-zırhlı",
+      "bağ": "önkoşul"
+    }
+  ],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

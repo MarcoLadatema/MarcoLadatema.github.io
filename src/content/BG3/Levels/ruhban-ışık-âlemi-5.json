@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-ışık-âlemi",
   "seviye": 5,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gün Işığı",
+        "en": "Daylight"
+      },
+      "açıklama": {
+        "tr": "Bir eşyayı efsunlayıp güneş gibi parlamasını sağlarsın ya da etrafındaki tüm karanlığı defeden bir güneş ışığı küresi çağırırsın.",
+        "en": "Enchant an item to shine like the sun or summon a sphere of sunlight that dispels all darkness around it."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ateş Topu",
+        "en": "Fireball"
+      },
+      "açıklama": {
+        "tr": "Parmaklarından, temas hâlinde patlayan ve çevresindeki her şeyi tutuşturan parlak bir alev ateşlersin.",
+        "en": "Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

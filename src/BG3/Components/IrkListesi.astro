@@ -1,0 +1,110 @@
+---
+import { getCollection } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { rehberAnaYolu, ırkYolu, type KayıtAdresi } from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+}
+
+const { dil, kimlik } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const ırklar = await getCollection("ırklar");
+
+const adresler = new Map<string, KayıtAdresi>(
+  ırklar.map((kayıt) => [
+    kayıt.id,
+    { kimlik: kayıt.id, adresParçası: kayıt.data.adresParçası },
+  ]),
+);
+
+/** Adres zinciri kökten yaprağa kurulur; her halka bir segmenttir. */
+function zincir(kayıtKimliği: string): KayıtAdresi[] {
+  const yol: KayıtAdresi[] = [];
+  let aday: string | null = kayıtKimliği;
+  while (aday) {
+    const adres = adresler.get(aday);
+    if (!adres) throw new Error(`Irk zincirinde eksik halka: ${aday}`);
+    yol.unshift(adres);
+    const üst: string | null =
+      ırklar.find((kayıt) => kayıt.id === aday)?.data.üstIrk?.id ?? null;
+    aday = üst === aday ? null : üst;
+  }
+  return yol;
+}
+
+function altIrkSayısı(kayıtKimliği: string): number {
+  return ırklar.filter((aday) => aday.data.üstIrk?.id === kayıtKimliği).length;
+}
+
+const adaGöre = (önceki: { data: { ad: Record<Dil, string> } }, sonraki: { data: { ad: Record<Dil, string> } }) =>
+  önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil);
+
+const kökIrklar = ırklar
+  .filter((kayıt) => kayıt.data.üstIrk === null && !kayıt.data.hikâyeyeÖzgü)
+  .sort(adaGöre);
+
+const hikâyeIrkları = ırklar.filter((kayıt) => kayıt.data.hikâyeyeÖzgü).sort(adaGöre);
+---
+
+<RehberDüzeni
+  başlık={`${r.ırklar.başlık} — ${r.bg3.başlık}`}
+  dil={dil}
+  konum={{ tür: "ırkListesi", kimlik }}
+  açıklama={r.ırklar.giriş}
+>
+  <a class="rehber-üst-bağlantı" href={rehberAnaYolu(dil, kimlik)}>
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {r.bg3.başlık}
+  </a>
+
+  <h1>{r.ırklar.başlık}</h1>
+  <p class="rehber-giriş">{r.ırklar.giriş}</p>
+
+  <ul class="kart-kılavuzu">
+    {
+      kökIrklar.map((ırk) => (
+        <li>
+          <a class="içerik-kartı" href={ırkYolu(dil, kimlik, zincir(ırk.id))}>
+            <span class="içerik-kartı-ad">{ırk.data.ad[dil]}</span>
+            <span class="içerik-kartı-özet">{ırk.data.özet[dil]}</span>
+            <span class="içerik-kartı-künye">
+              <span class="künye-öğe">
+                {ırk.data.hız} {r.ırklar.metre}
+              </span>
+              <span class="künye-öğe">{r.boyutlar[ırk.data.boyut]}</span>
+              {altIrkSayısı(ırk.id) > 0 && (
+                <span class="künye-öğe">
+                  {altIrkSayısı(ırk.id)} {r.ırklar.altIrkSayısı}
+                </span>
+              )}
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+
+  {
+    hikâyeIrkları.length > 0 && (
+      <section class="alt-kayıt-bölümü">
+        <h2>{r.ırklar.hikâyeBaşlık}</h2>
+        <p class="rehber-giriş">{r.ırklar.hikâyeGiriş}</p>
+        <ul class="kart-kılavuzu">
+          {hikâyeIrkları.map((ırk) => (
+            <li>
+              <a class="içerik-kartı" href={ırkYolu(dil, kimlik, zincir(ırk.id))}>
+                <span class="içerik-kartı-ad">{ırk.data.ad[dil]}</span>
+                <span class="içerik-kartı-özet">{ırk.data.özet[dil]}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+</RehberDüzeni>

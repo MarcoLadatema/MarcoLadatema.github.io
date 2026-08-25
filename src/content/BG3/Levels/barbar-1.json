@@ -14,7 +14,8 @@
         "tr": "Hiddet özelliğini kullanabilirsin.",
         "en": "You can use the Rage feature."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,7 +26,8 @@
         "tr": "Bedenin zırh gibi dayanıklı. Zırh giymezken Dayanıklılık Etkenin Zırh Sınıfına eklenir.",
         "en": "Your body is as resilient as any armour. While not wearing armour, you add your Constitution Modifier to your Armour Class."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -36,8 +38,43 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yeterlilik"
+      "tür": "yeterlilik",
+      "seçenekler": [
+        {
+          "tr": "Hayvan İdaresi",
+          "en": "Animal Handling"
+        },
+        {
+          "tr": "Atletizm",
+          "en": "Athletics"
+        },
+        {
+          "tr": "Gözdağı",
+          "en": "Intimidation"
+        },
+        {
+          "tr": "Tabiat",
+          "en": "Nature"
+        },
+        {
+          "tr": "Tespit",
+          "en": "Perception"
+        },
+        {
+          "tr": "Yaban İrfanı",
+          "en": "Survival"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Hiddet Yüklenmesi",
+        "en": "Rage Charge"
+      },
+      "toplam": 2
+    }
+  ]
 }

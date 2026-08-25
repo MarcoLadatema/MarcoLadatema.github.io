@@ -4,10 +4,111 @@
   "sınıf": "paladin",
   "altSınıf": null,
   "seviye": 9,
-  "kazanımlar": [],
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Zindelik Bekçisi",
+        "en": "Warden of Vitality"
+      },
+      "açıklama": {
+        "tr": "Bu aura devam ettiği sürece kendini ya da yakınındaki müttefiklerini iyileştirmek için bonus aksiyon olarak Zindelik Tazele büyüsünü yapabilirsin.",
+        "en": "While this aura lasts, you can cast Restore Vitality as a bonus action to heal yourself or nearby allies."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kör Eden Çarpma",
+        "en": "Blinding Smite"
+      },
+      "açıklama": {
+        "tr": "Bir semavi alev çağır ve hedefini ihtimale bağlı olarak Kör Et.",
+        "en": "Evoke a heavenly flare and possibly Blind your target."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Seferci Gömleği",
+        "en": "Crusader's Mantle"
+      },
+      "açıklama": {
+        "tr": "Seni ve yakınındaki müttefiklerini cesaretlendiren kutsal bir güç yayar. Senin ve müttefiklerinin silah saldırıları ekstra 1d4 Işıltı hasarı verir.",
+        "en": "Radiate a holy power that emboldens you and nearby allies. You and your allies' weapon attacks deal an additional 1d4 Radiant damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Gün Işığı",
+        "en": "Daylight"
+      },
+      "açıklama": {
+        "tr": "Bir eşyayı efsunlayıp güneş gibi parlamasını sağlarsın ya da etrafındaki tüm karanlığı defeden bir güneş ışığı küresi çağırırsın.",
+        "en": "Enchant an item to shine like the sun or summon a sphere of sunlight that dispels all darkness around it."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Elemental Silah",
+        "en": "Elemental Weapon"
+      },
+      "açıklama": {
+        "tr": "Bir silaha elemental güç aşılarsın. Saldırı Zarlarına +1 bonus alır ve istediğin bir hasar türünde ekstra 1z4 hasar verir.",
+        "en": "Imbue a weapon with elemental power. It receives a +1 bonus to Attack Rolls, and deals an additional 1d4 damage of your choice."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Lanet Kaldır",
+        "en": "Remove Curse"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa ya da nesneye dokunup ona musallat olan tüm Nazarları kaldırırsın.",
+        "en": "Touch a creature or object to remove all Curses and Hexes affecting it."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Diriltme",
+        "en": "Revivify"
+      },
+      "açıklama": {
+        "tr": "Bir yoldaşı diriltirsin. 1 sağlık puanıyla hayata geri dönerler.",
+        "en": "Revive a companion. They return to life with 1 hit point."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
   "büyüYuvaları": [
     4,
     3,
     2
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Kutsal Eller Kullanımları",
+        "en": "Lay on Hands Charge(s)"
+      },
+      "toplam": 4
+    },
+    {
+      "ad": {
+        "tr": "Düstur Aktarımı Kullanımı",
+        "en": "Channel Oath Charge"
+      },
+      "toplam": 1
+    }
   ]
 }

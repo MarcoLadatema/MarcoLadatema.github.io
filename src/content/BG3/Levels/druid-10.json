@@ -14,7 +14,8 @@
         "tr": "Hayvan Vahşi Suretindeyken bir Silahsız Saldırı yaptıktan sonra ekstra 2 Saldırı Zarı atabilirsin.",
         "en": "You can make 2 additional Attack Rolls after making an Unarmed Strike while in an animal Wild Shape."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,7 +26,33 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Rehberlik",
+          "en": "Guidance"
+        },
+        {
+          "tr": "Asit Püskürt",
+          "en": "Poison Spray"
+        },
+        {
+          "tr": "Alev Yarat",
+          "en": "Produce Flame"
+        },
+        {
+          "tr": "Direnç",
+          "en": "Resistance"
+        },
+        {
+          "tr": "Şilelag",
+          "en": "Shillelagh"
+        },
+        {
+          "tr": "Dikenli Kamçı",
+          "en": "Thorn Whip"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
@@ -34,5 +61,6 @@
     3,
     3,
     2
-  ]
+  ],
+  "kaynaklar": null
 }

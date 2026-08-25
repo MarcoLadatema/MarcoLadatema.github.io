@@ -14,8 +14,10 @@
         "tr": "Büyük veya daha küçük bir varlığa Yıldırım veya Ses hasarı verdiğinde hedefi aynı zamanda 3 m kadar ittirebilirsin.",
         "en": "When you deal Lightning or Thunder damage to a creature that is Large or smaller, you can also push it up to 3 m."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

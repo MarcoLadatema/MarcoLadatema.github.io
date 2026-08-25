@@ -14,7 +14,7 @@
   "ikon": "/bg3/ikonlar/alt-sınıflar/sihirbaz-ejder-kökenli.png",
   "patchSürümü": "patch-8",
   "sınıf": "sihirbaz",
-  "büyüYeteneği": null,
+  "büyüKabiliyeti": null,
   "ilişkiler": [],
   "avantaj": {
     "tr": [],

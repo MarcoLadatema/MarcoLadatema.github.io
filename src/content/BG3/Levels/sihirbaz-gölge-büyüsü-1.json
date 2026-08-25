@@ -14,7 +14,8 @@
         "tr": "Karanlıkta 24 m uzaklığa kadar görebilirsin.",
         "en": "You can see in the dark up to 24 m."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,10 @@
         "tr": "0 Sağlık Puanına erişirsen Yığılmak yerine 1 kazanırsın.",
         "en": "If you reach 0 hit points, you regain 1 instead of becoming Downed."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

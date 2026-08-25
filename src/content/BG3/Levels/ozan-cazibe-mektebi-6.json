@@ -4,6 +4,20 @@
   "sınıf": "ozan",
   "altSınıf": "ozan-cazibe-mektebi",
   "seviye": 6,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Haşmetli Kisve: Komut",
+        "en": "Mantle of Majesty: Command"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa kaçmasını, yaklaşmasını, durmasını, yere düşmesini ya da silahını düşürmesini emredersin.",
+        "en": "Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

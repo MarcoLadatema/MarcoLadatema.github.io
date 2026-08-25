@@ -1,0 +1,46 @@
+{
+  "ad": {
+    "tr": "Gnom",
+    "en": "Gnome"
+  },
+  "adresParçası": {
+    "tr": "gnom",
+    "en": "gnome"
+  },
+  "özet": {
+    "tr": "Küçük, zeki ve enerjik gnomlar, uzun ömürlerini Faerûn'un en parlak köşelerini ve en karanlık derinliklerini keşfederek geçirirler.",
+    "en": "Small, clever, and energetic, gnomes use their long lives to explore Faerûn's brightest corners and darkest depths."
+  },
+  "ikon": "/bg3/ikonlar/ırklar/gnom.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": null,
+  "hız": 7.5,
+  "boyut": "küçük",
+  "karanlıkGörüş": null,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Gnom Kurnazlığı",
+        "en": "Gnome Cunning"
+      },
+      "açıklama": {
+        "tr": "Zekâ, İrfan ve Karizma Kurtarma Atışlarında Avantaj kazanırsın.",
+        "en": "You have Advantage on Intelligence, Wisdom, and Charisma Saving Throws."
+      },
+      "seviye": 1
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

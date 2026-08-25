@@ -14,7 +14,8 @@
         "tr": "Yabanda hareket etme konusunda biz uzman oldun. Zorlu Arazi artık seni yavaşlatmaz.",
         "en": "You have become an expert at moving through the wilderness. Difficult Terrain no longer slows you down."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,7 +26,8 @@
         "tr": "Yabanda hareket etme konusunda biz uzman oldun. Dikenli, iğneli ya da benzer tehlikeler artık sana zarar vermez.",
         "en": "You have become an expert at moving through the wilderness. Plant-based surfaces with thorns, spines, or similar hazards no longer harm you."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -36,11 +38,13 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yetenek-puanı"
+      "tür": "marifet",
+      "seçenekler": []
     }
   ],
   "büyüYuvaları": [
     4,
     3
-  ]
+  ],
+  "kaynaklar": null
 }

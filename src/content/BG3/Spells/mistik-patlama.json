@@ -8,8 +8,8 @@
     "en": "eldritch-blast"
   },
   "özet": {
-    "tr": "Çatırdayan [1] enerji ışını çağırırsın.",
-    "en": "Conjure [1] beam(s) of crackling energy."
+    "tr": "Çatırdayan 1 (5. seviyeden 2, 10. seviyeden 3) enerji ışını çağırırsın.",
+    "en": "Conjure 1 (2 from level 5, 3 from level 10) beam(s) of crackling energy."
   },
   "ikon": "/bg3/ikonlar/büyüler/mistik-patlama.png",
   "patchSürümü": "patch-8",
@@ -37,7 +37,7 @@
     "tr": "",
     "en": ""
   },
-  "koşullar": {
+  "gereklilikler": {
     "tr": "",
     "en": ""
   },

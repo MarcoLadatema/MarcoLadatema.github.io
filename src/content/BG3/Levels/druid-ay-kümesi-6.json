@@ -14,8 +14,42 @@
         "tr": "Hayvan formundayken saldırıların Direnç aşma ve büyülü olmayan hasara karşı Bağışıklık durumlarında büyülü sayılır.",
         "en": "While in beast form, your attacks count as magical for the purpose of overcoming Resistance and Immunity to non-magical damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Panter",
+        "en": "Wild Shape: Panther"
+      },
+      "açıklama": {
+        "tr": "Düşmanlarının çevresinde görünmez bir şekilde Sinsice Dolaşabilen bir panter şeklini alırsın.",
+        "en": "Take the shape of a panther that can Prowl around invisibly."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Puhuayı",
+        "en": "Wild Shape: Owlbear"
+      },
+      "açıklama": {
+        "tr": "Toprağı Yarabilen ve Öfkelenmiş hâle gelebilen bir puhuayı şeklini alırsın.",
+        "en": "Take the shape of an owlbear that can Rupture the ground and become Enraged."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    }
+  ]
 }

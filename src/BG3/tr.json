@@ -10,20 +10,24 @@
   "bg3": {
     "başlık": "Baldur's Gate 3 Rehberi",
     "giriş": "Bu rehber oyunun sınıflarını, büyülerini, eşyalarını ve kalıcı güçlendirmelerini tek yerde toplar. Mekanik veri oyunun kendi dosyalarından üretilir; metinler oyunun resmî terminolojisini kullanır.",
-    "hazırlanıyorBaşlık": "Rehber hazırlanıyor",
-    "hazırlanıyorMetin": "Şu an yalnızca iskelet kurulu. İçerik bölümleri sırayla yayına alınacak.",
+    "karakterOluşturma": "Karakter Yaratımı",
+    "karakterOluşturmaGiriş": "Karakteri ilk yaratırken seçtiklerin.",
+    "seviyeİlerlemesi": "Seviye İlerlemesi",
+    "seviyeİlerlemesiGiriş": "Karakter seviye atladıkça seçtiklerin.",
+    "hazırlanıyorBaşlık": "Rehber büyüyor",
+    "hazırlanıyorMetin": "Karakter yaratımının tamamı ve marifetler yayında. Büyüler, eşyalar ve kalıcı güçlendirmeler sırayla eklenecek.",
     "sürüm": "Baz sürüm: Patch 8 / Hotfix #36"
   },
   "sınıflar": {
     "başlık": "Sınıflar",
-    "giriş": "Oyundaki 12 sınıf ve 46 alt sınıf. Her sayfa seviye seviye ilerlemeyi gösterir.",
+    "giriş": "Oyundaki 12 sınıf ve 58 alt sınıf. Her sayfa seviye seviye ilerlemeyi gösterir.",
     "altSınıfSayısı": "alt sınıf",
     "hitZarı": "Sağlık Zarı",
-    "birincilYetenek": "Ana Kabiliyet",
+    "birincilKabiliyet": "Ana Kabiliyet",
     "kurtarma": "Kurtarma Atışları",
     "zırh": "Zırh Yeterliliği",
     "silah": "Silah Yeterliliği",
-    "büyüYeteneği": "Büyü Kullanma Kabiliyeti",
+    "büyüKabiliyeti": "Büyü Kullanma Kabiliyeti",
     "altSınıfSeçimi": "Alt Sınıf Seçimi",
     "altSınıfSeçimiDeğer": "{seviye}. seviye",
     "altSınıflar": "Alt sınıflar",
@@ -35,8 +39,10 @@
     "başlık": "Seviye ilerlemesi",
     "seviye": "Seviye",
     "kazanımlar": "Kazanımlar",
-    "altSınıfKazanımları": "Alt sınıf",
+    "altSınıfKazanımları": "Alt Sınıf",
     "büyüYuvaları": "Büyü yuvaları",
+    "kaynaklar": "Kaynaklar",
+    "seçenek": "{sayı} seçenek",
     "boş": "—",
     "birleşikNot": "Tablo hem sınıfın hem alt sınıfın kazanımlarını gösterir."
   },
@@ -44,7 +50,7 @@
     "avantaj": "Avantajlar",
     "dezavantaj": "Dezavantajlar"
   },
-  "yetenekler": {
+  "kabiliyetler": {
     "güç": "Kuvvet",
     "çeviklik": "Çeviklik",
     "dayanıklılık": "Dayanıklılık",
@@ -54,9 +60,106 @@
   },
   "zırhTürleri": {
     "hafif": "Hafif Zırh",
-    "orta": "Orta Zırh",
+    "orta": "Orta Zırhlar",
     "ağır": "Ağır Zırh",
-    "kalkan": "Kalkan"
+    "kalkan": "Kalkanlar"
+  },
+  "ırklar": {
+    "başlık": "Irklar",
+    "giriş": "Karakter yaratımında seçebileceğin 11 ırk ve 28 alt ırk. Her sayfa ırkın hızını, boyutunu ve kendi özelliklerini gösterir.",
+    "altIrkSayısı": "alt ırk",
+    "hız": "Hareket Hızı",
+    "boyut": "Boyut",
+    "karanlıkGörüş": "Karagörü",
+    "karanlıkGörüşYok": "Yok",
+    "metre": "m",
+    "özellikler": "Özellikler",
+    "üstIrk": "Irk",
+    "altIrklar": "Alt ırklar",
+    "altIrkYok": "Bu ırkın alt ırkı yok.",
+    "özellikYok": "Bu alt ırk kendi özelliği eklemez; kök ırkın özellikleri geçerlidir.",
+    "seviyede": "{seviye}. seviye",
+    "hikâyeBaşlık": "Hikâyeye özgü ırklar",
+    "hikâyeGiriş": "Karakter yaratımında seçilemezler; hikâye karakterlerine aittirler."
+  },
+  "boyutlar": {
+    "küçük": "Küçük",
+    "orta": "Orta"
+  },
+  "geçmişler": {
+    "başlık": "Geçmişler",
+    "giriş": "Karakter yaratımında seçebileceğin 11 geçmiş. Her geçmiş iki yetenekte yeterlilik ve kendine ait ilham hedefleri verir.",
+    "yetenekYeterlilikleri": "Yetenek Yeterlilikleri",
+    "ilhamHedefleri": "İlham Hedefleri",
+    "hedefSayısı": "hedef",
+    "hedefAçıklama": "Her hedef tamamlandığında bir İlham puanı kazandırır; verdiği tecrübe puanı hedefe göre değişir. Hedefler yapılabildikleri Act'a göre gruplanmıştır.",
+    "tecrübe": "{puan} TP",
+    "actBaşlıkları": {
+      "act1": "1. Act",
+      "act2": "2. Act",
+      "act3": "3. Act",
+      "genel": "Act'tan bağımsız",
+      "uygulanmamış": "Oyunda tetiklenmiyor"
+    },
+    "uygulanmamışNot": "Bu hedefler oyunun dosyalarında tanımlı ama hiçbir betikte kaydı yok; listede görünseler de tamamlanamazlar.",
+    "hedefYok": "Bu geçmişin ilham hedefi yok.",
+    "hikâyeBaşlık": "Hikâyeye özgü geçmişler",
+    "hikâyeGiriş": "Karakter yaratımında seçilemezler; hikâye karakterlerine aittirler."
+  },
+  "marifetler": {
+    "başlık": "Marifetler",
+    "giriş": "Oyundaki 41 marifet. Her sınıf 4., 8. ve 12. seviyede bir marifet ya da kabiliyet puanı seçer; Dövüşçü ayrıca 6., Düzenbaz ayrıca 10. seviyede bir tane daha alır.",
+    "kabiliyetPuanıVerir": "Kabiliyet puanı verir",
+    "tekrarlanabilir": "Birden fazla kez alınabilir",
+    "gereklilikler": "Gereklilikler",
+    "ilgiliMarifetler": "İlgili Marifetler",
+    "önkoşul": "Önkoşulu",
+    "açar": "Bunu açar",
+    "kardeş": "Aynı aileden",
+    "özellikBaşlığı": "Özellikleri",
+    "seçimler": "Seçimler",
+    "aileGiriş": "Bu marifetler birbirine bağlıdır: biri diğerinin önkoşuludur ya da aynı marifetin sınıfa göre değişen biçimleridir.",
+    "diğerBaşlık": "Diğer Marifetler"
+  },
+  "yetenekler": {
+    "akrobasi": "Akrobasi",
+    "hayvan-idaresi": "Hayvan İdaresi",
+    "gizemler": "Mistik Kültür",
+    "atletizm": "Atletizm",
+    "aldatma": "Aldatma",
+    "tarih": "Tarih Bilgisi",
+    "sezgi": "Sezgi",
+    "sindirme": "Gözdağı",
+    "araştırma": "İnceleme",
+    "tıp": "Sıhhiye",
+    "doğa": "Tabiat",
+    "algı": "Tespit",
+    "gösteri": "Performans",
+    "ikna": "İkna",
+    "din": "Din Kültürü",
+    "el-çabukluğu": "El Becerisi",
+    "gizlenme": "Gizlilik",
+    "hayatta-kalma": "Yaban İrfanı"
+  },
+  "tanrılar": {
+    "başlık": "Tanrılar",
+    "giriş": "Ruhban karakter yaratımında 1. seviyede bir tanrı seçer. Seçim mekanik bir üstünlük vermez; diyalogları ve bazı karakterlerin sana bakışını değiştirir."
+  },
+  "kabiliyetlerSayfası": {
+    "başlık": "Kabiliyet Puanları",
+    "giriş": "Karakter yaratımının sayısal adımı. Altı kabiliyetin başlangıç değerleri burada belirlenir; ırk, geçmiş ve marifetlerden gelen artışlar bunların üstüne biner.",
+    "puanAlımı": "Puan alım kuralları",
+    "kurallar": [
+      "Dağıtılacak 27 puanın vardır ve her kabiliyet 8'den başlar.",
+      "Bir kabiliyeti 13'e kadar yükseltmek puan başına 1 puana mal olur.",
+      "14 ve 15 ikişer puana mal olur; yaratımda 15'in üstüne çıkılamaz.",
+      "Puanlar dağıtıldıktan sonra biri +2, diğeri +1 olmak üzere iki artış seçilir — böylece bir kabiliyet 17'ye kadar çıkabilir.",
+      "Bu artışlar Patch 5'ten beri ırktan değil senin seçiminden gelir; hiçbir ırk kabiliyet bonusu vermez."
+    ],
+    "önerilenDağıtım": "Sınıfa göre önerilen dağıtım",
+    "dağıtımNotu": "Oyunun kendi önerisi: bir sınıf seçtiğinde puanlar bu değerlerle dolar. Artışlar dâhil değildir.",
+    "ana": "ana",
+    "büyü": "büyü"
   },
   "lisans": {
     "özet": "Resmî olmayan hayran içeriği. Baldur's Gate 3 Larian Studios'a, D&D içeriği Wizards of the Coast'a aittir.",

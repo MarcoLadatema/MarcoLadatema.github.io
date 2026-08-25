@@ -14,7 +14,8 @@
         "tr": "Ejderhavari pullar teninin bazı kısımlarını kaplar. Zırh giymiyorken temel Zırh Sınıfın 13 olur.",
         "en": "Dragon-like scales cover parts of your skin. When you aren't wearing armour, your base Armour Class is 13."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,51 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Ejder Atası: Kırmızı (Ateş)",
+          "en": "Draconic Ancestry: Red (Fire)"
+        },
+        {
+          "tr": "Ejder Atası: Siyah (Asit)",
+          "en": "Draconic Ancestry: Black (Acid)"
+        },
+        {
+          "tr": "Ejder Atası: Mavi (Yıldırım)",
+          "en": "Draconic Ancestry: Blue (Lightning)"
+        },
+        {
+          "tr": "Ejder Atası: Beyaz (Soğuk)",
+          "en": "Draconic Ancestry: White (Cold)"
+        },
+        {
+          "tr": "Ejder Atası: Yeşil (Zehir)",
+          "en": "Draconic Ancestry: Green (Poison)"
+        },
+        {
+          "tr": "Ejder Atası: Altın (Ateş)",
+          "en": "Draconic Ancestry: Gold (Fire)"
+        },
+        {
+          "tr": "Ejder Atası: Gümüş (Soğuk)",
+          "en": "Draconic Ancestry: Silver (Cold)"
+        },
+        {
+          "tr": "Ejder Atası: Bronz (Yıldırım)",
+          "en": "Draconic Ancestry: Bronze (Lightning)"
+        },
+        {
+          "tr": "Ejder Atası: Bakır (Asit)",
+          "en": "Draconic Ancestry: Copper (Acid)"
+        },
+        {
+          "tr": "Ejder Atası: Pirinç (Ateş)",
+          "en": "Draconic Ancestry: Brass (Fire)"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

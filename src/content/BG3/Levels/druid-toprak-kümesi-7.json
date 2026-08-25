@@ -14,8 +14,58 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Arktik",
+          "en": "Arctic"
+        },
+        {
+          "tr": "Sahil",
+          "en": "Coast"
+        },
+        {
+          "tr": "Çöl",
+          "en": "Desert"
+        },
+        {
+          "tr": "Orman",
+          "en": "Forest"
+        },
+        {
+          "tr": "Çayır",
+          "en": "Grassland"
+        },
+        {
+          "tr": "Dağ",
+          "en": "Mountain"
+        },
+        {
+          "tr": "Bataklık",
+          "en": "Swamp"
+        },
+        {
+          "tr": "Karanlıkaltı",
+          "en": "Underdark"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Doğal Toparlanma Kullanımı",
+        "en": "Natural Recovery Charge"
+      },
+      "toplam": 4
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    }
+  ]
 }

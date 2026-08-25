@@ -4,6 +4,20 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-doğa-âlemi",
   "seviye": 2,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Hayvanları ve Bitkileri Cezbet",
+        "en": "Charm Animals and Plants"
+      },
+      "açıklama": {
+        "tr": "Fey büyüsünü yönlendirip yakınlardaki hayvanları ve bitkileri Cezbedersin.",
+        "en": "Channel fey magic to Charm nearby beasts and plants."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

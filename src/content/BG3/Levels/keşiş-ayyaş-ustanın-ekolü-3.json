@@ -14,7 +14,8 @@
         "tr": "Sarhoşluğun negatif etkilerine Bağışıksın. Günde bir kez olmak üzere alkol içtiğinde Ki Puanlarının yarısını geri kazanırsın (küsurat aşağı yuvarlanır).",
         "en": "You are Immune to the negative effects of being Drunk. Once per day, when you drink alcohol, you regain half your Ki Points (rounded down)."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,22 @@
         "tr": "Performans yeteneğinde Yeterlilik kazanırsın.",
         "en": "You gain Proficiency in Performance."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ayyaş Tekniği",
+        "en": "Drunken Technique"
+      },
+      "açıklama": {
+        "tr": "Art arda ve hızlıca iki yumruk atıp kendine ekstra 3 m hareket ve Serbest Kalma özelliği kazandırırsın.",
+        "en": "Punch twice in quick succession and grant yourself an additional 3 m movement and the benefits of Disengage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

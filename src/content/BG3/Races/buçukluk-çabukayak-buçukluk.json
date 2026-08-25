@@ -1,0 +1,46 @@
+{
+  "ad": {
+    "tr": "Çabukayak Buçukluk",
+    "en": "Lightfoot Halfling"
+  },
+  "adresParçası": {
+    "tr": "çabukayak-buçukluk",
+    "en": "lightfoot-halfling"
+  },
+  "özet": {
+    "tr": "Sinsi ama sosyal olan bu buçukluklar kendilerine isim yapmak için tüm Faerûn'u gezerler.",
+    "en": "Stealthy but social, these halflings travel all over Faerûn to make names for themselves."
+  },
+  "ikon": "/bg3/ikonlar/alt-ırklar/buçukluk-çabukayak-buçukluk.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": "buçukluk",
+  "hız": 7.5,
+  "boyut": "küçük",
+  "karanlıkGörüş": null,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Doğuştan Gizli",
+        "en": "Naturally Stealthy"
+      },
+      "açıklama": {
+        "tr": "Gizlilik Denemelerinde Avantajlı olursun.",
+        "en": "You have Advantage on Stealth Checks."
+      },
+      "seviye": 1
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

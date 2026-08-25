@@ -14,7 +14,7 @@
   "ikon": "/bg3/ikonlar/alt-sınıflar/ozan-kültür-mektebi.png",
   "patchSürümü": "patch-8",
   "sınıf": "ozan",
-  "büyüYeteneği": null,
+  "büyüKabiliyeti": null,
   "ilişkiler": [],
   "avantaj": {
     "tr": [],

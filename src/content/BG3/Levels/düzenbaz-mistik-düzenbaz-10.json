@@ -14,7 +14,53 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Bulanıklaşma",
+          "en": "Blur"
+        },
+        {
+          "tr": "Delilik Tacı",
+          "en": "Crown of Madness"
+        },
+        {
+          "tr": "Kişi Sabitle",
+          "en": "Hold Person"
+        },
+        {
+          "tr": "Görünmezlik",
+          "en": "Invisibility"
+        },
+        {
+          "tr": "Ayna Suret",
+          "en": "Mirror Image"
+        },
+        {
+          "tr": "Heyula Kuvveti",
+          "en": "Phantasmal Force"
+        },
+        {
+          "tr": "Tasha'nın Çirkin Kahkahası",
+          "en": "Tasha's Hideous Laughter"
+        },
+        {
+          "tr": "Kişi Cezbet",
+          "en": "Charm Person"
+        },
+        {
+          "tr": "Renk Serpintisi",
+          "en": "Colour Spray"
+        },
+        {
+          "tr": "Kılık Değiştir",
+          "en": "Disguise Self"
+        },
+        {
+          "tr": "Uyku",
+          "en": "Sleep"
+        }
+      ]
     },
     {
       "ad": {
@@ -25,11 +71,78 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Asit Sıçraması",
+          "en": "Acid Splash"
+        },
+        {
+          "tr": "Gürültülü Kılıç",
+          "en": "Booming Blade"
+        },
+        {
+          "tr": "Patlayan Sinirler",
+          "en": "Bursting Sinew"
+        },
+        {
+          "tr": "Kemik Ürpert",
+          "en": "Bone Chill"
+        },
+        {
+          "tr": "Alev Oku",
+          "en": "Fire Bolt"
+        },
+        {
+          "tr": "Asit Püskürt",
+          "en": "Poison Spray"
+        },
+        {
+          "tr": "Dondurma Işını",
+          "en": "Ray of Frost"
+        },
+        {
+          "tr": "Şokkavra",
+          "en": "Shocking Grasp"
+        },
+        {
+          "tr": "Silah Muhafazası",
+          "en": "Blade Ward"
+        },
+        {
+          "tr": "Arkadaşlık",
+          "en": "Friends"
+        },
+        {
+          "tr": "Raks Eden Işıklar",
+          "en": "Dancing Lights"
+        },
+        {
+          "tr": "Işık",
+          "en": "Light"
+        },
+        {
+          "tr": "Büyücü Eli",
+          "en": "Mage Hand"
+        },
+        {
+          "tr": "Küçük İllüzyon",
+          "en": "Minor Illusion"
+        },
+        {
+          "tr": "Ölülerin Çağrısı",
+          "en": "Toll the Dead"
+        },
+        {
+          "tr": "İsabetli Vuruş",
+          "en": "True Strike"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
     6,
     2
-  ]
+  ],
+  "kaynaklar": null
 }

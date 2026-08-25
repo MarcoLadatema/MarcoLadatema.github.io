@@ -4,6 +4,20 @@
   "sınıf": "keşiş",
   "altSınıf": "keşiş-gölge-ekolü",
   "seviye": 6,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gölge Adım",
+        "en": "Shadow Step"
+      },
+      "açıklama": {
+        "tr": "Gölgeden gölgeye ışınlanırsın. Sonrasında bu tur içinde yapacağın ilk yakın dövüş Saldırı Zarına Avantaj kazanırsın.",
+        "en": "Teleport from shadow to shadow. Afterwards, you have Advantage on your next melee Attack Roll."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

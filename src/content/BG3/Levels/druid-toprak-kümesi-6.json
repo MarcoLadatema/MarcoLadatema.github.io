@@ -14,7 +14,8 @@
         "tr": "Yabanda hareket etme konusunda biz uzman oldun. Zorlu Arazi artık seni yavaşlatmaz.",
         "en": "You have become an expert at moving through the wilderness. Difficult Terrain no longer slows you down."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,7 +26,8 @@
         "tr": "Yabanda hareket etme konusunda biz uzman oldun. Dikenli, iğneli ya da benzer tehlikeler artık sana zarar vermez.",
         "en": "You have become an expert at moving through the wilderness. Plant-based surfaces with thorns, spines, or similar hazards no longer harm you."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -36,8 +38,49 @@
         "tr": "Yabanda ilerlemek konusunda bir uzman hâline geldin. Senin hareketini kısıtlamak için büyü yoluyla yaratılmış bitkilere karşı attığın Kurtarma Atışlarında Avantaj sahibisin.",
         "en": "You have become an expert at moving through the wilderness. You have Advantage on Saving Throws against plants that are magically created to impede your movement."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Panter",
+        "en": "Wild Shape: Panther"
+      },
+      "açıklama": {
+        "tr": "Düşmanlarının çevresinde görünmez bir şekilde Sinsice Dolaşabilen bir panter şeklini alırsın.",
+        "en": "Take the shape of a panther that can Prowl around invisibly."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Puhuayı",
+        "en": "Wild Shape: Owlbear"
+      },
+      "açıklama": {
+        "tr": "Toprağı Yarabilen ve Öfkelenmiş hâle gelebilen bir puhuayı şeklini alırsın.",
+        "en": "Take the shape of an owlbear that can Rupture the ground and become Enraged."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Doğal Toparlanma Kullanımı",
+        "en": "Natural Recovery Charge"
+      },
+      "toplam": 3
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    }
+  ]
 }

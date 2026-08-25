@@ -1,0 +1,157 @@
+---
+import { getCollection, getEntry } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { ırkListesiYolu, ırkYolu, type KayıtAdresi } from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+import YorumBloğu from "./YorumBloğu.astro";
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+  zincir: KayıtAdresi[];
+}
+
+const { dil, kimlik, zincir } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const yaprak = zincir[zincir.length - 1];
+const kayıt = await getEntry("ırklar", yaprak.kimlik);
+if (!kayıt) throw new Error(`Irk kaydı bulunamadı: ${yaprak.kimlik}`);
+const veri = kayıt.data;
+
+const ırklar = await getCollection("ırklar");
+
+const adaGöre = (
+  önceki: { data: { ad: Record<Dil, string> } },
+  sonraki: { data: { ad: Record<Dil, string> } },
+) => önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil);
+
+const çocuklar = ırklar.filter((aday) => aday.data.üstIrk?.id === yaprak.kimlik);
+const altIrklar = çocuklar.filter((aday) => !aday.data.hikâyeyeÖzgü).sort(adaGöre);
+const hikâyeÇocukları = çocuklar.filter((aday) => aday.data.hikâyeyeÖzgü).sort(adaGöre);
+
+/** Üst ırk sayfasına dönüş; kök ırkta liste sayfasına döner. */
+const üstZincir = zincir.slice(0, -1);
+const üstKayıt = veri.üstIrk ? await getEntry("ırklar", veri.üstIrk.id) : null;
+
+const künye = [
+  { etiket: r.ırklar.hız, değer: `${veri.hız} ${r.ırklar.metre}` },
+  { etiket: r.ırklar.boyut, değer: r.boyutlar[veri.boyut] },
+  {
+    etiket: r.ırklar.karanlıkGörüş,
+    değer: veri.karanlıkGörüş
+      ? `${veri.karanlıkGörüş} ${r.ırklar.metre}`
+      : r.ırklar.karanlıkGörüşYok,
+  },
+];
+---
+
+<RehberDüzeni
+  başlık={`${veri.ad[dil]} — ${r.bg3.başlık}`}
+  dil={dil}
+  konum={{ tür: "ırk", kimlik, zincir }}
+  açıklama={veri.özet[dil]}
+>
+  <a
+    class="rehber-üst-bağlantı"
+    href={üstZincir.length > 0
+      ? ırkYolu(dil, kimlik, üstZincir)
+      : ırkListesiYolu(dil, kimlik)}
+  >
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {üstKayıt ? üstKayıt.data.ad[dil] : r.ırklar.başlık}
+  </a>
+
+  <h1>{veri.ad[dil]}</h1>
+  <p class="rehber-giriş">{veri.özet[dil]}</p>
+
+  <dl class="künye">
+    {
+      künye.map((satır) => (
+        <div class="künye-satır">
+          <dt>{satır.etiket}</dt>
+          <dd>{satır.değer}</dd>
+        </div>
+      ))
+    }
+  </dl>
+
+  <YorumBloğu dil={dil} avantaj={veri.avantaj} dezavantaj={veri.dezavantaj} />
+
+  <section class="alt-kayıt-bölümü">
+    <h2>{r.ırklar.özellikler}</h2>
+    {
+      veri.özellikler.length > 0 ? (
+        <dl class="künye">
+          {veri.özellikler.map((özellik) => (
+            <div class="künye-satır">
+              <dt>
+                {özellik.ad[dil]}
+                {/* Irk özellikleri tek seferde gelmez; 1. seviyede gelen
+                    çoğunluk olduğu için yalnızca sonrakiler işaretlenir. */}
+                {özellik.seviye > 1 && (
+                  <span class="özellik-seviye">
+                    {r.ırklar.seviyede.replace("{seviye}", String(özellik.seviye))}
+                  </span>
+                )}
+              </dt>
+              <dd>{özellik.açıklama[dil]}</dd>
+            </div>
+          ))}
+        </dl>
+      ) : (
+        <p class="rehber-giriş">{r.ırklar.özellikYok}</p>
+      )
+    }
+  </section>
+
+  {
+    altIrklar.length > 0 && (
+      <section class="alt-kayıt-bölümü">
+        <h2>{r.ırklar.altIrklar}</h2>
+        <ul class="kart-kılavuzu">
+          {altIrklar.map((altIrk) => (
+            <li>
+              <a
+                class="içerik-kartı"
+                href={ırkYolu(dil, kimlik, [
+                  ...zincir,
+                  { kimlik: altIrk.id, adresParçası: altIrk.data.adresParçası },
+                ])}
+              >
+                <span class="içerik-kartı-ad">{altIrk.data.ad[dil]}</span>
+                <span class="içerik-kartı-özet">{altIrk.data.özet[dil]}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  {
+    hikâyeÇocukları.length > 0 && (
+      <section class="alt-kayıt-bölümü">
+        <h2>{r.ırklar.hikâyeBaşlık}</h2>
+        <p class="rehber-giriş">{r.ırklar.hikâyeGiriş}</p>
+        <ul class="kart-kılavuzu">
+          {hikâyeÇocukları.map((altIrk) => (
+            <li>
+              <a
+                class="içerik-kartı"
+                href={ırkYolu(dil, kimlik, [
+                  ...zincir,
+                  { kimlik: altIrk.id, adresParçası: altIrk.data.adresParçası },
+                ])}
+              >
+                <span class="içerik-kartı-ad">{altIrk.data.ad[dil]}</span>
+                <span class="içerik-kartı-özet">{altIrk.data.özet[dil]}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+</RehberDüzeni>

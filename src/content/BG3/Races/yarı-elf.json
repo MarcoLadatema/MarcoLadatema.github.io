@@ -1,0 +1,68 @@
+{
+  "ad": {
+    "tr": "Yarı-Elf",
+    "en": "Half-Elf"
+  },
+  "adresParçası": {
+    "tr": "yarı-elf",
+    "en": "half-elf"
+  },
+  "özet": {
+    "tr": "Meraklı, hırslı ve becerikli yarı elfler her yerde hoş karşılanır ancak kendilerine ait olmayan bir topluluk içerisinde zorluk çekerler.",
+    "en": "Curious, ambitious, and versatile, half-elves are welcome everywhere, but struggle without a community to call their own."
+  },
+  "ikon": "/bg3/ikonlar/ırklar/yarı-elf.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": null,
+  "hız": 9,
+  "boyut": "orta",
+  "karanlıkGörüş": 12,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "İnsan Milis",
+        "en": "Civil Militia"
+      },
+      "açıklama": {
+        "tr": "Mızraklarla, kargılarla, teberlerle ve sırıklı kılıçlarla Silah Yeterliliği; Hafif Zırhlarla ve Kalkanlarla Zırh Yeterliliği sahibisin.",
+        "en": "You have Weapon Proficiency with spears, pikes, halberds, and glaives, and Armour Proficiency with Light Armour and Shields."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Karagörü",
+        "en": "Darkvision"
+      },
+      "açıklama": {
+        "tr": "Karanlıkta 12 m uzaklığa kadar görebilirsin.",
+        "en": "You can see in the dark up to 12 m."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Fey Soyu",
+        "en": "Fey Ancestry"
+      },
+      "açıklama": {
+        "tr": "Fey Yabanı zihnine bir perde çeker. Cezbedilmeye karşı yaptığın Kurtarma Atışlarında Avantaj kazanırsın ve büyü yoluyla uyutulamazsın.",
+        "en": "You have Advantage on Saving Throws against being Charmed, and magic can't put you to sleep."
+      },
+      "seviye": 1
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "ad": {
+    "tr": "Drow",
+    "en": "Drow"
+  },
+  "adresParçası": {
+    "tr": "drow",
+    "en": "drow"
+  },
+  "özet": {
+    "tr": "Karanlıkaltı'na sürülen çoğu drow acımasız bir pragmatizm benimsemiştir. Lolth-yeminliler tanrıçanın kötü öğretilerinden haz alırken, Seldarine drowları Lolth'un elf panteonu liderini devirme çabalarını reddetmektedir.",
+    "en": "Driven to the Underdark, most drow have adopted a ruthless pragmatism. While the Lolth-sworn delight in the goddess' evil tenets, the Seldarine reject Her attempt to overthrow the leader of the elven pantheon."
+  },
+  "ikon": "/bg3/ikonlar/ırklar/drow.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": null,
+  "hız": 9,
+  "boyut": "orta",
+  "karanlıkGörüş": 24,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Drow Silah Eğitimi",
+        "en": "Drow Weapon Training"
+      },
+      "açıklama": {
+        "tr": "Epe, Kısa-Kılıç ve El Arbaleti silahlarında Yeterliliğe sahipsin.",
+        "en": "You have Proficiency with the Rapier, Shortsword, and Hand Crossbow."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Üstün Karagörü",
+        "en": "Superior Darkvision"
+      },
+      "açıklama": {
+        "tr": "Karanlıkta 24 m uzaklığa kadar görebilirsin.",
+        "en": "You can see in the dark up to 24 m."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Fey Soyu",
+        "en": "Fey Ancestry"
+      },
+      "açıklama": {
+        "tr": "Fey Yabanı zihnine bir perde çeker. Cezbedilmeye karşı yaptığın Kurtarma Atışlarında Avantaj kazanırsın ve büyü yoluyla uyutulamazsın.",
+        "en": "You have Advantage on Saving Throws against being Charmed, and magic can't put you to sleep."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Raks Eden Işıklar",
+        "en": "Dancing Lights"
+      },
+      "açıklama": {
+        "tr": "9 m yarıçapı aydınlatırsın.",
+        "en": "Illuminate a 9 m radius."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Keskin Duyular",
+        "en": "Keen Senses"
+      },
+      "açıklama": {
+        "tr": "Tespit yeteneğinde Yeterliliğe sahipsin.",
+        "en": "You are Proficient in Perception."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Drow Büyüsü: Peri Ateşi",
+        "en": "Drow Magic: Faerie Fire"
+      },
+      "açıklama": {
+        "tr": "Işığın içindeki hedefler görünür hâle gelir ve onlara karşı atılan Saldırı Zarları Avantajlıdır.",
+        "en": "All targets within the light turn visible, and Attack Rolls against them have Advantage."
+      },
+      "seviye": 3
+    },
+    {
+      "ad": {
+        "tr": "Karanlık",
+        "en": "Darkness"
+      },
+      "açıklama": {
+        "tr": "İçindeki yaratıkları Tam Perdeleyen ve Kör Eden karanlık bir örtü yaratırsın. Yaratıkların örtünün içine ya da içinden dışına menzilli saldırı yapamaz.",
+        "en": "Create a dark shroud that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of it."
+      },
+      "seviye": 5
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -14,8 +14,10 @@
         "tr": "Iskaladığın bir saldırıyı yeni bir saldırıya çevirebilecek kadar hızlısın. Silahla yaptığın bir saldırıyı kaçırdığında, koşulsuz olarak başka bir silahlı saldırı daha yapabilirsin.",
         "en": "You are swift enough to turn a miss into a new strike. When you miss with a weapon attack, you can make another weapon attack for free."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

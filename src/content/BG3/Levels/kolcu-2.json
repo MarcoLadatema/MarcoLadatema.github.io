@@ -14,7 +14,49 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Hayvan Dostluğu",
+          "en": "Animal Friendship"
+        },
+        {
+          "tr": "Yaraları İyileştir",
+          "en": "Cure Wounds"
+        },
+        {
+          "tr": "Tuzaklı Saldırı",
+          "en": "Ensnaring Strike"
+        },
+        {
+          "tr": "Sis Bulutu",
+          "en": "Fog Cloud"
+        },
+        {
+          "tr": "Şifalı Yemiş",
+          "en": "Goodberry"
+        },
+        {
+          "tr": "Diken Sağanağı",
+          "en": "Hail of Thorns"
+        },
+        {
+          "tr": "Avcının Damgası",
+          "en": "Hunter's Mark"
+        },
+        {
+          "tr": "Büyük Sıçrama",
+          "en": "Enhance Leap"
+        },
+        {
+          "tr": "Uzun Bacak",
+          "en": "Longstrider"
+        },
+        {
+          "tr": "Hayvanlarla Konuş",
+          "en": "Speak with Animals"
+        }
+      ]
     },
     {
       "ad": {
@@ -25,10 +67,29 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Okçuluk",
+          "en": "Archery"
+        },
+        {
+          "tr": "Savunma",
+          "en": "Defence"
+        },
+        {
+          "tr": "Düello",
+          "en": "Duelling"
+        },
+        {
+          "tr": "Çifte Silahlı Dövüş",
+          "en": "Two-Weapon Fighting"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
     2
-  ]
+  ],
+  "kaynaklar": null
 }

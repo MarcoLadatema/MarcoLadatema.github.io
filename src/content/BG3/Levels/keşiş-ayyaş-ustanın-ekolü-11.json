@@ -14,8 +14,10 @@
         "tr": "Bir Kabiliyet Denemesi, Saldırı Zarı ya da Kurtarma Atışı yaparken zarda Dezavantajlıysan 2 Ki Puanı harcayarak o zardaki Dezavantajını kaldırabilirsin.",
         "en": "When you make an Ability Check, Attack Roll, or Saving Throw and have Disadvantage on the roll, you can spend 2 Ki Points to negate the Disadvantage for that roll."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

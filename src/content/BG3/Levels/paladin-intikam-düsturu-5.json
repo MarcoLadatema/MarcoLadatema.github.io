@@ -4,6 +4,32 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-intikam-düsturu",
   "seviye": 5,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Kişi Sabitle",
+        "en": "Hold Person"
+      },
+      "açıklama": {
+        "tr": "İnsansı bir düşmanı Felç Eder. Hareket edemez, aksiyon alamaz ya da reaksiyon veremez. 3 m içindeki saldırılar her zaman Kritik Vuruşa neden olur.",
+        "en": "Hold a humanoid enemy still. They can't move, act or react. Attacks from within 3 m are always Critical Hits."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Sis Sıçraması",
+        "en": "Misty Step"
+      },
+      "açıklama": {
+        "tr": "Siyah bir sisle çevrelenerek, görebildiğin boş bir alana ışınlanırsın.",
+        "en": "Surrounded by silver mist, you teleport to an unoccupied space you can see."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

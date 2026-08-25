@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Gruumsh",
+    "en": "Gruumsh"
+  },
+  "adresParçası": {
+    "tr": "gruumsh",
+    "en": "gruumsh"
+  },
+  "özet": {
+    "tr": "Tek-Gözlü, orkların baş ilahıdır; savaş, fetih ve ne pahasına olursa olsun zafer tanrısıdır. Corellon Larethian gözünü aldığından beri elf panteonuna karşı kadim ve değişmez bir garezi vardır.",
+    "en": "The One-Eye is the orcs' patron deity - a god of war, conquest, and victory at all costs. He has held an ancient and immutable grudge against the elven pantheon since Corellon Larethian took his eye."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/gruumsh.png",
+  "patchSürümü": "patch-8"
+}

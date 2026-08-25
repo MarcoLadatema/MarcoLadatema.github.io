@@ -14,8 +14,18 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yetenek-puanı"
+      "tür": "marifet",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Ki Puanları",
+        "en": "Ki Point(s)"
+      },
+      "toplam": 9
+    }
+  ]
 }

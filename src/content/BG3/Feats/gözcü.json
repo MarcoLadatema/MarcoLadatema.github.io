@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Gözcü",
+    "en": "Sentinel"
+  },
+  "adresParçası": {
+    "tr": "gözcü",
+    "en": "sentinel"
+  },
+  "özet": {
+    "tr": "Yakın dövüş menzilindeki bir düşman, bir müttefikine saldırdığında, o düşmana karşı bir reaksiyon vererek silah saldırısı yapabilirsin. Hedef müttefik Gözcü Marifetine sahip olmamalı. Fırsat Saldırılarına Avantaj kazanırsın ve bir yaratığa bir Fırsat Saldırısı ile vurduğunda, turunun geri kalanında hareket edemez hâle gelir.",
+    "en": "When an enemy within melee range attacks an ally, you can use a reaction to make a weapon attack against that enemy. Target ally must not have the Sentinel Feat. You gain Advantage on Opportunity Attacks, and when you hit a creature with an Opportunity Attack, it can no longer move for the rest of its turn."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/gözcü.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

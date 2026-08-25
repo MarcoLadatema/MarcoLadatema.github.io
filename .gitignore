@@ -25,6 +25,7 @@ pnpm-debug.log*
 
 # VS Code yerleşik tarayıcısında yayınlanmış siteyi açmak için kullanılan yerel dosya
 Website.html
+Website-localhost.html
 
 # Claude Code yerel hafıza, oturum arşivi ve kişisel ayarlar
 # .claude/settings.json ve .claude/launch.json paylaşılan proje ayarlarıdır ve

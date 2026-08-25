@@ -4,6 +4,56 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-kadimler-düsturu",
   "seviye": 3,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Tabiatın Gazabı",
+        "en": "Nature's Wrath"
+      },
+      "açıklama": {
+        "tr": "Bir düşmanı Zapt Edersin. Hareket edemez. Ona karşı atılan Saldırı Zarları Avantajlıdır. Düşmanın Saldırı Zarları ve Çeviklik Kurtarma Atışları Dezavantaj alır.",
+        "en": "Restrain an enemy. They cannot move. Attack Rolls against them have Advantage. Their Attack Rolls and Dexterity saves have Disadvantage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İnançsızları Defet",
+        "en": "Turn the Faithless"
+      },
+      "açıklama": {
+        "tr": "Yakındaki feyleri ve zebanileri Defedersin. Kaçmaya zorlanırlar ve sana yaklaşamazlar.",
+        "en": "Turn nearby fey and fiends. They are forced to flee and cannot come close to you."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hayvanlarla Konuş",
+        "en": "Speak with Animals"
+      },
+      "açıklama": {
+        "tr": "Hayvanları anlama ve onlarla iletişim kurma yeteneği kazanırsın.",
+        "en": "Gain the ability to comprehend and communicate with beasts."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Tuzaklı Saldırı",
+        "en": "Ensnaring Strike"
+      },
+      "açıklama": {
+        "tr": "Saldırın hedefini ihtimale bağlı olarak Tuzağa Düşüren dikenli sarmaşıklar çağırır.",
+        "en": "Your attack summons thorny vines that possibly Ensnare your target."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

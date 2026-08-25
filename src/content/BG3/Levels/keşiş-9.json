@@ -14,8 +14,18 @@
         "tr": "Zorlu Arazi seni yavaşlatmaz ve zırh giymediğin veya kalkan kullanmadığın zamanlarda fazladan 6 m Sıçrama yapabilirsin.",
         "en": "Difficult Terrain doesn't slow you down and you can Jump an additional 6 m while you are not wearing armour or using a shield."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Ki Puanları",
+        "en": "Ki Point(s)"
+      },
+      "toplam": 10
+    }
+  ]
 }

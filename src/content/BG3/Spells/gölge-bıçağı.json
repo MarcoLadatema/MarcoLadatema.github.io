@@ -1,0 +1,59 @@
+{
+  "ad": {
+    "tr": "Gölge Bıçağı",
+    "en": "Shadow Blade"
+  },
+  "adresParçası": {
+    "tr": "gölge-bıçağı",
+    "en": "shadow-blade"
+  },
+  "özet": {
+    "tr": "Eline 2d8 Psişik hasarı hasar veren gölgeli bir kısa kılıç büyü ağı oluştur.",
+    "en": "Weave a shadowy shortsword in your hand that deals 2d8 Psychic damage."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/gölge-bıçağı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "yanılsama",
+  "kullanımSüresi": "bonus-eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürü": "ateş",
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü 3. ya da 4. seviye büyü hanesi kullanarak yapmak bonusunu 1d8 Psişik hasarı, 5. ya da 6. seviye büyü hanesi kullanarak yapmak 2d8 Psişik hasarı artırır.",
+    "en": "Casting this spell using a Level 3 or 4 spell slot will increase the bonus by 1d8 Psychic damage, and casting using a Level 5 or 6 spell slot will increase it by 2d8 Psychic damage."
+  },
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

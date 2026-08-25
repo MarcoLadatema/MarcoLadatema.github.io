@@ -14,8 +14,42 @@
         "tr": "Silahsız bir saldırı ya da silah saldırısı yaptığında, bonus aksiyon kullanıp bir Savaş Rahibi Şarjı harcayarak ekstra bir saldırı yapabilirsin.",
         "en": "When you make an unarmed or weapon attack, you can spend a War Priest Charge to make an additional attack as a bonus action."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İlahi Lütuf",
+        "en": "Divine Favour"
+      },
+      "açıklama": {
+        "tr": "Silah saldırıların ekstra 1d4 Işıltı hasarı verir.",
+        "en": "Your weapon attacks deal an additional 1d4 Radiant damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İnanç Kalkanı",
+        "en": "Shield of Faith"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı saldırılardan korursun: Yaratığın Zırh Sınıfını 2 artırırsın.",
+        "en": "Protect a creature from attacks: increase its Armour Class by 2."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Savaş Ruhbanı Ekstra Saldırı Şarjı",
+        "en": "War Priest Extra Attack Charge(s)"
+      },
+      "toplam": 3
+    }
+  ]
 }

@@ -14,7 +14,8 @@
         "tr": "Bir yaratığın dikkatini dağıtmak için zekânı kullan ve öz güvenini kır.",
         "en": "Use your wit to distract a creature and sap its confidence."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,83 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yeterlilik"
+      "tür": "yeterlilik",
+      "seçenekler": [
+        {
+          "tr": "Akrobasi",
+          "en": "Acrobatics"
+        },
+        {
+          "tr": "Hayvan İdaresi",
+          "en": "Animal Handling"
+        },
+        {
+          "tr": "Mistik Kültür",
+          "en": "Arcana"
+        },
+        {
+          "tr": "Atletizm",
+          "en": "Athletics"
+        },
+        {
+          "tr": "Aldatma",
+          "en": "Deception"
+        },
+        {
+          "tr": "Tarih Bilgisi",
+          "en": "History"
+        },
+        {
+          "tr": "Sezgi",
+          "en": "Insight"
+        },
+        {
+          "tr": "Gözdağı",
+          "en": "Intimidation"
+        },
+        {
+          "tr": "İnceleme",
+          "en": "Investigation"
+        },
+        {
+          "tr": "Sıhhiye",
+          "en": "Medicine"
+        },
+        {
+          "tr": "Tabiat",
+          "en": "Nature"
+        },
+        {
+          "tr": "Tespit",
+          "en": "Perception"
+        },
+        {
+          "tr": "Performans",
+          "en": "Performance"
+        },
+        {
+          "tr": "İkna",
+          "en": "Persuasion"
+        },
+        {
+          "tr": "Din Kültürü",
+          "en": "Religion"
+        },
+        {
+          "tr": "El Becerisi",
+          "en": "Sleight of Hand"
+        },
+        {
+          "tr": "Gizlilik",
+          "en": "Stealth"
+        },
+        {
+          "tr": "Yaban İrfanı",
+          "en": "Survival"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

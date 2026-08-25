@@ -4,6 +4,40 @@
   "sınıf": "druid",
   "altSınıf": "druid-ay-kümesi",
   "seviye": 4,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Dip Rothé",
+        "en": "Wild Shape: Deep Rothé"
+      },
+      "açıklama": {
+        "tr": "Rakseden Işıklar büyüsünü yapan ve düşmanlarına Hücum Eden bir dip rothénin şeklini alırsın. Dip rothé 23 can puanı başlangıç sağlık puanına sahiptir, bu miktar her iki druid seviyesi başına artar.",
+        "en": "Assume the shape of a deep rothé that casts Dancing Lights and Charges its enemies. The deep rothé has a starting health of 23 hit points that increases every two druid levels."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Azılı Kuzgun",
+        "en": "Wild Shape: Dire Raven"
+      },
+      "açıklama": {
+        "tr": "Düşmanlarını Kör Eden ve dikkat çekmeyen bir azılı kuzgunun şeklini alırsın. 13 can puanı sahibidir.",
+        "en": "Take the shape of a dire raven that can avoid attention and Blind enemies. It has 13 hit points."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    }
+  ]
 }

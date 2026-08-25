@@ -14,8 +14,10 @@
         "tr": "Yoldaşınla aranızdaki bağ derinleşti, bu onun içsel Kuvvetlerini açığa çıkarır ve onlara Ekstra Saldırı sağlar.",
         "en": "Your bond with your companion has deepened, unlocking their inner strength and giving them an Extra Attack."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

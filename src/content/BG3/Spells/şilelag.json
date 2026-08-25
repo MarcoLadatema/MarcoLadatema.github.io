@@ -8,8 +8,8 @@
     "en": "shillelagh"
   },
   "özet": {
-    "tr": "Asan ya da sopan büyülü hâle gelir; [1] verir ve Saldırı Zarları için Büyü Kullanma Kabiliyetini kullanır.",
-    "en": "Your staff or club becomes magical: it deals [1], and uses your Spellcasting Ability for Attack Rolls."
+    "tr": "Asan ya da sopan büyülü hâle gelir; 1d8 + Büyü Kullanma Kabiliyet Etkeni Ezme hasarı verir ve Saldırı Zarları için Büyü Kullanma Kabiliyetini kullanır.",
+    "en": "Your staff or club becomes magical: it deals 1d8 + Spellcasting Ability Modifier Bludgeoning damage, and uses your Spellcasting Ability for Attack Rolls."
   },
   "ikon": "/bg3/ikonlar/büyüler/şilelag.png",
   "patchSürümü": "patch-8",
@@ -37,7 +37,7 @@
     "tr": "",
     "en": ""
   },
-  "koşullar": {
+  "gereklilikler": {
     "tr": "",
     "en": ""
   },

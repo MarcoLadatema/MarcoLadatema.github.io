@@ -39,6 +39,34 @@ Bu belgenin amacı, ileride "bunu neden böyle seçmiştik" sorusunun cevapsız 
 | 25  | Lisans bildirimi     | Alt bilgide sayfanın dilinde özet, tam metin ayrı lisans sayfasında                  |
 | 26  | Çok dilli alan biçimi | Alan-öncelikli (`ad: { tr, en }`); ana site bu biçime taşınır                        |
 | 27  | Başarım bölümü       | 12. içerik türü olarak eklenir, platformdan bağımsız adlandırılır                    |
+| 28  | Çıkarma hattı        | Alan sahipliğiyle birleştiren Node betiği                                            |
+| 29  | Alt sınıf kimlikleri | Üst sınıfla öneklenir                                                                |
+| 30  | Çeviri çakışması     | Kimliğe büyü okulu eklenir                                                           |
+| 31  | Alt sınıf adresleri  | Sınıfın altına yuvalanır, ilerleme tablosu orada birleşir                            |
+| 32  | Mod katmanları       | `Gustav` ve `GustavDev` de okunur; `Honour` bilerek dışarıda                          |
+| 33  | Seçilemeyen kayıtlar | Silinmez, listede ayrı bölümde gösterilir (`hikâyeyeÖzgü`)                            |
+| 34  | Irk adresleri        | Kökten yaprağa zincir taşır; ikiden derin yuvalanabilir                              |
+| 35  | ~~Marifet gereklilikleri~~ | ~~Makineyle çevrilmez, insana bırakılır~~ — **karar 54 ile geçersiz**          |
+| 36  | Terim denetimi       | Arayüz etiketleri betikle oyunun sözlüğüne karşı sınanır                              |
+| 37  | Marifet aileleri     | Mekanik bağ `aile` alanında, editoryal bağ `ilişkiler`de                              |
+| 38  | Ana sayfa bölümleri  | Karakter Yaratımı / Seviye İlerlemesi diye gruplanır                                  |
+| 39  | `gereklilikler`      | `koşullar` alan adı altı koleksiyonda da oyunun terimine geçer                         |
+| 40  | Irk boyutu           | Soy zincirinden miras alınır; etiket yalnızca kök ırkta durur                          |
+| 41  | Irk seçimleri        | `SelectSpells` atlanmaz, "1 bazbüyü seç" özelliği olarak yazılır                       |
+| 42  | Gizlenme kaydı       | Astarion'un `UndeadHighElfHidden` kaydı üretimden çıkarılır                            |
+| 43  | Kesilmiş geçmişler   | İlham hedefi olmayan geçmiş oyuna girmemiştir; üretilmez                               |
+| 44  | Cüce boyutu          | `SHORT` etiketi kısalığı işaretler; Cüce soyu belgelenmiş istisnadır                    |
+| 45  | Açıklama kapsamları  | Kayıt, tablo ve genel kapsam birlikte okunur — 370 açıklama düşüyordu                   |
+| 46  | `AddSpells`          | Seçim değil kazanımdır; 177 seviyede 442 kazanım görünmüyordu                           |
+| 47  | Seçim listeleri      | "4 yetenek seç" yetmez; hangi dörtten seçildiği `seçenekler` alanında durur              |
+| 48  | Kaynak ilerlemesi    | Ki, Hiddet, İlham gibi kaynaklar seviye tablosunda birikerek gösterilir                  |
+| 49  | Kalan yönergeler     | `ReplacePassives` ve `SelectEquipment` işlenir; `ekipman` kazanım türü eklendi           |
+| 50  | Tooltip ifadeleri    | Seviye, kabiliyet, sınıf seviyesi ve silah bağımlı ifadeler çözülür                       |
+| 51  | Kaynak görünürlüğü   | Oyun panelde göstermiyorsa rehber de göstermez — 59 kaynak iç sayaçtır                    |
+| 52  | Irk özellik seviyesi | Özellikler kazanıldıkları seviyeyi taşır; Drow'un Karanlık'ı 5. seviyededir               |
+| 53  | İlham hedefleri      | `RewardLevel` seviye değil XP satırıdır; Act hikâye betiğindeki kayıt adından okunur      |
+| 54  | Marifet verisi       | Gereklilikler ve seçimler veriden çözülür; hep boş kalan `nasılAlınır` kaldırıldı         |
+| 55  | Yaratımın iki adımı  | Kabiliyet puanları ve tanrılar rehbere girer; ikisi de liste sayfası, detay yok           |
 
 ---
 
@@ -228,7 +256,7 @@ Klasör yerleşiminin ayrıntısı ve gerekçesi karar 23'tedir; bu maddeler yal
 
 **Karar:** İçerik, Patch 8 (Nisan 2025) sürümü esas alınarak yazılacak. En son teknik güncelleme Hotfix #36'dır (26 Mart 2026).
 
-**Gerekçe:** Patch 8 son büyük içerik güncellemesiydi ve her sınıfa birer tane olmak üzere 12 yeni alt sınıf ekledi (toplam 46 alt sınıf). Sonrasında gelenler içerik değil, save ve ilerleme hatalarını gideren teknik düzeltmelerdir. Yani içerik durağan — bir wiki projesinin en büyük riski olan "oyun dengesi sürekli değişiyor" sorunu burada yok.
+**Gerekçe:** Patch 8 son büyük içerik güncellemesiydi ve her sınıfa birer tane olmak üzere 12 yeni alt sınıf ekledi (toplam **58** alt sınıf; bu belge önce 46 diyordu, o sayı Patch 8 öncesine aitti). Sonrasında gelenler içerik değil, save ve ilerleme hatalarını gideren teknik düzeltmelerdir. Yani içerik durağan — bir wiki projesinin en büyük riski olan "oyun dengesi sürekli değişiyor" sorunu burada yok.
 
 **Sonucu:** Veri şemasına bir `patchSürümü` alanı konulacak; ileride bir güncelleme gelirse hangi kayıtların yeniden doğrulanması gerektiği belli olur.
 
@@ -472,7 +500,7 @@ Doğrulandı: `/sınıflar/barbar/yabani-büyü` ve `/sınıflar/sihirbaz/yabani
 
 **Reddedilen:** _Düz bölüm_ (`/alt-sınıflar/yabani-büyü`). Adresler kısalırdı ama çakışmayı çözmek için adres parçasına da önek eklemek gerekirdi ve okunaklılık kaybolurdu.
 
-**Reddedilen:** _Alt sınıfın kendi sayfası olmaması._ En az sayfayı verirdi ama Faz 1 şeması alt sınıfı "sayfalı tür" olarak tasarlamıştı ve 46 alt sınıf tek sayfaya yığılırdı.
+**Reddedilen:** _Alt sınıfın kendi sayfası olmaması._ En az sayfayı verirdi ama Faz 1 şeması alt sınıfı "sayfalı tür" olarak tasarlamıştı ve 58 alt sınıf tek sayfaya yığılırdı.
 
 ### İlerleme tablosu alt sınıf sayfasında birleşir
 
@@ -480,13 +508,413 @@ Sınıf sayfası 1–12 arası **yalnızca sınıfın** kazanımlarını göster
 
 **Gerekçe:** Alt sınıf kayıtları çok seyrektir — Başıbozuk 12 seviyede iki kazanım verir. Yalnız gösterildiğinde alt sınıf sayfası okuyucuya karakterinin tamamını anlatmaz. Birleşik tabloyla Başıbozuk oynayacak biri tek sayfada her şeyi görür.
 
-**Bedeli:** Sınıf satırları 46 alt sınıf sayfasında tekrarlanır. Bu yalnızca üretilen HTML boyutudur; tablo aynı veriden üretildiği için bakım maliyeti yoktur.
+**Bedeli:** Sınıf satırları 58 alt sınıf sayfasında tekrarlanır. Bu yalnızca üretilen HTML boyutudur; tablo aynı veriden üretildiği için bakım maliyeti yoktur.
 
 **Reddedilen:** _Açılır kutuyla alt sınıf seçici._ Tek ekranda toplardı ama istemci JavaScript'i gerektirirdi — site tamamen statiktir — ve alt sınıfların paylaşılabilir kendi adresi olmazdı.
 
 ### Adres parçaları konumun içinde taşınır
 
 `rehberKonumYolu` saf bir fonksiyondur ve içerik koleksiyonuna bakmaz. Kayıtların adres parçaları `getStaticPaths` sırasında okunup konum nesnesine gömülür. Böylece dil değiştirme bağlantısı ve `hreflang` etiketleri içerik erişimi gerektirmeden hesaplanır.
+
+---
+
+## 32. Çıkarma hattı `Gustav` ve `GustavDev` katmanlarını da okur, `Honour`'ı okumaz
+
+Faz 4'te ilham hedefleri aranırken oyunun **iki katman daha** taşıdığı bulundu. `Gustav.pak` (12 GB) içinde `Public/Gustav/` ve `Public/GustavDev/` klasörleri var; ilham hedefleri, Origin karakterlerin geçmişleri ve Origin karakter tanımları yalnızca oradadır.
+
+Faz 3'ün `GustavX` dersinin tekrarı: tek pakete bakmak veriyi sessizce eksiltir. Bu yüzden `KAYNAK_PAKETLER` üçüncü bir girdi aldı ve `MOD_KLASÖRLERİ` beş katmana çıktı. Sıra `Shared → SharedDev → Gustav → GustavDev → GustavX`; Patch 8 içeriği en yeni katmandır ve çakışmada kazanır.
+
+**Etkisi ölçüldü, kapanmış fazlar bozulmadı.** Gustav katmanlarının 91 ilerleme kaydından sıfırı mevcut bir `UUID`'yi üstyazıyor, sıfırı sınıf tablosuna, sıfırı ırk tablosuna dokunuyor. Stats tarafında 6331 yeni kayıt geliyor ve yalnızca 8 ad çakışıyor; **`Spell_*` dosyalarında çakışma sıfır**. Üreticiler yeniden çalıştırıldığında mevcut 859 kaydın hiçbiri değişmedi, tek bir yeni büyü eklendi (Gölge Bıçağı).
+
+**`Honour` katmanı BİLEREK dışarıdadır.** Onur modunun stat üstyazımlarını taşır; temel veriye karışırsa rehber yalnızca o zorluk düzeyinde geçerli değerler gösterir. Desen `(Gustav|GustavDev)` ile sınırlıdır.
+
+---
+
+## 33. Karakter oluşturmada seçilemeyen kayıtlar silinmez, ayrı bölümde gösterilir
+
+Süzgeçten geçen kayıtların bir kısmı oyuncunun seçemeyeceği, hikâye karakterlerine ait kayıtlardır: iki ırk (Astarion'un vampir ırkı) ve onbir geçmiş (Origin karakterlerin geçmişleri).
+
+Üretilirler ama liste sayfasında **ayrı bir başlık altında** dururlar. Gerekçe: Faz 8'in Origin karakter bölümü bu veriye ihtiyaç duyacak; şimdi elemek işi iki kez yaptırır. Okuyucunun yanılmaması için bölüm başlığı seçilemeyeceklerini söyler.
+
+Şemaya `hikâyeyeÖzgü: z.boolean()` alanı eklendi. Ölçüt türe göre değişir ve ikisi de yapısaldır, elle liste tutulmaz:
+
+- **Irk:** alt ırkın alt ırkı olan kayıt (üçüncü seviye) hikâyeye özgüdür
+- **Geçmiş:** `Gustav`/`GustavDev` katmanından gelen kayıt hikâyeye özgüdür
+
+**Reddedilen:** _Elemek._ Faz 8'de aynı iş tekrar yapılırdı. _Ayrım yapmadan listeye koymak._ Okuyucu karakter oluşturmada bulamadığı bir ırkı listede görürdü.
+
+---
+
+## 34. Irk adresleri zincir taşır; sınıfların iki seviyeli deseninden ayrılır
+
+Karar 31 alt sınıf adreslerini sınıfın altına yuvalıyordu ve iki seviye yetiyordu. Irklarda yetmez: vampir ırkı Yüce Elf'in çocuğudur, o da Elf'in — **üç seviye**. Üstelik gizli biçiminin görünen adı Yüce Elf'inkiyle birebir aynıdır, yani düz veya iki seviyeli bir yapıda ikisi aynı adrese düşer.
+
+Bu yüzden `ırk` konumu tek bir kayıt değil kökten yaprağa **zincir** taşır ve derinlik sınırı yoktur:
+
+```
+/tr/oyun-rehberleri/bg3/ırklar/elf/yüce-elf/
+/tr/oyun-rehberleri/bg3/ırklar/elf/yüce-elf/yüce-elf/   ← vampirin gizli biçimi
+/tr/oyun-rehberleri/bg3/ırklar/elf/yüce-elf/vampir/
+```
+
+Sınıf tarafı iki seviyeli kalır — orada üçüncü seviye yoktur ve genelleştirmek çalışan kodu gereksiz değiştirirdi.
+
+**Reddedilen:** _Kimliğe sonek eklemek._ Karar 30'un büyü okulu soneki gibi olurdu ama adres okunmaz hâle gelirdi. _Vampiri kök ırkın altına düzleştirmek._ Gizli biçim gerçek Yüce Elf ile aynı adrese düşerdi.
+
+---
+
+## 35. ~~Feat koşulları makineyle çevrilmez, insana bırakılır~~ — **karar 54 ile geçersiz**
+
+Beş feat oyunda koşul taşır ve koşullar yapısal biçimdedir: `FeatRequirementAbilityGreaterEqual('Dexterity',13)`, `FeatRequirementProficiency('MediumArmor')`.
+
+Bunları okunur cümleye çevirmek **uydurma metin** gerektirir ve karar 6'ya aykırıdır: gösterim metni oyunun kendi yerelleştirmesinden gelmelidir. Oyun bu koşulların cümle hâlini ayrı bir tanıtıcıda tutmuyor.
+
+Bu yüzden `koşullar` alanı insana aittir. Üretici hangi featlerin koşulu olduğunu ham biçimiyle raporlar; metin elle yazılır. Aynı gerekçe `nasılAlınır` için de geçerlidir.
+
+> **Bu karar geçersizdir (karar 54).** Gerekçesi kendi içinde tutarlıydı ama eksik bir varsayıma dayanıyordu: "cümleye çevirmek uydurma metin gerektirir". Karar 50 aynı sorunu tooltip ifadeleri için çözdü — **terim oyunun sözlüğünden gelir, bağlaç bizden**. `Dexterity` → Çeviklik, `MediumArmor` → Orta Zırhlar; geriye kalan "13 veya üzeri" bağlaçtır ve uydurma değildir.
+
+---
+
+## 36. Arayüz terimleri betikle denetlenir; karar 6 artık uygulanıyor
+
+Karar 6 gösterim metninin oyunun resmî yerelleştirmesinden gelmesini şart koşuyordu ama **hiçbir şey bunu kontrol etmiyordu.** Sonuç: aynı hata üç kez tekrarlandı ve her seferinde yanlış terim yayına girdi.
+
+| Uydurulan | Oyunun terimi | Ne zaman yakalandı |
+| --- | --- | --- |
+| Yetenek (kabiliyet anlamında) | **Kabiliyet** | Faz 3, kullanıcı |
+| Featler | **Marifetler** | Faz 4, kullanıcı |
+| Beceri Yeterlilikleri | **Yetenek Yeterlilikleri** | Faz 4, kullanıcı |
+| Karanlıkta Görüş | **Karagörü** | Faz 4, betik |
+| Irk Özellikleri | **Özellikler** | Faz 4, betik |
+| Koşullar | **Gereklilikler** | Faz 4, betik |
+| Karakter Oluşturma | **Karakter Yaratımı** | Faz 4, betik |
+
+Son dördünü betik buldu; ilk üçünü bulan kullanıcıydı. Ölçü açık: niyet beyanı yetmiyor, otomatik kontrol gerekiyor.
+
+`Scripts/terimDenetimi.mjs` iki sınama yapar. **KESİN** — İngilizce etiket oyunun sözlüğünde var ve oyunun Türkçesi bizimkinden farklı; bu tartışmasız hatadır ve betik 1 ile çıkar. **ŞÜPHELİ** — kısa Türkçe etiket sözlükte hiç geçmiyor; rehbere özgü ifade olabilir, elle bakılır.
+
+Türkçe çoğul eki soyularak da aranır, yoksa "Sınıflar" gibi doğru başlıklar şüpheli görünür.
+
+**Enum değerleri de düzeltildi.** Ekranda görünmezler ama kodu okuyan kişiyi aynı karışıklığa düşürüyorlardı: `beceri` → `yetenek`, `yetenek` → `kabiliyet`, `yetenek-puanı` → `marifet`, `feat` → `marifet`. Şema alanları da izledi: `birincilYetenek` → `birincilKabiliyet`, `büyüYeteneği` → `büyüKabiliyeti`, `beceriYeterlilikleri` → `yetenekYeterlilikleri`, `koşullar` → `gereklilikler` (marifetlerde).
+
+**Oyunun kendisi tutarsız olduğunda oyun izlenir.** Zırh yeterlilikleri "Hafif Zırh, Orta Zırhlar, Ağır Zırh, Kalkanlar" der — tekil ve çoğul karışıktır. Bizim tutarlı hâle getirmemiz onu düzeltmek değil, başka bir şey uydurmak olurdu.
+
+---
+
+## 37. Marifetler arası mekanik bağ ayrı alanda tutulur
+
+Kardeş marifetler listede birbirinden kopuk duruyordu: zırh zincirinin beş halkası ve altı Büyü Acemisi varyantı alfabetik sırada dağılmıştı.
+
+Bağ iki **yapısal** sinyalden çıkarılır, ad benzerliğinden tahmin edilmez:
+
+- `Requirements` alanı — Ağır Zırhlı orta zırh yeterliliği ister, onu Ortalama Zırhlı verir. Bu bir **önkoşul** bağıdır ve tersi **açar**.
+- Ortak ad öneki — `MagicInitiate*` altı varyanttır. Bu bir **kardeşlik** bağıdır.
+
+Alan `ilişkiler`den **ayrıdır ve olmalıdır**: `aile` betiğin ürettiği mekanik yapıdır, `ilişkiler` insanın yazdığı editoryal bağdır (marifet ↔ eşya, marifet ↔ büyü). İkisini birleştirmek karar 28a'nın alan sahipliğini bozar — betik her çalıştığında elle yazılmış bağları silerdi.
+
+Liste sayfası bağlardan küme çıkarır (birleşim-bulma) ve kümeleri bir arada gösterir; tekil marifetler ayrı bölümde alfabetik durur.
+
+---
+
+## 38. Rehber ana sayfası bölümleri oyunun kendi ayrımına göre gruplanır
+
+Sınıf, ırk ve geçmiş **karakter yaratılırken** seçilir; marifet yalnızca belirli seviye atlamalarında. Dördünü tek listede eşit göstermek bu farkı gizliyordu.
+
+Bölümler iki başlık altındadır: **Karakter Yaratımı** ve **Seviye İlerlemesi**. Faz 5–7'de gelecek büyüler, eşyalar ve kalıcı güçlendirmeler için de yer hazırdır.
+
+Aynı mantıkla sınıf sayfasındaki seviye tablosunda "Marifet" kazanımı marifet listesine bağlanır. Bağ belirli bir marifete gitmez — oyuncu listeden seçer, kazanım tek bir marifeti göstermez.
+
+---
+
+## 39. Şemadaki `koşullar` alanı `gereklilikler` olur; terminoloji geçişi tamamlanır
+
+Karar 36 arayüz etiketlerini oyunun terimlerine taşıdı ama şema alan adlarının yalnızca bir kısmına dokundu: `gereklilikler` yalnızca marifetlere geldi, diğer altı koleksiyon `koşullar` demeye devam etti. Aynı kavram iki adla duruyordu.
+
+Geçiş **kayıtları silip yeniden ürettirerek** yapıldı, toplu metin değiştirerek değil. Gerekçe teknikti: `birleştirici.mjs` bilinmeyen alanları bilerek koruyor, bu yüzden şemayı değiştirip üreticiyi çalıştırmak eski anahtarı silmiyor, yenisini de eklemiyordu. Silinen 279 kaydın (216 büyü, 41 ırk, 22 geçmiş) yalnızca birinde elle yazılmış içerik vardı ve elle geri konuldu.
+
+**Yan bulgu:** aynı koruma kuralı, Faz 4'ün yeniden adlandırmasından kalan öksüz bir alanı (`kabiliyetYeterlilikleri`) aylarca taşımıştı. Alan adı değişen her koleksiyonda bu artık aranmalıdır.
+
+---
+
+## 40. Irk boyutu soy zincirinden miras alınır
+
+Oyunun ham verisinde açık bir `Size` alanı yoktur; tek sinyal "küçük insansı" etiketidir ve bu etiket **yalnızca kök ırkta** durur. Üretici ırkın kendi etiketlerine baktığı için sekiz alt ırk yanlış boyutta görünüyordu: Cüce "Küçük" derken Altın Cüce "Orta" diyordu.
+
+Boyut artık `soyZinciri` üzerinden okunur — hız ve karanlık görüşte zaten uygulanan desen. Küçük ırk sayısı 3'ten 11'e çıktı (3 kök + 8 alt ırk).
+
+Ejderdoğan'ın on renk varyantı hiçbir etiket taşımaz ve "orta" varsayılır; bu varsayım üretici raporunda ayrıca bildirilir.
+
+---
+
+## 41. Irk seçimleri özellik olarak yazılır
+
+`SelectSpells(liste, adet, …)` bir kazanım değil seçimdir ve tek bir büyüye karşılık gelmez. Üretici bunu rapor edip atlıyordu — sonuç olarak Yüce Elf sayfası "bu alt ırk kendi özelliği eklemez" diyordu, oysa alt ırkın **tek ayırt edici özelliği** o sihirbaz bazbüyüsüdür.
+
+Seçimin kendisi artık bir özellik satırı olur: "1 bazbüyü seç". Kalıp ve terimler sınıf üreticisindekiyle aynıdır; bazbüyü/büyü ayrımı listedeki büyülerin seviyesine bakılarak yapılır. Özelliksiz görünen ırk sayısı 8'den 4'e indi.
+
+Kalan tek çözülemeyen seçici İnsan'ın `SelectSkills`'idir ve o zaten ilerleme açıklaması üzerinden sayfada görünür.
+
+---
+
+## 42. Astarion'un gizlenme kaydı üretimden çıkarılır
+
+`UndeadHighElfHidden`, vampirliği açığa çıkmadan önceki durumdur ve oyunda görünen adı birebir "Yüce Elf"tir. Rehberde ikinci bir "Yüce Elf" sayfası açıyordu — okuyucu için anlamsız, çünkü ayrı bir ırk değil aynı ırkın maskesi.
+
+Kayıt üretimden çıkarıldı; açığa çıkmış hâli (`UndeadHighElfRevealed`, "Vampir") kalır. Irk sayısı 41'den 40'a indi.
+
+---
+
+## 43. Oyuna girmemiş geçmişler üretimden çıkarılır
+
+Rehber on bir "hikâyeye özgü geçmiş" gösteriyordu: Astral Mürit, Manastırlı Başıboş, Hudutların Silahşörü… Bunlar **yayınlanan oyunda yok.** Larian her Origin karakterine özel bir geçmiş tasarlamış, sonra vazgeçmiş; Lae'zel'in geçmişi Asker, Shadowheart'ınki Ruhban'dır. Tasarlanan kayıtlar dosyalarda kalmış ve hat onları gerçek içerik sanmış.
+
+Kanıt kendi verimizde duruyordu ve okunmamıştı: **on bir kaydın onunda ilham hedefi sıfırdı.** Tek istisna Karanlık Dürtü'nün Avlanan geçmişi — o gerçekten oyundadır ve 55 hedefi vardır.
+
+Ölçüt bu yüzden yapısaldır ve elle liste tutmayı gerektirmez: **ilham hedefi olmayan geçmiş oyunda kullanılmıyordur.** Geçmiş sayısı 22'den 12'ye indi.
+
+Karar 33'ün `hikâyeyeÖzgü` ölçütü (katmana bakmak) hikâye içeriğini değil, kullanılmayan içeriği yakalıyormuş. Ölçüt geçmişler için değişti; ırklarda olduğu gibi kaldı.
+
+---
+
+## 44. Irk boyutunda Cüce belgelenmiş bir istisnadır
+
+Karar 40 boyutu soy zincirinden miras aldırdı ama ölçütün kendisi yanlıştı: **Cüce oyunda Orta boyuttur.** `SHORT` etiketi boyut kategorisini değil bedenin kısalığını işaretler — 7,5 m adımın kaynağı odur. Etiketi Cüce, Gnom ve Buçukluk taşır; yalnızca son ikisi Küçük'tür.
+
+Ham veri tarandı: `Size` alanı hiçbir dosyada yok ve Cüce'yi diğer ikisinden ayıran ikinci bir etiket de yok. Bu yüzden Cüce soyu üreticide adıyla dışlanır ve gerekçesi kodun yanında durur.
+
+Küçük ırk sayısı 11'den 7'ye indi (Gnom + 3 alt ırk, Buçukluk + 2 alt ırk).
+
+---
+
+## 45. İlerleme açıklamaları üç kapsamda birden okunur
+
+`ProgressionDescriptions.lsx` bir boost ifadesine ad verir ve üç ayrı kapsamda bağlanır: tek ilerleme kaydına (`ProgressionId`, 41 açıklama), bütün tabloya (`ProgressionTableId`, 188) veya hiçbir şeye — ifadeyi nerede görürse (182).
+
+Üretici yalnızca ilkini okuyor, **411 açıklamanın 370'ini düşürüyordu.** Altın Cüce'nin Cüce Dayanıklılığı tabloya, Orman Elfi'nin Çabuk Ayaklar'ı hiçbir şeye bağlıydı.
+
+Eşleşme artık dar kapsamdan geniş kapsama doğru aranır. Boşluk yazımı katmanlar arasında tutarsız olduğu için karşılaştırma boşluksuz yapılır.
+
+İki yan kural:
+
+- **Sayfada zaten alanı olan boost özellik listesine girmez.** Karanlık görüş her zaman, hareket ise yalnızca değer ırkın toplam hızına eşitse — küçük artışlar adı olan gerçek özelliklerdir (Çabuk Ayaklar).
+- **Yer tutucu yalnızca gövdeyi düşürür, özelliği değil.** Çabuk Ayaklar'ın açıklaması "Hareket Hızın [3] artar" der; eskiden bütün kayıt atılıyor ve iki ırk tek gerçek özelliğini kaybediyordu.
+- **Yer tutucular eşleşen boost ifadesinden dolar.** İndeksleme oyunun verisinden okunarak doğrulandı: `[1]` işlevin adı, `[2]`'den itibaren argümanlardır. `DarkvisionRangeMin(12)` açıklaması "Karanlıkta [2]'ye kadar" der, `ActionResource(Movement,7.5,0)` ise "Her tur [3] hareket". Çabuk Ayaklar'ın `[3]`'ü bu yüzden **1.5 m**'dir. Mesafe taşıyan ifadelerde birim eklenir.
+
+---
+
+## 46. `AddSpells` sınıf kazanımı olarak çözülür
+
+Sınıf üreticisi `AddSpells(listeUUID, …)` yönergesini tanımıyor, yalnızca "tanınmayan seçim yönergesi" diye raporluyordu. `SelectSpells` seçtirir, `AddSpells` **verir** — ikisi ayrı şeydir.
+
+Bedeli projenin en büyük veri kaybıydı: **177 sınıf ve alt sınıf seviyesi toplam 442 kazanımını göstermiyordu.** Paladin'in 1. seviyesi yalnızca "2 yetenek seç" diyordu; Kutsal Eller ve İlahi His orada verilir. 6. ve 10. seviyeler büsbütün boştu — Koruma Aurası ve Cesaret Aurası.
+
+Kazanım türü `büyü`'dür. Aynı kazanım iki kaynaktan gelebildiği için (Kutsal Vuruş hem pasif hem eylemdir) seviye içinde ada göre teklenir. Toplam kazanım 523'ten **958**'e çıktı.
+
+---
+
+## 47. Seçim listeleri açılır; sayı yetmez
+
+Rehber "4 yetenek seç" diyordu ama **hangi dörtten** seçileceğini söylemiyordu. Oyuncunun sorusu tam olarak buydu; Düzenbaz onsekiz yetenekten değil onbirinden seçer.
+
+Seçim yönergelerinin ilk argümanı bir listenin kimliğidir ve o listeler ham veride hazır duruyordu — `SkillLists.lsx` çıkarılmış hâlde hiç açılmamıştı. Kazanımlara `seçenekler` alanı eklendi; sayfada katlanır bir liste olarak durur.
+
+| Yönerge | Liste kaynağı |
+| --- | --- |
+| `SelectSpells` | `SpellLists.lsx` |
+| `SelectPassives`, `ReplacePassives` | `PassiveLists.lsx` |
+| `SelectSkills`, `SelectSkillsExpertise` | `SkillLists.lsx` |
+
+Yetenek adları oyunun sözlüğünden İngilizce karşılık üzerinden çözülür (karar 6): `Intimidation` → **Gözdağı**, `Nature` → **Tabiat**, `Arcana` → **Mistik Kültür**.
+
+`SelectEquipment` listeleri kök şablonlara işaret ettiği için şimdilik açılmadı; sayfada yalnızca sayı görünür.
+
+---
+
+## 48. Kaynak ilerlemesi seviye tablosunda gösterilir
+
+Ki puanı, Hiddet yüklenmesi, Ozan İlhamı, Kutsal El şarjı — oyuncunun seviye atlarken en çok baktığı sayılardan biri rehberde hiç yoktu. Sebebi katman katman aşağıdaydı: `ActionResourceDefinitions/` klasörü **hiç çıkarılmıyordu**, dolayısıyla `ActionResource(KiPoint,2,0)` boost'unun hangi kaynağa ait olduğu bilinemiyordu.
+
+Klasör `İSTENEN_KLASÖRLER`'e eklendi. Seviye kayıtlarına `kaynaklar` alanı geldi ve büyü yuvalarıyla aynı desende **birikir**; `ActionResourceOverride` değeri artırmaz atar. Büyü yuvaları kendi sütununda kaldığı için kaynak listesine girmez.
+
+174 seviye kaydı kaynak taşıyor. Adı çözülemeyen iki kaynak (`DeflectMissiles_Charge`, `SwarmCharge`) oyunun kendi verisinde yer tutucu ad taşıyor; gösterilmez ve raporlanır.
+
+---
+
+## 49. Kalan iki yönerge de işlenir
+
+`ReplacePassives` ve `SelectEquipment` "tanınmayan seçim yönergesi" olarak raporlanıp atlanıyordu.
+
+- **`ReplacePassives` (18 geçiş):** Sürü Bekçisi ve Totem Savaşçısı 4. seviyeden itibaren her seviyede daha önce seçtikleri bir özelliği değiştirebilir. Dokuzar seviyeleri bomboş görünüyordu.
+- **`SelectEquipment` (3 geçiş):** Ozan 1. seviyede enstrümanını, Çelik Şakıtan 2. seviyede ekipmanını seçer.
+
+İkincisi için `kazanımTürü` enum'una **`ekipman`** eklendi. Etiketin argüman sırası yönergeye göre değişir — `SelectSpells` dördüncüde, `SelectEquipment` üçüncüde taşır — ikisine de bakılır.
+
+Bu ikisiyle birlikte **sınıf ve ırk tablolarındaki her yönerge işleniyor**; üreticinin "tanınmayan seçim yönergesi" satırı artık hiç basılmıyor.
+
+---
+
+## 50. Seviyeye ve silaha bağlı tooltip ifadeleri çözülür
+
+Beş büyünün açıklamasında cümlenin ortasında `[1]` duruyordu. Sebebi `LevelMapValues.lsx`'in hiç okunmamasıydı — kapsam denetiminin bulduğu okunmayan dosyalardan biri.
+
+Dosya seviyeye göre değişen değerleri tutar: Ölülerin Çağrısı 1. seviyede `1d8`, 5. seviyede `2d8`, 10. seviyede `3d8` verir. **Taban değer cümlenin içine girer, basamaklar sonuna parantezle eklenir** — yalnızca tabanı yazmak okuyucuya 12. seviyedeki gerçek değeri hiç öğretmezdi.
+
+Aynı turda üç ifade ailesi daha çözüldü:
+
+| İfade | Karşılık |
+| --- | --- |
+| `LevelMapValue(D8Cantrip)` | `1d8 (5. seviyeden 2d8, 10. seviyeden 3d8)` |
+| `1d8+SpellCastingAbilityModifier` | `1d8 + Büyü Kullanma Kabiliyet Etkeni` |
+| `DealDamage(MainRangedWeapon, MainRangedWeaponDamageType)` | `Menzilli Silah hasarı` |
+| `DealDamage(1d6, MainWeaponDamageType)` | `1d6 silah hasarı` |
+
+Terimler oyunun sözlüğünden alındı (karar 6): **Büyü Kullanma Kabiliyet Etkeni**, **Menzilli Silah**, **Yakın Dövüş Silahı**.
+
+`DealDamage` deseni artık iç içe parantez kabul eder; eskiden `DealDamage(LevelMapValue(…),Necrotic)` deseni kırıyordu.
+
+Sonuç: 216 büyünün **hiçbirinde** çözülmemiş yer tutucu kalmadı.
+
+### Çözücü küçük bir dilbilgisine dönüştü
+
+Aynı çözücüyü sınıf üreticisi de kullanıyor ve orada 12 pasifin açıklaması hâlâ `[1]` taşıyordu. Bunlar tek bir ifade değil, **aritmetik** içeriyordu: `CharismaModifier+ClassLevel(Warlock)`, `ClassLevel(Druid)*4`, `max(1,CharismaModifier)`, `ClassLevel(Sorcerer)/2`.
+
+Çözücü artık terimleri toplar, çarpar ve bölerken parantez derinliğine bakarak ayırır — `max(1, X)` bütün kalır. Terimler:
+
+| İfade | Karşılık | Kaynak |
+| --- | --- | --- |
+| `ProficiencyBonus` | Yeterlilik Bonusu | oyunun sözlüğü |
+| `WisdomModifier` | İrfan Etkeni | oyunun sözlüğü |
+| `ClassLevel(Warlock)` | Sehhar seviyen | sınıf adı sözlükten, tamlama bizden |
+| `ClassLevel(Sorcerer)/2` | Sihirbaz seviyenin yarısı | aynı |
+| `max(1, CharismaModifier)` | Karizma Etkeni (en az 1) | aynı |
+| `ClassLevel(Druid)*4` | Druid seviyen × 4 | aynı |
+
+**Türkçe tamlama bir bayrakla taşınır.** "1d6 Yıldırım hasarı" doğrudur ama "Sihirbaz seviyen Yıldırım hasarı" değildir — isim tamlaması "kadar" ister. Miktar, sınıf seviyesi içerip içermediğini bildirir; ölçü sözcüğü yalnızca gerektiğinde eklenir.
+
+Sonuç: **sınıf ve büyü kayıtlarında çözülmemiş yer tutucu kalmadı.** Bu, oyunun sayıya çevirdiği ifadeleri rehberin sayıya çevirdiği anlamına gelmez — rehber sayıyı bilemez, ama **neye bağlı olduğunu** söyler. "1d4 + İrfan Etkeni" cümlesi okuyucuya 1d4'ten çok daha fazlasını anlatır.
+
+---
+
+## 51. Kaynak listesi oyunun kendi görünürlük kararına uyar
+
+Düzenbaz sayfasında "Sinsi Saldırı Yükü" bir kaynak olarak görünüyordu. Kaynak gerçekten var — ama oyun onu **oyuncuya göstermiyor.**
+
+`ActionResourceDefinitions.lsx`'te her tanım bir `ShowOnActionResourcePanel` bayrağı taşır. Tanımlı 87 kaynağın **59'unda bu bayrak `false`**: bunlar oyuncunun yönettiği bir kaynak değil, kural işleten iç sayaçlardır. `SneakAttack_Charge` tur başına bir Sinsi Saldırı kuralını uygular; oyunda hiçbir yerde "bir yükün var" diye görünmez.
+
+Bayrağa uyulur. Gösterilen kaynak türü 20'den **18'e** indi; Sinsi Saldırı Yükü ve Kaos Gelgitleri listeden çıktı. Düzenbaz'ın kaynak sütunu tamamen kalktı — çünkü gerçekten kaynağı yok.
+
+**Genel kural:** oyun bir şeyi oyuncudan gizliyorsa rehber de göstermez. Ham veride bulunmak, gösterilmeye yetmez.
+
+---
+
+## 52. Irk özellikleri kazanıldıkları seviyeyi taşır
+
+Irklar özelliklerini tek seferde vermez. Drow'un **Peri Ateşi 3.**, **Karanlık 5.** seviyede gelir; Tiefling mirasları, Githyanki psiyonikleri ve Duergar'ın Büyüt/Görünmezlik büyüleri de öyle. Irk ilerleme kayıtlarının 36'sı 1. seviyenin üstündedir.
+
+Üretici `Level` alanını hiç okumuyordu ve hepsini tek düz listede gösteriyordu — okuyucu 1. seviyedeki Drow'un Karanlık büyüsü olduğunu sanırdı.
+
+Özellikler artık `seviye` alanı taşır ve seviyeye göre sıralanır. Sayfada yalnızca **1'den büyük** olanlar işaretlenir; çoğunluk 1. seviyededir ve her satıra rozet koymak gürültü olur.
+
+Aynı özellik iki kaynaktan gelirse **en erken seviye** kalır — oyuncu onu ilk orada kazanır.
+
+---
+
+## 53. İlham hedeflerinin "seviyesi" tecrübe puanıdır; gruplama Act'a göre yapılır
+
+Geçmiş sayfaları ilham hedeflerini "**11. seviye**" gibi başlıklar altında grupluyor ve altına "hedefler açıldıkları seviyeye göre gruplanmıştır" yazıyordu. **İkisi de yanlıştı.** Oyunda ilham hedefinin seviyesi diye bir kavram yok.
+
+`BackgroundGoals.lsx`'teki `RewardLevel` alanı bir seviye şartı değil, **tecrübe tablosundaki satır numarasıdır.** Her hedef `ExperienceReward` alanıyla bir tabloya işaret eder; 542 hedefin 542'si de `BackgroundGoal` adlı tabloyu kullanır:
+
+| Satır | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **XP** | 15 | 20 | 25 | 30 | 50 | 60 | 75 | 95 | 135 | 170 | 220 | 275 |
+
+`RewardLevel` hangi hücrenin okunacağını söyler. Alan artık `tecrübePuanı` olarak, çözülmüş XP değeriyle tutulur. **İlham puanı her hedefte 1'dir** — 542'sinde de istisnasız.
+
+Değerler Act'la örtüşür çünkü Larian ödülü hedefin yapılacağı yere göre ayarlamış; ama bu bir sonuçtur, alanın anlamı değildir.
+
+### Act nereden okunur
+
+`BackgroundGoals.lsx` Act taşımaz. Bilgi hikâye betiğindeki **kayıt adındadır**:
+
+```
+DB_GLO_Backgrounds_Goal((TAG)ACOLYTE_…, "Act1_Acolyte_BookOfTheDead", fc8b0dcc-…);
+```
+
+Hat artık `Mods/*/Story/RawFiles/Goals/*.txt` dosyalarını da çıkarır (19 MB metin; derlenmiş `story.div.osi` okunmaz).
+
+**İki sinyal vardır ve hiçbiri tek başına yetmez:** kayıt adının öneki ve kaydın bulunduğu dosyanın adı. 538 kaydın **526'sında ikisi de aynı şeyi söyler**; ayrıştıkları 12 kayıt iki farklı türdedir:
+
+| Ayrışma | Hangisi geçerli | Neden |
+| --- | --- | --- |
+| 3 kayıt: adı `Act0_HauntedOne_…`, dosyası `GLO_Backgrounds.txt` | **Dosya** → Act'tan bağımsız | Tetikleyicileri `HauntedOne_RoundKillTracking` — bir savaş sayacı, hikâye olayı değil. "Tek turda beş düşman öldür" her yerde yapılır; `Act0` adda kalmış artıktır |
+| 9 kayıt: adı `ActN_…`, dosyası `*_SavegamePatches.txt` | **Ad** → o Act | Yama dosyaları içerik taşımaz; eski kayıtlara hedefi geri verirler ve bulundukları yer hedefin nerede yapıldığını anlatmaz |
+
+Sıra bu yüzden üç adımlıdır: Act dosyasında kayıtlıysa o Act; `GLO_Backgrounds.txt`'te ise Act'tan bağımsız; yalnızca yama dosyasındaysa adın öneki.
+
+| Kapsam | Hedef |
+| --- | --- |
+| 1. Act | 147 |
+| 2. Act | 169 |
+| 3. Act | 205 |
+| Act'tan bağımsız | 17 |
+| Kaydı yok | 4 |
+
+### Kaydı olmayan hedef oyunda tetiklenemez
+
+Zincirleme tetikleyiciler (`ChainAfterCharacterFlag`, `ChainAfterQuestUpdate`, `ChainAfterGlobalFlagInDialog` …) hedefe **adıyla** başvurur. Ad kaydı yoksa hiçbir tetikleyici ona bağlanamaz.
+
+542 hedefin 538'i kayıtlıdır. Kalan dördü — **Merciless, Start Them Young, Stalwart Heart, Lolth's Last Laugh** — tanımlıdır ama bağlanmamıştır. bg3.wiki üçünü doğrular: *"Rolan can be convinced to stay and protect the grove, but the inspiration event is not implemented anymore and therefore does not trigger."*
+
+Bunlar `uygulanmamış` işaretlenir ve sayfada kendi başlığı altında, ne olduklarını söyleyen bir notla durur. Oyuncu bu hedefleri karakter ekranındaki listede **görür** ama tamamlayamaz; rehberin bunu söylemesi listeden çıkarmasından iyidir.
+
+**Ölçütün sınırı:** yalnızca hiç kaydı olmayanı yakalar. Kaydı olup tetikleyicisi ulaşılmaz hâle gelmiş hedefler (bg3.wiki'nin "Not My First Time" örneği) bu veriden ayırt edilemez.
+
+---
+
+## 54. Marifet gereklilikleri ve seçimleri veriden çözülür; `nasılAlınır` kaldırılır
+
+Marifet sayfaları çok inceydi: ad, özet, bir rozet. Oysa `Feats.lsx` üç alan daha taşıyor ve üçü de okunmuyordu.
+
+**`Requirements` — 5 marifet.** Karar 35 bunu insana bırakmıştı; gerekçesi karar 50 ile çürüdü. İki biçim vardır ve ikisi de terim + bağlaç ayrımına uyar:
+
+| Veri | Karşılık |
+| --- | --- |
+| `FeatRequirementAbilityGreaterEqual('Dexterity',13)` | Çeviklik 13 veya üzeri |
+| `FeatRequirementProficiency('MediumArmor')` | Orta Zırhlar Yeterliliği |
+
+Bulunma eki bilerek kullanılmaz — Türkçede ünsüz uyumu ister ("Ağır Zırhta" ama "Orta Zırhlarda") ve terim oyundan geldiği için hangi biçimin geleceği önceden bilinmez. Sınıf künyesindeki "Zırh Yeterliliği" kalıbı bu sorunu taşımaz.
+
+**`Selectors` — 19 marifet.** Sayfa "seçtiğin dört silahla Yeterlilik kazanırsın" diyordu ama hangi dörtten seçileceğini söylemiyordu. Dört yönerge çözülür: `SelectSpells`, `SelectPassives`, `SelectSkills`, `SelectAbilities`. Bazbüyü/büyü ayrımı listedeki büyülerin seviyesine bakılarak yapılır — sınıf üreticisiyle aynı ölçüt. `SkillLists.lsx` ve `AbilityLists.lsx` bu iş için ilk kez okundu.
+
+**`nasılAlınır` kaldırıldı.** 41 kaydın 41'inde boştu, sayfada hiç gösterilmiyordu ve doldurulacak bilgi kayıt başına değişmiyor: her sınıf 4., 8. ve 12. seviyede marifet seçer; Dövüşçü ayrıca 6., Düzenbaz ayrıca 10. seviyede. Bu cümle liste sayfasında durur. (Liste sayfası "sınıfların çoğu" diyerek iki istisnayı gizliyordu; düzeltildi.)
+
+Alan şemadan çıkarıldığında kayıtlarda öksüz kaldı — birleştirici bilinmeyen alanı bilerek korur. Karar 39'daki yordam uygulandı: 41 kayıt silinip yeniden üretildi. Elle yazılmış içerik yoktu.
+
+**Doğrulanan ve değişmeyenler:** `CanBeTakenMultipleTimes` üç marifette tanımlı ama Ritüelci'de `false`; kayıtlardaki iki tekrarlanabilir marifet doğru. Çoklu pasif veren 12 marifetin özeti pasifleri zaten anlatıyor, ayrıca listelemek tekrar olurdu.
+
+---
+
+## 55. Kabiliyet puanları ve tanrılar rehbere girer
+
+Faz 4'ün tamamlanma koşulu *"karakter oluşturma ekranında karşılaşılan her seçenek rehberde karşılığını buluyor"* diyordu. Kapanış denetimi koşulu bg3.wiki'nin yaratım adım listesine karşı sınadı ve **iki adımın karşılığı olmadığını** buldu.
+
+### Kabiliyet puanları
+
+Yaratımın sayısal adımı ve rehberde hiç yoktu. Sayfa iki şey taşır:
+
+- **Puan alım kuralları.** 27 puan, her kabiliyet 8'den başlar, 13'e kadar puan başına 1, 14–15 ikişer, sonunda +2 ve +1. Bu kurallar oyunun veri dosyalarında **yok** — motor tarafındalar. Doğrulanmış olgu olarak yazılırlar; lisans politikası bunu zaten öngörür (olgu alınır, cümle bize aittir).
+- **Sınıfa göre önerilen dağıtım.** Bu veridir: `CharacterCreationPresets/AbilityDistributionPresets.lsx` her sınıf için oyunun kendi önerdiği altı değeri tutar ve sınıf seçildiğinde puanlar bunlarla dolar. Klasör hiç çıkarılmıyordu; `İSTENEN_KLASÖRLER`'e eklendi ve değerler sınıf kayıtlarına `önerilenDağıtım` olarak girdi.
+
+Tablo ayrıca hangi kabiliyetin o sınıf için **ana** ya da **büyü** kabiliyeti olduğunu işaretler — bu bilgi zaten sınıf kayıtlarındaydı, yalnızca bir arada gösterilmemişti.
+
+### Tanrılar
+
+Ruhban 1. seviyede bir tanrı seçer; bu bir yaratım adımıdır. `Gods.lsx` çıkarılmış hâlde duruyordu ama hiçbir betik açmıyordu — kapsam denetiminin "okunmayan dosyalar" listesindeydi. 24 tanrı, adı ve açıklamasıyla üretiliyor.
+
+**Detay sayfası açılmaz.** Kayıt ad ve açıklamadan ibarettir; 48 ince sayfa üretmek yerine liste sayfasında tam metin gösterilir. İki bölüm de bu yüzden yalnızca liste konumu taşır.
+
+Tanrı seçimi mekanik bir üstünlük vermez — sayfa bunu açıkça söyler ki okuyucu build kararı sanmasın.
 
 ---
 

@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Eilistraee",
+    "en": "Eilistraee"
+  },
+  "adresParçası": {
+    "tr": "eilistraee",
+    "en": "eilistraee"
+  },
+  "özet": {
+    "tr": "Eilistraee, iyi taraftaki drowların, güzelliğin, şarkıların ve özgürlüğün tanrıçasıdır. Kara Bakire tüm ırklar arasında denge kurmak isterken, annesi Lolth'un yozlaşmış hedeflerine karşı mücadele eder.",
+    "en": "Eilistraee is the goddess of good-aligned drow, beauty, song, and freedom. The Dark Maiden desires balance between all races, and struggles against her mother Lolth's corrupt aims."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/eilistraee.png",
+  "patchSürümü": "patch-8"
+}

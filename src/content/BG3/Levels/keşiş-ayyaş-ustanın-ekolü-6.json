@@ -14,7 +14,8 @@
         "tr": "Düşmüşken ayağa kalkmak sadece 1.5 m hareket hızı harcar.",
         "en": "When you are Prone, standing up uses only 1.5 m of your movement speed."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,10 @@
         "tr": "Bir yaratık bir yakın dövüş saldırısıyla seni ıskaladığında bir reaksiyon kullanarak 1 Ki Puanı harcayıp o yaratığa karşı Silahsız Saldırı yapabilirsin.",
         "en": "When a creature misses you with a melee attack, you can spend 1 Ki Point as a reaction to use Unarmed Strike back at them."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

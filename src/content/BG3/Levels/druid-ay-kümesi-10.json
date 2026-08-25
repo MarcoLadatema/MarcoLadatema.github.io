@@ -4,6 +4,76 @@
   "sınıf": "druid",
   "altSınıf": "druid-ay-kümesi",
   "seviye": 10,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Dilophosaurus",
+        "en": "Wild Shape: Dilophosaurus"
+      },
+      "açıklama": {
+        "tr": "Aşındırıcı Tükürüğü ile bir hedefin Zırh Sınıfını azaltan bir dilophosaurus şeklini alırsın.",
+        "en": "Take the shape of a dilophosaurus whose Corrosive Spit can dissolve a target's Armour Class."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Hava Mirmidonu",
+        "en": "Wild Shape: Air Myrmidon"
+      },
+      "açıklama": {
+        "tr": "Bir hava mirmidonunun şeklini alırsın.",
+        "en": "Take the shape of an air myrmidon."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Toprak Mirmidonu",
+        "en": "Wild Shape: Earth Myrmidon"
+      },
+      "açıklama": {
+        "tr": "Bir toprak mirmidonunun şeklini alırsın.",
+        "en": "Take the shape of an earth myrmidon."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Ateş Mirmidonu",
+        "en": "Wild Shape: Fire Myrmidon"
+      },
+      "açıklama": {
+        "tr": "Bir ateş mirmidonunun şeklini alırsın.",
+        "en": "Take the shape of a fire myrmidon."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Su Mirmidonu",
+        "en": "Wild Shape: Water Myrmidon"
+      },
+      "açıklama": {
+        "tr": "Bir su mirmidonunun şeklini alırsın.",
+        "en": "Take the shape of a water myrmidon."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    }
+  ]
 }

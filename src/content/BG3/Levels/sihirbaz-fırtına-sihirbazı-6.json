@@ -11,10 +11,11 @@
         "en": "Heart of the Storm"
       },
       "açıklama": {
-        "tr": "1. Seviye veya daha üzeri Ses hasarı ya da Yıldırım hasarı veren bir büyü yaptığında ufak, bölgesel bir fırtınaya sebep olursun. 6 m içerisinde bulunan bütün düşmanlar [1] ya da [3] alır.",
-        "en": "When you cast a spell of Level 1 or higher that deals Lightning or Thunder damage, you cause a small, local storm. All enemies within 6 m take [1] or [3]."
+        "tr": "1. Seviye veya daha üzeri Ses hasarı ya da Yıldırım hasarı veren bir büyü yaptığında ufak, bölgesel bir fırtınaya sebep olursun. 6 m içerisinde bulunan bütün düşmanlar Sihirbaz seviyenin yarısı kadar Yıldırım hasarı ya da Sihirbaz seviyenin yarısı kadar Ses hasarı alır.",
+        "en": "When you cast a spell of Level 1 or higher that deals Lightning or Thunder damage, you cause a small, local storm. All enemies within 6 m take half your Sorcerer level Lightning damage or half your Sorcerer level Thunder damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,70 @@
         "tr": "Yıldırım hasarına ve Ses hasarına karşı Dirençlisin.",
         "en": "You are Resistant to Lightning and Thunder damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Yıldırım Çağır",
+        "en": "Call Lightning"
+      },
+      "açıklama": {
+        "tr": "Menzil içindeki tüm hedeflere yıldırım saldırır. Sonra 10 tur boyunca bir büyü hanesi harcamadan tekrar yıldırım çağırabilirsin.",
+        "en": "Lightning strikes all targets within range. Then for 10 turns, you can call down lightning again without expending a spell slot."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Sulusepken Fırtınası",
+        "en": "Sleet Storm"
+      },
+      "açıklama": {
+        "tr": "Büyü kullanıcılarının konsantrasyonunu bozan, ateşleri söndüren ve buz yüzeyi yaratan bir fırtına oluşturursun.",
+        "en": "Call forth a storm that disrupts the Concentration of spellcasters, douses fires, and creates an ice surface."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ani Rüzgâr",
+        "en": "Gust of Wind"
+      },
+      "açıklama": {
+        "tr": "Güçlü bir rüzgâr çağırıp tüm bulutları temizler ve tüm yaratıkları 5 m geri itip Dengelerini Kaybetmeye zorlarsın.",
+        "en": "Summon a strong wind that clears all clouds and pushes creatures back 5 m, forcing them Off Balance."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Su Yarat veya Yok Et",
+        "en": "Create or Destroy Water"
+      },
+      "açıklama": {
+        "tr": "Yağmur yağdırır veya su bazlı bir yüzeyi yok edersin.",
+        "en": "Call forth rain or destroy a water-based surface."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Gök Gürültüsü Patlaması",
+        "en": "Thunderwave"
+      },
+      "açıklama": {
+        "tr": "Tüm yaratıkları ve nesneleri geri iten şiddetli bir ses dalgası açığa çıkarırsın.",
+        "en": "Release a wave of thunderous force that pushes away all creatures and objects."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

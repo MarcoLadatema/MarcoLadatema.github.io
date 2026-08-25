@@ -14,8 +14,175 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Soğuk Konisi",
+          "en": "Cone of Cold"
+        },
+        {
+          "tr": "Alev Sütunu",
+          "en": "Flame Strike"
+        },
+        {
+          "tr": "Canavar Sabitle",
+          "en": "Hold Monster"
+        },
+        {
+          "tr": "Kovuştur",
+          "en": "Banishment"
+        },
+        {
+          "tr": "Viran",
+          "en": "Blight"
+        },
+        {
+          "tr": "Boyut Kapısı",
+          "en": "Dimension Door"
+        },
+        {
+          "tr": "Ateş Kalkanı",
+          "en": "Fire Shield"
+        },
+        {
+          "tr": "Ateş Duvarı",
+          "en": "Wall of Fire"
+        },
+        {
+          "tr": "Karşı Büyü",
+          "en": "Counterspell"
+        },
+        {
+          "tr": "Korku",
+          "en": "Fear"
+        },
+        {
+          "tr": "Ateş Topu",
+          "en": "Fireball"
+        },
+        {
+          "tr": "Uçuş Bahşet",
+          "en": "Grant Flight"
+        },
+        {
+          "tr": "Gaz Formu",
+          "en": "Gaseous Form"
+        },
+        {
+          "tr": "Hadar'ın Açlığı",
+          "en": "Hunger of Hadar"
+        },
+        {
+          "tr": "Hipnotik Desen",
+          "en": "Hypnotic Pattern"
+        },
+        {
+          "tr": "Lanet Kaldır",
+          "en": "Remove Curse"
+        },
+        {
+          "tr": "Kokuşmuş Bulut",
+          "en": "Stinking Cloud"
+        },
+        {
+          "tr": "Vampir Dokunuşu",
+          "en": "Vampiric Touch"
+        },
+        {
+          "tr": "Körlük",
+          "en": "Blindness"
+        },
+        {
+          "tr": "Hançer Bulutu",
+          "en": "Cloud of Daggers"
+        },
+        {
+          "tr": "Delilik Tacı",
+          "en": "Crown of Madness"
+        },
+        {
+          "tr": "Karanlık",
+          "en": "Darkness"
+        },
+        {
+          "tr": "Köleleştir",
+          "en": "Enthrall"
+        },
+        {
+          "tr": "Kişi Sabitle",
+          "en": "Hold Person"
+        },
+        {
+          "tr": "Görünmezlik",
+          "en": "Invisibility"
+        },
+        {
+          "tr": "Ayna Suret",
+          "en": "Mirror Image"
+        },
+        {
+          "tr": "Sis Sıçraması",
+          "en": "Misty Step"
+        },
+        {
+          "tr": "Zayıflatma Işını",
+          "en": "Ray of Enfeeblement"
+        },
+        {
+          "tr": "Kavurucu Işın",
+          "en": "Scorching Ray"
+        },
+        {
+          "tr": "Gölge Bıçağı",
+          "en": "Shadow Blade"
+        },
+        {
+          "tr": "Parçala",
+          "en": "Shatter"
+        },
+        {
+          "tr": "Agathys Zırhı",
+          "en": "Armour of Agathys"
+        },
+        {
+          "tr": "Hadar'ın Kolları",
+          "en": "Arms of Hadar"
+        },
+        {
+          "tr": "Yakan Eller",
+          "en": "Burning Hands"
+        },
+        {
+          "tr": "Kişi Cezbet",
+          "en": "Charm Person"
+        },
+        {
+          "tr": "Emir",
+          "en": "Command"
+        },
+        {
+          "tr": "Hızlı Geri Çekilme",
+          "en": "Expeditious Retreat"
+        },
+        {
+          "tr": "Şeytani Sitem",
+          "en": "Hellish Rebuke"
+        },
+        {
+          "tr": "Nazar",
+          "en": "Hex"
+        },
+        {
+          "tr": "İyiden ve Kötüden Koruma",
+          "en": "Protection from Evil and Good"
+        },
+        {
+          "tr": "Cadı Çarpması",
+          "en": "Witch Bolt"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

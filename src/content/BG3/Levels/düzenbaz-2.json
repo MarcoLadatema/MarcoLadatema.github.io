@@ -4,6 +4,44 @@
   "sınıf": "düzenbaz",
   "altSınıf": null,
   "seviye": 2,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Kurnaz Aksiyon: Saklanma",
+        "en": "Cunning Action: Hide"
+      },
+      "açıklama": {
+        "tr": "Başarılı Gizlilik denemeleri yaparak düşmanlarından saklanırsın. Karanlıkta kal ve düşmanların görüş hattından uzak dur. Saldırmak ya da büyü yapmak konumunu açık eder.",
+        "en": "Hide from enemies by succeeding Stealth checks. Stick to the dark and avoid enemy sightlines. Attacking or casting a spell will reveal your location."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kurnaz Aksiyon: Depar",
+        "en": "Cunning Action: Dash"
+      },
+      "açıklama": {
+        "tr": "Bu tur daha fazla mesafe katedersin: Hareket hızın iki katına çıkar.",
+        "en": "Cover more distance this turn: double your movement speed."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kurnaz Aksiyon: Serbest Kal",
+        "en": "Cunning Action: Disengage"
+      },
+      "açıklama": {
+        "tr": "Güvenle geri çekilirsin: Hareket etmek Fırsat Saldırısı tetiklemez.",
+        "en": "Retreat safely: moving won't provoke Opportunity Attacks."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

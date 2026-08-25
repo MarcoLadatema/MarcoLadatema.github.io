@@ -1,0 +1,66 @@
+{
+  "ad": {
+    "tr": "Ritüelci",
+    "en": "Ritual Caster"
+  },
+  "adresParçası": {
+    "tr": "ritüelci",
+    "en": "ritual-caster"
+  },
+  "özet": {
+    "tr": "İstediğin iki adet 1. Seviye ritüel büyüsünü öğrenirsin.",
+    "en": "You learn two ritual spells of your choice."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/ritüelci.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [
+    {
+      "ad": {
+        "tr": "2 büyü seç",
+        "en": "Choose 2 spells"
+      },
+      "seçenekler": [
+        {
+          "tr": "Ölülerle Konuş",
+          "en": "Speak with Dead"
+        },
+        {
+          "tr": "Evcil Çağır",
+          "en": "Find Familiar"
+        },
+        {
+          "tr": "Uzun Bacak",
+          "en": "Longstrider"
+        },
+        {
+          "tr": "Büyük Sıçrama",
+          "en": "Enhance Leap"
+        },
+        {
+          "tr": "Kılık Değiştir",
+          "en": "Disguise Self"
+        },
+        {
+          "tr": "Hayvanlarla Konuş",
+          "en": "Speak with Animals"
+        }
+      ]
+    }
+  ],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

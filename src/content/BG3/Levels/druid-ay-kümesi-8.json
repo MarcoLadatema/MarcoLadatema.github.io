@@ -4,6 +4,28 @@
   "sınıf": "druid",
   "altSınıf": "druid-ay-kümesi",
   "seviye": 8,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Kılıç Dişli Kaplan",
+        "en": "Wild Shape: Sabre-Toothed Tiger"
+      },
+      "açıklama": {
+        "tr": "Zırh Parçalayabilen ve sağlık puanı yenileyebilen bir kılıç dişli kaplanın şeklini alırsın.",
+        "en": "Take the shape of a sabre-toothed tiger that can Shred Armour and regenerate hit points."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    }
+  ]
 }

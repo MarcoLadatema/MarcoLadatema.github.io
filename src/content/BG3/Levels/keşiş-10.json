@@ -14,7 +14,8 @@
         "tr": "Zırh ya da kalkan kullanmıyorken hareket hızın 6 m artar.",
         "en": "Your movement speed increases by 6 m while you are not wearing armour or using a shield."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,18 @@
         "tr": "Bedeninde akan arındırıcı ki enerjisi sayesinde zehir hasarına Bağışıksın, Zehirlenemezsin ve hastalıklardan etkilenmezsin.",
         "en": "You are Immune to Poison damage and can't be Poisoned or affected by disease thanks to the purifying ki flowing through your meridians."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Ki Puanları",
+        "en": "Ki Point(s)"
+      },
+      "toplam": 11
+    }
+  ]
 }

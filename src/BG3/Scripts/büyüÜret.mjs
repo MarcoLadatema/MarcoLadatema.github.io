@@ -14,7 +14,7 @@ import { boşSayaç, boşYorumBlokları, kaydıBirleştir, özet } from "./birle
  *
  * Bir kaydın büyü sayılması için **bir büyü listesinde geçmesi** gerekir.
  * Stats dosyalarında büyü biçiminde tutulan binlerce kayıt var — silah
- * saldırıları, yapay zekâ yardımcıları, canavar yetenekleri — ve bunları
+ * saldırıları, yapay zekâ yardımcıları, canavar kabiliyetleri — ve bunları
  * alanlarına bakarak ayırt etmek güvenilir değil. Listeler oyunun kendi
  * "bunu biri öğrenebilir" beyanıdır.
  *
@@ -345,7 +345,7 @@ for (const büyüAdı of adaylar) {
  * Şemanın ilk geçişi: hangi kayıtların büyü sayıldığını belirler.
  *
  * Büyü türü `seviye` (0–6) ve `okul` alanlarını zorunlu tutar. Oyunun büyü
- * listelerinde bu ikisini taşımayan yetenekler de geçer — Vahşi Suret
+ * listelerinde bu ikisini taşımayan kabiliyetler de geçer — Vahşi Suret
  * formları, Savaş Ustası manevraları, Channel Divinity. Bunlar motor
  * açısından büyüdür ama rehber açısından değildir; nereye ait oldukları
  * Faz 5'te kararlaşacak.
@@ -451,7 +451,7 @@ for (const { büyüAdı, varyantlar, ad, seviye, okul, kimlik } of geçerliler) 
     yeniKayıtEki: {
       özet: açıklama ?? { tr: "", en: "" },
       nasılAlınır: { tr: "", en: "" },
-      koşullar: { tr: "", en: "" },
+      gereklilikler: { tr: "", en: "" },
       ilişkiler: [],
       ...boşYorumBlokları(),
     },
@@ -459,7 +459,7 @@ for (const { büyüAdı, varyantlar, ad, seviye, okul, kimlik } of geçerliler) 
       "ad", "adresParçası", "özet", "ikon", "patchSürümü",
       "seviye", "okul", "kullanımSüresi", "menzil", "konsantrasyon", "ritüel",
       "bileşenler", "hasarTürü", "kurtarmaZarı", "üstSeviyeEtkisi", "sınıflar",
-      "nasılAlınır", "koşullar", "ilişkiler", "avantaj", "dezavantaj",
+      "nasılAlınır", "gereklilikler", "ilişkiler", "avantaj", "dezavantaj",
     ],
   });
   sayaç[durum] += 1;

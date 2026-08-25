@@ -14,8 +14,10 @@
         "tr": "Hayvan yoldaşınla aranızdaki bağ güçlenir. Senin Yeterlilik Bonusun onun Zırh Sınıfına eklenir ve hasar artar.",
         "en": "The bond between you and your animal companion grows stronger. Your Proficiency Bonus is added to its Armour Class and damage rolls."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

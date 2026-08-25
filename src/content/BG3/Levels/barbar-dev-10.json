@@ -4,6 +4,20 @@
   "sınıf": "barbar",
   "altSınıf": "barbar-dev",
   "seviye": 10,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Kuvvetli Devinim",
+        "en": "Mighty Impel"
+      },
+      "açıklama": {
+        "tr": "Orta ya da daha küçük boyutta bir yaratığı ya da nesneyi fırlatırsın.",
+        "en": "Throw a creature or object that is Medium-sized or smaller."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -4,6 +4,32 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-yeminbozan",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Lanet Bahşet",
+        "en": "Bestow Curse"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı dokunuşunla lanetlersin. Bu lanet ya Denemelere ve Kurtarma Atışlarına ya da Saldırı Zarlarına Dezavantaj verir, hedefe ekstra hasar vermeni ya da aksiyon almasını engellemeni sağlar.",
+        "en": "Curse a creature with your touch. The curse either bestows Disadvantage on checks and Saving Throws or attacks, lets you deal additional damage to the target, or robs it of its actions."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ölü Hareketlendir",
+        "en": "Animate Dead"
+      },
+      "açıklama": {
+        "tr": "Bir cesetten hortlak bir hizmetkâr yaratırsın.",
+        "en": "Create an undead servant from a corpse."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

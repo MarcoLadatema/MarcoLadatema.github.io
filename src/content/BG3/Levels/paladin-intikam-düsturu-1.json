@@ -14,8 +14,22 @@
         "tr": "İntikam Düsturu paladinleri şu doktrinleri takip eder: En Kötüyle Savaş. İrfanını kullanarak her durumda en büyük ahlaki değerleri tespit et ve bunun için savaş. Kötüye Merhamet Gösterme. Kötülüğünü yayanları ıslah etmek için lekelerini yeryüzünden tamamen silip at.",
         "en": "Oath of Vengeance paladins abide by the following tenets: Fight the Greater Evil. Exerting your wisdom, identify the higher morality in any given instance, and fight for it. No Mercy for the Wicked. Chasten those who dole out their villainy by wiping their blight from the world forever."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Engizitörün Kudreti",
+        "en": "Inquisitor's Might"
+      },
+      "açıklama": {
+        "tr": "Sen ya da müttefikinin silah saldırıları fazladan Karizma Etkeni (en az 1) Işıltı hasarı verir ve düşmanları 1 turluğuna Şaşırtabilir.",
+        "en": "You or an ally's weapon attacks deal an additional Charisma Modifier (minimum 1) Radiant damage and can Daze enemies for 1 turn."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

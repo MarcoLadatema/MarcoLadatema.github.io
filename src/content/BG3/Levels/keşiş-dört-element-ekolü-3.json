@@ -7,6 +7,18 @@
   "kazanımlar": [
     {
       "ad": {
+        "tr": "Ateş ve Suyun Harmonisi",
+        "en": "Harmony of Fire and Water"
+      },
+      "açıklama": {
+        "tr": "Dövüşte değilken Ki Puanlarının yarısını geri kazanırsın. (küsurat aşağı yuvarlanır).",
+        "en": "While not in combat, regain half your Ki Points (rounded down)."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
         "tr": "3 büyü seç",
         "en": "Choose 3 spells"
       },
@@ -14,8 +26,55 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Şiir Bıçağı",
+          "en": "Blade of Rime"
+        },
+        {
+          "tr": "Dağ Soğuğu",
+          "en": "Chill of the Mountain"
+        },
+        {
+          "tr": "Ateş Yılanın Dişleri",
+          "en": "Fangs of the Fire Snake"
+        },
+        {
+          "tr": "Dört Gök Gürültüsü Yumruğu",
+          "en": "Fist of Four Thunders"
+        },
+        {
+          "tr": "Yılmaz Hava Yumruğu",
+          "en": "Fist of Unbroken Air"
+        },
+        {
+          "tr": "Gale Ruhlarının Akını",
+          "en": "Rush of the Gale Spirits"
+        },
+        {
+          "tr": "Buzu Şekillendirme",
+          "en": "Shaping of the Ice"
+        },
+        {
+          "tr": "Elemental Denge Küresi",
+          "en": "Sphere of Elemental Balance"
+        },
+        {
+          "tr": "Süpüren Kor Saldırısı",
+          "en": "Sweeping Cinder Strike"
+        },
+        {
+          "tr": "Fırtınanın Dokunuşu",
+          "en": "Touch of the Storm"
+        },
+        {
+          "tr": "Su Kırbacı",
+          "en": "Water Whip"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -1,0 +1,68 @@
+{
+  "ad": {
+    "tr": "Mephistopheles Tieflingi",
+    "en": "Mephistopheles Tiefling"
+  },
+  "adresParçası": {
+    "tr": "mephistopheles-tieflingi",
+    "en": "mephistopheles-tiefling"
+  },
+  "özet": {
+    "tr": "Başşeytan Mephistopheles'in soyundan gelen bu tieflinglerin mistik büyüye özel bir eğilimleri vardır.",
+    "en": "Descended from the archdevil Mephistopheles, these tieflings are gifted with a particular affinity for arcane magic."
+  },
+  "ikon": "/bg3/ikonlar/alt-ırklar/tiefling-mephistopheles-tieflingi.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": "tiefling",
+  "hız": 9,
+  "boyut": "orta",
+  "karanlıkGörüş": 12,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Büyücü Eli",
+        "en": "Mage Hand"
+      },
+      "açıklama": {
+        "tr": "Nesneleri manipüle edebilen ve nesnelerle etkileşime girebilen hayalet bir el oluşturursun.",
+        "en": "Create a spectral hand that can manipulate and interact with objects."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Cania'nın Mirası: Yakan Eller",
+        "en": "Legacy of Cania: Burning Hands"
+      },
+      "açıklama": {
+        "tr": "Her yanıcı hedef 3d6 Ateş hasarı alır.",
+        "en": "Each flammable target is hit with 3d6 Fire damage."
+      },
+      "seviye": 3
+    },
+    {
+      "ad": {
+        "tr": "Cania'nın Mirası: Alevli Kılıç",
+        "en": "Legacy of Cania: Flame Blade"
+      },
+      "açıklama": {
+        "tr": "Eline 3d6 Ateş hasarı veren ve 3 m yarıçapına parlak ışık, 6 m yarıçapına loş ışık saçan ateşten bir eğri kılıç çağırırsın.",
+        "en": "Conjure a flaming scimitar in your hand that deals 3d6 Fire damage and sheds bright light in a 3 m radius and dim light in a 6 m radius."
+      },
+      "seviye": 5
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

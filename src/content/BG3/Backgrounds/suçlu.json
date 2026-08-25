@@ -1,0 +1,587 @@
+{
+  "ad": {
+    "tr": "Suçlu",
+    "en": "Criminal"
+  },
+  "adresParçası": {
+    "tr": "suçlu",
+    "en": "criminal"
+  },
+  "özet": {
+    "tr": "Kanunları çiğneme ve yasal olmayan bağlantılardan yararlanarak hayatta kalma konusunda sabıkalısın. Suç girişimlerinden çıkar sağlamak ileride sana büyük fırsatlar sunar.",
+    "en": "You have a history of breaking the law and survive by leveraging less-than-legal connections. Profiting from criminal enterprise will lead to greater opportunities in the future."
+  },
+  "ikon": "/bg3/ikonlar/geçmişler/suçlu.png",
+  "patchSürümü": "patch-8",
+  "yetenekYeterlilikleri": [
+    "aldatma",
+    "gizlenme"
+  ],
+  "ilhamHedefleri": [
+    {
+      "ad": {
+        "tr": "Ehvenişer",
+        "en": "Lesser Evils"
+      },
+      "açıklama": {
+        "tr": "Zihin kölesi balıkçıyı soy.",
+        "en": "Rob the enthralled fishermen."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Hapishane Kaçkını",
+        "en": "Jailbreaker"
+      },
+      "açıklama": {
+        "tr": "Sazza'yı korudan gizlice çıkar",
+        "en": "Smuggle Sazza out of the grove."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Kâfir",
+        "en": "Heretic"
+      },
+      "açıklama": {
+        "tr": "Silvanus Heykelciğini çal.",
+        "en": "Steal the Idol of Silvanus."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Katliamın Ödülü",
+        "en": "Slaughter's Prize"
+      },
+      "açıklama": {
+        "tr": "Koruyu yağmalayıp katletmek için Minthara ile el ele ver.",
+        "en": "Ally with Minthara to loot and slaughter the grove."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Onlara Nasıl Yapıldığını Göster",
+        "en": "Show Them How It's Done"
+      },
+      "açıklama": {
+        "tr": "Tiefling çocukların zulasını, onlarla düşman olmadan çal.",
+        "en": "Steal from the tiefling children's stash without making enemies of them."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Sikkenin Cazibesi",
+        "en": "The Allure of Coin"
+      },
+      "açıklama": {
+        "tr": "Harpiler tarafından efsunlanmış bir çocuktan çal.",
+        "en": "Steal from a child charmed by harpies."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Kalabalığı Dağıtmak",
+        "en": "Culling the Crowd"
+      },
+      "açıklama": {
+        "tr": "Kamptaki sarhoş goblinleri öldürmek için zehir kullan",
+        "en": "Use poison to kill the drunk goblins in camp."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Yılanın Ödülü",
+        "en": "Serpent's Bounty"
+      },
+      "açıklama": {
+        "tr": "Kagha'yı öldürdüğün için Zevlor'un ödemesini kabul et.",
+        "en": "Take Zevlor's payment for killing Kagha."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Aile Dostu",
+        "en": "Friend of the Family"
+      },
+      "açıklama": {
+        "tr": "Bir Zhentarim müttefiki ol.",
+        "en": "Become an ally of the Zhentarim."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Hızlıca Çalınmış",
+        "en": "Swiftly Stolen"
+      },
+      "açıklama": {
+        "tr": "Thulla'nın büyülü çizmelerini el altından elde et.",
+        "en": "Obtain Thulla's magical boots through underhanded means."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Sürprize Açık",
+        "en": "Open for a Surprise"
+      },
+      "açıklama": {
+        "tr": "Zhentarimden Demir Matarayı al.",
+        "en": "Acquire the Iron Flask from the Zhentarim."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Mükemmel Pay",
+        "en": "Perfect Cut"
+      },
+      "açıklama": {
+        "tr": "Nere'nin parasını isyancı duergarlara paylaştır.",
+        "en": "Split Nere's money with the duergar mutineers."
+      },
+      "act": "act1",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Parlak Hurdalar ve Biblolar",
+        "en": "Shiny Trinkets and Baubles"
+      },
+      "açıklama": {
+        "tr": "Dromceğin Ayfenerini al.",
+        "en": "Take the drider's Moonlantern."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Savaş Rantçısı",
+        "en": "War Profiteer"
+      },
+      "açıklama": {
+        "tr": "Ay Doğumu'nda Roah'yı bul ve onunla ticaret yap.",
+        "en": "Find Roah in Moonrise and trade with her."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Bir Amatörün Notları",
+        "en": "Notes of an Amateur"
+      },
+      "açıklama": {
+        "tr": "Birkaç Mide Somurtan İksir üret.",
+        "en": "Craft some Brewed-Up Bellyglummer."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Geçmişe Giriş",
+        "en": "Enter Nostalgia"
+      },
+      "açıklama": {
+        "tr": "Ketheric ve Isobel'in odalarına izinsiz gir.",
+        "en": "Trespass into Ketheric and Isobel's respective rooms."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Her Daim Bir Çıkış Yolu Var",
+        "en": "Always a Way Out"
+      },
+      "açıklama": {
+        "tr": "Ay Doğumu mahkûmlarının kaçmasına yardım et.",
+        "en": "Help the Moonrise prisoners escape."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "İş İçin Doğru Alet",
+        "en": "Right Tool for the Job"
+      },
+      "açıklama": {
+        "tr": "4 değişik hemşire aletinin tümünü elde et.",
+        "en": "Obtain all 4 variants of the nurses' tools."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Kaçış Ustası",
+        "en": "Escape Artisan"
+      },
+      "açıklama": {
+        "tr": "Gnomların kaçabilmesi için Wulbren'e aletlerini ver.",
+        "en": "Give Wulbren his tools so the gnomes can escape."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Karanlık Bir Kenar",
+        "en": "A Dark Edge"
+      },
+      "açıklama": {
+        "tr": "Ayin kürsüsünden Shar'ın hançerini al.",
+        "en": "Take Shar's dagger from the ritual pedestal."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Kişisel Bordro",
+        "en": "Personal Payroll"
+      },
+      "açıklama": {
+        "tr": "Verhi Tahsildarı'nın bireysel istifini keşfet.",
+        "en": "Discover the Toll Collector's personal hoard."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Saltık Rüşveti",
+        "en": "An Absolute Douceur"
+      },
+      "açıklama": {
+        "tr": "Saltık'ın armağan vaadini kabul et.",
+        "en": "Accept the Absolute's promise of gifts."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Beklenen Kavuşma",
+        "en": "Long-Awaited Reunion"
+      },
+      "açıklama": {
+        "tr": "Isobel'i Ketheric'e teslim et.",
+        "en": "Hand Isobel over to Ketheric."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Kalleş Sadakatler",
+        "en": "Fickle Allegiances"
+      },
+      "açıklama": {
+        "tr": "Gece Şarkısı'nın sıradan bir yadigâr olmadığını öğrendikten sonra Balthazar'a ihanet et.",
+        "en": "Betray Balthazar after learning that Nightsong is not a simple relic."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Senin Olan Benimdir",
+        "en": "What's Yours is Mine"
+      },
+      "açıklama": {
+        "tr": "Shar'ın kıymetli taşını Orthon'a yardım etmeden veya öldürmeden al.",
+        "en": "Take Shar's gem without aiding or killing the orthon."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Vücut Soygunu",
+        "en": "Body Heist"
+      },
+      "açıklama": {
+        "tr": "Zihinyüzen kolonisinin kasasını aç ve yağmala.",
+        "en": "Open and loot the mind flayer colony's vault."
+      },
+      "act": "act2",
+      "tecrübePuanı": 95
+    },
+    {
+      "ad": {
+        "tr": "Arz Talep",
+        "en": "Supply and Demand"
+      },
+      "açıklama": {
+        "tr": "Gecekonducuları Rivington Fareleri'nden daha ucuza kovmayı teklif et.",
+        "en": "Offer to kick the squatters out for a lower fee than the Rivington Rats."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Bağış Demek 'Beleş' Demek",
+        "en": "Donations Means 'Free'"
+      },
+      "açıklama": {
+        "tr": "Büyük Ahır'a bağışlanan ürünleri çal.",
+        "en": "Steal donated goods from the big barn."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Her Zaman Gizli Bir Kapı Vardır",
+        "en": "There's Always a Back Door"
+      },
+      "açıklama": {
+        "tr": "Açık El Tapınağı'nın gizli kapısına erişim sağla.",
+        "en": "Gain access to the Open Hand Temple's hidden door."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Toz Tutmasını Engellemek",
+        "en": "Saving It From Collecting Dust"
+      },
+      "açıklama": {
+        "tr": "Tanrılara yapılan bir adağı çal.",
+        "en": "Steal an offering to the gods."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Güverteyi Sağlamlaştırmak",
+        "en": "Stacking the Deck"
+      },
+      "açıklama": {
+        "tr": "Taş Lord'un kaçakçılarına karşı Farlin ve Lonca'nın tarafını tut.",
+        "en": "Side with Farlin and the Guild against the Stonelord's smugglers."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Haksız Yere Hüküm Giymiş",
+        "en": "Wrongly Convicted"
+      },
+      "açıklama": {
+        "tr": "Mebus Florrick'i Ejder Kayası'ndan kaçır.",
+        "en": "Break Counsellor Florrick out of Wyrm's Rock."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Kasa Anahtarı",
+        "en": "Key to the Vault"
+      },
+      "açıklama": {
+        "tr": "Alt kasalara girmenin bir yolunu bul.",
+        "en": "Obtain a way to enter the lower vaults."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Kolay Lokma",
+        "en": "Easy Pickings"
+      },
+      "açıklama": {
+        "tr": "Farlin'in mürettebatıyla savaştıktan sonra Cairos ve mürettebatını hallet.",
+        "en": "Take out Caïros and his crew after they fight with Farlin's crew."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Özgürlüğün Bedeli",
+        "en": "Price of Freedom"
+      },
+      "açıklama": {
+        "tr": "Arfur'u kapitalizmin kurnazlıklarıyla tanıştır.",
+        "en": "Introduce Arfur to the subtleties of capitalism."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Satılık Sadakat",
+        "en": "Buyable Loyalty"
+      },
+      "açıklama": {
+        "tr": "Dip gnomu liderinin kellesi için paranı al.",
+        "en": "Get your payday for the head of the deep gnome's leader."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Tanıdık Yerlere Dönüş",
+        "en": "Back into the Familiar"
+      },
+      "açıklama": {
+        "tr": "Mahzenaltı'na girmenin bir yolunu bul.",
+        "en": "Gain a way into the Undercellar."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Yeni Nesil Pamuk Eller",
+        "en": "Next Generation of Pockets"
+      },
+      "açıklama": {
+        "tr": "Dez'in ebeveynliğinde katkı yapan bir role bürün.",
+        "en": "Assume a contributive role in Dez's parenting."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Baskı Hırsızlığı",
+        "en": "A Pressing Heist"
+      },
+      "açıklama": {
+        "tr": "Baldur'un Sesi'nin baskı makinesini boz.",
+        "en": "Rig the Baldur's Mouth printing press."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Burada Ne Varmış?",
+        "en": "What Do We Have Here?"
+      },
+      "açıklama": {
+        "tr": "Varlık Sarayı'nın alt katlarındaki ek kasalardan birini aç.",
+        "en": "Open one of the additional vaults in the lower levels of the Counting House."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Düzlemler Arası Hırsız",
+        "en": "Interplanar Cat Burglar"
+      },
+      "açıklama": {
+        "tr": "Umut Evi'ni soy ve kaç.",
+        "en": "Burgle and escape the House of Hope."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Kötülerin Onuru",
+        "en": "Honour Among Thieves"
+      },
+      "açıklama": {
+        "tr": "Zhentarime karşı Dokuz Parmak'ın tarafını tut.",
+        "en": "Side with Nine-Fingers against the Zhentarim."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Sadece İş",
+        "en": "It's Just Business"
+      },
+      "açıklama": {
+        "tr": "Dokuz Parmak'a karşı Zhentarimin tarafını tut",
+        "en": "Side with the Zhentarim against Nine-Fingers."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Kaçış Ustası",
+        "en": "Escape Artist"
+      },
+      "açıklama": {
+        "tr": "Yakalandıktan sonra hapishaneden kaç.",
+        "en": "Escape from jail after being arrested."
+      },
+      "act": "genel",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Kan Bedeli",
+        "en": "Blood Price"
+      },
+      "açıklama": {
+        "tr": "Masum bir sivili öldür.",
+        "en": "Murder an innocent civilian."
+      },
+      "act": "genel",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Güzel Bir Servet",
+        "en": "A Fine Fortune"
+      },
+      "açıklama": {
+        "tr": "En az 1000 altın değerinde bir eşya çal.",
+        "en": "Steal an item worth at least 1000 gold."
+      },
+      "act": "genel",
+      "tecrübePuanı": 25
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

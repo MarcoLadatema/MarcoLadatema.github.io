@@ -14,12 +14,166 @@
         "tr": "Bir hortlağı başarıyla Defettiğinde ayrıca 4d6 Işıltı hasarı alır.",
         "en": "When you successfully Turn an undead creature, it also takes 4d6 Radiant damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ölü Hareketlendir",
+        "en": "Animate Dead"
+      },
+      "açıklama": {
+        "tr": "Bir cesetten hortlak bir hizmetkâr yaratırsın.",
+        "en": "Create an undead servant from a corpse."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Umut Işığı",
+        "en": "Beacon of Hope"
+      },
+      "açıklama": {
+        "tr": "Müttefiklerin iyileştirildiklerinde olabilecek maksimum Sağlık Puanını kazanırlar ve İrfan Kurtarma Atışlarında ve Ölüm Kurtarma Atışlarında Avantaj kazanırlar.",
+        "en": "Your allies will regain the maximum hit points possible when healed. They also gain Advantage on Wisdom Saving Throws and Death Saving Throws."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Lanet Bahşet",
+        "en": "Bestow Curse"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı dokunuşunla lanetlersin. Bu lanet ya Denemelere ve Kurtarma Atışlarına ya da Saldırı Zarlarına Dezavantaj verir, hedefe ekstra hasar vermeni ya da aksiyon almasını engellemeni sağlar.",
+        "en": "Curse a creature with your touch. The curse either bestows Disadvantage on checks and Saving Throws or attacks, lets you deal additional damage to the target, or robs it of its actions."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Gün Işığı",
+        "en": "Daylight"
+      },
+      "açıklama": {
+        "tr": "Bir eşyayı efsunlayıp güneş gibi parlamasını sağlarsın ya da etrafındaki tüm karanlığı defeden bir güneş ışığı küresi çağırırsın.",
+        "en": "Enchant an item to shine like the sun or summon a sphere of sunlight that dispels all darkness around it."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ölü Taklidi",
+        "en": "Feign Death"
+      },
+      "açıklama": {
+        "tr": "Bir müttefikini koruyucu bir komaya sokarsın. Psişik hariç tüm hasar türlerine Dirençli olurlar. Hastalık ve zehir onları etkilemez.",
+        "en": "Put an ally in a protective coma. They become Resistant to all damage except Psychic damage. Disease and poison have no effect."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Muhafaza Glifi",
+        "en": "Glyph of Warding"
+      },
+      "açıklama": {
+        "tr": "Zemine mistik gliflerden oluşan bir çember çizersin. Bir düşman adım attığında seçilen büyülü etki tetiklenir.",
+        "en": "Inscribe a circle of arcane glyphs on the ground. When stepped on by an enemy, the selected magical effect will trigger."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kitle İyileştirici Söz",
+        "en": "Mass Healing Word"
+      },
+      "açıklama": {
+        "tr": "Yakındaki müttefiklerini iyileştirir.",
+        "en": "Heal your nearby allies."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Enerjiden Korun",
+        "en": "Protection from Energy"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa dokunarak Asit, Soğuk, Ateş, Yıldırım ya da Ses hasarı Direnci kazandırırsın.",
+        "en": "Touch a creature to grant it Resistance to Acid, Cold, Fire, Lightning, or Thunder damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Lanet Kaldır",
+        "en": "Remove Curse"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa ya da nesneye dokunup ona musallat olan tüm Nazarları kaldırırsın.",
+        "en": "Touch a creature or object to remove all Curses and Hexes affecting it."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Diriltme",
+        "en": "Revivify"
+      },
+      "açıklama": {
+        "tr": "Bir yoldaşı diriltirsin. 1 sağlık puanıyla hayata geri dönerler.",
+        "en": "Revive a companion. They return to life with 1 hit point."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ölülerle Konuş",
+        "en": "Speak with Dead"
+      },
+      "açıklama": {
+        "tr": "Bir insansı cesede hayat sureti bahşederek maksimum 5 sorunu yanıtlamasını sağlarsın.",
+        "en": "Grant a semblance of life to a humanoid corpse, allowing it to answer up to 5 questions."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ruh Muhafızlar",
+        "en": "Spirit Guardians"
+      },
+      "açıklama": {
+        "tr": "Seni koruması için ruhları çağırırsın. Yakınındaki düşmanlar her tur 3d8 Işıltı hasarı veya 3d8 Çürüme hasarı alırlar ve hareket hızları yarılanır.",
+        "en": "Call forth spirits to protect you. Nearby enemies take 3d8 Radiant damage or 3d8 Necrotic damage per turn, and their movement speed is halved."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
   "büyüYuvaları": [
     4,
     3,
     2
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "İlahi Aktarım",
+        "en": "Channel Divinity"
+      },
+      "toplam": 1
+    }
   ]
 }

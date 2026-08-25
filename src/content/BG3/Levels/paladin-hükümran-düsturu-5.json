@@ -4,6 +4,32 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-hükümran-düsturu",
   "seviye": 5,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Muhafaza Bağı",
+        "en": "Warding Bond"
+      },
+      "açıklama": {
+        "tr": "Müttefikini muhafaza edersin. Tüm hasarlara karşı Direnç kazanır ve Zırh Sınıfı ile Kurtarma Atışlarına +1 bonus alırlar. Müttefik her hasar aldığında sen de aynı hasarı alırsın.",
+        "en": "Ward an ally. They gain Resistance to all damage, and a +1 bonus to their Armour Class and Saving Throws. Each time the ally takes damage, you take the same amount of damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ruhani Silah",
+        "en": "Spiritual Weapon"
+      },
+      "açıklama": {
+        "tr": "Yanındaki düşmanlarına saldıran, havada süzülen ruhani bir silah çağırırsın.",
+        "en": "Summon a floating, spectral weapon that attacks your enemies alongside you."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

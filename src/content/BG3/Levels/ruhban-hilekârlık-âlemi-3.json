@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-hilekârlık-âlemi",
   "seviye": 3,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Ayna Suret",
+        "en": "Mirror Image"
+      },
+      "açıklama": {
+        "tr": "Saldırganların dikkatini dağıtan 3 illüzyon kopyanı oluşturursun. Her kopya Zırh Sınıfını 3 artırır.",
+        "en": "Create 3 illusory duplicates of yourself that distract attackers. Each duplicate increases your Armour Class by 3."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İz Bırakmadan Geç",
+        "en": "Pass Without Trace"
+      },
+      "açıklama": {
+        "tr": "Sana ve yakınındaki yoldaşlarına Gizlilik Denemelerinde +10 bonus veren gölge ve sessizlik örtüsü çağırırsın.",
+        "en": "Call forth a veil of shadows and silence that gives you and all nearby companions a +10 bonus to Stealth Checks."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

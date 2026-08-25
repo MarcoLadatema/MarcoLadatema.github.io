@@ -4,6 +4,20 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-yeminbozan",
   "seviye": 7,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Nefret Aurası",
+        "en": "Aura of Hate"
+      },
+      "açıklama": {
+        "tr": "Sen ve yakınındaki tüm zebaniler ya da hortlaklar yakın dövüş silahlarıyla ekstra Karizma Etkeni (en az 1) Yakın Dövüş Silahı hasarı hasar verirsiniz.",
+        "en": "You and any nearby fiends and undead gain an additional Charisma Modifier (minimum 1) Melee Weapon damage to damage dealt with melee weapons."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

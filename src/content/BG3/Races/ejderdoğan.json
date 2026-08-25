@@ -1,0 +1,34 @@
+{
+  "ad": {
+    "tr": "Ejderdoğan",
+    "en": "Dragonborn"
+  },
+  "adresParçası": {
+    "tr": "ejderdoğan",
+    "en": "dragonborn"
+  },
+  "özet": {
+    "tr": "Klana ve yeteneğe her şeyden fazla değer veren gururlu bir ırk. Bir zamanlar ejderhaların kölesiyken şimdi kendi kendilerine yetmek ve tanrılar da dâhil kimseye bağımlı olmadan yaşamak istiyorlar.",
+    "en": "A proud race that values clan and skills above all else. Once enslaved by dragons, they strive to be self-sufficient, not wanting to be beholden to anyone, not even the gods."
+  },
+  "ikon": "/bg3/ikonlar/ırklar/ejderdoğan.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": null,
+  "hız": 9,
+  "boyut": "orta",
+  "karanlıkGörüş": null,
+  "özellikler": [],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

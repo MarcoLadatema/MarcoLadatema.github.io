@@ -14,11 +14,21 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yetenek-puanı"
+      "tür": "marifet",
+      "seçenekler": []
     }
   ],
   "büyüYuvaları": [
     4,
     3
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Mistik Toparlanma Kullanımı",
+        "en": "Arcane Recovery Charge"
+      },
+      "toplam": 2
+    }
   ]
 }

@@ -14,8 +14,34 @@
         "tr": "Bağlılığın iyileştirme büyülerini güçlendiriyor. Bir iyileştirme büyüsü yaptığında hedefin, yaptığın büyünün seviyesi + 2 puan kadar ekstra Sağlık Puanı kazanır.",
         "en": "Your devotion empowers your healing spells. When casting a healing spell, the target regains additional hit points equal to 2 + the spell's level."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Yaraları İyileştir",
+        "en": "Cure Wounds"
+      },
+      "açıklama": {
+        "tr": "Dokunabildiğin bir yaratığı iyileştirirsin.",
+        "en": "Heal a creature you can touch."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kutsama",
+        "en": "Bless"
+      },
+      "açıklama": {
+        "tr": "En fazla 3 yaratığı kutsarsın. Saldırı Zarlarına ve Kurtarma Atışlarına +1d4 bonus kazanırlar.",
+        "en": "Bless up to 3 creatures. They gain a +1d4 bonus to Attack Rolls and Saving Throws."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

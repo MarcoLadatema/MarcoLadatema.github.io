@@ -14,7 +14,8 @@
         "tr": "Düşmanlarını hızlıca ve acımasızca alt etme konusunda uzmansın. Öncelik zarına +3 bonus kazanırsın. Dövüşün ilk turunda, hareket hızın 3 m artar ve ekstra 1d8 hasar veren bir saldırı yapabilirsin.",
         "en": "You specialise in taking out foes swiftly and ruthlessly. You gain a +3 bonus to Initiative. On the first turn of combat, your movement speed increases by 3 m, and you can make an attack that deals an additional 1d8 damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,46 @@
         "tr": "Karanlıkta 24 m uzaklığa kadar görebilirsin.",
         "en": "You can see in the dark up to 24 m."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Dehşetli Pusucu: Saklan",
+        "en": "Dread Ambusher: Hide"
+      },
+      "açıklama": {
+        "tr": "Başarılı Gizlilik denemeleri yaparak düşmanlarından saklanırsın. Karanlıkta kal ve düşmanların görüş hattından uzak dur. Saldırmak ya da büyü yapmak konumunu açık eder.",
+        "en": "Hide from enemies by succeeding Stealth checks. Stick to the dark and avoid enemy sightlines. Attacking or casting a spell will reveal your location."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Gölge Örtü",
+        "en": "Umbral Shroud"
+      },
+      "açıklama": {
+        "tr": "Perdelenmiş isen kendini gölgelerle sarmalayıp Görünmez olursun.",
+        "en": "Wrap yourself in shadows to become Invisible if you are obscured."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kılık Değiştir",
+        "en": "Disguise Self"
+      },
+      "açıklama": {
+        "tr": "Görünüşünün tüm yönlerini büyülü bir şekilde değiştirirsin.",
+        "en": "Magically change all aspects of your appearance."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

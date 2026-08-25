@@ -14,8 +14,10 @@
         "tr": "Kendini korumak için yıldırım hızındaki reflekslerini kullanırsın. Bir saldırı sana isabet ettiğinde normal hasarın yalnızca yarısını alırsın.",
         "en": "Use your lightning-quick reflexes to protect yourself. When an attack hits you, you only take half the usual damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

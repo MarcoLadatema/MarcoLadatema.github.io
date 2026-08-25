@@ -4,12 +4,98 @@
   "sınıf": "druid",
   "altSınıf": null,
   "seviye": 9,
-  "kazanımlar": [],
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Elemental Çağır",
+        "en": "Conjure Elemental"
+      },
+      "açıklama": {
+        "tr": "Düzlemler arasındaki bariyeri bükerek senin yanında savaşması için bir elemental müttefik getirirsin.",
+        "en": "Bend the barrier between the Planes until they disgorge an elemental ally to follow and fight for you."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Sirayet",
+        "en": "Contagion"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı Zehirler ve ona ihtimale bağlı olarak seçtiğin bir hastalık verirsin.",
+        "en": "Poison a target and possibly afflict them with a disease of your choice."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Güçlü Onarım",
+        "en": "Greater Restoration"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa dokunur ve onu herhangi bir Cezbedilmeden, Taşlaştırmadan Sersemlemeden ya da lanetten arındırırsın.",
+        "en": "Touch a creature and negate any Charm, Petrification, Stun, or curse afflicting it."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Böcek Sürüsü",
+        "en": "Insect Plague"
+      },
+      "açıklama": {
+        "tr": "Çekirgeler menzilleri içerisindeki herkese saldırırlar, bölgeyi Zorlu Arazi hâline getirirler ve Tespit Denemelerine Dezavantaj verirler.",
+        "en": "Locusts attack everyone within range, make the area Difficult Terrain, and impose Disadvantage on Perception Checks."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Toplu Yaraları İyileştir",
+        "en": "Mass Cure Wounds"
+      },
+      "açıklama": {
+        "tr": "Seni ve yakındaki müttefiklerini iyileştiren sakinleştirici bir enerji mırıltısını serbest bırakırsın.",
+        "en": "Unleash a soothing hum of energy that heals you and nearby allies."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Düzlemsel Bağlama",
+        "en": "Planar Binding"
+      },
+      "açıklama": {
+        "tr": "Dünya dışı bir yaratığı hedef alıp bilincini kendi bilincine çapalarsın. Bir müttefik olarak seni takip eder ve senin için savaşır.",
+        "en": "Target an otherworldly creature and attach its consciousness to your own. It will follow and fight for you as an ally."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Taş Duvarı",
+        "en": "Wall of Stone"
+      },
+      "açıklama": {
+        "tr": "Büyüsüz, sağlam taştan bir duvar yükseltirsin.",
+        "en": "Raise a wall of non-magical, solid stone."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
   "büyüYuvaları": [
     4,
     3,
     3,
     3,
     1
-  ]
+  ],
+  "kaynaklar": null
 }

@@ -10,20 +10,24 @@
   "bg3": {
     "başlık": "Baldur's Gate 3 Guide",
     "giriş": "This guide collects the game's classes, spells, items and permanent upgrades in one place. Mechanical data is generated from the game's own files; the texts use the game's official terminology.",
-    "hazırlanıyorBaşlık": "Guide in progress",
-    "hazırlanıyorMetin": "Only the skeleton is in place for now. Content sections will go live one by one.",
+    "karakterOluşturma": "Character Creation",
+    "karakterOluşturmaGiriş": "What you pick when first creating a character.",
+    "seviyeİlerlemesi": "Level Progression",
+    "seviyeİlerlemesiGiriş": "What you pick as your character levels up.",
+    "hazırlanıyorBaşlık": "The guide is growing",
+    "hazırlanıyorMetin": "All of character creation and the feats are live. Spells, items and permanent upgrades will follow one by one.",
     "sürüm": "Base version: Patch 8 / Hotfix #36"
   },
   "sınıflar": {
     "başlık": "Classes",
-    "giriş": "The game's 12 classes and 46 subclasses. Each page lays out progression level by level.",
+    "giriş": "The game's 12 classes and 58 subclasses. Each page lays out progression level by level.",
     "altSınıfSayısı": "subclasses",
     "hitZarı": "Hit Dice",
-    "birincilYetenek": "Primary Ability",
+    "birincilKabiliyet": "Primary Ability",
     "kurtarma": "Saving Throws",
     "zırh": "Armour Proficiency",
     "silah": "Weapon Proficiency",
-    "büyüYeteneği": "Spellcasting Ability",
+    "büyüKabiliyeti": "Spellcasting Ability",
     "altSınıfSeçimi": "Subclass Choice",
     "altSınıfSeçimiDeğer": "Level {seviye}",
     "altSınıflar": "Subclasses",
@@ -37,6 +41,8 @@
     "kazanımlar": "Features",
     "altSınıfKazanımları": "Subclass",
     "büyüYuvaları": "Spell slots",
+    "kaynaklar": "Resources",
+    "seçenek": "{sayı} options",
     "boş": "—",
     "birleşikNot": "The table shows both the class and the subclass features."
   },
@@ -44,7 +50,7 @@
     "avantaj": "Strengths",
     "dezavantaj": "Weaknesses"
   },
-  "yetenekler": {
+  "kabiliyetler": {
     "güç": "Strength",
     "çeviklik": "Dexterity",
     "dayanıklılık": "Constitution",
@@ -57,6 +63,103 @@
     "orta": "Medium Armour",
     "ağır": "Heavy Armour",
     "kalkan": "Shields"
+  },
+  "ırklar": {
+    "başlık": "Races",
+    "giriş": "The 11 races and 28 subraces available at character creation. Each page shows the race's speed, size and its own features.",
+    "altIrkSayısı": "subraces",
+    "hız": "Movement Speed",
+    "boyut": "Size",
+    "karanlıkGörüş": "Darkvision",
+    "karanlıkGörüşYok": "None",
+    "metre": "m",
+    "özellikler": "Features",
+    "üstIrk": "Race",
+    "altIrklar": "Subraces",
+    "altIrkYok": "This race has no subraces.",
+    "özellikYok": "This subrace adds no features of its own; the parent race's features apply.",
+    "seviyede": "Level {seviye}",
+    "hikâyeBaşlık": "Story-specific races",
+    "hikâyeGiriş": "Not selectable at character creation; they belong to story characters."
+  },
+  "boyutlar": {
+    "küçük": "Small",
+    "orta": "Medium"
+  },
+  "geçmişler": {
+    "başlık": "Backgrounds",
+    "giriş": "The 11 backgrounds available at character creation. Each grants proficiency in two skills and its own set of inspiration goals.",
+    "yetenekYeterlilikleri": "Skill Proficiencies",
+    "ilhamHedefleri": "Inspiration Goals",
+    "hedefSayısı": "goals",
+    "hedefAçıklama": "Each goal grants one Inspiration point when completed; the experience it awards varies by goal. Goals are grouped by the act in which they can be completed.",
+    "tecrübe": "{puan} XP",
+    "actBaşlıkları": {
+      "act1": "Act 1",
+      "act2": "Act 2",
+      "act3": "Act 3",
+      "genel": "Not tied to an act",
+      "uygulanmamış": "Never triggers in game"
+    },
+    "uygulanmamışNot": "These goals are defined in the game files but registered by no script; they appear in the list yet cannot be completed.",
+    "hedefYok": "This background has no inspiration goals.",
+    "hikâyeBaşlık": "Story-specific backgrounds",
+    "hikâyeGiriş": "Not selectable at character creation; they belong to story characters."
+  },
+  "marifetler": {
+    "başlık": "Feats",
+    "giriş": "The game's 41 feats. Every class chooses a feat or an ability point at levels 4, 8 and 12; Fighters gain one more at level 6 and Rogues at level 10.",
+    "kabiliyetPuanıVerir": "Grants ability points",
+    "tekrarlanabilir": "Can be taken more than once",
+    "gereklilikler": "Requirements",
+    "ilgiliMarifetler": "Related Feats",
+    "önkoşul": "Requires",
+    "açar": "Unlocks",
+    "kardeş": "Same family",
+    "özellikBaşlığı": "Properties",
+    "seçimler": "Choices",
+    "aileGiriş": "These feats are linked: one is a prerequisite for another, or they are class-specific variants of the same feat.",
+    "diğerBaşlık": "Other Feats"
+  },
+  "yetenekler": {
+    "akrobasi": "Acrobatics",
+    "hayvan-idaresi": "Animal Handling",
+    "gizemler": "Arcana",
+    "atletizm": "Athletics",
+    "aldatma": "Deception",
+    "tarih": "History",
+    "sezgi": "Insight",
+    "sindirme": "Intimidation",
+    "araştırma": "Investigation",
+    "tıp": "Medicine",
+    "doğa": "Nature",
+    "algı": "Perception",
+    "gösteri": "Performance",
+    "ikna": "Persuasion",
+    "din": "Religion",
+    "el-çabukluğu": "Sleight of Hand",
+    "gizlenme": "Stealth",
+    "hayatta-kalma": "Survival"
+  },
+  "tanrılar": {
+    "başlık": "Deities",
+    "giriş": "Clerics choose a deity at level 1 during character creation. The choice grants no mechanical advantage; it changes dialogue and how some characters treat you."
+  },
+  "kabiliyetlerSayfası": {
+    "başlık": "Ability Scores",
+    "giriş": "The numeric step of character creation. The starting values of the six abilities are set here; increases from races, backgrounds and feats stack on top of them.",
+    "puanAlımı": "Point buy rules",
+    "kurallar": [
+      "You have 27 points to spend, and every ability starts at 8.",
+      "Raising an ability up to 13 costs 1 point per step.",
+      "14 and 15 cost 2 points each; you cannot go above 15 during creation.",
+      "After spending the points you pick two increases, one +2 and one +1 — so a single ability can reach 17.",
+      "Since Patch 5 these increases come from your choice, not your race; no race grants ability bonuses."
+    ],
+    "önerilenDağıtım": "Recommended spread by class",
+    "dağıtımNotu": "The game's own suggestion: picking a class fills the points with these values. The increases are not included.",
+    "ana": "primary",
+    "büyü": "spellcasting"
   },
   "lisans": {
     "özet": "Unofficial Fan Content. Baldur's Gate 3 is owned by Larian Studios; D&D content by Wizards of the Coast.",

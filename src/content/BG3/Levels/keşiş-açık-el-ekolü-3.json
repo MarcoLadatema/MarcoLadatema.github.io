@@ -4,6 +4,44 @@
   "sınıf": "keşiş",
   "altSınıf": "keşiş-açık-el-ekolü",
   "seviye": 3,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Darbe Yağmuru: Devir",
+        "en": "Flurry of Blows: Topple"
+      },
+      "açıklama": {
+        "tr": "Art arda iki kez hızlıca yumruk atarsın ve ihtimale bağlı olarak hedefini Düşürürsün.",
+        "en": "Punch twice in quick succession and possibly knock the target Prone."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Darbe Yağmuru: Tökezlet",
+        "en": "Flurry of Blows: Stagger"
+      },
+      "açıklama": {
+        "tr": "Art arda iki kez hızlıca yumruk atarsın ve hedefini Sarsarsın, reaksiyon almasına engel olursun.",
+        "en": "Punch twice in quick succession and Stagger the target, making it unable to take reactions."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Darbe Yağmuru: İt",
+        "en": "Flurry of Blows: Push"
+      },
+      "açıklama": {
+        "tr": "Art arda iki kez hızlıca yumruk atarsın ve ihtimale bağlı olarak hedefini 5 m uzağa itersin.",
+        "en": "Punch twice in quick succession and possibly push the target 5 m away."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

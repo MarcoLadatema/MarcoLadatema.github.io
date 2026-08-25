@@ -14,7 +14,41 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yeterlilik"
+      "tür": "yeterlilik",
+      "seçenekler": [
+        {
+          "tr": "Hayvan İdaresi",
+          "en": "Animal Handling"
+        },
+        {
+          "tr": "Atletizm",
+          "en": "Athletics"
+        },
+        {
+          "tr": "Sezgi",
+          "en": "Insight"
+        },
+        {
+          "tr": "İnceleme",
+          "en": "Investigation"
+        },
+        {
+          "tr": "Tabiat",
+          "en": "Nature"
+        },
+        {
+          "tr": "Tespit",
+          "en": "Perception"
+        },
+        {
+          "tr": "Gizlilik",
+          "en": "Stealth"
+        },
+        {
+          "tr": "Yaban İrfanı",
+          "en": "Survival"
+        }
+      ]
     },
     {
       "ad": {
@@ -25,19 +59,31 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
-    },
-    {
-      "ad": {
-        "tr": "1 özellik seç",
-        "en": "Choose 1 feature"
-      },
-      "açıklama": {
-        "tr": "",
-        "en": ""
-      },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Kelle Avcısı",
+          "en": "Bounty Hunter"
+        },
+        {
+          "tr": "Perdenin Koruyucusu",
+          "en": "Keeper of the Veil"
+        },
+        {
+          "tr": "Büyü Kıran",
+          "en": "Mage Breaker"
+        },
+        {
+          "tr": "Kolcu Şövalye",
+          "en": "Ranger Knight"
+        },
+        {
+          "tr": "Kutsal Avcı",
+          "en": "Sanctified Stalker"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

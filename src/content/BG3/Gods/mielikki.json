@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Mielikki",
+    "en": "Mielikki"
+  },
+  "adresParçası": {
+    "tr": "mielikki",
+    "en": "mielikki"
+  },
+  "özet": {
+    "tr": "Mielikki ormanların ve içinde yaşayan yaratıkların tanrıçasıdır. Mesafeli ve ruhani bir ilahtır, adı genellikle en sessiz ormanlarda zikredilir.",
+    "en": "Mielikki is the goddess of forests and the creatures that live within them. She is a remote and spiritual deity, often spoken of in but the quietest of forests."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/mielikki.png",
+  "patchSürümü": "patch-8"
+}

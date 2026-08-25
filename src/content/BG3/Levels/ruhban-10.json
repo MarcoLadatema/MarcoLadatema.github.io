@@ -14,7 +14,8 @@
         "tr": "Tanrının yardımını celbetmek için İlahi Müdahale büyüsünü yapabilirsin. Bir kere kullanıldıktan sonra bir daha asla kullanılamaz.",
         "en": "You can cast Divine Intervention to invoke your God's aid. Once used, this can never be used again."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,7 +26,45 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Silah Muhafazası",
+          "en": "Blade Ward"
+        },
+        {
+          "tr": "Patlayan Sinirler",
+          "en": "Bursting Sinew"
+        },
+        {
+          "tr": "Rehberlik",
+          "en": "Guidance"
+        },
+        {
+          "tr": "Işık",
+          "en": "Light"
+        },
+        {
+          "tr": "Alev Yarat",
+          "en": "Produce Flame"
+        },
+        {
+          "tr": "Direnç",
+          "en": "Resistance"
+        },
+        {
+          "tr": "Kutsal Alev",
+          "en": "Sacred Flame"
+        },
+        {
+          "tr": "Gözbağı",
+          "en": "Thaumaturgy"
+        },
+        {
+          "tr": "Ölülerin Çağrısı",
+          "en": "Toll the Dead"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
@@ -34,5 +73,14 @@
     3,
     3,
     2
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "İlahi Aktarım",
+        "en": "Channel Divinity"
+      },
+      "toplam": 2
+    }
   ]
 }

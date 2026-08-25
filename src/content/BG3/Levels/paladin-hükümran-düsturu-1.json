@@ -14,8 +14,22 @@
         "tr": "Hükümran Düsturu paladinleri şu doktrinlere biat eder: Kanun. Medeniyeti ve düzeni baki kıl. Sadakat. Sözün senettir; sadakat olmadan yeminlerin ve kanunların anlamı yoktur. Sorumluluk. Eylemlerinin sonuçlarıyla yüzleş, vazifeni ve yükümlülüklerini yerine getir.",
         "en": "Oath of the Crown paladins abide by the following tenets: Law. Uphold civilisation and order. Loyalty. Your word is your bond; without loyalty, oaths and laws are meaningless. Responsibility. Deal with the consequences of your actions, and fulfill your duties and obligations."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ahlaki Berraklık",
+        "en": "Righteous Clarity"
+      },
+      "açıklama": {
+        "tr": "Kendini ya da bir müttefikini hedef alıp hedefin Yeterlilik Bonusunu Saldırı Zarlarına eklemesini sağlarsın.",
+        "en": "Target yourself or an ally to additionally grant the target's Proficiency Bonus to their Attack Rolls."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

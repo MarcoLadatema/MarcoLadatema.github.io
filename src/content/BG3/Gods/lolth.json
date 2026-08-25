@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Lolth",
+    "en": "Lolth"
+  },
+  "adresParçası": {
+    "tr": "lolth",
+    "en": "lolth"
+  },
+  "özet": {
+    "tr": "Ardından sıkça küfredilen, drow panteonunun hanımı Lolth, örümcekler, Karanlıkaltı ve İblis-Ağı Çukuru'ndaki habis yaratıklar üzerindeki hâkimiyetini sürdürmektedir. Esas amacı, tüm drowları yozlaştırarak onları kalpsiz yobazlara dönüştürmektir.",
+    "en": "The much-reviled matriarch of the drow pantheon, Lolth holds sway over spiders, the Underdark, and the wicked creatures of the Demonweb Pits. Her primary goal is to corrupt all drow, transforming them into heartless cultists."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/lolth.png",
+  "patchSürümü": "patch-8"
+}

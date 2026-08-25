@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Sırıklı Silah Ustası",
+    "en": "Polearm Master"
+  },
+  "adresParçası": {
+    "tr": "sırıklı-silah-ustası",
+    "en": "polearm-master"
+  },
+  "özet": {
+    "tr": "Bir sırıklı kılıç, teber, dövüş sopası veya mızrakla saldırı yaparken, bonus aksiyon olarak silahın dipçiğiyle saldırı yapabilirsin. Menzile bir hedef girdiğinde Fırsat Saldırısı yapabilirsin.",
+    "en": "When attacking with a glaive, halberd, quarterstaff, or spear, you can use a bonus action to attack with the butt of your weapon. You can also make an Opportunity Attack when a target comes within range."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/sırıklı-silah-ustası.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

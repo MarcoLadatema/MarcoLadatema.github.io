@@ -4,6 +4,40 @@
   "sınıf": "druid",
   "altSınıf": "druid-spor-kümesi",
   "seviye": 3,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Körlük",
+        "en": "Blindness"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı Kör Eder. Bu yaratığa karşı atılan Saldırı Zarları Avantajlıdır ve yaratığın saldırıları Dezavantajlıdır.",
+        "en": "Blind a creature. Attack Rolls against it have Advantage and the foe attacks with Disadvantage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Düşünce Sez",
+        "en": "Detect Thoughts"
+      },
+      "açıklama": {
+        "tr": "Belirli yaratıklarla konuşurken onların aklından geçenleri okumak için zihnini odaklarsın.",
+        "en": "Focus your mind to read the thoughts of certain creatures while talking to them."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    }
+  ]
 }

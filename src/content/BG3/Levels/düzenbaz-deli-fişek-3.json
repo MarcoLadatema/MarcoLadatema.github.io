@@ -14,7 +14,8 @@
         "tr": "Bir hedefe karşı yakın dövüş saldırısı yaparsan o hedef senin turunun kalanı boyunca sana Fırsat Saldırısı yapamaz.",
         "en": "If you make a melee attack against a target, that target can't make Opportunity Attacks against you for the rest of your turn."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -22,11 +23,13 @@
         "en": "Rakish Audacity"
       },
       "açıklama": {
-        "tr": "Öncelik zarlarına +[1] bonus kazanırsın. Bu, düzenbaz seviyene bağlı olarak artar. Hedefin 1.5 m yakınında olduğun ve Dezavantajlı olmadığın sürece Sinsi Saldırı tetiklemek için Avantajlı olmana gerek yoktur.",
-        "en": "You gain a +[1] bonus to Initiative rolls. This scales with your rogue level. You no longer need Advantage to trigger Sneak Attack as long as you are within 1.5 m of the target and don't have Disadvantage."
+        "tr": "Öncelik zarlarına +2 (5. seviyeden 3, 10. seviyeden 4) bonus kazanırsın. Bu, düzenbaz seviyene bağlı olarak artar. Hedefin 1.5 m yakınında olduğun ve Dezavantajlı olmadığın sürece Sinsi Saldırı tetiklemek için Avantajlı olmana gerek yoktur.",
+        "en": "You gain a +2 (3 from level 5, 4 from level 10) bonus to Initiative rolls. This scales with your rogue level. You no longer need Advantage to trigger Sneak Attack as long as you are within 1.5 m of the target and don't have Disadvantage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

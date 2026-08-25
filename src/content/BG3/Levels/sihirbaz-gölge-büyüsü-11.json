@@ -4,6 +4,20 @@
   "sınıf": "sihirbaz",
   "altSınıf": "sihirbaz-gölge-büyüsü",
   "seviye": 11,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gölge Yürüyüşü",
+        "en": "Shadow Walk"
+      },
+      "açıklama": {
+        "tr": "Gölgelere ışınlanırsın. O tur yapacağın sonraki büyü hiç Sihir Puanı harcamadan Irak Büyü özelliği kazanır.",
+        "en": "Teleport into the shadows. The next spell you cast that turn will benefit from Distant Spell without costing any Sorcery Points."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

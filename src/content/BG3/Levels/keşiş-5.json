@@ -14,8 +14,42 @@
         "tr": "Silahsız ya da silahlı bir saldırı yaptıktan sonra ek bir serbest saldırı daha yapabilir.",
         "en": "Can make an additional free attack after making an unarmed or weapon attack. If you gain the Extra Attack feature from more than one class, they don't add together."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Sersemletici Darbe (Yakın Dövüş)",
+        "en": "Stunning Strike (Melee)"
+      },
+      "açıklama": {
+        "tr": "İhtimale bağlı olarak hedefi Sersemletir.",
+        "en": "Possibly Stuns the target."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Sersemletici Darbe (Silahsız)",
+        "en": "Stunning Strike (Unarmed)"
+      },
+      "açıklama": {
+        "tr": "İhtimale bağlı olarak hedefi Sersemletir.",
+        "en": "Possibly Stuns the target."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Ki Puanları",
+        "en": "Ki Point(s)"
+      },
+      "toplam": 6
+    }
+  ]
 }

@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-ışık-âlemi",
   "seviye": 3,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Alev Küresi",
+        "en": "Flaming Sphere"
+      },
+      "açıklama": {
+        "tr": "Yakındaki düşmanlara ve nesnelere hasar veren bir alev küresi çağırırsın. Küreyi hareket ettirebilirsin. Parlak ışık saçar.",
+        "en": "Summon a flaming sphere that damages nearby enemies and objects. You can move the sphere. It emits a bright light."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kavurucu Işın",
+        "en": "Scorching Ray"
+      },
+      "açıklama": {
+        "tr": "3 ateş ışını fırlatırsın. Her ışın 2d6 Ateş hasarı verir.",
+        "en": "Hurl 3 rays of fire. Each ray deals 2d6 Fire damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

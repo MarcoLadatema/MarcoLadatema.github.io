@@ -14,8 +14,10 @@
         "tr": "Bir demir golem kadar dayanıklı hâle gelirsin. Ne zaman bir Kurtarma Atışında başarısız olursan tekrar zar atarak ikinci sonucu kullanırsın.",
         "en": "You have become as durable as an iron golem. Whenever you fail a Saving Throw, you can roll again, using the new result instead."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

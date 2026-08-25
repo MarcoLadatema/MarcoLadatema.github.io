@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-doğa-âlemi",
   "seviye": 5,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Bitki Büyüt",
+        "en": "Plant Growth"
+      },
+      "açıklama": {
+        "tr": "Yerden otların çıkmasını ve alanı doldurmasını sağlarsın. Otların üstünde yürüyen yaratıkların hareket hızları dörtte bire düşer.",
+        "en": "Make weeds burst from the ground and smother the area. Creatures moving through the weeds have their movement speed quartered."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Sulusepken Fırtınası",
+        "en": "Sleet Storm"
+      },
+      "açıklama": {
+        "tr": "Büyü kullanıcılarının konsantrasyonunu bozan, ateşleri söndüren ve buz yüzeyi yaratan bir fırtına oluşturursun.",
+        "en": "Call forth a storm that disrupts the Concentration of spellcasters, douses fires, and creates an ice surface."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

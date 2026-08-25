@@ -14,8 +14,23 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "İzbandut Katili",
+          "en": "Colossus Slayer"
+        },
+        {
+          "tr": "Dev Katili",
+          "en": "Giant Killer"
+        },
+        {
+          "tr": "Akın Kıran",
+          "en": "Horde Breaker"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

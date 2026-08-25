@@ -4,6 +4,56 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-yeminbozan",
   "seviye": 3,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Hortlak Yönet",
+        "en": "Control Undead"
+      },
+      "açıklama": {
+        "tr": "Düsturunun gücünü kullanıp bir hortlağı kontrol edersin. Hortlak seni her yere takip eder ve düşmanlarına saldırır.",
+        "en": "Use the power of your Oath to gain control over an undead creature. The undead will follow you around and attack your enemies."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Dehşetli Çehre",
+        "en": "Dreadful Aspect"
+      },
+      "açıklama": {
+        "tr": "En karanlık duyguların büyülü bir illet şeklinde patlayarak yakınındaki düşmanları Korkutur.",
+        "en": "Let your darkest emotions burst forth as a menacing pulse to Frighten nearby enemies."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Şeytani Sitem",
+        "en": "Hellish Rebuke"
+      },
+      "açıklama": {
+        "tr": "Sonraki saldırganına 2d10 Ateş hasarı veren alevlerle tepki verirsin.",
+        "en": "React to your next attacker with flames that deal 2d10 Fire damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Yara Aç",
+        "en": "Inflict Wounds"
+      },
+      "açıklama": {
+        "tr": "Ellerini dolduran çürüme enerjisi ile bir yaratığı çürütürsün.",
+        "en": "Putrefy a creature with the necrotic energy filling your hands."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -14,7 +14,32 @@
         "tr": "Bir druid bazbüyüsü öğrenirsin ve Hayvan İdaresi, Tabiat ya da Yaban İrfanı konusunda Yeterli hâle gelirsin.",
         "en": "You learn a druid cantrip, and become Proficient in Animal Handling, Nature, or Survival."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hayvanlarla Konuş",
+        "en": "Speak with Animals"
+      },
+      "açıklama": {
+        "tr": "Hayvanları anlama ve onlarla iletişim kurma yeteneği kazanırsın.",
+        "en": "Gain the ability to comprehend and communicate with beasts."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hayvan Dostluğu",
+        "en": "Animal Friendship"
+      },
+      "açıklama": {
+        "tr": "Bir hayvanı sana saldırmamaya ikna edersin.",
+        "en": "Convince a beast not to attack you."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,7 +50,21 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yeterlilik"
+      "tür": "yeterlilik",
+      "seçenekler": [
+        {
+          "tr": "Hayvan İdaresi",
+          "en": "Animal Handling"
+        },
+        {
+          "tr": "Tabiat",
+          "en": "Nature"
+        },
+        {
+          "tr": "Yaban İrfanı",
+          "en": "Survival"
+        }
+      ]
     },
     {
       "ad": {
@@ -36,8 +75,35 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Rehberlik",
+          "en": "Guidance"
+        },
+        {
+          "tr": "Asit Püskürt",
+          "en": "Poison Spray"
+        },
+        {
+          "tr": "Alev Yarat",
+          "en": "Produce Flame"
+        },
+        {
+          "tr": "Direnç",
+          "en": "Resistance"
+        },
+        {
+          "tr": "Şilelag",
+          "en": "Shillelagh"
+        },
+        {
+          "tr": "Dikenli Kamçı",
+          "en": "Thorn Whip"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

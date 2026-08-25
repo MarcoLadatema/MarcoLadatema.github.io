@@ -14,7 +14,8 @@
         "tr": "Düştüğünde reaksiyonunu kullanıp Düşme hasarına Direnç kazanabilirsin.",
         "en": "When you fall, you can use your reaction to gain Resistance to Falling damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,18 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yetenek-puanı"
+      "tür": "marifet",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Ki Puanları",
+        "en": "Ki Point(s)"
+      },
+      "toplam": 5
+    }
+  ]
 }

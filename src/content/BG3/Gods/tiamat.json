@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Tiamat",
+    "en": "Tiamat"
+  },
+  "adresParçası": {
+    "tr": "tiamat",
+    "en": "tiamat"
+  },
+  "özet": {
+    "tr": "Çok Çeneli Tiamat, şu anda Dokuz Cehennem'de hapis yaşayan dev bir hırs ve nefret kütlesidir. Açgözlülüğün ejderha tanrıçası ve Toril dünyasındaki birçok fanatiği, hiç durmadan Tiamat'ın kaçması için planlar yapar.",
+    "en": "Tiamat the Many-Mawed is a roiling mass of avarice and hate currently trapped within the Nine Hells. The dragon god of greed eternally plots her escape, as do her many fanatics in world of Toril."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/tiamat.png",
+  "patchSürümü": "patch-8"
+}

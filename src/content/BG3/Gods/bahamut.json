@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Bahamut",
+    "en": "Bahamut"
+  },
+  "adresParçası": {
+    "tr": "bahamut",
+    "en": "bahamut"
+  },
+  "özet": {
+    "tr": "Yedi Cennetin Meleği, adaletin ejderha tanrısıdır. Merhamet ve adil otorite idealleri yüzünden kız kardeşi Tiamat ile amansız bir rekabet içindedir.",
+    "en": "The Angel of the Seven Heavens is the dragon god of justice. His ideals of mercy and just authority keep him locked in an inexorable rivalry with his sister, Tiamat."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/bahamut.png",
+  "patchSürümü": "patch-8"
+}

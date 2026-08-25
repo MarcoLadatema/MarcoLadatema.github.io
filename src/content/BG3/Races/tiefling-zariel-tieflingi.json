@@ -1,0 +1,68 @@
+{
+  "ad": {
+    "tr": "Zariel Tieflingi",
+    "en": "Zariel Tiefling"
+  },
+  "adresParçası": {
+    "tr": "zariel-tieflingi",
+    "en": "zariel-tiefling"
+  },
+  "özet": {
+    "tr": "Zariel'ın soyundan gelen tieflingler savaş kuvveti ile güçlendirilmişlerdir ve düşmanlarını cezalandırmak için yakıcı bir alev aktarabilirler.",
+    "en": "Tieflings from Zariel's bloodline are empowered with martial strength, and can channel searing flame to punish their enemies."
+  },
+  "ikon": "/bg3/ikonlar/alt-ırklar/tiefling-zariel-tieflingi.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": "tiefling",
+  "hız": 9,
+  "boyut": "orta",
+  "karanlıkGörüş": 12,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Gözbağı",
+        "en": "Thaumaturgy"
+      },
+      "açıklama": {
+        "tr": "Gözdağı ve Performans Denemelerine Avantaj kazanırsın.",
+        "en": "Gain Advantage on Intimidation and Performance Checks."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Avernus'un Mirası: Kavurucu Çarpma",
+        "en": "Legacy of Avernus: Searing Smite"
+      },
+      "açıklama": {
+        "tr": "Ekstra bir 2d6 Ateş hasarı verir ve hedefini ateşe verir: Her tur 1d6 Ateş hasarı alır.",
+        "en": "Deal an extra 2d6 Fire damage and set your target on fire: it takes 1d6 Fire damage every turn."
+      },
+      "seviye": 3
+    },
+    {
+      "ad": {
+        "tr": "Avernus'un Mirası: Damgalayan Çarpma",
+        "en": "Legacy of Avernus: Branding Smite"
+      },
+      "açıklama": {
+        "tr": "İhtimale bağlı olarak hedefini ışıkla damgalar, Görünmez olmasını engeller.",
+        "en": "Possibly marks your target with light, preventing it from turning Invisible."
+      },
+      "seviye": 5
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

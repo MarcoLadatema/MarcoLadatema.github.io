@@ -4,11 +4,69 @@
   "sınıf": "ruhban",
   "altSınıf": null,
   "seviye": 7,
-  "kazanımlar": [],
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Kovuştur",
+        "en": "Banishment"
+      },
+      "açıklama": {
+        "tr": "Hedefini başka bir varoluş düzlemine Kovarsın.",
+        "en": "Temporarily Banish your target to another plane of existence."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ölüm Muhafazası",
+        "en": "Death Ward"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı ölümden kurtarır. Sonraki sefere hasar aldığında Sağlık Puanı 0'a düşer, bilinçli hâlde kalır ve sağlık puanı 1 olur.",
+        "en": "Protect a creature from death. The next time damage would reduce it to 0 hit points, it remains conscious with 1 hit point left."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hareket Serbestliği",
+        "en": "Freedom of Movement"
+      },
+      "açıklama": {
+        "tr": "Bir müttefikini Sersemlikten çıkarırsın. Zorlu Arazi onu yavaşlatamaz ve büyüyle Felç Edilemez ya da Zapt Edilemez.",
+        "en": "Snap an ally out of any Stun. Difficult Terrain can't slow them down, and they can't be magically Paralysed or Restrained."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İnanç Muhafızı",
+        "en": "Guardian of Faith"
+      },
+      "açıklama": {
+        "tr": "Yakındaki düşmanlara saldıran ilahi bir muhafız çağırırsın. Her hasar verdiğinde muhafız aynı miktarda sağlık puanı kaybeder.",
+        "en": "Call forth a divine guardian that attacks nearby enemies. Every time it deals damage, the guardian loses an equal amount of hit points."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
   "büyüYuvaları": [
     4,
     3,
     3,
     1
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "İlahi Aktarım",
+        "en": "Channel Divinity"
+      },
+      "toplam": 2
+    }
   ]
 }

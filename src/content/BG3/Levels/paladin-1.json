@@ -7,6 +7,30 @@
   "kazanımlar": [
     {
       "ad": {
+        "tr": "Kutsal Eller",
+        "en": "Lay on Hands"
+      },
+      "açıklama": {
+        "tr": "Tüm hastalıkları ve zehirleri tedavi etmek için kutsal dokunuşunu kullanırsın.",
+        "en": "Use your blessed touch to heal a creature or cure it of all diseases and poisons."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İlahi His",
+        "en": "Divine Sense"
+      },
+      "açıklama": {
+        "tr": "Semaviler, zebaniler ve hortlaklara karşı atılan Saldırı Zarlarına Avantaj kazanırsın.",
+        "en": "Gain Advantage on Attack Rolls against celestials, fiends, and undead."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
         "tr": "2 yetenek seç",
         "en": "Choose 2 skills"
       },
@@ -14,8 +38,50 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yeterlilik"
+      "tür": "yeterlilik",
+      "seçenekler": [
+        {
+          "tr": "Atletizm",
+          "en": "Athletics"
+        },
+        {
+          "tr": "Sezgi",
+          "en": "Insight"
+        },
+        {
+          "tr": "Gözdağı",
+          "en": "Intimidation"
+        },
+        {
+          "tr": "Sıhhiye",
+          "en": "Medicine"
+        },
+        {
+          "tr": "İkna",
+          "en": "Persuasion"
+        },
+        {
+          "tr": "Din Kültürü",
+          "en": "Religion"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Kutsal Eller Kullanımları",
+        "en": "Lay on Hands Charge(s)"
+      },
+      "toplam": 3
+    },
+    {
+      "ad": {
+        "tr": "Düstur Aktarımı Kullanımı",
+        "en": "Channel Oath Charge"
+      },
+      "toplam": 1
+    }
+  ]
 }

@@ -4,6 +4,20 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-bilgi-âlemi",
   "seviye": 2,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Çağların Bilgisi",
+        "en": "Knowledge of the Ages"
+      },
+      "açıklama": {
+        "tr": "Seçtiğin bir Kabiliyetin tüm Yetenekleriyle Yeterlilik kazanırsın.",
+        "en": "Gain Proficiency in all Skills of a chosen Ability."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

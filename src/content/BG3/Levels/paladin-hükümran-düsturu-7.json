@@ -14,8 +14,10 @@
         "tr": "1.5 m yakınındaki bir müttefikin hasar alırsa reaksiyonunu kullanarak büyü yoluyla kendi sağlık puanını azaltırsın, yani hasarı sen üstlenirsin.",
         "en": "When an ally within 1.5 m of you takes damage, you can use your reaction to magically substitute your own health for your ally's, taking the damage instead of them."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -14,7 +14,7 @@
   "ikon": "/bg3/ikonlar/sınıflar/büyücü.png",
   "patchSürümü": "patch-8",
   "hitZarı": "d6",
-  "birincilYetenek": [
+  "birincilKabiliyet": [
     "zeka"
   ],
   "kurtarmaYeterlilikleri": [
@@ -26,8 +26,16 @@
     "tr": "Hançerler, Dövüş Sopaları, Hafif Arbaletler",
     "en": "Daggers, Quarterstaffs, Light Crossbows"
   },
-  "büyüYeteneği": "zeka",
+  "büyüKabiliyeti": "zeka",
   "altSınıfSeviyesi": 2,
+  "önerilenDağıtım": {
+    "güç": 8,
+    "çeviklik": 13,
+    "dayanıklılık": 14,
+    "zeka": 15,
+    "bilgelik": 10,
+    "karizma": 12
+  },
   "sıra": 12,
   "avantaj": {
     "tr": [

@@ -4,6 +4,20 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-doğa-âlemi",
   "seviye": 8,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İlahi Darbe: Elemental Öfke",
+        "en": "Divine Strike: Elemental Fury"
+      },
+      "açıklama": {
+        "tr": "Her tur bir kez, yakın dövüş saldırısı yaptığında silahının Yakın Dövüş Silahı hasarı'na ek olarak 1d8 Soğuk hasarı, 1d8 Ateş hasarı ya da 1d8 Yıldırım hasarı verirsin.",
+        "en": "Once per turn deal 1d8 Cold damage, 1d8 Fire damage or 1d8 Lightning damage in addition to your weapon's Melee Weapon damage when you make a melee attack."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

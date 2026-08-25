@@ -4,6 +4,20 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-yaşam-âlemi",
   "seviye": 2,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Yaşamı Koru",
+        "en": "Preserve Life"
+      },
+      "açıklama": {
+        "tr": "Tüm müttefiklerini tazeleyen iyileştirici bir enerji yaratırsın.",
+        "en": "Evoke a healing energy that restores your allies"
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

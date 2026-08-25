@@ -4,6 +4,47 @@
   "sınıf": "druid",
   "altSınıf": "druid-spor-kümesi",
   "seviye": 7,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Viran",
+        "en": "Blight"
+      },
+      "açıklama": {
+        "tr": "Bitkiler bu büyüden maksimum hasar alırlar ve bu büyüye karşı yaptıkları Kurtarma Atışına Dezavantajlıdırlar.",
+        "en": "Plants take maximum damage from this spell, and have Disadvantage on the Saving Throw against it."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Afallama",
+        "en": "Confusion"
+      },
+      "açıklama": {
+        "tr": "Bir grup yaratığı Afallatarak rastgele saldırmalarına, amaçsızca dolanmalarına ve sersemlik içinde turlarını atlamalarına neden olursun.",
+        "en": "Confuse a group of creatures, causing them to attack at random, wander around aimlessly, and occasionally skip turns in the stupor."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    },
+    {
+      "ad": {
+        "tr": "Mantar İstilası Şarjı",
+        "en": "Fungal Infestation Charge"
+      },
+      "toplam": 4
+    }
+  ]
 }

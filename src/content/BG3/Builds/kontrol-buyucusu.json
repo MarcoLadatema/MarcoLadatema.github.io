@@ -21,12 +21,12 @@
     }
   ],
   "ırk": "elf",
-  "geçmiş": "bilge",
+  "geçmiş": "pir",
   "anahtarEşyalar": [
     "sisli-adim-kolyesi"
   ],
-  "anahtarFeatler": [
-    "tetikte"
+  "anahtarMarifetler": [
+    "uyanık"
   ],
   "oynanışTarzı": {
     "tr": "İnisiyatifi kazan, alanı kapat ve düşmanı kendi seçtiğin zemine çek.",

@@ -14,7 +14,8 @@
         "tr": "Kem Silahşörün Laneti ile lanetlediğin bir yaratık sana saldırdığında bir reaksiyon kullanıp bu saldırıyı ihtimale bağlı olarak etkisiz bırakabilirsin. Başarı şansı %50'dir.",
         "en": "When a creature you cursed with Hexblade's Curse attacks you, potentially nullify the attack as a reaction. This has a 50% chance of succeeding."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,183 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Kovucu Çarpma",
+          "en": "Banishing Smite"
+        },
+        {
+          "tr": "Soğuk Konisi",
+          "en": "Cone of Cold"
+        },
+        {
+          "tr": "Canavar Sabitle",
+          "en": "Hold Monster"
+        },
+        {
+          "tr": "Kovuştur",
+          "en": "Banishment"
+        },
+        {
+          "tr": "Viran",
+          "en": "Blight"
+        },
+        {
+          "tr": "Boyut Kapısı",
+          "en": "Dimension Door"
+        },
+        {
+          "tr": "Hayvana Hükmet",
+          "en": "Dominate Beast"
+        },
+        {
+          "tr": "Güçlü Görünmezlik",
+          "en": "Greater Invisibility"
+        },
+        {
+          "tr": "Heyula Katili",
+          "en": "Phantasmal Killer"
+        },
+        {
+          "tr": "Sarsıcı Çarpma",
+          "en": "Staggering Smite"
+        },
+        {
+          "tr": "Pırpır",
+          "en": "Blink"
+        },
+        {
+          "tr": "Karşı Büyü",
+          "en": "Counterspell"
+        },
+        {
+          "tr": "Elemental Silah",
+          "en": "Elemental Weapon"
+        },
+        {
+          "tr": "Korku",
+          "en": "Fear"
+        },
+        {
+          "tr": "Uçuş Bahşet",
+          "en": "Grant Flight"
+        },
+        {
+          "tr": "Gaz Formu",
+          "en": "Gaseous Form"
+        },
+        {
+          "tr": "Hadar'ın Açlığı",
+          "en": "Hunger of Hadar"
+        },
+        {
+          "tr": "Hipnotik Desen",
+          "en": "Hypnotic Pattern"
+        },
+        {
+          "tr": "Lanet Kaldır",
+          "en": "Remove Curse"
+        },
+        {
+          "tr": "Vampir Dokunuşu",
+          "en": "Vampiric Touch"
+        },
+        {
+          "tr": "Bulanıklaşma",
+          "en": "Blur"
+        },
+        {
+          "tr": "Damgalayan Çarpma",
+          "en": "Branding Smite"
+        },
+        {
+          "tr": "Hançer Bulutu",
+          "en": "Cloud of Daggers"
+        },
+        {
+          "tr": "Delilik Tacı",
+          "en": "Crown of Madness"
+        },
+        {
+          "tr": "Karanlık",
+          "en": "Darkness"
+        },
+        {
+          "tr": "Köleleştir",
+          "en": "Enthrall"
+        },
+        {
+          "tr": "Kişi Sabitle",
+          "en": "Hold Person"
+        },
+        {
+          "tr": "Görünmezlik",
+          "en": "Invisibility"
+        },
+        {
+          "tr": "Ayna Suret",
+          "en": "Mirror Image"
+        },
+        {
+          "tr": "Sis Sıçraması",
+          "en": "Misty Step"
+        },
+        {
+          "tr": "Zayıflatma Işını",
+          "en": "Ray of Enfeeblement"
+        },
+        {
+          "tr": "Parçala",
+          "en": "Shatter"
+        },
+        {
+          "tr": "Gölge Bıçağı",
+          "en": "Shadow Blade"
+        },
+        {
+          "tr": "Agathys Zırhı",
+          "en": "Armour of Agathys"
+        },
+        {
+          "tr": "Hadar'ın Kolları",
+          "en": "Arms of Hadar"
+        },
+        {
+          "tr": "Kişi Cezbet",
+          "en": "Charm Person"
+        },
+        {
+          "tr": "Hızlı Geri Çekilme",
+          "en": "Expeditious Retreat"
+        },
+        {
+          "tr": "Şeytani Sitem",
+          "en": "Hellish Rebuke"
+        },
+        {
+          "tr": "Nazar",
+          "en": "Hex"
+        },
+        {
+          "tr": "İyiden ve Kötüden Koruma",
+          "en": "Protection from Evil and Good"
+        },
+        {
+          "tr": "Kalkan",
+          "en": "Shield"
+        },
+        {
+          "tr": "Cadı Çarpması",
+          "en": "Witch Bolt"
+        },
+        {
+          "tr": "Gazap Dolu Çarpma",
+          "en": "Wrathful Smite"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

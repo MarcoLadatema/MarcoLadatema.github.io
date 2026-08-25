@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-hilekârlık-âlemi",
   "seviye": 7,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Şekil Değiştir",
+        "en": "Polymorph"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı zararsız bir koyuna dönüştürürsün.",
+        "en": "Transform a creature into a harmless sheep."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Boyut Kapısı",
+        "en": "Dimension Door"
+      },
+      "açıklama": {
+        "tr": "Kendini ve yanındaki 1 müttefikini görebildiğin bir yere ışınlarsın. Müttefikin orta boyuttan büyük olamaz.",
+        "en": "Teleport yourself and up to 1 adjacent ally to a place you can see. The ally cannot be larger than medium."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

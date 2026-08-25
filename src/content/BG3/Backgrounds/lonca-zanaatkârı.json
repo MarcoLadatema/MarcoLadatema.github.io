@@ -1,0 +1,563 @@
+{
+  "ad": {
+    "tr": "Lonca Zanaatkârı",
+    "en": "Guild Artisan"
+  },
+  "adresParçası": {
+    "tr": "lonca-zanaatkârı",
+    "en": "guild-artisan"
+  },
+  "özet": {
+    "tr": "Özel bir zanaattaki becerin, sanatınla uğraşırken sana ayrıcalıklar sağlayacak ve seni koruyacak bir ticaret loncasına üye olmanı sağladı. Nadir zanaat ürünlerini onarmak ve keşfetmek sana kusursuz ilhamı sağlayacak.",
+    "en": "Your skill in a particular craft has earned you membership in a mercantile guild, offering privileges and protection while engaging in your art. Repairing and discovering rare crafts will bring new inspiration."
+  },
+  "ikon": "/bg3/ikonlar/geçmişler/lonca-zanaatkârı.png",
+  "patchSürümü": "patch-8",
+  "yetenekYeterlilikleri": [
+    "sezgi",
+    "ikna"
+  ],
+  "ilhamHedefleri": [
+    {
+      "ad": {
+        "tr": "Boynuz Kulağı Geçiyor",
+        "en": "The Apprentice Turns Master"
+      },
+      "açıklama": {
+        "tr": "Nettie'nin panzehrini kazanda üret.",
+        "en": "Craft Nettie's antidote in the cauldron."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Yeni Bir Görü",
+        "en": "A New Vision"
+      },
+      "açıklama": {
+        "tr": "Kırık mızrağı yeniden döv.",
+        "en": "Reforge the broken spear."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Çalışır Durumda",
+        "en": "In Working Order"
+      },
+      "açıklama": {
+        "tr": "Zhentarim sığınağındaki asansörü onar.",
+        "en": "Repair the elevator in the Zhentarim hideout."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "En İyi Malzemeler",
+        "en": "The Finest Ingredients"
+      },
+      "açıklama": {
+        "tr": "Sussur Kabuğu'ndan usta işi bir eşya üret.",
+        "en": "Create a masterwork item from sussur bark."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Hazine ve Hırdavat",
+        "en": "Trash & Treasure"
+      },
+      "açıklama": {
+        "tr": "Sıradanlıklar Sandığı'nın etkilerini gözlemle.",
+        "en": "Observe the effects of the Chest of the Mundane."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Mantarları Kafaya Koymak",
+        "en": "Mind Over Mushrooms"
+      },
+      "açıklama": {
+        "tr": "Omeluum'un iksiri için gereken malzemeleri topla.",
+        "en": "Gather ingredients for Omeluum's potion."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Örümceğin Hediyesi",
+        "en": "The Spider's Gift"
+      },
+      "açıklama": {
+        "tr": "Waukeen Hanı'nın yakınındaki drow zırhını tanımla.",
+        "en": "Identify the drow armour near Waukeen's Rest."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Sonradan Beğenilen Tat",
+        "en": "An Acquired Taste"
+      },
+      "açıklama": {
+        "tr": "Ethel Teyze'nin emsalsiz iksirlerinden birini iç.",
+        "en": "Drink one of Auntie Ethel's unique potions."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Yardıma Muhtaç Sanatçı",
+        "en": "An Artist in Need"
+      },
+      "açıklama": {
+        "tr": "Ressam Oskar'ı Zhentarimden kurtar.",
+        "en": "Rescue Oskar the painter from the Zhentarim."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Yenilenme",
+        "en": "Regeneration"
+      },
+      "açıklama": {
+        "tr": "Mistik Kule'deki asansöre giden gücü yeniden ver.",
+        "en": "Restore power to the elevator in the Arcane Tower."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Zanaat Ebedîdir",
+        "en": "Art Endures"
+      },
+      "açıklama": {
+        "tr": "Adamantin Demirhanesinde bir şeyler üret.",
+        "en": "Craft something in the Adamantine Forge."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Uzman Görüşü",
+        "en": "Expert Opinion"
+      },
+      "açıklama": {
+        "tr": "Zalimocak harabelerini değerlendir ve bulgularını duergar taş ustasıyla paylaş.",
+        "en": "Evaluate the ruins in Grymforge and share your findings with the duergar mason."
+      },
+      "act": "act1",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Avucumun İçinde",
+        "en": "In the Palm of My Hand"
+      },
+      "açıklama": {
+        "tr": "Barccus'tan Arıtılmış Işıltı'yı al.",
+        "en": "Acquire the Brilliant Retort from Barcus."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Basit Aletler, Harika İşler",
+        "en": "Simple Tools, Great Works"
+      },
+      "açıklama": {
+        "tr": "Wulbren'in aletlerini ona geri götür.",
+        "en": "Return Wulbren's tools to him."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Güven ve Biraz Peri Tozu",
+        "en": "Trust and a Little Pixie Dust"
+      },
+      "açıklama": {
+        "tr": "Ayfenerini incele ve gücün kaynağını bul.",
+        "en": "Investigate the Moonlantern and find its power source."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Kan, Ter ve Diğer Şey",
+        "en": "Blood, Sweat, and the Other Thing"
+      },
+      "açıklama": {
+        "tr": "Araj Oblodra'ya kanını ver.",
+        "en": "Give your blood to Araj Oblodra."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Acımasız Zanaatkârlık",
+        "en": "Ruthless Craftsmanship"
+      },
+      "açıklama": {
+        "tr": "Shar'ın törensel hançerini al.",
+        "en": "Take Shar's ceremonial dagger."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Cehennem Silahları",
+        "en": "Hellish Armaments"
+      },
+      "açıklama": {
+        "tr": "Dammon'dan bir cehennem ekipmanı al.",
+        "en": "Obtain a piece of infernal equipment from Dammon."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Çiftleşme Mevsimi",
+        "en": "Mating Season"
+      },
+      "açıklama": {
+        "tr": "Gözdeğmez'in sevdasının kaynağını bul.",
+        "en": "Discover the source of the displacer beast's infatuation."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Güvenli ve İsteksiz İçim",
+        "en": "Safety-Averse Quaffing"
+      },
+      "açıklama": {
+        "tr": "Biracı'nın bardaklarından en az 1 tane iç.",
+        "en": "Drink at least 1 of the brewer's steins."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Haciz Eşyaları",
+        "en": "Confiscated Works"
+      },
+      "açıklama": {
+        "tr": "Tahsildar'ın haciz kasasından büyülü bir eşya al.",
+        "en": "Acquire a magical item from the toll collector's confiscation chest."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "İnsan Dışı Sınavlar",
+        "en": "Inhumane Trials"
+      },
+      "açıklama": {
+        "tr": "Lanetli Şifa Evi'nde korkunç bir operasyona tanık ol.",
+        "en": "Witness a horrid operation in the cursed house of healing."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Özel Buzlu Arsenik... İçkisi mi?",
+        "en": "Special Iced Arsenic... Brew?"
+      },
+      "açıklama": {
+        "tr": "Birkaç Mide Somurtan İksir üret.",
+        "en": "Craft some Brewed-Up Bellyglummer."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Taş Ustası Loncası'nda Trajedi",
+        "en": "Tragedy in Masonry"
+      },
+      "açıklama": {
+        "tr": "Taş ustasının kaderini öğren.",
+        "en": "Discover the fate of the mason."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Gölgelerden Yapılma",
+        "en": "Made of Shadows"
+      },
+      "açıklama": {
+        "tr": "Taşkın Gece Mızrağı'nın kilini aç ve al.",
+        "en": "Unlock and take the Spear of Rampant Night."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Karanlık Entrikalar",
+        "en": "Dark Machinations"
+      },
+      "açıklama": {
+        "tr": "Shar'ın İmtihanı'ndaki tüm yuvaları Shar mücevherleriyle doldur.",
+        "en": "Fill all sockets with Sharran gems in the Gauntlet of Shar."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Ahlaksız Zekâ",
+        "en": "Immoral Ingenuity"
+      },
+      "açıklama": {
+        "tr": "Tuzaklı oyuncakları bul.",
+        "en": "Discover the booby-trapped toys."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Bedava Reklam",
+        "en": "Free Advertisement"
+      },
+      "açıklama": {
+        "tr": "Lens'le olan röportajı tamamla.",
+        "en": "Complete the interview with Lens."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Büyük Hayal Kur",
+        "en": "Dream Big"
+      },
+      "açıklama": {
+        "tr": "Danthelon'a mükemmel silahını anlat.",
+        "en": "Describe your perfect weapon to Gyldro Angleiron."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Savurganlık da Lazım",
+        "en": "Extravagance Required"
+      },
+      "açıklama": {
+        "tr": "Figaro'dan seçkin yeni bir kıyafet al.",
+        "en": "Acquire an exquisite new outfit from Figaro's."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Yerel Sanatçıları Teşvik Etmek",
+        "en": "Encouraging Local Artists"
+      },
+      "açıklama": {
+        "tr": "Kendin için bir heykel yaptır.",
+        "en": "Commission a statue of yourself."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Alternatif İş",
+        "en": "Alternative Vocations"
+      },
+      "açıklama": {
+        "tr": "Sharess'in Öpücüğü'nün renkli hizmetlerine katıl.",
+        "en": "Partake in the lurid services of Sharess' Caress."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Bunlar bir Müzeye Ait!",
+        "en": "These Belong in a Museum!"
+      },
+      "açıklama": {
+        "tr": "Varlık Sarayı'ndaki özel kasalardan herhangi birini aç.",
+        "en": "Open any of the special vaults in the Counting House."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Ekşi Tat",
+        "en": "Soured Taste"
+      },
+      "açıklama": {
+        "tr": "Zehirli şarap şişesini bul.",
+        "en": "Find the poisoned wine bottle."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Kanlı Gelişim",
+        "en": "Sanguine Progress"
+      },
+      "açıklama": {
+        "tr": "Araj'a ve kan deneyine ne olduğunu öğren.",
+        "en": "Find out what happened to Araj and her blood experiment."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Korkunç Gizem",
+        "en": "Macabre Enigma"
+      },
+      "açıklama": {
+        "tr": "Salyalı'nın vücudunu birleştir.",
+        "en": "Piece the corpse of Dribbles back together."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Lantanna Mucizesi",
+        "en": "Lantanna Marvel"
+      },
+      "açıklama": {
+        "tr": "Denizaltının kontrolünü ele geçir.",
+        "en": "Take control of the submersible."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Manzaraları Turlamak",
+        "en": "Touring the Sights"
+      },
+      "açıklama": {
+        "tr": "Şeytanın Bedeli'nin yadigârlarının hepsini doğru şekilde tanımla.",
+        "en": "Correctly identify all of the Devil's Fee's relics."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Talimatlara Uymak",
+        "en": "Following the Instructions"
+      },
+      "açıklama": {
+        "tr": "Bilinçli Madalyonu Shirra'ya götür.",
+        "en": "Return the Sentient Amulet to Shirra."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Yazmaya Başlamak",
+        "en": "Putting the Pen to Paper"
+      },
+      "açıklama": {
+        "tr": "Baldur'un Sesi'nin baskı makinesinin iç çalışmalarını keşfet.",
+        "en": "Discover the inner workings of the Baldur's Mouth printing press."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Tutkunun Alevleri",
+        "en": "Flames of Passion"
+      },
+      "açıklama": {
+        "tr": "Bir Fesih Meşalesi'yle Oskar'ın tablosunu yak.",
+        "en": "Burn Oskar's painting with a Torch of Revocation."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Yıkım Sanatı",
+        "en": "The Art of Destruction"
+      },
+      "açıklama": {
+        "tr": "Çelik Devriye Dökümhanesi'ni yok etmek için rünbarutu bombasını kullan.",
+        "en": "Use the runepowder bomb to destroy the Steel Watch Foundry."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Değerli Müşteri",
+        "en": "Valued Customer"
+      },
+      "açıklama": {
+        "tr": "Sana Yüksek Sempati duyan birisi ile takas yap.",
+        "en": "Trade with someone who has High approval of you."
+      },
+      "act": "genel",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Altın Şaheser",
+        "en": "A Golden Masterpiece"
+      },
+      "açıklama": {
+        "tr": "En az 1000 altın değerinde bir eşya sat.",
+        "en": "Sell an item worth at least 1000 gold."
+      },
+      "act": "genel",
+      "tecrübePuanı": 25
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

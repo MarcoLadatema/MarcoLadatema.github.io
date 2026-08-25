@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Vlaakith",
+    "en": "Vlaakith"
+  },
+  "adresParçası": {
+    "tr": "vlaakith",
+    "en": "vlaakith"
+  },
+  "özet": {
+    "tr": "Liç Kraliçe, githyankinin yegâne saygın lideridir. Githyankinin ona ibadet etmesini ve sorgulamadan bağlılık göstermesini ister, aslında bir ilah gibi davranmaktadır.",
+    "en": "The Lich Queen is the sole respected leader of the githyanki. She encourages their worship and unquestioning devotion, essentially acting as a deity."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/vlaakith.png",
+  "patchSürümü": "patch-8"
+}

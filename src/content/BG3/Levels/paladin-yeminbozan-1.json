@@ -4,6 +4,20 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-yeminbozan",
   "seviye": 1,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Kindar Izdırap",
+        "en": "Spiteful Suffering"
+      },
+      "açıklama": {
+        "tr": "Hedef her tur 1d4 + Karizma Etkeni (en az 1) Çürüme hasarı alır ve ona karşı atılan Saldırı Zarları Avantajlıdır.",
+        "en": "The target takes 1d4 + Charisma Modifier (minimum 1) Necrotic damage each turn and Attack Rolls against it have Advantage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

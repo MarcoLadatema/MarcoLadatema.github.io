@@ -14,7 +14,7 @@
   "ikon": "/bg3/ikonlar/sınıflar/ruhban.png",
   "patchSürümü": "patch-8",
   "hitZarı": "d8",
-  "birincilYetenek": [
+  "birincilKabiliyet": [
     "bilgelik"
   ],
   "kurtarmaYeterlilikleri": [
@@ -30,8 +30,16 @@
     "tr": "Basit Silahlar, Çivili Topuzlar, Zincirli Topuzlar",
     "en": "Simple Weapons, Morningstars, Flails"
   },
-  "büyüYeteneği": "bilgelik",
+  "büyüKabiliyeti": "bilgelik",
   "altSınıfSeviyesi": 1,
+  "önerilenDağıtım": {
+    "güç": 10,
+    "çeviklik": 14,
+    "dayanıklılık": 13,
+    "zeka": 8,
+    "bilgelik": 15,
+    "karizma": 12
+  },
   "sıra": 3,
   "avantaj": {
     "tr": [

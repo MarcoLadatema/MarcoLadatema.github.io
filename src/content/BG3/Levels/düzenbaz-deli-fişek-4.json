@@ -4,6 +4,44 @@
   "sınıf": "düzenbaz",
   "altSınıf": "düzenbaz-deli-fişek",
   "seviye": 4,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Hınzırlık: Zarif Bilek",
+        "en": "Dirty Trick: Flick o' the Wrist"
+      },
+      "açıklama": {
+        "tr": "Silahı rakibine ani bir şekilde dokundurup ihtimale bağlı olarak Silahsızlandırırsın.",
+        "en": "Flick your weapon at a target and possibly Disarm them."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hınzırlık: Acımasız Alay",
+        "en": "Dirty Trick: Vicious Mockery"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa hakaret edersin: Sonraki Saldırı Zarına Dezavantaj alır.",
+        "en": "Insult a creature: it has Disadvantage on its next Attack Roll."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hınzırlık: Kum At",
+        "en": "Dirty Trick: Sand Toss"
+      },
+      "açıklama": {
+        "tr": "Düşmanına bir avuç kum fırlatır, ihtimale bağlı olarak Kör edersin.",
+        "en": "Toss a handful of sand at your enemy and possibly Blind them."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -4,6 +4,32 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-kadimler-düsturu",
   "seviye": 5,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Sis Sıçraması",
+        "en": "Misty Step"
+      },
+      "açıklama": {
+        "tr": "Siyah bir sisle çevrelenerek, görebildiğin boş bir alana ışınlanırsın.",
+        "en": "Surrounded by silver mist, you teleport to an unoccupied space you can see."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ay Işını",
+        "en": "Moonbeam"
+      },
+      "açıklama": {
+        "tr": "İçerisine giren ya da turuna içerisinde başlayan her yaratığa hasar veren bir ışık huzmesi çağırırsın. Bir aksiyon harcayarak huzmeyi 18 m hareket ettirebilirsin.",
+        "en": "Call down a beam of light that damages any creature that enters the beam or starts its turn in the light. You can use an action to move the beam 18 m."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -7,6 +7,39 @@
   "kazanımlar": [
     {
       "ad": {
+        "tr": "1 özelliği değiştir",
+        "en": "Replace 1 feature"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Ayı Kalbi",
+          "en": "Bear Heart"
+        },
+        {
+          "tr": "Kartal Kalbi",
+          "en": "Eagle Heart"
+        },
+        {
+          "tr": "Geyik Kalbi",
+          "en": "Elk Heart"
+        },
+        {
+          "tr": "Kaplan Kalbi",
+          "en": "Tiger Heart"
+        },
+        {
+          "tr": "Kurt Kalbi",
+          "en": "Wolf Heart"
+        }
+      ]
+    },
+    {
+      "ad": {
         "tr": "1 özellik seç",
         "en": "Choose 1 feature"
       },
@@ -14,8 +47,51 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Yaratık Tezahürü: Ayı",
+          "en": "Aspect of the Beast: Bear"
+        },
+        {
+          "tr": "Yaratık Tezahürü: Şempanze",
+          "en": "Aspect of the Beast: Chimpanzee"
+        },
+        {
+          "tr": "Yaratık Tezahürü: Timsah",
+          "en": "Aspect of the Beast: Crocodile"
+        },
+        {
+          "tr": "Yaratık Tezahürü: Kartal",
+          "en": "Aspect of the Beast: Eagle"
+        },
+        {
+          "tr": "Yaratık Tezahürü: Geyik",
+          "en": "Aspect of the Beast: Elk"
+        },
+        {
+          "tr": "Yaratık Tezahürü: Bal Porsuğu",
+          "en": "Aspect of the Beast: Honey Badger"
+        },
+        {
+          "tr": "Yaratık Tezahürü: Aygır",
+          "en": "Aspect of the Beast: Stallion"
+        },
+        {
+          "tr": "Yaratık Tezahürü: Kaplan",
+          "en": "Aspect of the Beast: Tiger"
+        },
+        {
+          "tr": "Yaratık Tezahürü: Kurt",
+          "en": "Aspect of the Beast: Wolf"
+        },
+        {
+          "tr": "Yaratık Tezahürü: Kutup Porsuğu",
+          "en": "Aspect of the Beast: Wolverine"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

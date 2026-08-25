@@ -4,6 +4,20 @@
   "sınıf": "barbar",
   "altSınıf": "barbar-başıbozuk",
   "seviye": 10,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Göz Korkutucu Varlık",
+        "en": "Intimidating Presence"
+      },
+      "açıklama": {
+        "tr": "Bir düşmana gözdağı vererek içine Korku salarsın.",
+        "en": "Menace an enemy and instil a terrible Fear within them."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

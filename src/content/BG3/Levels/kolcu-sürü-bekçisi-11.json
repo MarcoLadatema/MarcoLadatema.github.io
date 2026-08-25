@@ -14,8 +14,43 @@
         "tr": "Sürün güçlendi. Sürünün normal saldırısı artık 1z8 hasar verir, özel saldırısının ek bir özelliği açılır ve sürünle ışınlanmak artık raundun sonuna kadar Zırh Sınıfını artırır.",
         "en": "Your swarm has grown stronger. The swarm's regular attack now deals 1d8 damage, its special attack has one additional feature, and teleporting with your swarm now also increases your Armour Class for the rest of the round."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "1 özelliği değiştir",
+        "en": "Replace 1 feature"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Arı Lejyonu",
+          "en": "Legion of Bees"
+        },
+        {
+          "tr": "Denizanası Sürüsü",
+          "en": "Cloud of Jellyfish"
+        },
+        {
+          "tr": "Güve Sürüsü",
+          "en": "Flurry of Moths"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Kıvranan Akıntı",
+        "en": "Writhing Current"
+      },
+      "toplam": 4
+    }
+  ]
 }

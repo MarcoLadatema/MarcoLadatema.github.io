@@ -1,0 +1,551 @@
+{
+  "ad": {
+    "tr": "Asilzade",
+    "en": "Noble"
+  },
+  "adresParçası": {
+    "tr": "asilzade",
+    "en": "noble"
+  },
+  "özet": {
+    "tr": "Güce ve ayrıcalığa alışkın, sosyal seçkinler arasında yer alan bir ailede büyüdün. Namını yaymak, gücünü ve sadakatini geliştirmek statünün artmasını sağlayacak.",
+    "en": "You were raised in a family among the social elite, accustomed to power and privilege. Accumulating renown, power, and loyalty will raise your status."
+  },
+  "ikon": "/bg3/ikonlar/geçmişler/asilzade.png",
+  "patchSürümü": "patch-8",
+  "yetenekYeterlilikleri": [
+    "tarih",
+    "ikna"
+  ],
+  "ilhamHedefleri": [
+    {
+      "ad": {
+        "tr": "Asalet Bunu Gerektirir",
+        "en": "Noblesse Oblige"
+      },
+      "açıklama": {
+        "tr": "Diyalog sırasında bir yoldaşın ricalarını ve taleplerini görmezden gel.",
+        "en": "Ignore the pleas or requests of a companion in dialogue."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Satılık Ruh",
+        "en": "Soul for Sale"
+      },
+      "açıklama": {
+        "tr": "Kişisel koleksiyonun için bir Ruh Sikkesi elde et.",
+        "en": "Acquire a Soul Coin for your personal collection."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Yargılama Yargılanma",
+        "en": "Lest Ye Be Judged"
+      },
+      "açıklama": {
+        "tr": "Astarion'un yargıçlık geçmişini öğren.",
+        "en": "Learn Astarion's history as a magistrate."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Kiralık Korumalar",
+        "en": "Bodyguards for Hire"
+      },
+      "açıklama": {
+        "tr": "Seni korumaları için ogreleri işe al.",
+        "en": "Recruit the ogres to protect you."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "On Parmağında On Marifet",
+        "en": "A Man of Many Talents"
+      },
+      "açıklama": {
+        "tr": "Volo'yu kampına getirerek maiyetini genişlet.",
+        "en": "Expand your retinue by bringing Volo to camp."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Dükün Koruyucusu",
+        "en": "Protector of the Duke"
+      },
+      "açıklama": {
+        "tr": "Mebus Florrick'i yanan handan kurtar.",
+        "en": "Rescue Counsellor Florrick from the burning inn."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Haddini Bil",
+        "en": "Know Your Place"
+      },
+      "açıklama": {
+        "tr": "Drow anaerkilliğindeki rolünü kullanarak Dhourn'ı görevini terk etmeye zorla.",
+        "en": "Leverage your role in the drow matriarchy to force Dhourn to abandon his quest."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Mavikan Dayanışması",
+        "en": "Blueblood Solidarity"
+      },
+      "açıklama": {
+        "tr": "Wyll'in aile hikâyesini öğren.",
+        "en": "Learn Wyll's family history."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Asil Kedi",
+        "en": "Noble Feline"
+      },
+      "açıklama": {
+        "tr": "Son Işık'ta asil kediyle konuş.",
+        "en": "Speak with the lordly cat at Last Light."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Demir Yumruk",
+        "en": "An Iron Fist"
+      },
+      "açıklama": {
+        "tr": "Goblinler'i infaz et.",
+        "en": "Execute the goblins."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Garip Arkadaş",
+        "en": "Odd Entourage"
+      },
+      "açıklama": {
+        "tr": "Dromceğin Ay Doğumu'na eskortunu tamamla.",
+        "en": "Complete the drider escort to Moonrise."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Hepsine Rüşvet Veremezsin",
+        "en": "Can't Bribe 'Em All"
+      },
+      "açıklama": {
+        "tr": "Ay Doğumu müdürüne rüşvet ver.",
+        "en": "Bribe Moonrise's warden."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Kadife Bir Eldiven",
+        "en": "A Velvet Glove"
+      },
+      "açıklama": {
+        "tr": "Goblinler'i bağışla.",
+        "en": "Spare the goblins."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Vergi mi? Hiç Duymadım",
+        "en": "Taxes? Never Heard of 'Em"
+      },
+      "açıklama": {
+        "tr": "Vergi tahsildarına hiç altın verme.",
+        "en": "Don't give any gold to the toll collector."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Alt kadar asil doğmuş, Çok Üstte",
+        "en": "Nobleborn as Below, so Above"
+      },
+      "açıklama": {
+        "tr": "Minthara'yı partiye al.",
+        "en": "Recruit Minthara."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Bir İyiliğe Karşılık İyilik",
+        "en": "Favour for a Favour"
+      },
+      "açıklama": {
+        "tr": "Mebus Florrick ve Alazlı Yumruk için Art'ı Uyandır.",
+        "en": "Wake Art for Counsellor Florrick and the Flaming Fist."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Etten Kalkan",
+        "en": "Meat Shield"
+      },
+      "açıklama": {
+        "tr": "Balthazar'ın Çanını al ve et golemini çağır.",
+        "en": "Obtain Balthazar's bell and summon his flesh golem."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Koru'nun Asilzadesi",
+        "en": "Patrician of the Grove"
+      },
+      "açıklama": {
+        "tr": "Halsin'i partiye al.",
+        "en": "Recruit Halsin."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Zirve",
+        "en": "Top of the Ladder"
+      },
+      "açıklama": {
+        "tr": "Ay Doğumu'nun zirvesinde Ketheric'le buluş.",
+        "en": "Meet Ketheric at the top of Moonrise."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Gölgelerin Tanıdığı",
+        "en": "Recognised by Shadows"
+      },
+      "açıklama": {
+        "tr": "Shar'ın tüm sınavlarını geç.",
+        "en": "Pass all of Shar's trials."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Ketheric'in Kaybı",
+        "en": "Ketheric's Loss"
+      },
+      "açıklama": {
+        "tr": "Ketheric'in geçmişini öğren.",
+        "en": "Learn Ketheric's past."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Basın Duyurusu",
+        "en": "Press Release"
+      },
+      "açıklama": {
+        "tr": "Lens'in röportajını tamamla.",
+        "en": "Complete Lens' interview."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Dolabını Güncellemek",
+        "en": "Updating Your Wardrobe"
+      },
+      "açıklama": {
+        "tr": "Figaro'dan görkemli yeni bir giysi al.",
+        "en": "Obtain a sumptuous new garment from Figaro's."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Fakire Zekât",
+        "en": "Alms for the Unfortunate"
+      },
+      "açıklama": {
+        "tr": "Mültecilere bir bağışta bulun.",
+        "en": "Donate something to the refugees."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Her Duruma Uygun",
+        "en": "The Right Oil for Any Situation"
+      },
+      "açıklama": {
+        "tr": "Sirke gir.",
+        "en": "Gain access to the circus."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Yargı Yetkisini Kullanmak",
+        "en": "Exerting Judgement"
+      },
+      "açıklama": {
+        "tr": "Tüccarla Gecekonducular arasındaki tartışmaya son ver.",
+        "en": "End the squabbling between the merchant and the squatters."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Başarılı Oyuncuları Desteklemek",
+        "en": "Backing the Established Players"
+      },
+      "açıklama": {
+        "tr": "Yüzleşmede Lonca'nın tarafını tut.",
+        "en": "Side with the Guild during the confrontation."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Bel Altı Diplomatı",
+        "en": "Underbelly Diplomat"
+      },
+      "açıklama": {
+        "tr": "Mahzenaltı'na erişim kazan.",
+        "en": "Gain access to the Undercellar."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Çoklu Geçiş",
+        "en": "Multipass"
+      },
+      "açıklama": {
+        "tr": "Alazlı Yumruk kontrol noktasını geçmek için Ravenguard'ın acil rapor mektubunu kullan.",
+        "en": "Use the urgent Ravengard missive to pass the Flaming Fist checkpoint."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "İkna Yöntemleri",
+        "en": "The Means of Coercion"
+      },
+      "açıklama": {
+        "tr": "Gond Müritlerinin Gortash'le iş birliği yapmalarının gerçek nedenini öğren.",
+        "en": "Find the true reason the Gondians are cooperating with Gortash."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Kesilmiş İletişim",
+        "en": "Interrupted Communications"
+      },
+      "açıklama": {
+        "tr": "Kayıp mektupların nereye gittiğini bul.",
+        "en": "Discover where the missing letters went."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Prosedürlere Sokayım",
+        "en": "Procedures be Damned"
+      },
+      "açıklama": {
+        "tr": "Geçiş iznin olmadan Ejder Kayası'na gir.",
+        "en": "Enter Wyrm's Rock without a pass."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Şarap Uzmanı",
+        "en": "Wine Connoisseur"
+      },
+      "açıklama": {
+        "tr": "Bayan Yüceyemiş'i zehirli şarap konusunda uyar.",
+        "en": "Warn Mrs Highberry of the poisoned wine."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Vahiysel Bir Anlaşma",
+        "en": "An Apocalyptic Deal"
+      },
+      "açıklama": {
+        "tr": "İmkânsız bir anlaşmayı kabul et.",
+        "en": "Accept an impossible deal."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Yeni Keşfedilmiş Denek",
+        "en": "Newfound Subject"
+      },
+      "açıklama": {
+        "tr": "Yeni dönüşmüş bir zihinyüzene beyin ver.",
+        "en": "Feed a brain to the freshly turned mind flayer."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Ahlakın Zenginliği",
+        "en": "The Wealth of Morality"
+      },
+      "açıklama": {
+        "tr": "Lonca ve Zhent arasında bağlılık göstereceğin tarafı seç.",
+        "en": "Choose your allegiance between the Guild and the Zhentarim."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Artık Tahkir Edilme Yok",
+        "en": "Defamed No More"
+      },
+      "açıklama": {
+        "tr": "Baskı makinesini sabote et.",
+        "en": "Sabotage the printing press."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Koleksiyon İçin Ünvanlar",
+        "en": "Titles for the Collection"
+      },
+      "açıklama": {
+        "tr": "Bhaal'ın Menfur Suikastçısı ol.",
+        "en": "Become the Unholy Assassin of Bhaal."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Bana Hava Hoş",
+        "en": "Fine By Me"
+      },
+      "açıklama": {
+        "tr": "Muhafıza rüşvet vermek için varlığını kullan.",
+        "en": "Use your wealth to bribe a guard."
+      },
+      "act": "genel",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Diplomasi Tutkusu",
+        "en": "Penchant for Diplomacy"
+      },
+      "açıklama": {
+        "tr": "Bir yoldaş ile Yüksek Sempati seviyesine ulaş.",
+        "en": "Reach a High level of approval with a companion."
+      },
+      "act": "genel",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Ejderha'nın Hazinesi",
+        "en": "Dragon's Hoard"
+      },
+      "açıklama": {
+        "tr": "Partide toplam 2000 altına sahip ol.",
+        "en": "Have at least 2000 gold among the party."
+      },
+      "act": "genel",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Ünvan Kazanıldı",
+        "en": "Entitled"
+      },
+      "açıklama": {
+        "tr": "Eylemlerin karşılığında bir ünvan kazan.",
+        "en": "Earn a title for your deeds."
+      },
+      "act": "genel",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Mistik Otorite",
+        "en": "Eldritch Authority"
+      },
+      "açıklama": {
+        "tr": "Bir Halis Ruh ol.",
+        "en": "Become a True Soul."
+      },
+      "act": "genel",
+      "tecrübePuanı": 30
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

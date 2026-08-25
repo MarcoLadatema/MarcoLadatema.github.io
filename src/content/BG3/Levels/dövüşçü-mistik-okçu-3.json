@@ -14,7 +14,8 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,7 +26,21 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Rehberlik",
+          "en": "Guidance"
+        },
+        {
+          "tr": "Işık",
+          "en": "Light"
+        },
+        {
+          "tr": "İsabetli Vuruş",
+          "en": "True Strike"
+        }
+      ]
     },
     {
       "ad": {
@@ -36,8 +51,51 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Mistik Atış: Kovuşturan Ok",
+          "en": "Arcane Shot: Banishing Arrow"
+        },
+        {
+          "tr": "Mistik Atış: Ayartan Ok",
+          "en": "Arcane Shot: Beguiling Arrow"
+        },
+        {
+          "tr": "Mistik Atış: Patlayan Ok",
+          "en": "Arcane Shot: Bursting Arrow"
+        },
+        {
+          "tr": "Mistik Atış: Acizleştiren Ok",
+          "en": "Arcane Shot: Enfeebling Arrow"
+        },
+        {
+          "tr": "Mistik Atış: Kavrayan Ok",
+          "en": "Arcane Shot: Grasping Arrow"
+        },
+        {
+          "tr": "Mistik Atış: Güdümlü Ok",
+          "en": "Arcane Shot: Seeking Arrow"
+        },
+        {
+          "tr": "Mistik Atış: Gölge Ok",
+          "en": "Arcane Shot: Shadow Arrow"
+        },
+        {
+          "tr": "Mistik Atış: Delici Ok",
+          "en": "Arcane Shot: Piercing Arrow"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Mistik Ok",
+        "en": "Arcane Arrow"
+      },
+      "toplam": 4
+    }
+  ]
 }

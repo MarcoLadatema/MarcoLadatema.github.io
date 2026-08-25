@@ -7,6 +7,78 @@
   "kazanımlar": [
     {
       "ad": {
+        "tr": "Vahşi Suret",
+        "en": "Wild Shape"
+      },
+      "açıklama": {
+        "tr": "Büyü yoluyla bir hayvanın şeklini alırsın.",
+        "en": "Magically assume the shape of a beast."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Porsuk",
+        "en": "Wild Shape: Badger"
+      },
+      "açıklama": {
+        "tr": "Yerde Delik Açabilen bir dev porsuğun şeklini alırsın. Porsuk, 13 can puanı başlangıç sağlık puanına sahiptir. Bu miktar her iki druid seviyesi başına artar.",
+        "en": "Assume the shape of a giant badger that can Burrow into the ground. The badger has a starting health of 13 hit points that increases every two druid levels."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Örümcek",
+        "en": "Wild Shape: Spider"
+      },
+      "açıklama": {
+        "tr": "Düşmanlarını Ağa Düşürebilen bir dev örümceğin şeklini alırsın. Dev örümcek 20 can puanı başlangıç sağlık puanına sahiptir, bu miktar her iki druid seviyesi başına artar.",
+        "en": "Assume the shape of a giant spider that can Enweb enemies. The giant spider has a starting health of 20 hit points that increases every two druid levels."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Kurt",
+        "en": "Wild Shape: Wolf"
+      },
+      "açıklama": {
+        "tr": "Düşmanlarının Dikkatini Dağıtan ve müttefiklerini Galeyana Getiren bir azılı kurdun şeklini alırsın. Azılı kurt 18 can puanı başlangıç sağlık puanına sahiptir, bu miktar her iki druid seviyesi başına artar.",
+        "en": "Assume the shape of a dire wolf that can Incite allies and Distract enemies. The dire wolf has a starting health of 18 hit points that increases every two druid levels."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Kedi",
+        "en": "Wild Shape: Cat"
+      },
+      "açıklama": {
+        "tr": "Düşmanların dikkatini dağıtmak için Miyavlayan ve dikkat çekmeyen bir kedinin şeklini alırsın. 2 can puanı sahibidir.",
+        "en": "Take the shape of a cat that can avoid attention and Meow to distract enemies. It has 2 hit points."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Doğal Toparlanma",
+        "en": "Natural Recovery"
+      },
+      "açıklama": {
+        "tr": "Dövüşte değilken harcanmış büyü hanelerini yenilersin.",
+        "en": "Replenish expended spell slots while out of combat."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
         "tr": "1 bazbüyü seç",
         "en": "Choose 1 cantrip"
       },
@@ -14,8 +86,50 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Rehberlik",
+          "en": "Guidance"
+        },
+        {
+          "tr": "Asit Püskürt",
+          "en": "Poison Spray"
+        },
+        {
+          "tr": "Alev Yarat",
+          "en": "Produce Flame"
+        },
+        {
+          "tr": "Direnç",
+          "en": "Resistance"
+        },
+        {
+          "tr": "Şilelag",
+          "en": "Shillelagh"
+        },
+        {
+          "tr": "Dikenli Kamçı",
+          "en": "Thorn Whip"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Doğal Toparlanma Kullanımı",
+        "en": "Natural Recovery Charge"
+      },
+      "toplam": 1
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    }
+  ]
 }

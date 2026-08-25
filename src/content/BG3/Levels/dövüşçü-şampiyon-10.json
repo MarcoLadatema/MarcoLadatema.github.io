@@ -14,8 +14,35 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Okçuluk",
+          "en": "Archery"
+        },
+        {
+          "tr": "Savunma",
+          "en": "Defence"
+        },
+        {
+          "tr": "Düello",
+          "en": "Duelling"
+        },
+        {
+          "tr": "Büyük Silahlı Dövüş",
+          "en": "Great Weapon Fighting"
+        },
+        {
+          "tr": "Koruma",
+          "en": "Protection"
+        },
+        {
+          "tr": "Çifte Silahlı Dövüş",
+          "en": "Two-Weapon Fighting"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

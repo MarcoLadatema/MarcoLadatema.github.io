@@ -11,11 +11,13 @@
         "en": "Storm's Fury"
       },
       "açıklama": {
-        "tr": "Bir yakın dövüş saldırısından hasar aldığında saldırgana [1] verir ve ihtimale bağlı olarak geri istersin.",
-        "en": "When you are hit by a melee attack, you deal [1] to the attacker and potentially push them away."
+        "tr": "Bir yakın dövüş saldırısından hasar aldığında saldırgana Sihirbaz seviyen kadar Yıldırım hasarı verir ve ihtimale bağlı olarak geri istersin.",
+        "en": "When you are hit by a melee attack, you deal your Sorcerer level Lightning damage to the attacker and potentially push them away."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Talos",
+    "en": "Talos"
+  },
+  "adresParçası": {
+    "tr": "talos",
+    "en": "talos"
+  },
+  "özet": {
+    "tr": "Talos, doğanın umursamaz ve yıkıcı gücünü temsil eder. Müritleri yaşamı kaos denizindeki rastgele etkiler olarak görür ve alabildiklerini alırlar. Çünkü Talos'un ne zaman saldıracağını kim bilebilir?",
+    "en": "Talos represents the uncaring and destructive force of nature. His followers see life as a set of random effects in a sea of chaos, and take what they can - for who can say when Talos will strike next?"
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/talos.png",
+  "patchSürümü": "patch-8"
+}

@@ -14,8 +14,46 @@
         "tr": "Kendini ilahi ışıkla korursun. Reaksiyonunu saldırgana Dezavantaj sağlamak ve saldırıyı ıskalamasına neden olmak için kullanırsın.",
         "en": "Shield yourself with divine light. Use your reaction to impose Disadvantage on an attacker, possibly causing their attack to miss."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Yakan Eller",
+        "en": "Burning Hands"
+      },
+      "açıklama": {
+        "tr": "Her yanıcı hedef 3d6 Ateş hasarı alır.",
+        "en": "Each flammable target is hit with 3d6 Fire damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Peri Ateşi",
+        "en": "Faerie Fire"
+      },
+      "açıklama": {
+        "tr": "Işığın içindeki hedefler görünür hâle gelir ve onlara karşı atılan Saldırı Zarları Avantajlıdır.",
+        "en": "All targets within the light turn visible, and Attack Rolls against them have Advantage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Işık",
+        "en": "Light"
+      },
+      "açıklama": {
+        "tr": "Bir nesnenin içini ışık aurasıyla doldurursun.",
+        "en": "Infuse an object with an aura of light."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

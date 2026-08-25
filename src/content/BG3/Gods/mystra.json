@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Mystra",
+    "en": "Mystra"
+  },
+  "adresParçası": {
+    "tr": "mystra",
+    "en": "mystra"
+  },
+  "özet": {
+    "tr": "Tüm büyülerin anası Mystra, Büyü Ağı'nı denetler ve mistik bilgiyi ölümlü büyü kullanıcıları arasında yayar. Ruhbanları bu kadim ilmi muhafaza eder ve büyü enerjisinin kalelerini korur.",
+    "en": "As the mother of all magic, Mystra oversees the Weave and spreads arcane knowledge to mortal spellcasters. Her clerics preserve ancient lore and protect bastions of magical energy."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/mystra.png",
+  "patchSürümü": "patch-8"
+}

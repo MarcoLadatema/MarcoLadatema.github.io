@@ -1,0 +1,66 @@
+{
+  "ad": {
+    "tr": "Esnek",
+    "en": "Resilient"
+  },
+  "adresParçası": {
+    "tr": "esnek",
+    "en": "resilient"
+  },
+  "özet": {
+    "tr": "Bir Kabiliyet Puanını maksimum 20 olacak şekilde 1 puan artırır ve o kabiliyetin Kurtarma Atışlarında Yeterlilik kazanırsın.",
+    "en": "You increase an Ability by 1, to a maximum of 20, and gain Proficiency in that Ability's Saving Throws."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/esnek.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": true,
+  "tekrarlanabilir": false,
+  "seçimler": [
+    {
+      "ad": {
+        "tr": "1 özellik seç",
+        "en": "Choose 1 feature"
+      },
+      "seçenekler": [
+        {
+          "tr": "Mukavemet: Kuvvet",
+          "en": "Resilient: Strength"
+        },
+        {
+          "tr": "Mukavemet: Çeviklik",
+          "en": "Resilient: Dexterity"
+        },
+        {
+          "tr": "Mukavemet: Dayanıklılık",
+          "en": "Resilient: Constitution"
+        },
+        {
+          "tr": "Mukavemet: Zekâ",
+          "en": "Resilient: Intelligence"
+        },
+        {
+          "tr": "Mukavemet: İrfan",
+          "en": "Resilient: Wisdom"
+        },
+        {
+          "tr": "Mukavemet: Karizma",
+          "en": "Resilient: Charisma"
+        }
+      ]
+    }
+  ],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}
