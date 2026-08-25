@@ -14,7 +14,8 @@
         "tr": "Ejder soyunla aynı türde hasar veren bir büyü yaptığında Karizma Etkenini hasara ekleyebilirsin.",
         "en": "When you cast a spell that deals damage of the type associated with your draconic ancestry, you add your Charisma Modifier to the damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,10 @@
         "tr": "Ejder soyunla aynı türde hasar veren bir büyü yaptığın zaman, o hasar tipine karşı Direnç kazanmak için 1 Sihir Puanı harcayabilirsin.",
         "en": "When you cast a spell that deals damage of the type associated with your draconic ancestry, you can spend 1 Sorcery Point to gain Resistance to that damage type."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

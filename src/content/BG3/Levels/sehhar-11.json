@@ -14,7 +14,29 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Ölüm Çemberi",
+          "en": "Circle of Death"
+        },
+        {
+          "tr": "Mistik Geçit",
+          "en": "Arcane Gate"
+        },
+        {
+          "tr": "Göz Isırığı",
+          "en": "Eyebite"
+        },
+        {
+          "tr": "Etten Taşa Dönüşüm",
+          "en": "Flesh to Stone"
+        },
+        {
+          "tr": "Hortlak Yarat",
+          "en": "Create Undead"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
@@ -23,5 +45,6 @@
     0,
     0,
     3
-  ]
+  ],
+  "kaynaklar": null
 }

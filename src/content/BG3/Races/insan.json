@@ -8,10 +8,10 @@
     "en": "human"
   },
   "özet": {
-    "tr": "Ek taşıma kapasitesi ve fazladan yeterlilik alan dengeli ırk.",
-    "en": "A balanced race with extra carrying capacity and an additional proficiency."
+    "tr": "Faerûn'daki en tanındık yüz olan insanlar azimleriyle, yaratıcılıklarıyla ve sonsuz büyüme kapasiteleriyle bilinirler.",
+    "en": "The most common face in Faerûn, humans are known for their tenacity, creativity, and endless capacity for growth."
   },
-  "ikon": "/bg3/ikonlar/irklar/insan.png",
+  "ikon": "/bg3/ikonlar/ırklar/insan.png",
   "patchSürümü": "patch-8",
   "üstIrk": null,
   "hız": 9,
@@ -20,35 +20,38 @@
   "özellikler": [
     {
       "ad": {
-        "tr": "Çok Yönlü",
-        "en": "Versatile"
+        "tr": "İnsan Milis",
+        "en": "Civil Militia"
       },
       "açıklama": {
-        "tr": "Bir beceri yeterliliği ve kalkan yeterliliği kazanır.",
-        "en": "Gains one skill proficiency and shield proficiency."
-      }
+        "tr": "Mızraklarla, kargılarla, teberlerle ve sırıklı kılıçlarla Silah Yeterliliği; Hafif Zırhlarla ve Kalkanlarla Zırh Yeterliliği sahibisin.",
+        "en": "You have Weapon Proficiency with spears, pikes, halberds, and glaives, and Armour Proficiency with Light Armour and Shields."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "İnsanın Çok Yönlülüğü",
+        "en": "Human Versatility"
+      },
+      "açıklama": {
+        "tr": "Yeterli olacağın ekstra bir Yetenek seçersin. Taşıma kapasiten %25 kadar artar.",
+        "en": "Select an additional Skill to be Proficient in. Your carrying capacity is increased by a quarter."
+      },
+      "seviye": 1
     }
   ],
-  "koşullar": {
-    "tr": "Yok",
-    "en": "None"
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
   },
   "avantaj": {
-    "tr": [
-      "Fazladan beceri yeterliliği",
-      "Yüksek taşıma kapasitesi"
-    ],
-    "en": [
-      "Extra skill proficiency",
-      "High carrying capacity"
-    ]
+    "tr": [],
+    "en": []
   },
   "dezavantaj": {
-    "tr": [
-      "Karanlık görüşü yok"
-    ],
-    "en": [
-      "No darkvision"
-    ]
+    "tr": [],
+    "en": []
   }
 }

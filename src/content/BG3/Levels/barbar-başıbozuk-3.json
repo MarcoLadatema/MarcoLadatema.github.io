@@ -14,8 +14,34 @@
         "tr": "Kana susamışlığın hiddetini dönüştürerek daha güçlü kılar.",
         "en": "Your bloodthirst transforms your rage, making it stronger."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Çılgın Saldırı",
+        "en": "Frenzied Strike"
+      },
+      "açıklama": {
+        "tr": "Bonus aksiyon olarak elindeki silahla bir yakın dövüş saldırısı yaparsın.",
+        "en": "As a bonus action, make a melee attack with your equipped weapon."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Öfkeli Atış",
+        "en": "Enraged Throw"
+      },
+      "açıklama": {
+        "tr": "Bir nesneyi ya da yaratığı kaldırıp hedefe fırlatırsın. Hedefe fazladan hasar verirsin ve onu Düşürürsün.",
+        "en": "Pick up an item or creature and throw it at a target, dealing additional damage and knocking it Prone."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

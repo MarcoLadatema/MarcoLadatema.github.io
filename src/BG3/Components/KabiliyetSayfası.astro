@@ -1,0 +1,119 @@
+---
+import { getCollection } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { rehberAnaYolu, sınıfYolu } from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+
+/**
+ * Karakter yaratımının kabiliyet adımı.
+ *
+ * Puan alım kuralları oyunun veri dosyalarında yoktur, motor tarafındadır;
+ * bu yüzden metin olarak yazılır ve doğrulanmış olgudur. Sınıf başına
+ * önerilen dağıtım ise veridir: oyun sınıf seçildiğinde puanları o değerlere
+ * doldurur (karar 55).
+ */
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+}
+
+const { dil, kimlik } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const KABİLİYET_SIRASI = [
+  "güç",
+  "çeviklik",
+  "dayanıklılık",
+  "zeka",
+  "bilgelik",
+  "karizma",
+] as const;
+
+const sınıflar = (await getCollection("sınıflar")).sort(
+  (önceki, sonraki) => önceki.data.sıra - sonraki.data.sıra,
+);
+
+/** Sınıfın hangi kabiliyeti ana, hangisini büyü kabiliyeti olarak kullandığı. */
+function rolü(veri: (typeof sınıflar)[number]["data"], kabiliyet: string): string {
+  const roller = [];
+  if (veri.birincilKabiliyet.includes(kabiliyet)) roller.push(r.kabiliyetlerSayfası.ana);
+  if (veri.büyüKabiliyeti === kabiliyet) roller.push(r.kabiliyetlerSayfası.büyü);
+  return roller.join(" · ");
+}
+---
+
+<RehberDüzeni
+  başlık={`${r.kabiliyetlerSayfası.başlık} — ${r.bg3.başlık}`}
+  dil={dil}
+  konum={{ tür: "kabiliyetler", kimlik }}
+  açıklama={r.kabiliyetlerSayfası.giriş}
+>
+  <a class="rehber-üst-bağlantı" href={rehberAnaYolu(dil, kimlik)}>
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {r.bg3.başlık}
+  </a>
+
+  <h1>{r.kabiliyetlerSayfası.başlık}</h1>
+  <p class="rehber-giriş">{r.kabiliyetlerSayfası.giriş}</p>
+
+  <section class="alt-kayıt-bölümü">
+    <h2>{r.kabiliyetlerSayfası.puanAlımı}</h2>
+    <ul class="kural-listesi">
+      {r.kabiliyetlerSayfası.kurallar.map((kural: string) => <li>{kural}</li>)}
+    </ul>
+  </section>
+
+  <section class="alt-kayıt-bölümü">
+    <h2>{r.kabiliyetlerSayfası.önerilenDağıtım}</h2>
+    <p class="rehber-giriş">{r.kabiliyetlerSayfası.dağıtımNotu}</p>
+
+    <div class="ilerleme-kaydırma">
+      <table class="ilerleme-tablosu">
+        <thead>
+          <tr>
+            <th scope="col">{r.sınıflar.başlık}</th>
+            {KABİLİYET_SIRASI.map((kabiliyet) => (
+              <th scope="col">{r.kabiliyetler[kabiliyet]}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {
+            sınıflar.map((sınıf) => (
+              <tr>
+                <th scope="row">
+                  <a
+                    href={sınıfYolu(dil, kimlik, {
+                      kimlik: sınıf.id,
+                      adresParçası: sınıf.data.adresParçası,
+                    })}
+                  >
+                    {sınıf.data.ad[dil]}
+                  </a>
+                </th>
+                {KABİLİYET_SIRASI.map((kabiliyet) => (
+                  <td class="kabiliyet-hücresi">
+                    {sınıf.data.önerilenDağıtım === null ? (
+                      <span class="ilerleme-boş">{r.ilerleme.boş}</span>
+                    ) : (
+                      <>
+                        <span class="kabiliyet-değer">
+                          {sınıf.data.önerilenDağıtım[kabiliyet]}
+                        </span>
+                        {rolü(sınıf.data, kabiliyet) !== "" && (
+                          <span class="kabiliyet-rol">{rolü(sınıf.data, kabiliyet)}</span>
+                        )}
+                      </>
+                    )}
+                  </td>
+                ))}
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+  </section>
+</RehberDüzeni>

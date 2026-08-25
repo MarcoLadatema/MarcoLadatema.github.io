@@ -4,6 +4,20 @@
   "sınıf": "kolcu",
   "altSınıf": "kolcu-gölge-gezer",
   "seviye": 5,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Sis Sıçraması",
+        "en": "Misty Step"
+      },
+      "açıklama": {
+        "tr": "Siyah bir sisle çevrelenerek, görebildiğin boş bir alana ışınlanırsın.",
+        "en": "Surrounded by silver mist, you teleport to an unoccupied space you can see."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

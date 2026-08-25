@@ -1,0 +1,563 @@
+{
+  "ad": {
+    "tr": "Mürit",
+    "en": "Acolyte"
+  },
+  "adresParçası": {
+    "tr": "mürit",
+    "en": "acolyte"
+  },
+  "özet": {
+    "tr": "Hayatını bir tapınağa hizmet ederek, kutsal ayinleri öğrenerek ve tapındığın tanrıya veya tanrılara adaklar sunarak geçirdin. Tanrılara hizmet etmek ve kutsal işlerini keşfetmek seni yüceliğe götürür.",
+    "en": "You have spent your life in service to a temple, learning sacred rites and providing sacrifices to the god or gods you worship. Serving the gods and discovering their sacred works will guide you to greatness."
+  },
+  "ikon": "/bg3/ikonlar/geçmişler/mürit.png",
+  "patchSürümü": "patch-8",
+  "yetenekYeterlilikleri": [
+    "sezgi",
+    "din"
+  ],
+  "ilhamHedefleri": [
+    {
+      "ad": {
+        "tr": "Kader Beklemek Zorunda",
+        "en": "Fate Must Wait"
+      },
+      "açıklama": {
+        "tr": "Partindeki birisini dirilt.",
+        "en": "Resurrect anyone in your party."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Tamamlanmamış Kehanet",
+        "en": "Divinity Undone"
+      },
+      "açıklama": {
+        "tr": "Ölü Tanrılar Kitabı'nı aç ve oku.",
+        "en": "Unlock and read the Book of Dead Gods."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Ağaçata'nın Kederi",
+        "en": "Treefather's Sorrow"
+      },
+      "açıklama": {
+        "tr": "Koruya Silvanus'un lanetini sal.",
+        "en": "Unleash Silvanus' curse upon the grove."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Gümüş Armağan",
+        "en": "Her Gift of Silver"
+      },
+      "açıklama": {
+        "tr": "Dua ederek Selûne'nin kayıp hazinesini elde et.",
+        "en": "Recover Selûne's lost treasure through prayer."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Kâfir'i Kurtarmak",
+        "en": "Saving the Heretic"
+      },
+      "açıklama": {
+        "tr": "Mağlubiyet hakkında bilgi edin ve onun rahibini güvenli bir şekilde özgür bırak.",
+        "en": "Learn about Maglubiyet and safely free his priest."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Merhametsiz Öpücük",
+        "en": "A Kiss Without Mercy"
+      },
+      "açıklama": {
+        "tr": "Abdirak memnun olana dek Loviatar'ın ayinine katlan.",
+        "en": "Endure the ritual of Loviatar until Abdirak is pleased."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Silvanus'un Yalnızlığı",
+        "en": "Silvanus' Solitude"
+      },
+      "açıklama": {
+        "tr": "Koruyu dünyanın geri kalanına kapatan ayine şahitlik et.",
+        "en": "Witness the ritual that seals off the grove from the world."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Adalet Her Şeyden Üstündür",
+        "en": "Justice Sees All"
+      },
+      "açıklama": {
+        "tr": "Anders'in neden Tyr'a ihanet ettiğini keşfet.",
+        "en": "Discover why Anders betrayed Tyr."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Ayı Parçala",
+        "en": "Shatter the Moon"
+      },
+      "açıklama": {
+        "tr": "Karanlıkaltı kalesindeki Selûne korumasını yok et.",
+        "en": "Destroy Selûne's protection over the Underdark fort."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Birleşik Ruh",
+        "en": "A Unified Spirit"
+      },
+      "açıklama": {
+        "tr": "Waukeen Hanı'nda Alazlı Yumruk ile dua et.",
+        "en": "Pray with the Flaming Fists at Waukeen's Rest."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Dengeyi Bozmak",
+        "en": "Tipping the Scales"
+      },
+      "açıklama": {
+        "tr": "Kuo-Toa halkının sana tapınmalarını sağla.",
+        "en": "Earn the worship of the kuo-toa."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Karanlık Dansçının Son Ayini",
+        "en": "Last Rites of the Dark Dancer"
+      },
+      "açıklama": {
+        "tr": "Eilistraee'nin keder ayinini tamamla ve onun kutsal kılıcını elde et.",
+        "en": "Complete Eilistraee's ritual of sorrow and obtain her blessed blade."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "İblis-Ağı Çukurları Müritleri",
+        "en": "Acolytes of the Demonweb Pits"
+      },
+      "açıklama": {
+        "tr": "Zalimocak'taki örümcekleri, Lolth'a sadık kalmaya ikna et.",
+        "en": "Persuade the spiders in Grymforge to remain faithful to Lolth."
+      },
+      "act": "act1",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Aydokumacının Duası",
+        "en": "Moonweaver's Prayer"
+      },
+      "açıklama": {
+        "tr": "Son Işık'ı korumaya devam etmek için Isobel'in Ayini'ne tanık ol.",
+        "en": "Witness Isobel's ritual to keep up the protection of Last Light."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Bana Dokunmayan Yılan Bin Yaşasın",
+        "en": "Let Sleeping Dogs Lie"
+      },
+      "açıklama": {
+        "tr": "Unutulan'ı görevini yapmaktan alıkoy.",
+        "en": "Prevent He Who Was from completing his task."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Hortlak Azapta Gerek",
+        "en": "No Rest for the Wicked"
+      },
+      "açıklama": {
+        "tr": "Unutulan'a görevinde yardımcı ol.",
+        "en": "Assist He Who Was in his task."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Trajik Sevda",
+        "en": "Tragic Love"
+      },
+      "açıklama": {
+        "tr": "Jonas'ın cenazesine tanık ol.",
+        "en": "Witness Yonas' funeral."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Çalışıp Geldim",
+        "en": "Did My Homework"
+      },
+      "açıklama": {
+        "tr": "Shar doktrinini Cerraha oku.",
+        "en": "Recite Shar's dogma to the surgeon."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Karanlığı Bileme",
+        "en": "Honing the Darkness"
+      },
+      "açıklama": {
+        "tr": "Lanetli kasabanın ortasında Shar'ın tüm sınavlarını geç.",
+        "en": "Pass all of Shar's tests in the middle of the cursed town."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Kutsanmış Ebediyet Uykusu",
+        "en": "Blessed's Final Rest"
+      },
+      "açıklama": {
+        "tr": "Aasimarın günlüğünü bul.",
+        "en": "Find the aasimar's journal."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Üçün Biri",
+        "en": "A Piece of Three"
+      },
+      "açıklama": {
+        "tr": "Ketheric'in bağlılıklarını birleştir.",
+        "en": "Piece together Ketheric's allegiances."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Cerimonia Alārum",
+        "en": "Cerimonia Alārum"
+      },
+      "açıklama": {
+        "tr": "Gece Şarkısı'nı Serbest Bırak.",
+        "en": "Release Nightsong."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Cerimonia Compedum",
+        "en": "Cerimonia Compedum"
+      },
+      "açıklama": {
+        "tr": "Gece Şarkısı'nı Ketheric'e kendin götürmek için ayini yap.",
+        "en": "Execute the ritual to bring Nightsong to Ketheric yourself."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Çanların Çaldığı Kişiler",
+        "en": "Those for Whom the Bell Tolled"
+      },
+      "açıklama": {
+        "tr": "Balthazar'ın hortlaklarının hepsini öldür.",
+        "en": "Kill all of Balthazar's undead."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Onun İzinde",
+        "en": "In Her Footsteps"
+      },
+      "açıklama": {
+        "tr": "Shar'ın İmtihanı'ndaki tüm Shar sınavlarını çöz",
+        "en": "Solve each of Shar's trials in the Gauntlet of Shar."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Tek Kurtulan",
+        "en": "Sole Survivor"
+      },
+      "açıklama": {
+        "tr": "Shar'ın İmtihanı'ndaki sayısız farenin ardındaki gerçeği keşfet.",
+        "en": "Discover the truth behind the numerous rats in the Gauntlet of Shar."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Çoğunluğun İhtiyacı",
+        "en": "Needs of the Many"
+      },
+      "açıklama": {
+        "tr": "Tüccarı, mültecilerin evlerinde kalmasına izin vermeye ikna et.",
+        "en": "Persuade the merchant to let the refugee squatters stay in his home."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Ruhun Gıdası",
+        "en": "Food for the Soul"
+      },
+      "açıklama": {
+        "tr": "Bağış sandığına uzun dinlenme değerinde yiyecek bağışla.",
+        "en": "Donate a Long Rest's worth of food to the donation chest."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Sadakat Sınavı",
+        "en": "A Test of Faithfulness"
+      },
+      "açıklama": {
+        "tr": "Sevgi Ustası'ndan bağını sınamasını iste.",
+        "en": "Ask the Master of Love to test your bond."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Salyalı'nın Parçalanması",
+        "en": "The Dismemberment of Dribbles"
+      },
+      "açıklama": {
+        "tr": "Salyalı'nın vücudunun tüm parçalarını bulup Lucretious'a götür.",
+        "en": "Find all the pieces of Dribbles' body and return them to Lucretious."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Sharess'in Dünyevi Ayinleri",
+        "en": "Carnal Rituals of Sharess"
+      },
+      "açıklama": {
+        "tr": "Sharess'in Öpücüğü'nün sağladığı... Iı... Pazarlık yapılabilir sevgiye dâhil ol.",
+        "en": "Take part in the... erm... negotiable affection provided in Sharess' Caress."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Yanmış Kapalı Bir Kalp",
+        "en": "A Scorned Closed Heart"
+      },
+      "açıklama": {
+        "tr": "Açık fikirli pederin tarafını tut.",
+        "en": "Side with the open-minded priest."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Yaralı ve Açık Kalp",
+        "en": "A Wounded Open Heart"
+      },
+      "açıklama": {
+        "tr": "Eski kafalı pederin tarafını tut.",
+        "en": "Side with the close-minded priest."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Bane'in Elini Sıkmak",
+        "en": "Shaking Bane's Hand"
+      },
+      "açıklama": {
+        "tr": "Gortash'le ittifakı kabul et.",
+        "en": "Agree to an alliance with Gortash."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Bhall ile Sırıtmak",
+        "en": "Grinning with Bhaal"
+      },
+      "açıklama": {
+        "tr": "Orin'le ittifakı kabul et.",
+        "en": "Agree to an alliance with Orin."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Çocuk Koruma Hizmetleri",
+        "en": "Child Protection Agents"
+      },
+      "açıklama": {
+        "tr": "Lora'nın kızı Vanra'yı bul ve kurtar.",
+        "en": "Find and rescue Lora's daughter, Vanra."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Dalgalara Adak",
+        "en": "Offerings to the Waves"
+      },
+      "açıklama": {
+        "tr": "Ölü dalgakulu için adak sun.",
+        "en": "Make an offering for the dead waveservant."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Ölülerden Kalanlar",
+        "en": "What Remains of the Dead"
+      },
+      "açıklama": {
+        "tr": "Nina'yı kabule veya kahramanlığa götür.",
+        "en": "Guide Nina to acceptance or prowess."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Sıra Dışı Zamanlarda Sıradan Uygulamalar",
+        "en": "Ordinary Practises in Extraordinary Times"
+      },
+      "açıklama": {
+        "tr": "Fırtınakıyısı Sığınağı'nda bir tanrıya uygun adaklar sun.",
+        "en": "Offer appropriate offerings to a deity in the Stormshore Tabernacle."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Gerçek Şeytan Çıkarma",
+        "en": "True Exorcism"
+      },
+      "açıklama": {
+        "tr": "Hakiki Fesih Meşalesiyle Kerri'nin portresini yak ve Kerri'yi, Madde Düzlemi'nden kov.",
+        "en": "Burn Kerri's portrait with the Torch of Revocation and banish Kerri from the Material Plane."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Kan Liturjisi",
+        "en": "Liturgy of Blood"
+      },
+      "açıklama": {
+        "tr": "Bhaal'ı kabul et ve Cinayet Jürisini tamamla.",
+        "en": "Embrace Bhaal and complete the Murder Tribunal."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Kan Tepkisi",
+        "en": "Revulsion of Blood"
+      },
+      "açıklama": {
+        "tr": "Cinayet Jürisi'nde Valeria'yı serbest bırak.",
+        "en": "Free Valeria during the Murder Tribunal."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Kayıp Ritüeli",
+        "en": "Rites of Loss"
+      },
+      "açıklama": {
+        "tr": "Kalbin Haritalandırılması'nı tamamla.",
+        "en": "Complete the Mapping of the Heart."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Unutulmuş, Kanatılmış, Koridorlar",
+        "en": "Forgotten, Bloodied, Halls"
+      },
+      "açıklama": {
+        "tr": "Bhaal Tapınağı'nı Keşfet.",
+        "en": "Discover the Temple of Bhaal."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

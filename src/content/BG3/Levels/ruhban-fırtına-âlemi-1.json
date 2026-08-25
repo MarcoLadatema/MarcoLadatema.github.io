@@ -14,8 +14,34 @@
         "tr": "Bir reaksiyon vererek saldırmakta olan bir yaratığa misilleme yapıp 2d8 Yıldırım hasarı ya da 2d8 Ses hasarı verirsin. Hedef başarılı bir Kurtarma Atışında bile yarı hasar alır.",
         "en": "As a reaction strike back at an attacking creature, dealing 2d8 Lightning damage or 2d8 Thunder damage. The target takes half damage on a successful Saving Throw."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Gök Gürültüsü Patlaması",
+        "en": "Thunderwave"
+      },
+      "açıklama": {
+        "tr": "Tüm yaratıkları ve nesneleri geri iten şiddetli bir ses dalgası açığa çıkarırsın.",
+        "en": "Release a wave of thunderous force that pushes away all creatures and objects."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Sis Bulutu",
+        "en": "Fog Cloud"
+      },
+      "açıklama": {
+        "tr": "Bulut, içindeki yaratıkları Kör Eder ve Tam Perdeler.",
+        "en": "The cloud Blinds and Heavily Obscures creatures within it."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

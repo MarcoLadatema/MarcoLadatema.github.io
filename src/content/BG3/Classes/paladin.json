@@ -14,7 +14,7 @@
   "ikon": "/bg3/ikonlar/sınıflar/paladin.png",
   "patchSürümü": "patch-8",
   "hitZarı": "d10",
-  "birincilYetenek": [
+  "birincilKabiliyet": [
     "güç"
   ],
   "kurtarmaYeterlilikleri": [
@@ -31,8 +31,16 @@
     "tr": "Basit Silahlar, Savaş Silahları",
     "en": "Simple Weapons, Martial Weapons"
   },
-  "büyüYeteneği": "karizma",
+  "büyüKabiliyeti": "karizma",
   "altSınıfSeviyesi": 1,
+  "önerilenDağıtım": {
+    "güç": 15,
+    "çeviklik": 12,
+    "dayanıklılık": 13,
+    "zeka": 8,
+    "bilgelik": 10,
+    "karizma": 14
+  },
   "sıra": 7,
   "avantaj": {
     "tr": [

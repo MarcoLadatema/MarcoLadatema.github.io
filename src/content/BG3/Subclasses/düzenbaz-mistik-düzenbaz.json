@@ -14,7 +14,7 @@
   "ikon": "/bg3/ikonlar/alt-sınıflar/düzenbaz-mistik-düzenbaz.png",
   "patchSürümü": "patch-8",
   "sınıf": "düzenbaz",
-  "büyüYeteneği": "zeka",
+  "büyüKabiliyeti": "zeka",
   "ilişkiler": [],
   "avantaj": {
     "tr": [],

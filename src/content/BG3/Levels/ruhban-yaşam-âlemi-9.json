@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-yaşam-âlemi",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Toplu Yaraları İyileştir",
+        "en": "Mass Cure Wounds"
+      },
+      "açıklama": {
+        "tr": "Seni ve yakındaki müttefiklerini iyileştiren sakinleştirici bir enerji mırıltısını serbest bırakırsın.",
+        "en": "Unleash a soothing hum of energy that heals you and nearby allies."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Güçlü Onarım",
+        "en": "Greater Restoration"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa dokunur ve onu herhangi bir Cezbedilmeden, Taşlaştırmadan Sersemlemeden ya da lanetten arındırırsın.",
+        "en": "Touch a creature and negate any Charm, Petrification, Stun, or curse afflicting it."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

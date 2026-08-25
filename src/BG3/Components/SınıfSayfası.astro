@@ -27,12 +27,12 @@ const altSınıflar = (await getCollection("altSınıflar"))
 const künye = [
   { etiket: r.sınıflar.hitZarı, değer: veri.hitZarı },
   {
-    etiket: r.sınıflar.birincilYetenek,
-    değer: veri.birincilYetenek.map((yetenek) => r.yetenekler[yetenek]).join(", "),
+    etiket: r.sınıflar.birincilKabiliyet,
+    değer: veri.birincilKabiliyet.map((kabiliyet) => r.kabiliyetler[kabiliyet]).join(", "),
   },
   {
     etiket: r.sınıflar.kurtarma,
-    değer: veri.kurtarmaYeterlilikleri.map((yetenek) => r.yetenekler[yetenek]).join(", "),
+    değer: veri.kurtarmaYeterlilikleri.map((kabiliyet) => r.kabiliyetler[kabiliyet]).join(", "),
   },
   {
     etiket: r.sınıflar.zırh,
@@ -40,12 +40,12 @@ const künye = [
   },
   { etiket: r.sınıflar.silah, değer: veri.silahYeterlilikleri[dil] },
   {
-    etiket: r.sınıflar.büyüYeteneği,
+    etiket: r.sınıflar.büyüKabiliyeti,
     // "Büyü yapmaz" tek başına yanıltıcı: Mistik Şövalye ve Mistik Düzenbaz
     // büyü yapmayan sınıflara büyü kazandırır.
-    değer: veri.büyüYeteneği
-      ? r.yetenekler[veri.büyüYeteneği]
-      : altSınıflar.some((aday) => aday.data.büyüYeteneği !== null)
+    değer: veri.büyüKabiliyeti
+      ? r.kabiliyetler[veri.büyüKabiliyeti]
+      : altSınıflar.some((aday) => aday.data.büyüKabiliyeti !== null)
         ? r.sınıflar.büyüYokAltSınıfVar
         : r.sınıflar.büyüYok,
   },
@@ -88,20 +88,20 @@ const künye = [
 
   {
     altSınıflar.length > 0 && (
-      <section class="alt-sınıf-bölümü">
+      <section class="alt-kayıt-bölümü">
         <h2>{r.sınıflar.altSınıflar}</h2>
-        <ul class="sınıf-kılavuzu">
+        <ul class="kart-kılavuzu">
           {altSınıflar.map((altSınıf) => (
             <li>
               <a
-                class="sınıf-kartı"
+                class="içerik-kartı"
                 href={altSınıfYolu(dil, kimlik, sınıf, {
                   kimlik: altSınıf.id,
                   adresParçası: altSınıf.data.adresParçası,
                 })}
               >
-                <span class="sınıf-kartı-ad">{altSınıf.data.ad[dil]}</span>
-                <span class="sınıf-kartı-özet">{altSınıf.data.özet[dil]}</span>
+                <span class="içerik-kartı-ad">{altSınıf.data.ad[dil]}</span>
+                <span class="içerik-kartı-özet">{altSınıf.data.özet[dil]}</span>
               </a>
             </li>
           ))}
@@ -112,6 +112,7 @@ const künye = [
 
   <SeviyeTablosu
     dil={dil}
+    rehberKimliği={kimlik}
     sınıfKimliği={sınıf.kimlik}
     altSınıfSeviyesi={veri.altSınıfSeviyesi}
   />

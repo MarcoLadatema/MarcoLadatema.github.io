@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Tyr",
+    "en": "Tyr"
+  },
+  "adresParçası": {
+    "tr": "tyr",
+    "en": "tyr"
+  },
+  "özet": {
+    "tr": "Kör Tanrı, yasalara ve adalete hükmeder, takipçilerini yürekli işler yapmaya teşvik eder ve durmaksızın yeminlerini yerine getirip getirmediklerini takip eder.",
+    "en": "The Blind God rules over law and justice, encouraging valiant acts from his followers and relentlessly pursuing oathbreakers."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/tyr.png",
+  "patchSürümü": "patch-8"
+}

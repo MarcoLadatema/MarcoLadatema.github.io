@@ -7,5 +7,14 @@
   "kazanımlar": [],
   "büyüYuvaları": [
     3
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Mistik Toparlanma Kullanımı",
+        "en": "Arcane Recovery Charge"
+      },
+      "toplam": 1
+    }
   ]
 }

@@ -1,0 +1,563 @@
+{
+  "ad": {
+    "tr": "Yabancı",
+    "en": "Outlander"
+  },
+  "adresParçası": {
+    "tr": "yabancı",
+    "en": "outlander"
+  },
+  "özet": {
+    "tr": "Medeniyetin konforundan çok uzakta, yabanda büyüdün ve hayatta kalmayı öğrendin. Yabanın alışılmadık tehlikelerinden kurtulmak hünerlerini ve anlayışını geliştirir.",
+    "en": "You grew up in the wilds, learning to survive far from the comforts of civilisation. Surviving unusual hazards of the wild will enhance your prowess and understanding."
+  },
+  "ikon": "/bg3/ikonlar/geçmişler/yabancı.png",
+  "patchSürümü": "patch-8",
+  "yetenekYeterlilikleri": [
+    "atletizm",
+    "hayatta-kalma"
+  ],
+  "ilhamHedefleri": [
+    {
+      "ad": {
+        "tr": "Eli Uzun",
+        "en": "Sticky Fingers"
+      },
+      "açıklama": {
+        "tr": "Örümcek boşluğundaki keseyi al.",
+        "en": "Secure the pouch from the spider crevice."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Bir Annenin Hiddeti",
+        "en": "A Mother's Fury"
+      },
+      "açıklama": {
+        "tr": "Anne Puhuayı'ya karşı galip gel.",
+        "en": "Triumph over the mother Owlbear."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Yavru Terbiyecisi",
+        "en": "Cub Tamer"
+      },
+      "açıklama": {
+        "tr": "Puhuayı yavrusunu başarıyla evcilleştir.",
+        "en": "Successfully tame the owlbear cub."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Abyss'den Atlayan",
+        "en": "Abyss Jumper"
+      },
+      "açıklama": {
+        "tr": "Karanlıkaltı'na dipsiz kuyuyu kullanarak gir.",
+        "en": "Enter the Underdark through the bottomless well."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Asil Bir Gayret",
+        "en": "A Noble Endeavour"
+      },
+      "açıklama": {
+        "tr": "Bir Asilsap'ı etkili bir şekilde kullan.",
+        "en": "Effectively use a noblestalk mushroom."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Fol",
+        "en": "Nest Egg"
+      },
+      "açıklama": {
+        "tr": "Leşçıyan yuvasından bir eşya al.",
+        "en": "Take an item from the Carrion Crawler nest."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Havalara Uçmak",
+        "en": "Walking on Air"
+      },
+      "açıklama": {
+        "tr": "Başarıyla bir mantar çemberini kullan.",
+        "en": "Successfully use a fairy ring."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Lanet Kırıcı",
+        "en": "Cursebreaker"
+      },
+      "açıklama": {
+        "tr": "Yeenoghu'nun lanetini keşfet ve sırtlanlarını yok et.",
+        "en": "Discover the curse of Yeenoghu and destroy his hyenas."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Mantar Meraklısı",
+        "en": "Mushroom Enthusiast"
+      },
+      "açıklama": {
+        "tr": "Her türden bir Karanlıkaltı mantarı yok et.",
+        "en": "Destroy each kind of hazardous Underdark mushroom."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Taş Kadar Sağlam",
+        "en": "Rock Steady"
+      },
+      "açıklama": {
+        "tr": "Haydutların yuvarlanan kaya tuzağından hayatta kal.",
+        "en": "Survive the bandits' rolling boulder trap."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Yabanın Gözleri",
+        "en": "Eyes of the Wild"
+      },
+      "açıklama": {
+        "tr": "Bataklığı kaplayan illüzyonun ötesindekileri gör.",
+        "en": "See past the illusion covering the swamp."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Zeki Guguk Kuşu",
+        "en": "Clever Cuckoo"
+      },
+      "açıklama": {
+        "tr": "Karanlıkaltı'ndaki dev kuş yuvasından çal.",
+        "en": "Steal from the giant bird's nest in the Underdark."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Lavdan Zemin",
+        "en": "The Floor Is Lava"
+      },
+      "açıklama": {
+        "tr": "Lav gölündeki Lav Elementali'ni yen.",
+        "en": "Defeat the Lava Elemental in the lava lake."
+      },
+      "act": "act1",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Çevreyi Kucaklamak",
+        "en": "Embracing the Environment"
+      },
+      "açıklama": {
+        "tr": "Gölgelanetinin iki raundunda hayatta kal.",
+        "en": "Survive two rounds of the shadow curse."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Çocuk Oyuncağı",
+        "en": "Child's Play"
+      },
+      "açıklama": {
+        "tr": "Gölge yaratıklarına fark edilmeden Oliver'ı saklambaçta yen.",
+        "en": "Beat Oliver at hide and seek without alerting the shadow creatures."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Karanlıkta Uyumak",
+        "en": "Sleeping in the Dark"
+      },
+      "açıklama": {
+        "tr": "Gölgelanetli Topraklarda bir uzun dinlenme yap.",
+        "en": "Take a full Long Rest in the Shadow-Cursed Lands."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Karşılıklı Saygı",
+        "en": "Mutual Respect"
+      },
+      "açıklama": {
+        "tr": "Iribaş Avcısı kediyle tanış.",
+        "en": "Meet the tadpole-hunting cat."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Daha Kötüsünü Gördüm",
+        "en": "I've Had Worse"
+      },
+      "açıklama": {
+        "tr": "Biracının karışımını başarılı şekilde iç ve olumsuz etkilerine dayan.",
+        "en": "Successfully drink and resist the negative effects of the brewer's concoction."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Derinlere Dalmak",
+        "en": "Delving into the Deep"
+      },
+      "açıklama": {
+        "tr": "Yer altı zindana git... Öyle ya da böyle.",
+        "en": "Enter the oubliette... for better or for worse."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Gölgeden Falan Korkmam",
+        "en": "I Ain't Afraid of No Shadows"
+      },
+      "açıklama": {
+        "tr": "Bir Ayfeneri kullanmadan Gölgelanetli Topraklar'dan geçip Son Işık'a ve Ay Doğumu'na var.",
+        "en": "Traverse through the Shadow-Cursed Lands to Last Light and Moonrise without using a Moonlantern."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Her Lanetli Taşın Altına Bakıldı",
+        "en": "No Cursed Stone Left Unturned"
+      },
+      "açıklama": {
+        "tr": "Gölgelanetli Topraklar'ın tüm önemli bölgelerini keşfet.",
+        "en": "Explore each key area of the Shadow-Cursed Lands."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Karanlıktaki Tümsekler",
+        "en": "Bumps in the Dark"
+      },
+      "açıklama": {
+        "tr": "Gölgelanetli Topraklar'daki üç dövüş karşılaşmasını yen.",
+        "en": "Conquer three combat encounters in the Shadow-Cursed Lands."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Koru Korucusunun Koruyucusu",
+        "en": "Grove Keeper's Keeper"
+      },
+      "açıklama": {
+        "tr": "Halsin toprağın ruhunu kurtarırken onun portalını koru.",
+        "en": "Protect Halsin's portal while he saves the spirit of the land."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Merdivenleri Hiç Sevmedim",
+        "en": "Never Liked Stairs"
+      },
+      "açıklama": {
+        "tr": "Ay Doğumu Kuleleri'ndeki yasaklı bir alana dışarıdan gir.",
+        "en": "Enter a restricted area in Moonrise Towers from the outside."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "En Az Geçilen Yol",
+        "en": "Path Least Followed"
+      },
+      "açıklama": {
+        "tr": "Shar'ın İmtihanı'nı Son Işık'a veya Ay Doğumu'na gitmeden tamamla.",
+        "en": "Complete the Gauntlet of Shar without going to Last Light or Moonrise."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Her Daim Karanlıktan Bir Adım Önde",
+        "en": "Always a Step Ahead of the Darkness"
+      },
+      "açıklama": {
+        "tr": "Gece Şarkısı'na gölgelanetinden etkilenmeden ulaş.",
+        "en": "Reach Nightsong without having been affected by the shadow curse."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Ticaret Yöntemleri",
+        "en": "Tools of the Trade"
+      },
+      "açıklama": {
+        "tr": "Orthon'un Arbaleti'ni ele geçir.",
+        "en": "Obtain the orthon's crossbow."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Tepeden Tırnağa",
+        "en": "From Head to Toe"
+      },
+      "açıklama": {
+        "tr": "Zihinyüzen kolonisinin tüm bölümlerini keşfet.",
+        "en": "Explore all sections of the mind flayer colony."
+      },
+      "act": "act2",
+      "tecrübePuanı": 95
+    },
+    {
+      "ad": {
+        "tr": "Dilini Kedi Mi Yuttu?",
+        "en": "Cat's Got Your Tongue?"
+      },
+      "açıklama": {
+        "tr": "Kayıp mektupları bul.",
+        "en": "Find the missing letters."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Kuş Asker",
+        "en": "Enlisted Avian"
+      },
+      "açıklama": {
+        "tr": "Kumandan Hafiftüy'le tanış.",
+        "en": "Meet Commander Lightfeather."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Törensel Veda",
+        "en": "Solemn Farewell"
+      },
+      "açıklama": {
+        "tr": "Gur cenazesine tanık ol.",
+        "en": "Witness the Gur funeral."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Yabanın Armağanları",
+        "en": "Gifts of the Wilds"
+      },
+      "açıklama": {
+        "tr": "Bağış olarak ham madde ver.",
+        "en": "Give raw goods as a donation."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Bir Yabancının Çocukları",
+        "en": "Children of an Outlander"
+      },
+      "açıklama": {
+        "tr": "Jaheira'yı ailesinin şehirde kalmasına izin vermeye ikna et.",
+        "en": "Convince Jaheira to let her family stay in the city."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Hayvanın Tabiatı",
+        "en": "Nature of the Beast"
+      },
+      "açıklama": {
+        "tr": "Githyanki yumurtasının başına gelenleri öğren.",
+        "en": "Discover the fate of the githyanki egg."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "İlkel İhtiyaçlar",
+        "en": "Primary Needs"
+      },
+      "açıklama": {
+        "tr": "Dilophosaurus'u evcilleştirerek sana karşı düşmanlığını bitir",
+        "en": "Tame the dilophosaurus, making it non-hostile towards you."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Kapının Altında",
+        "en": "Beneath the Gate"
+      },
+      "açıklama": {
+        "tr": "Mahzenaltı'na gir.",
+        "en": "Enter the Undercellar."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Korkunç Av",
+        "en": "Macabre Hunt"
+      },
+      "açıklama": {
+        "tr": "Salyalı'nın vücudunun tüm parçalarını bulup Lucretious'a götür.",
+        "en": "Find all the pieces of Dribbles' body and return them to Lucretious."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Sonunda Sıcak Bir Yiyecek",
+        "en": "For Once, a Warm Meal"
+      },
+      "açıklama": {
+        "tr": "Elfşarkısı Meyhanesi'nde oda ve yiyecek al.",
+        "en": "Obtain room and board at the Elfsong Tavern."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Şehir Ormanı",
+        "en": "Urban Jungle"
+      },
+      "açıklama": {
+        "tr": "Parktaki Bhaal müridi pususundan sağ çık.",
+        "en": "Survive the Bhaalist ambush at the park."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Yabani Olmak",
+        "en": "Running Wild"
+      },
+      "açıklama": {
+        "tr": "Kapatılmış tüm sirk hayvanlarını serbest bırak.",
+        "en": "Release all the imprisoned circus beasts."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Aşağıdaki Derinliklere",
+        "en": "Down to the Depths Below"
+      },
+      "açıklama": {
+        "tr": "Demir Taht'a Gir.",
+        "en": "Enter the Iron Throne."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Geci Yapısal Arıza",
+        "en": "Catastrophic Structural Failure"
+      },
+      "açıklama": {
+        "tr": "Çelik Devriye Dökümhanesi'ni patlat.",
+        "en": "Blow up the Steel Watch Foundry."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Kötülüğün Yüzü",
+        "en": "The Face of Evil"
+      },
+      "açıklama": {
+        "tr": "Bhaal Tapınağı'na ulaş.",
+        "en": "Reach the Temple of Bhaal."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Ufuk Yürüyücü",
+        "en": "Horizon Walker"
+      },
+      "açıklama": {
+        "tr": "Umut Evi portalında geç.",
+        "en": "Travel through the House of Hope portal."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -4,6 +4,20 @@
   "sınıf": "keşiş",
   "altSınıf": "keşiş-ayyaş-ustanın-ekolü",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Ayıltan Farkındalık",
+        "en": "Sobering Realisation"
+      },
+      "açıklama": {
+        "tr": "Sarhoş bir hedefe vurup ekstra Psişik hasar vererek ayıltırsın. Başarılı bir vuruşta keşiş aynı zamanda Partinin Yaşamını kaybeder.",
+        "en": "Hit a Drunk target and sober them up by dealing bonus Psychic damage. On a successful hit, the monk also loses Life of the Party."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

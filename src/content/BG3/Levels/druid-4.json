@@ -14,7 +14,33 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Rehberlik",
+          "en": "Guidance"
+        },
+        {
+          "tr": "Asit Püskürt",
+          "en": "Poison Spray"
+        },
+        {
+          "tr": "Alev Yarat",
+          "en": "Produce Flame"
+        },
+        {
+          "tr": "Direnç",
+          "en": "Resistance"
+        },
+        {
+          "tr": "Şilelag",
+          "en": "Shillelagh"
+        },
+        {
+          "tr": "Dikenli Kamçı",
+          "en": "Thorn Whip"
+        }
+      ]
     },
     {
       "ad": {
@@ -25,11 +51,13 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yetenek-puanı"
+      "tür": "marifet",
+      "seçenekler": []
     }
   ],
   "büyüYuvaları": [
     4,
     3
-  ]
+  ],
+  "kaynaklar": null
 }

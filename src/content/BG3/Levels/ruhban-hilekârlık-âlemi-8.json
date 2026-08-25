@@ -4,6 +4,20 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-hilekârlık-âlemi",
   "seviye": 8,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İlahi Darbe: Zehir",
+        "en": "Divine Strike: Poison"
+      },
+      "açıklama": {
+        "tr": "Her tur bir kez, yakın dövüş saldırısı yaptığında silahının Yakın Dövüş Silahı hasarı'na ek olarak 1d8 Zehir hasarı verirsin.",
+        "en": "Once per turn deal 1d8 Poison damage in addition to your weapon's Melee Weapon damage when you make a melee attack."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

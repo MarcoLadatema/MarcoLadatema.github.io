@@ -14,8 +14,10 @@
         "tr": "Kaotik büyünün yanında büyü yapan düşmanların Yabani Büyü Taşkını yaşayabilir.",
         "en": "Foes may suffer a Wild Magic Surge while casting spells near your fluctuating magic."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

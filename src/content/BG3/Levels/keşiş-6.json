@@ -14,7 +14,8 @@
         "tr": "Zırh ya da kalkan kullanmıyorken hareket hızın 4.5 m artar.",
         "en": "Your movement speed increases by 4.5 m while you are not wearing armour or using a shield."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,18 @@
         "tr": "Silahsız saldırıların, düşmanlarının büyülü olmayan hasara karşı Dirençli ya da Bağışıklı olmaları durumunu aşmak amacıyla büyülü sayılır.",
         "en": "Your unarmed attacks count as magical for the purpose of overcoming enemies' Resistance and Immunity to non-magical damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Ki Puanları",
+        "en": "Ki Point(s)"
+      },
+      "toplam": 7
+    }
+  ]
 }

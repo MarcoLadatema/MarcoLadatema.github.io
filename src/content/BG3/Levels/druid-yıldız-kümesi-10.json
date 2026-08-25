@@ -14,8 +14,44 @@
         "tr": "Yıldızlı Formların gelişti. Okçu'nun hasarı ve Kadeh'in şifası 1z8 kadar arttı ve Ejderha 6 m hızında süzülüp Uçma yeteneği kazandı.",
         "en": "Your Starry Forms are improved. The Archer's damage and the Chalice's healing are each increased by 1d8, and the Dragon gains the ability to hover and to Fly at a movement speed of 6 m."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Dilophosaurus",
+        "en": "Wild Shape: Dilophosaurus"
+      },
+      "açıklama": {
+        "tr": "Aşındırıcı Tükürüğü ile bir hedefin Zırh Sınıfını azaltan bir dilophosaurus şeklini alırsın.",
+        "en": "Take the shape of a dilophosaurus whose Corrosive Spit can dissolve a target's Armour Class."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    },
+    {
+      "ad": {
+        "tr": "Yıldız Haritası",
+        "en": "Star Map"
+      },
+      "toplam": 4
+    },
+    {
+      "ad": {
+        "tr": "Kozmik Alamet",
+        "en": "Cosmic Omen"
+      },
+      "toplam": 4
+    }
+  ]
 }

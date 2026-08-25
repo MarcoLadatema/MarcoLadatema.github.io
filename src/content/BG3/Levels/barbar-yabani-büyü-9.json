@@ -4,6 +4,20 @@
   "sınıf": "barbar",
   "altSınıf": "barbar-yabani-büyü",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Destekleyici Büyü: 3. Seviye Büyü Hanesi",
+        "en": "Bolstering Magic: Level 3 Spell Slot"
+      },
+      "açıklama": {
+        "tr": "Sen veya bir müttefikin bir 3 Seviye Büyü Hanesi kazanırsınız.",
+        "en": "You or an ally recover a Level 3 spell slot."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

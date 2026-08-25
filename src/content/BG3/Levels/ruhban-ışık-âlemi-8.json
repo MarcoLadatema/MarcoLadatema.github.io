@@ -14,8 +14,10 @@
         "tr": "Tanrın sana daha yoğun bir güç bahşeder. Ruhban bazbüyülerinle verdiğin hasara İrfan Etkenini ekleyebilirsin.",
         "en": "Your god grants you even more intense power. You can add your Wisdom Modifier to the damage you deal with Cleric cantrips."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

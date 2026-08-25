@@ -5,5 +5,21 @@
   "altSınıf": "druid-toprak-kümesi",
   "seviye": 11,
   "kazanımlar": [],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Doğal Toparlanma Kullanımı",
+        "en": "Natural Recovery Charge"
+      },
+      "toplam": 6
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    }
+  ]
 }

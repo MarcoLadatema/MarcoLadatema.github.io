@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Orman Gnomu",
+    "en": "Forest Gnome"
+  },
+  "adresParçası": {
+    "tr": "orman-gnomu",
+    "en": "forest-gnome"
+  },
+  "özet": {
+    "tr": "Kuzenlerinden bile daha küçük olan ve çok daha münzevi bir yaşam hayatı benimseyen orman gnomlarına Faerûn'da ender rastlanır. Uzak, pastoral korularında büyü sanatları ve zanaatkârlıkla uğraşırlar.",
+    "en": "Even smaller than their cousins and twice as reclusive, forest gnomes are a rare sight in Faerûn. They master magic and craftsmanship in their distant, idyllic groves."
+  },
+  "ikon": "/bg3/ikonlar/alt-ırklar/gnom-orman-gnomu.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": "gnom",
+  "hız": 7.5,
+  "boyut": "küçük",
+  "karanlıkGörüş": 12,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Karagörü",
+        "en": "Darkvision"
+      },
+      "açıklama": {
+        "tr": "Karanlıkta 12 m uzaklığa kadar görebilirsin.",
+        "en": "You can see in the dark up to 12 m."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Hayvanlarla Konuş",
+        "en": "Speak with Animals"
+      },
+      "açıklama": {
+        "tr": "Hayvanları anlama ve onlarla iletişim kurma yeteneği kazanırsın.",
+        "en": "Gain the ability to comprehend and communicate with beasts."
+      },
+      "seviye": 1
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -14,8 +14,22 @@
         "tr": "İçinde, salıverilmeyi bekleyen büyülü bir enerji çalkalanıyor. bir Hiddet durumuna girdiğinde rastgele bir büyülü etki tetiklersin.",
         "en": "A magical energy roils inside of you, ready to erupt. When you enter a Rage, you trigger a random magical effect."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Büyü Farkındalığı",
+        "en": "Magic Awareness"
+      },
+      "açıklama": {
+        "tr": "Menzil içindeki herkes Yeterlilik Bonusunu büyülere karşı attığı Kurtarma Zarlarına ekler.",
+        "en": "Anyone within range adds their Proficiency Bonus to Saving Throws against spells."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

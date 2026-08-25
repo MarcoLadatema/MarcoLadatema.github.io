@@ -4,6 +4,20 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-kadimler-düsturu",
   "seviye": 7,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Muhafaza Aurası",
+        "en": "Aura of Warding"
+      },
+      "açıklama": {
+        "tr": "Sen ve yakınındaki müttefikler büyülerden yalnızca yarı hasar alırsınız. Bilinçsiz kalırsan aura kaybolur.",
+        "en": "You and any nearby allies take only half the damage from spells. The aura disappears if you fall Unconscious."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -29,6 +29,11 @@ const lisansSlugu: Record<Dil, string> = { tr: "lisans", en: "license" };
 
 /** İçerik bölümlerinin üst segmentleri; dile göre ayrışır (karar 7). */
 const sınıflarSlugu: Record<Dil, string> = { tr: "sınıflar", en: "classes" };
+const ırklarSlugu: Record<Dil, string> = { tr: "ırklar", en: "races" };
+const geçmişlerSlugu: Record<Dil, string> = { tr: "geçmişler", en: "backgrounds" };
+const marifetlerSlugu: Record<Dil, string> = { tr: "marifetler", en: "feats" };
+const tanrılarSlugu: Record<Dil, string> = { tr: "tanrılar", en: "deities" };
+const kabiliyetlerSlugu: Record<Dil, string> = { tr: "kabiliyetler", en: "abilities" };
 
 const diller: Dil[] = ["tr", "en"];
 
@@ -57,7 +62,27 @@ export type RehberKonumu =
       kimlik: string;
       sınıf: KayıtAdresi;
       altSınıf: KayıtAdresi;
-    };
+    }
+  | { tür: "ırkListesi"; kimlik: string }
+  /**
+   * Irklar sınıflardan farklı olarak ikiden derin yuvalanır: Astarion'un
+   * vampir ırkı Yüce Elf'in çocuğudur, o da Elf'in. Ayrıca gizli biçiminin
+   * görünen adı Yüce Elf'inkiyle birebir aynıdır — düz veya iki seviyeli bir
+   * adres yapısında ikisi aynı adrese düşer. Bu yüzden konum tek bir kayıt
+   * değil kökten yaprağa **zincir** taşır ve her derinlik aynı kuralla çözülür.
+   */
+  | { tür: "ırk"; kimlik: string; zincir: KayıtAdresi[] }
+  | { tür: "geçmişListesi"; kimlik: string }
+  | { tür: "geçmiş"; kimlik: string; geçmiş: KayıtAdresi }
+  | { tür: "marifetListesi"; kimlik: string }
+  | { tür: "marifet"; kimlik: string; marifet: KayıtAdresi }
+  /*
+   * Tanrılar ve kabiliyetler yalnızca liste sayfasıdır; kayıt başına detay
+   * sayfası açılmaz. Tanrı kaydı ad ve açıklamadan ibarettir, kabiliyet ise
+   * bir kayıt kümesi değil tek bir yaratım adımıdır (karar 55).
+   */
+  | { tür: "tanrıListesi"; kimlik: string }
+  | { tür: "kabiliyetler"; kimlik: string };
 
 export function rehberlerSlugu(dil: Dil): string {
   return rehberlerSegmenti[dil];
@@ -100,6 +125,40 @@ export function altSınıfYolu(
   return `${sınıfYolu(dil, kimlik, sınıf)}/${altSınıf.adresParçası[dil]}`;
 }
 
+export function ırkListesiYolu(dil: Dil, kimlik: string): string {
+  return `${rehberAnaYolu(dil, kimlik)}/${ırklarSlugu[dil]}`;
+}
+
+/** Zincir kökten yaprağa sıralıdır; her halka bir adres segmentine karşılık gelir. */
+export function ırkYolu(dil: Dil, kimlik: string, zincir: KayıtAdresi[]): string {
+  const parçalar = zincir.map((halka) => halka.adresParçası[dil]).join("/");
+  return `${ırkListesiYolu(dil, kimlik)}/${parçalar}`;
+}
+
+export function geçmişListesiYolu(dil: Dil, kimlik: string): string {
+  return `${rehberAnaYolu(dil, kimlik)}/${geçmişlerSlugu[dil]}`;
+}
+
+export function geçmişYolu(dil: Dil, kimlik: string, geçmiş: KayıtAdresi): string {
+  return `${geçmişListesiYolu(dil, kimlik)}/${geçmiş.adresParçası[dil]}`;
+}
+
+export function tanrıListesiYolu(dil: Dil, kimlik: string): string {
+  return `${rehberAnaYolu(dil, kimlik)}/${tanrılarSlugu[dil]}`;
+}
+
+export function kabiliyetlerYolu(dil: Dil, kimlik: string): string {
+  return `${rehberAnaYolu(dil, kimlik)}/${kabiliyetlerSlugu[dil]}`;
+}
+
+export function marifetListesiYolu(dil: Dil, kimlik: string): string {
+  return `${rehberAnaYolu(dil, kimlik)}/${marifetlerSlugu[dil]}`;
+}
+
+export function marifetYolu(dil: Dil, kimlik: string, marifet: KayıtAdresi): string {
+  return `${marifetListesiYolu(dil, kimlik)}/${marifet.adresParçası[dil]}`;
+}
+
 /** Bir konumun verilen dildeki adresi. Dil değiştirme bu fonksiyondan geçer. */
 export function rehberKonumYolu(dil: Dil, konum: RehberKonumu): string {
   switch (konum.tür) {
@@ -113,6 +172,22 @@ export function rehberKonumYolu(dil: Dil, konum: RehberKonumu): string {
       return sınıfYolu(dil, konum.kimlik, konum.sınıf);
     case "altSınıf":
       return altSınıfYolu(dil, konum.kimlik, konum.sınıf, konum.altSınıf);
+    case "ırkListesi":
+      return ırkListesiYolu(dil, konum.kimlik);
+    case "ırk":
+      return ırkYolu(dil, konum.kimlik, konum.zincir);
+    case "geçmişListesi":
+      return geçmişListesiYolu(dil, konum.kimlik);
+    case "geçmiş":
+      return geçmişYolu(dil, konum.kimlik, konum.geçmiş);
+    case "tanrıListesi":
+      return tanrıListesiYolu(dil, konum.kimlik);
+    case "kabiliyetler":
+      return kabiliyetlerYolu(dil, konum.kimlik);
+    case "marifetListesi":
+      return marifetListesiYolu(dil, konum.kimlik);
+    case "marifet":
+      return marifetYolu(dil, konum.kimlik, konum.marifet);
     default:
       return rehberAnaYolu(dil, konum.kimlik);
   }
@@ -182,6 +257,63 @@ export async function rehberYolları(): Promise<RehberYolu[]> {
       altSınıf: { kimlik: kayıt.id, adresParçası: kayıt.data.adresParçası },
     });
   }
+
+  // --- Irklar: zincir kökten yaprağa kurulur, derinlik sınırı yoktur.
+  const ırkKayıtları = await getCollection("ırklar");
+  const ırkAdresleri = new Map<string, KayıtAdresi>(
+    ırkKayıtları.map((kayıt) => [
+      kayıt.id,
+      { kimlik: kayıt.id, adresParçası: kayıt.data.adresParçası },
+    ]),
+  );
+  const üstIrklar = new Map<string, string | null>(
+    ırkKayıtları.map((kayıt) => [kayıt.id, kayıt.data.üstIrk?.id ?? null]),
+  );
+
+  function ırkZinciri(kimlik: string): KayıtAdresi[] {
+    const zincir: KayıtAdresi[] = [];
+    let aday: string | null = kimlik;
+    while (aday) {
+      const adres = ırkAdresleri.get(aday);
+      if (!adres) throw new Error(`Irk zincirinde eksik halka: ${aday}`);
+      zincir.unshift(adres);
+      const üst: string | null = üstIrklar.get(aday) ?? null;
+      aday = üst === aday ? null : üst;
+    }
+    return zincir;
+  }
+
+  konumlar.push({ tür: "ırkListesi", kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ });
+  for (const kayıt of ırkKayıtları) {
+    konumlar.push({
+      tür: "ırk",
+      kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ,
+      zincir: ırkZinciri(kayıt.id),
+    });
+  }
+
+  // --- Geçmişler ve marifetler: tek seviyeli.
+  konumlar.push({ tür: "geçmişListesi", kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ });
+  for (const kayıt of await getCollection("geçmişler")) {
+    konumlar.push({
+      tür: "geçmiş",
+      kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ,
+      geçmiş: { kimlik: kayıt.id, adresParçası: kayıt.data.adresParçası },
+    });
+  }
+
+  konumlar.push({ tür: "marifetListesi", kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ });
+  for (const kayıt of await getCollection("marifetler")) {
+    konumlar.push({
+      tür: "marifet",
+      kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ,
+      marifet: { kimlik: kayıt.id, adresParçası: kayıt.data.adresParçası },
+    });
+  }
+
+  // Tanrılar ve kabiliyetler yalnızca liste sayfasıdır; kayıt yolu üretilmez.
+  konumlar.push({ tür: "tanrıListesi", kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ });
+  konumlar.push({ tür: "kabiliyetler", kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ });
 
   return diller.flatMap((dil) => konumlar.map((konum) => yolKaydı(dil, konum)));
 }

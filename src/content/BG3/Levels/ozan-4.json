@@ -14,7 +14,41 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Acımasız Alay",
+          "en": "Vicious Mockery"
+        },
+        {
+          "tr": "Silah Muhafazası",
+          "en": "Blade Ward"
+        },
+        {
+          "tr": "Büyücü Eli",
+          "en": "Mage Hand"
+        },
+        {
+          "tr": "İsabetli Vuruş",
+          "en": "True Strike"
+        },
+        {
+          "tr": "Arkadaşlık",
+          "en": "Friends"
+        },
+        {
+          "tr": "Raks Eden Işıklar",
+          "en": "Dancing Lights"
+        },
+        {
+          "tr": "Işık",
+          "en": "Light"
+        },
+        {
+          "tr": "Küçük İllüzyon",
+          "en": "Minor Illusion"
+        }
+      ]
     },
     {
       "ad": {
@@ -25,7 +59,133 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Körlük",
+          "en": "Blindness"
+        },
+        {
+          "tr": "Sakin Duygular",
+          "en": "Calm Emotions"
+        },
+        {
+          "tr": "Hançer Bulutu",
+          "en": "Cloud of Daggers"
+        },
+        {
+          "tr": "Delilik Tacı",
+          "en": "Crown of Madness"
+        },
+        {
+          "tr": "Düşünce Sez",
+          "en": "Detect Thoughts"
+        },
+        {
+          "tr": "Kabiliyet Geliştir",
+          "en": "Enhance Ability"
+        },
+        {
+          "tr": "Köleleştir",
+          "en": "Enthrall"
+        },
+        {
+          "tr": "Metal Isıt",
+          "en": "Heat Metal"
+        },
+        {
+          "tr": "Kişi Sabitle",
+          "en": "Hold Person"
+        },
+        {
+          "tr": "Görünmezlik",
+          "en": "Invisibility"
+        },
+        {
+          "tr": "Tıklat",
+          "en": "Knock"
+        },
+        {
+          "tr": "Zayıf Onarım",
+          "en": "Lesser Restoration"
+        },
+        {
+          "tr": "Heyula Kuvveti",
+          "en": "Phantasmal Force"
+        },
+        {
+          "tr": "Görünmezi Gör",
+          "en": "See Invisibility"
+        },
+        {
+          "tr": "Parçala",
+          "en": "Shatter"
+        },
+        {
+          "tr": "Sessizlik",
+          "en": "Silence"
+        },
+        {
+          "tr": "Hayvan Dostluğu",
+          "en": "Animal Friendship"
+        },
+        {
+          "tr": "Felaket",
+          "en": "Bane"
+        },
+        {
+          "tr": "Kişi Cezbet",
+          "en": "Charm Person"
+        },
+        {
+          "tr": "Yaraları İyileştir",
+          "en": "Cure Wounds"
+        },
+        {
+          "tr": "Kılık Değiştir",
+          "en": "Disguise Self"
+        },
+        {
+          "tr": "Ahenksiz Fısıltılar",
+          "en": "Dissonant Whispers"
+        },
+        {
+          "tr": "Peri Ateşi",
+          "en": "Faerie Fire"
+        },
+        {
+          "tr": "Tüy Düşüşü",
+          "en": "Feather Fall"
+        },
+        {
+          "tr": "İyileştirici Söz",
+          "en": "Healing Word"
+        },
+        {
+          "tr": "Kahramanlık",
+          "en": "Heroism"
+        },
+        {
+          "tr": "Uzun Bacak",
+          "en": "Longstrider"
+        },
+        {
+          "tr": "Uyku",
+          "en": "Sleep"
+        },
+        {
+          "tr": "Hayvanlarla Konuş",
+          "en": "Speak with Animals"
+        },
+        {
+          "tr": "Tasha'nın Çirkin Kahkahası",
+          "en": "Tasha's Hideous Laughter"
+        },
+        {
+          "tr": "Gök Gürültüsü Patlaması",
+          "en": "Thunderwave"
+        }
+      ]
     },
     {
       "ad": {
@@ -36,11 +196,21 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yetenek-puanı"
+      "tür": "marifet",
+      "seçenekler": []
     }
   ],
   "büyüYuvaları": [
     4,
     3
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Ozan İlhamı",
+        "en": "Bardic Inspiration"
+      },
+      "toplam": 3
+    }
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Yondalla",
+    "en": "Yondalla"
+  },
+  "adresParçası": {
+    "tr": "yondalla",
+    "en": "yondalla"
+  },
+  "özet": {
+    "tr": "Buçukluk halklarının annesi Yondalla, nezaketi ve açık fikirliliği ile bilinir, takipçilerini vatanlarını, yuvalarını ve tabiatı korumaya teşvik eder.",
+    "en": "As the mother of the halfling pantheon, Yondalla is known for her kindness and open mind, encouraging her followers to protect the home, hearth, and nature."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/yondalla.png",
+  "patchSürümü": "patch-8"
+}

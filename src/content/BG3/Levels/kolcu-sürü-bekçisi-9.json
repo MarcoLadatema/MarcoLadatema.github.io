@@ -4,6 +4,53 @@
   "sınıf": "kolcu",
   "altSınıf": "kolcu-sürü-bekçisi",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gaz Formu",
+        "en": "Gaseous Form"
+      },
+      "açıklama": {
+        "tr": "Kendini ya da bir müttefikini küçük bir gaz bulutuna dönüştürürsün. Düşemezsiniz ve küçük açıklıklardan geçebilirsiniz. Hasar almanız çok zordur.",
+        "en": "Transform yourself or an ally into a tiny gas cloud. It can't fall, and fits through small openings. It is very hard to damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "1 özelliği değiştir",
+        "en": "Replace 1 feature"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Arı Lejyonu",
+          "en": "Legion of Bees"
+        },
+        {
+          "tr": "Denizanası Sürüsü",
+          "en": "Cloud of Jellyfish"
+        },
+        {
+          "tr": "Güve Sürüsü",
+          "en": "Flurry of Moths"
+        }
+      ]
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Kıvranan Akıntı",
+        "en": "Writhing Current"
+      },
+      "toplam": 4
+    }
+  ]
 }

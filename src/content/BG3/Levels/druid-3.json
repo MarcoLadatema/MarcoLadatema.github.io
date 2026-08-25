@@ -4,9 +4,167 @@
   "sınıf": "druid",
   "altSınıf": null,
   "seviye": 3,
-  "kazanımlar": [],
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Kabukpost",
+        "en": "Barkskin"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı saldırılardan korursun. Zırh Sınıfını maksimum 16 olacak şekilde artırırsın.",
+        "en": "Protect a creature from attacks: increase its Armour Class up to 16."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Karagörü",
+        "en": "Darkvision"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa karanlıkta 12 m menzile kadar görme kabiliyeti verirsin.",
+        "en": "Grant a creature the ability to see in the dark out to a range of 12 m."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kabiliyet Geliştir",
+        "en": "Enhance Ability"
+      },
+      "açıklama": {
+        "tr": "Bir müttefikine büyülü bir efsun bahşedersin. Seçtiği bir Kabiliyetle yapacağı Kabiliyet Denemelerine Avantaj kazanır.",
+        "en": "Bestow a magical enhancement upon an ally. They gain Advantage on Ability Checks with a chosen Ability."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Alev Kılıcı",
+        "en": "Flame Blade"
+      },
+      "açıklama": {
+        "tr": "Eline 3d6 Ateş hasarı veren ve 3 m yarıçapına parlak ışık, 6 m yarıçapına loş ışık saçan ateşten bir eğri kılıç çağırırsın.",
+        "en": "Conjure a flaming scimitar in your hand that deals 3d6 Fire damage and sheds bright light in a 3 m radius and dim light in a 6 m radius."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Alev Küresi",
+        "en": "Flaming Sphere"
+      },
+      "açıklama": {
+        "tr": "Yakındaki düşmanlara ve nesnelere hasar veren bir alev küresi çağırırsın. Küreyi hareket ettirebilirsin. Parlak ışık saçar.",
+        "en": "Summon a flaming sphere that damages nearby enemies and objects. You can move the sphere. It emits a bright light."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ani Rüzgâr",
+        "en": "Gust of Wind"
+      },
+      "açıklama": {
+        "tr": "Güçlü bir rüzgâr çağırıp tüm bulutları temizler ve tüm yaratıkları 5 m geri itip Dengelerini Kaybetmeye zorlarsın.",
+        "en": "Summon a strong wind that clears all clouds and pushes creatures back 5 m, forcing them Off Balance."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Metal Isıt",
+        "en": "Heat Metal"
+      },
+      "açıklama": {
+        "tr": "Metal bir silahın ya da zırhın sıcaktan ateş gibi parlamasını sağlarsın; hedefi silah ya da zırhını bırakmaya zorlarsın yoksa Saldırı Zarlarına ve Kabiliyet Denemelerine Dezavantaj alır.",
+        "en": "Cause a metal weapon or armour to glow red-hot and force the wearer to let go or receive Disadvantage on Attack Rolls and Ability Checks."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kişi Sabitle",
+        "en": "Hold Person"
+      },
+      "açıklama": {
+        "tr": "İnsansı bir düşmanı Felç Eder. Hareket edemez, aksiyon alamaz ya da reaksiyon veremez. 3 m içindeki saldırılar her zaman Kritik Vuruşa neden olur.",
+        "en": "Hold a humanoid enemy still. They can't move, act or react. Attacks from within 3 m are always Critical Hits."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Zayıf Onarım",
+        "en": "Lesser Restoration"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığın hastalığını, zehirlenmesini, felcini ya da körlüğünü tedavi edersin.",
+        "en": "Cure a creature from disease, poison, paralysis or blindness."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ay Işını",
+        "en": "Moonbeam"
+      },
+      "açıklama": {
+        "tr": "İçerisine giren ya da turuna içerisinde başlayan her yaratığa hasar veren bir ışık huzmesi çağırırsın. Bir aksiyon harcayarak huzmeyi 18 m hareket ettirebilirsin.",
+        "en": "Call down a beam of light that damages any creature that enters the beam or starts its turn in the light. You can use an action to move the beam 18 m."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İz Bırakmadan Geç",
+        "en": "Pass Without Trace"
+      },
+      "açıklama": {
+        "tr": "Sana ve yakınındaki yoldaşlarına Gizlilik Denemelerinde +10 bonus veren gölge ve sessizlik örtüsü çağırırsın.",
+        "en": "Call forth a veil of shadows and silence that gives you and all nearby companions a +10 bonus to Stealth Checks."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Zehir Koruması",
+        "en": "Protection from Poison"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa dokunup tüm zehirleri etkisiz hâle getirirsin ve ona zehirli etkilere karşı koruma bahşedersin.",
+        "en": "Touch a creature to neutralise all poisons affecting it, and grant it protection against poisonous influences."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kazık Çıkar",
+        "en": "Spike Growth"
+      },
+      "açıklama": {
+        "tr": "Zeminin bir kısmını küçük, sert kazıklara dönüştürürsün. Hareket hızı yarılanır. Kazıklar üzerinde yürüyen bir yaratık hareket ettiği her 1.5 m için 2d4 Delme hasarı alır.",
+        "en": "Shape a piece of ground into hard spikes. Movement is halved. A creature walking on the spikes takes 2d4 Piercing damage for every 1.5 m it moves."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
   "büyüYuvaları": [
     4,
     2
-  ]
+  ],
+  "kaynaklar": null
 }

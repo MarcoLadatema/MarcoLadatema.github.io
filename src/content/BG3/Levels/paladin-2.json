@@ -14,7 +14,164 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İlahi Çarpma: Reaksiyon",
+        "en": "Divine Smite: Reaction"
+      },
+      "açıklama": {
+        "tr": "Zebanilere ve hortlaklara ekstra 1d8 Işıltı hasarı verir.",
+        "en": "Deals an additional 1d8 Radiant damage to fiends and undead."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kritik İlahi Çarpma: Reaksiyon",
+        "en": "Divine Smite Critical: Reaction"
+      },
+      "açıklama": {
+        "tr": "Zebanilere ve hortlaklara ekstra 1d8 Işıltı hasarı verir.",
+        "en": "Deals an additional 1d8 Radiant damage to fiends and undead."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Emir",
+        "en": "Command"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa kaçmasını, yaklaşmasını, durmasını, yere düşmesini ya da silahını düşürmesini emredersin.",
+        "en": "Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Zoraki Düello",
+        "en": "Compelled Duel"
+      },
+      "açıklama": {
+        "tr": "Bir düşmanı sadece sana saldırmaya zorlarsın, diğer hedeflere karşı Dezavantaj almasını sağlarsın.",
+        "en": "Force an enemy to attack only you, giving it Disadvantage against other targets."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Yaraları İyileştir",
+        "en": "Cure Wounds"
+      },
+      "açıklama": {
+        "tr": "Dokunabildiğin bir yaratığı iyileştirirsin.",
+        "en": "Heal a creature you can touch."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Gazap Dolu Çarpma",
+        "en": "Wrathful Smite"
+      },
+      "açıklama": {
+        "tr": "Hedefini ihtimale bağlı olarak Korkutur. Kabiliyet Denemelerine ve Saldırı Zarlarına Dezavantaj verir ve hareket edemez.",
+        "en": "Possibly Frighten your target. They'll have Disadvantage on Ability Checks and Attack Rolls and be unable to move."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kutsama",
+        "en": "Bless"
+      },
+      "açıklama": {
+        "tr": "En fazla 3 yaratığı kutsarsın. Saldırı Zarlarına ve Kurtarma Atışlarına +1d4 bonus kazanırlar.",
+        "en": "Bless up to 3 creatures. They gain a +1d4 bonus to Attack Rolls and Saving Throws."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İlahi Lütuf",
+        "en": "Divine Favour"
+      },
+      "açıklama": {
+        "tr": "Silah saldırıların ekstra 1d4 Işıltı hasarı verir.",
+        "en": "Your weapon attacks deal an additional 1d4 Radiant damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kahramanlık",
+        "en": "Heroism"
+      },
+      "açıklama": {
+        "tr": "Kendini ya da bir hedefi Korkma durumuna karşı bağışık yaparsın ve her tur 5 geçici can puanı kazanırsın.",
+        "en": "Make yourself or a target immune to Frightened and gain 5 temporary hit points each turn."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İyiden ve Kötüden Koruma",
+        "en": "Protection from Evil and Good"
+      },
+      "açıklama": {
+        "tr": "Bir müttefikini garabetlerin, semavilerin, elementallerin, feylerin, zebanilerin ve hortlakların saldırılarına ve güçlerine karşı korursun.",
+        "en": "Protect an ally against the attacks and powers of aberrations, celestials, elementals, fey, fiends, and undead."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kavurucu Çarpma",
+        "en": "Searing Smite"
+      },
+      "açıklama": {
+        "tr": "Ekstra bir 1d6 Ateş hasarı verir ve hedefini ateşe verir: Her tur 1d6 Ateş hasarı alır.",
+        "en": "Deal an extra 1d6 Fire damage and set your target on fire: it takes 1d6 Fire damage every turn."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İnanç Kalkanı",
+        "en": "Shield of Faith"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı saldırılardan korursun: Yaratığın Zırh Sınıfını 2 artırırsın.",
+        "en": "Protect a creature from attacks: increase its Armour Class by 2."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Gök Gürültülü Çarpma",
+        "en": "Thunderous Smite"
+      },
+      "açıklama": {
+        "tr": "Hedefini 3 m geri iter ve ihtimale bağlı olarak Düşürür.",
+        "en": "Pushes your target 3 m away and possibly knocks it Prone."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,10 +182,44 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Savunma",
+          "en": "Defence"
+        },
+        {
+          "tr": "Düello",
+          "en": "Duelling"
+        },
+        {
+          "tr": "Büyük Silahlı Dövüş",
+          "en": "Great Weapon Fighting"
+        },
+        {
+          "tr": "Koruma",
+          "en": "Protection"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
     2
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Kutsal Eller Kullanımları",
+        "en": "Lay on Hands Charge(s)"
+      },
+      "toplam": 3
+    },
+    {
+      "ad": {
+        "tr": "Düstur Aktarımı Kullanımı",
+        "en": "Channel Oath Charge"
+      },
+      "toplam": 1
+    }
   ]
 }

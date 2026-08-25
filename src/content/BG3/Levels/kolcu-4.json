@@ -14,10 +14,12 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yetenek-puanı"
+      "tür": "marifet",
+      "seçenekler": []
     }
   ],
   "büyüYuvaları": [
     3
-  ]
+  ],
+  "kaynaklar": null
 }

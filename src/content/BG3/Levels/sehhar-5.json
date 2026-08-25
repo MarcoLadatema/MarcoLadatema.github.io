@@ -14,7 +14,8 @@
         "tr": "Hizmetinden memnun kalan dünya dışı hamin paktına yeni nimetler ekledi. Kılıç Paktı: Pakt silahınla bir Ekstra Saldırı kazanırsın. Zincir Paktı: Evcilin bir Ekstra Saldırı kazanır. Kadim Cilt Paktı: Her uzun dinlenme başına bir kez Ölü Hareketlendir, Hızlandırve Yıldırım Çağır büyülerini yapabilirsin.",
         "en": "Pleased with your service, your otherworldly patron added new boons to the terms of your pact. Pact of the Blade: You gain an Extra Attack with your pact weapon. Pact of the Chain: Your familiar gains an Extra Attack. Pact of the Tome: You can cast Animate Dead, Haste, and Call Lightning once each per Long Rest."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,12 +26,63 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Zihni Bulandır",
+          "en": "Mire the Mind"
+        },
+        {
+          "tr": "Uğursuz Alamet",
+          "en": "Sign of Ill Omen"
+        },
+        {
+          "tr": "Izdıraplı Patlama",
+          "en": "Agonising Blast"
+        },
+        {
+          "tr": "Gölge Zırhı",
+          "en": "Armour of Shadows"
+        },
+        {
+          "tr": "Hayvan Lisanı",
+          "en": "Beast Speech"
+        },
+        {
+          "tr": "Ayartıcı Etki",
+          "en": "Beguiling Influence"
+        },
+        {
+          "tr": "Şeytan Görü",
+          "en": "Devil's Sight"
+        },
+        {
+          "tr": "Şeytani Güç",
+          "en": "Fiendish Vigour"
+        },
+        {
+          "tr": "Binbir Surat Maskesi",
+          "en": "Mask of Many Faces"
+        },
+        {
+          "tr": "Gölgelerle Bütünleşik",
+          "en": "One with Shadows"
+        },
+        {
+          "tr": "Püskürtücü Patlama",
+          "en": "Repelling Blast"
+        },
+        {
+          "tr": "Beş Kaderin Hırsızı",
+          "en": "Thief of Five Fates"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
     0,
     0,
     2
-  ]
+  ],
+  "kaynaklar": null
 }

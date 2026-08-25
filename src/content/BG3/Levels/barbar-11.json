@@ -14,8 +14,18 @@
         "tr": "Her Kısa Dinlenme başına bir kez, Hiddetliyken 0 sağlık puanına düşersen Yığılmak yerine 1 can puanı kazanırsın.",
         "en": "Once per Short Rest, if you drop to 0 hit points while Enraged, you regain 1 hit points instead of being Downed."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Hiddet Yüklenmesi",
+        "en": "Rage Charge"
+      },
+      "toplam": 4
+    }
+  ]
 }

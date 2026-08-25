@@ -4,6 +4,47 @@
   "sınıf": "druid",
   "altSınıf": "druid-spor-kümesi",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Katliam Bulutu",
+        "en": "Cloudkill"
+      },
+      "açıklama": {
+        "tr": "Her tur 5d8 Zehir hasarı veren büyük bir bulut yaratırsın. Her tur bulutun yerini değiştirebilirsin.",
+        "en": "Craft a large cloud that inflicts 5d8 Poison damage per turn. You can reposition the cloud every turn."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Sirayet",
+        "en": "Contagion"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı Zehirler ve ona ihtimale bağlı olarak seçtiğin bir hastalık verirsin.",
+        "en": "Poison a target and possibly afflict them with a disease of your choice."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    },
+    {
+      "ad": {
+        "tr": "Mantar İstilası Şarjı",
+        "en": "Fungal Infestation Charge"
+      },
+      "toplam": 4
+    }
+  ]
 }

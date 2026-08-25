@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-fırtına-âlemi",
   "seviye": 5,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Yıldırım Çağır",
+        "en": "Call Lightning"
+      },
+      "açıklama": {
+        "tr": "Menzil içindeki tüm hedeflere yıldırım saldırır. Sonra 10 tur boyunca bir büyü hanesi harcamadan tekrar yıldırım çağırabilirsin.",
+        "en": "Lightning strikes all targets within range. Then for 10 turns, you can call down lightning again without expending a spell slot."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Sulusepken Fırtınası",
+        "en": "Sleet Storm"
+      },
+      "açıklama": {
+        "tr": "Büyü kullanıcılarının konsantrasyonunu bozan, ateşleri söndüren ve buz yüzeyi yaratan bir fırtına oluşturursun.",
+        "en": "Call forth a storm that disrupts the Concentration of spellcasters, douses fires, and creates an ice surface."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -1,0 +1,539 @@
+{
+  "ad": {
+    "tr": "Şovmen",
+    "en": "Entertainer"
+  },
+  "adresParçası": {
+    "tr": "şovmen",
+    "en": "entertainer"
+  },
+  "özet": {
+    "tr": "Seni izleyenleri etkilemek ve alt üst etmek için yaşıyorsun, sıradan kalabalıklara da yüksek sosyeteye de aşinasın. Sanatı korumak, bahtsızları ve mazlumları neşelendirmek karizmatik auranı güçlendirir.",
+    "en": "You live to sway and subvert your audience, engaging common crowds and high society alike. Preserving art and bringing joy to the hapless and downtrodden heightens your charismatic aura."
+  },
+  "ikon": "/bg3/ikonlar/geçmişler/şovmen.png",
+  "patchSürümü": "patch-8",
+  "yetenekYeterlilikleri": [
+    "akrobasi",
+    "gösteri"
+  ],
+  "ilhamHedefleri": [
+    {
+      "ad": {
+        "tr": "Bir Ozanın İlhamı",
+        "en": "A Bard's Muse"
+      },
+      "açıklama": {
+        "tr": "Ozan Alfira'ya ilham ver.",
+        "en": "Inspire Alfira the bard."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Seni Güzelleştirdim",
+        "en": "Made You Look"
+      },
+      "açıklama": {
+        "tr": "Yüzüğünü alarak Mattis'in saygısını kazan.",
+        "en": "Earn Mattis' respect by taking his ring."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Acı Sanatı",
+        "en": "The Art of Agony"
+      },
+      "açıklama": {
+        "tr": "Loviatar'ı memnun etmek için ayini sırasında performans sergile.",
+        "en": "Perform for Loviatar's pleasure in her ritual."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Gösterini Yap",
+        "en": "Give Them a Show"
+      },
+      "açıklama": {
+        "tr": "Kemikkıran ile savaşırken goblinleri yanına çek.",
+        "en": "Get the goblins on your side while duelling Crusher."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Parti Hayatı",
+        "en": "Life of the Party"
+      },
+      "açıklama": {
+        "tr": "Goblin kampındaki kutlamaya katıl.",
+        "en": "Take part in the goblin camp's toast."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Rahip",
+        "en": "Celebrant"
+      },
+      "açıklama": {
+        "tr": "Tieflinglerle kampta dansın keyfine var.",
+        "en": "Enjoy a dance in camp with the tieflings."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Ritmi Hisset",
+        "en": "Feel the Beat"
+      },
+      "açıklama": {
+        "tr": "Goblin savaş davulunda başarıyla gösteri yap.",
+        "en": "Successfully perform on the goblin war drum."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Şöhretin Bedeli",
+        "en": "A Very Tall Tale"
+      },
+      "açıklama": {
+        "tr": "Sıra dışı ozan Volo'yu goblin kampından kurtar.",
+        "en": "Tell Volo a dramatic story fit for a chapbook."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Tavuk Kovalamaca Uzmanı",
+        "en": "Chicken Chase Extraordinaire"
+      },
+      "açıklama": {
+        "tr": "Bir tavuk kovalamaca oyununu kazan.",
+        "en": "Win a match of chicken chase."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Asırlık Bir Hikâye",
+        "en": "A Story for the Ages"
+      },
+      "açıklama": {
+        "tr": "Doğru zamanda anlatılmış bir hikâyeyle birisini kendi tarafına çek.",
+        "en": "Turn someone to your side with a well-timed tale."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Mürekkebin Bedeli",
+        "en": "The Price of Ink"
+      },
+      "açıklama": {
+        "tr": "Ressam Oskar'ı Zhentarimden kurtar.",
+        "en": "Free Oskar the painter from the Zhentarim."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Yaratıcının Kalbi",
+        "en": "Heart of the Creator"
+      },
+      "açıklama": {
+        "tr": "Otomaton Bernard ile bir oyunda boy göster.",
+        "en": "Perform in a play with Bernard the automaton."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Değişik Bir İlham Perisi",
+        "en": "A Different Kind of Muse"
+      },
+      "açıklama": {
+        "tr": "Ay Doğumu'ndaki garip bilinçle bağlantı kur.",
+        "en": "Connect to the strange consciousness in Moonrise."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Korkunç Ölüm DAnsı",
+        "en": "Danse Macabre"
+      },
+      "açıklama": {
+        "tr": "Gnollerin, sahiplerinin etkisi altında kalmalarını sağla.",
+        "en": "Make the gnolls stay under the influence of their master."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Lir'in Ağlarını Koparmak",
+        "en": "Plucking the Lyre's Web"
+      },
+      "açıklama": {
+        "tr": "Dromceğin ilgisini çekmek için Örümcek Lirini çal.",
+        "en": "Play the Spider's Lyre to attract the drider."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Öleceğini Hatırla",
+        "en": "Memento Mori"
+      },
+      "açıklama": {
+        "tr": "Arpçı Meygan'a taziyelerini sun.",
+        "en": "Offer condolences to Harper Meygan."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Yaşayan Efsane",
+        "en": "Living Legend"
+      },
+      "açıklama": {
+        "tr": "Jaheira'nın konuşma davetini kabul et.",
+        "en": "Accept Jaheira's invitation to talk."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Geçmişin Hikâyeleri",
+        "en": "Tales of Yore"
+      },
+      "açıklama": {
+        "tr": "Yazıtları doğru şekilde birleştir ve şehir merkezindeki sırrı aç.",
+        "en": "Piece the scriptures together correctly and reveal the secret in the town square."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Gölgeler Şehri",
+        "en": "Town of Shadows"
+      },
+      "açıklama": {
+        "tr": "Şehirdeki önemli karakterlerin kaderini öğren: Biracı, cerrah, vergi tahsildarı ve taş ustası.",
+        "en": "Find out the fate of each of the major characters in the town: the brewer, the surgeon, the toll collector, and the mason."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "İnanılmayacak Bir Hikâye",
+        "en": "A Story You Won't Believe"
+      },
+      "açıklama": {
+        "tr": "Biracıya palavra sıkarken tüm performans denemelerini geç.",
+        "en": "Pass all Performance checks when telling a tall tale to the brewer."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Kaderin Ağları",
+        "en": "Strings of Fate"
+      },
+      "açıklama": {
+        "tr": "Art'a lavtasını getir.",
+        "en": "Bring Art his lute."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Gölgelerden Geldi",
+        "en": "It Came From Shadows"
+      },
+      "açıklama": {
+        "tr": "Gölgelanetinin kaynağını bul.",
+        "en": "Discover the source of the shadow curse."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "İki Ruhun Hikâyesi",
+        "en": "A Tale of Two Souls"
+      },
+      "açıklama": {
+        "tr": "Art'ın, Halsin'in ve toprağın ruhunun destanını tamamla.",
+        "en": "Complete the saga of Art, Halsin, and the spirit of the land."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "İlgi Çeken Nağme",
+        "en": "Catchy Tune"
+      },
+      "açıklama": {
+        "tr": "Orthon'un sözleşmesini dinle.",
+        "en": "Hear the orthon's contract."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Kalp Tutulması",
+        "en": "Eclipse of the Heart"
+      },
+      "açıklama": {
+        "tr": "Ketheric'e onun geçmişini anlatıp kararlılığını sars.",
+        "en": "Recount Ketheric's past to him, shaking his resolve."
+      },
+      "act": "act2",
+      "tecrübePuanı": 95
+    },
+    {
+      "ad": {
+        "tr": "Boşboğaz",
+        "en": "Blabbermouth"
+      },
+      "açıklama": {
+        "tr": "Lens'in röportajını tamamla.",
+        "en": "Complete Lens' interview."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Drama Hafiyesi",
+        "en": "Drama Sleuth"
+      },
+      "açıklama": {
+        "tr": "Valeria'nın İncelemesine devam et.",
+        "en": "Take up Valeria's investigation."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "En Azından Çürük Muz Fırlatmadılar...",
+        "en": "At Least They Didn't Throw Overripe Bananas..."
+      },
+      "açıklama": {
+        "tr": "Komedi yarışmasını kaybet.",
+        "en": "Lose the comedy contest."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Ozanın Şarkısı",
+        "en": "Skald's Song"
+      },
+      "açıklama": {
+        "tr": "Gur cenazesine tanık ol.",
+        "en": "Witness the Gur funeral."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Spot Işığına Çıkmak",
+        "en": "Taking the Spotlight"
+      },
+      "açıklama": {
+        "tr": "Sirk sahnesine isteyerek çık.",
+        "en": "Willingly step up to the circus' stage."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Ayaküstü Maceracı",
+        "en": "A Stand-Up Adventurer"
+      },
+      "açıklama": {
+        "tr": "Komedi yarışmasını kazan.",
+        "en": "Win the comedy contest."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Büyük Şehirdeki Yabancı",
+        "en": "Alien in the Big City"
+      },
+      "açıklama": {
+        "tr": "Ptaris'le tanış ve arkadaş ol.",
+        "en": "Meet and acquaint yourself with Ptaris."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Deniz Cenazesi",
+        "en": "Sea Memorial"
+      },
+      "açıklama": {
+        "tr": "Sular Kraliçesinin cenazesinde bir şey sun.",
+        "en": "Offer something during the Water Queen's funeral procession."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Özel Davet",
+        "en": "Personal Invitation"
+      },
+      "açıklama": {
+        "tr": "Gortash'in taç giymesini izle.",
+        "en": "Witness Gortash's coronation."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Özel Performans Vermek",
+        "en": "Giving a Private Performance"
+      },
+      "açıklama": {
+        "tr": "Sharess'in Öpücüğü'ndeki tekliflerden birini kabul et.",
+        "en": "Accept one of the offers at Sharess' Caress."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Patlayıcı Sanatçılık",
+        "en": "Explosive Artistry"
+      },
+      "açıklama": {
+        "tr": "Wulbren'den rünbarutu bombasını al.",
+        "en": "Obtain the runepowder bomb from Wulbren."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Sahnesini Bulmak",
+        "en": "Finding her Stage"
+      },
+      "açıklama": {
+        "tr": "Baldur Geçidi'nde Alfira'yla buluş.",
+        "en": "Reunite with Alfira in Baldur's Gate."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Sune'culuk Oynamak",
+        "en": "Playing Sune"
+      },
+      "açıklama": {
+        "tr": "Svend'i, Siggy'nin teklifini kabul etmeye teşvik et.",
+        "en": "Nudge Svend to accept Siggy's proposition."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Şanın İpleri",
+        "en": "Threads of Fame"
+      },
+      "açıklama": {
+        "tr": "Ünlü Figaro'dan bir parça kıyafet al.",
+        "en": "Obtain a piece of clothing from the famous Figaro."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Aşk Sancıları",
+        "en": "The Throes of Love"
+      },
+      "açıklama": {
+        "tr": "Oskar'ın hayatını kurtar.",
+        "en": "Save Oskar's life."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Çağların Kötü Adamı",
+        "en": "Villain of the Ages"
+      },
+      "açıklama": {
+        "tr": "Karanlık Tanrı Bhaal'ın sefil tohumu Sarevok ile karşılaş.",
+        "en": "Encounter Sarevok, wretched spawn of the dark God Bhaal"
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Kendi Bildiğini Okut",
+        "en": "Making It Sing to Your Tune"
+      },
+      "açıklama": {
+        "tr": "Baskı makinesini sabote et.",
+        "en": "Sabotage the printing press."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

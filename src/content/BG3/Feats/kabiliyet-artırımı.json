@@ -1,0 +1,66 @@
+{
+  "ad": {
+    "tr": "Kabiliyet Artırımı",
+    "en": "Ability Improvement"
+  },
+  "adresParçası": {
+    "tr": "kabiliyet-artırımı",
+    "en": "ability-improvement"
+  },
+  "özet": {
+    "tr": "Maksimum 20 olacak şekilde bir Kabiliyetini 2 puan ya da iki Kabiliyetini birer puan artırırsın.",
+    "en": "You increase one Ability by 2, or two Abilities by 1, to a maximum of 20."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/kabiliyet-artırımı.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": true,
+  "tekrarlanabilir": true,
+  "seçimler": [
+    {
+      "ad": {
+        "tr": "2 kabiliyet artır",
+        "en": "Increase 2 abilities"
+      },
+      "seçenekler": [
+        {
+          "tr": "Kuvvet",
+          "en": "Strength"
+        },
+        {
+          "tr": "Çeviklik",
+          "en": "Dexterity"
+        },
+        {
+          "tr": "Dayanıklılık",
+          "en": "Constitution"
+        },
+        {
+          "tr": "Zekâ",
+          "en": "Intelligence"
+        },
+        {
+          "tr": "İrfan",
+          "en": "Wisdom"
+        },
+        {
+          "tr": "Karizma",
+          "en": "Charisma"
+        }
+      ]
+    }
+  ],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

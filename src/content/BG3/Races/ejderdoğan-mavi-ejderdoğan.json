@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Mavi Ejderdoğan",
+    "en": "Blue Dragonborn"
+  },
+  "adresParçası": {
+    "tr": "mavi-ejderdoğan",
+    "en": "blue-dragonborn"
+  },
+  "özet": {
+    "tr": "O kudretli yaratıklarla bir soy bağı olmamasına rağmen bu ejderdoğanlar, mavi ejderhaların koyu safir pullarına ve elektrikle yüklenmiş, çatırdayan nefeslerine sahiptir.",
+    "en": "Despite no ancestral links to the mighty creatures, these dragonborn share the deep sapphire scales and charged, crackling breath of blue dragons."
+  },
+  "ikon": "/bg3/ikonlar/alt-ırklar/ejderdoğan-mavi-ejderdoğan.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": "ejderdoğan",
+  "hız": 9,
+  "boyut": "orta",
+  "karanlıkGörüş": null,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Ejder Atası",
+        "en": "Draconic Ancestry"
+      },
+      "açıklama": {
+        "tr": "Kadim ejderhaların kanı damarlarında akıyor. Yıldırım hasarına Dirençlisin.",
+        "en": "The blood of ancient dragons flows through your veins. You are Resistant to Lightning damage."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Yıldırım Nefesi",
+        "en": "Lightning Breath"
+      },
+      "açıklama": {
+        "tr": "Bir yıldırım konisi püskürtürsün.",
+        "en": "Spew forth a cone of lightning."
+      },
+      "seviye": 1
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

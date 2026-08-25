@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Vahşi Saldırgan",
+    "en": "Savage Attacker"
+  },
+  "adresParçası": {
+    "tr": "vahşi-saldırgan",
+    "en": "savage-attacker"
+  },
+  "özet": {
+    "tr": "Yakın dövüş silah saldırısı yaptığında hasar zarını iki kez atarsın ve en yüksek sonucu alırsın.",
+    "en": "When making melee weapon attacks, you roll your damage dice twice and use the highest result."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/vahşi-saldırgan.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

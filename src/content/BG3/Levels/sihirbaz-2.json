@@ -7,6 +7,30 @@
   "kazanımlar": [
     {
       "ad": {
+        "tr": "Sihir Puanı Yarat",
+        "en": "Create Sorcery Points"
+      },
+      "açıklama": {
+        "tr": "Sihir Puanı kazanmak için büyü hanesi harcarsın.",
+        "en": "Spend spell slots to gain Sorcery Points."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Büyü Hanesi Yarat",
+        "en": "Create Spell Slot"
+      },
+      "açıklama": {
+        "tr": "büyü hanesi açmak için Sihir Puanı harcarsın.",
+        "en": "Spend Sorcery Points to unlock a spell slot."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
         "tr": "1 büyü seç",
         "en": "Choose 1 spell"
       },
@@ -14,7 +38,81 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Yakan Eller",
+          "en": "Burning Hands"
+        },
+        {
+          "tr": "Kişi Cezbet",
+          "en": "Charm Person"
+        },
+        {
+          "tr": "Kromatik Küre",
+          "en": "Chromatic Orb"
+        },
+        {
+          "tr": "Renk Serpintisi",
+          "en": "Colour Spray"
+        },
+        {
+          "tr": "Kılık Değiştir",
+          "en": "Disguise Self"
+        },
+        {
+          "tr": "Hızlı Geri Çekilme",
+          "en": "Expeditious Retreat"
+        },
+        {
+          "tr": "Suni Yaşam",
+          "en": "False Life"
+        },
+        {
+          "tr": "Tüy Düşüşü",
+          "en": "Feather Fall"
+        },
+        {
+          "tr": "Sis Bulutu",
+          "en": "Fog Cloud"
+        },
+        {
+          "tr": "Buz Hançeri",
+          "en": "Ice Knife"
+        },
+        {
+          "tr": "Büyük Sıçrama",
+          "en": "Enhance Leap"
+        },
+        {
+          "tr": "Büyücü Zırhı",
+          "en": "Mage Armour"
+        },
+        {
+          "tr": "Büyü Okları",
+          "en": "Magic Missile"
+        },
+        {
+          "tr": "Hastalık Işını",
+          "en": "Ray of Sickness"
+        },
+        {
+          "tr": "Kalkan",
+          "en": "Shield"
+        },
+        {
+          "tr": "Uyku",
+          "en": "Sleep"
+        },
+        {
+          "tr": "Gök Gürültüsü Patlaması",
+          "en": "Thunderwave"
+        },
+        {
+          "tr": "Cadı Çarpması",
+          "en": "Witch Bolt"
+        }
+      ]
     },
     {
       "ad": {
@@ -25,10 +123,37 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Büyüötesi: İhtiyatlı Büyü",
+          "en": "Metamagic: Careful Spell"
+        },
+        {
+          "tr": "Büyüötesi: Irak Büyü",
+          "en": "Metamagic: Distant Spell"
+        },
+        {
+          "tr": "Büyüötesi: Engin Büyü",
+          "en": "Metamagic: Extended Spell"
+        },
+        {
+          "tr": "Büyüötesi: İkiz Büyü",
+          "en": "Metamagic: Twinned Spell"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
     3
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Sihir Puanı",
+        "en": "Sorcery Point(s)"
+      },
+      "toplam": 2
+    }
   ]
 }

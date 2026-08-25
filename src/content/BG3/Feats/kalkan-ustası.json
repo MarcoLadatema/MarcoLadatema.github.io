@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Kalkan Ustası",
+    "en": "Shield Master"
+  },
+  "adresParçası": {
+    "tr": "kalkan-ustası",
+    "en": "shield-master"
+  },
+  "özet": {
+    "tr": "Kalkan kuşanırken Çeviklik Kurtarma Atışlarına +2 bonus kazanırsın. Bir büyü seni Çeviklik Kurtarma Atışına zorlarsa reaksiyon kullanarak kendini kalkanla koruyabilir ve o etkinin hasarını azaltabilirsin. Başarısız bir kurtarma atışında hasarın yalnızca yarısını alırsın. Başarılı bir kurtarma atışında hiç hasar almazsın.",
+    "en": "You gain a +2 bonus to Dexterity Saving Throws while wielding a shield. If a spell forces you to make a Dexterity Saving Throw, you can use a reaction to shield yourself and diminish the effect's damage. On a failed Saving Throw, you only take half damage. On a successful Saving Throw, you don't take any damage."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/kalkan-ustası.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

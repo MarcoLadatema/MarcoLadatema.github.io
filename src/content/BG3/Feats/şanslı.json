@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Şanslı",
+    "en": "Lucky"
+  },
+  "adresParçası": {
+    "tr": "şanslı",
+    "en": "lucky"
+  },
+  "özet": {
+    "tr": "Saldırı Zarlarında, Kabiliyet Denemelerinde ve Kurtarma Atışlarında Avantaj kazanmak için kullanabileceğin veya bir düşmanın Saldırı Zarlarını veya Kurtarma Atışlarını tekrar atmasını sağlamak için kullanabileceğin 3 Şans Puanı kazanırsın.",
+    "en": "You gain 3 Luck Points, which you can use to gain Advantage on Attack Rolls, Ability Checks, or Saving Throws, or to make an enemy reroll their Attack Rolls."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/şanslı.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -4,6 +4,20 @@
   "sınıf": "barbar",
   "altSınıf": "barbar-dev",
   "seviye": 5,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Devlerin Çizmesi",
+        "en": "Boot of the Giants"
+      },
+      "açıklama": {
+        "tr": "Bir hedefi tekmeyle uzaklaştırmaya çalışırsın. Başarı ihtimalin Atletizmine bağlıdır. Gizlenmiş ya da görünmezsen bu ihtimal artar.",
+        "en": "Try to kick a target away. Your chances depend on your Athletics, and are higher if you're hidden or invisible."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

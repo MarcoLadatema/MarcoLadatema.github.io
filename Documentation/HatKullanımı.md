@@ -2,9 +2,9 @@
 
 Baldur's Gate 3 rehberinin içerik kayıtları oyunun kendi dosyalarından üretilir. Bu belge hattı sıfırdan çalıştırmayı anlatır.
 
-Tasarım gerekçeleri `Decisions/VeriŞeması.md` ve `Decisions/ProjeKararları.md` (kararlar 28–30) içindedir.
+Tasarım gerekçeleri `Decisions/VeriŞeması.md` ve `Decisions/ProjeKararları.md` (kararlar 28–30, 32, 35–38) içindedir.
 
-**Kayıt tarihi:** 22 Ağustos 2026
+**Kayıt tarihi:** 22 Ağustos 2026 — Faz 4'te güncellendi (23 Ağustos 2026)
 
 ---
 
@@ -61,23 +61,52 @@ node src/BG3/Scripts/oyunVerisiÇıkar.mjs
 
 Oyunun paketlerinden gereken alt ağacı çıkarır ve `.loca` metinlerini XML'e çevirir. Çıktı `src/BG3/RawData/` altına yazılır (yaklaşık 140 MB, sürüm kontrolü dışında). Birkaç dakika sürer.
 
-**Üç mod katmanı, iki paket.** `Shared.pak` içinden `Shared` ve `SharedDev`, `GustavX.pak` içinden `GustavX` çıkarılır. Sonuncusu Patch 8'in eklediği içeriği taşır — 12 alt sınıf dahil — ve atlanırsa **eksiklik sessiz kalır**: derleme geçer, şema doğrulaması geçer, ilişki denetimi geçer, kayıt yalnızca sayfada görünmez. Yeni bir yama gelirse yeni bir paket eklenip eklenmediği kontrol edilmelidir.
+**Beş mod katmanı, üç paket.**
+
+| Paket | Çıkarılan katmanlar | Ne taşır |
+| --- | --- | --- |
+| `Shared.pak` | `Shared`, `SharedDev` | Temel sınıf, ırk, geçmiş, marifet, büyü verisi, kaynak tanımları |
+| `GustavX.pak` | `GustavX` | Patch 8 içeriği — 12 yeni alt sınıf |
+| `Gustav.pak` (12 GB) | `Gustav`, `GustavDev` | İlham hedefleri, Origin geçmişleri, Origin karakterler |
+
+**Kapsam yılda bir değil, her veri fazında sayılır.** Paket, mod katmanı, dosya ve yönerge dörtlüsünün nasıl sayılacağı `Decisions/VeriŞeması.md` içindeki "Kapsam denetimi" bölümündedir. Dördü de sayılmadan "veri tam" denmez.
+
+Bir katmanı atlamak **eksikliği sessiz bırakır**: derleme geçer, şema doğrulaması geçer, ilişki denetimi geçer, kayıt yalnızca sayfada görünmez. İki kez yaşandı — Faz 3'te `GustavX` atlandığı için 12 alt sınıf, Faz 4'te `Gustav` okunmadığı için 542 ilham hedefi ve 11 geçmiş görünmüyordu. **Yeni bir yama gelirse yeni bir paket eklenip eklenmediği kontrol edilmelidir.**
+
+Katman sırası anlamlıdır: `Shared → SharedDev → Gustav → GustavDev → GustavX`. Aynı `UUID` birden fazla katmanda varsa sonraki üstyazar; `GustavX` en yeni içerik olduğu için sona gelir.
+
+**`Honour` katmanı BİLEREK dışarıdadır.** `Gustav.pak` içinde durur ve Onur modunun stat üstyazımlarını taşır — bilerek farklı değerlerdir. Temel veriye karışırsa rehber yalnızca o zorluk düzeyinde geçerli sayılar gösterir. Çıkarma deseni `(Gustav|GustavDev)` ile sınırlıdır; genişletilmemelidir.
 
 **Yol mutlak olmak zorunda.** `Divine.exe` göreli hedef yolu reddeder ve `Cannot proceed without absolute path` der. Betik kökü `resolve()` ile mutlaklaştırıyor; elle çağırırken siz de mutlak yol vermelisiniz.
 
 ```bash
 node src/BG3/Scripts/sınıfÜret.mjs
 node src/BG3/Scripts/büyüÜret.mjs
+node src/BG3/Scripts/ırkÜret.mjs
+node src/BG3/Scripts/geçmişÜret.mjs
+node src/BG3/Scripts/marifetÜret.mjs
+node src/BG3/Scripts/tanrıÜret.mjs
 ```
 
-İçerik kayıtlarını `src/content/BG3/` altına üretir. İkisi bağımsızdır, sıraları önemsizdir.
+İçerik kayıtlarını `src/content/BG3/` altına üretir. Altısı da bağımsızdır, sıraları önemsizdir.
 
 ```bash
 node src/BG3/Scripts/ilişkiDenetimi.mjs
+node src/BG3/Scripts/terimDenetimi.mjs
+node src/BG3/Scripts/metinDenetimi.mjs
+npx astro sync
 npm run build
 ```
 
-Doğrulama. `ilişkiDenetimi.mjs` türler arası `{ tür, kimlik }` atıflarını sınar — Zod bunları doğrulayamaz. `npm run build` şemanın kendisini uygular.
+Doğrulama. `ilişkiDenetimi.mjs` türler arası `{ tür, kimlik }` atıflarını sınar — Zod bunları doğrulayamaz. `terimDenetimi.mjs` arayüz etiketlerini oyunun sözlüğüne karşı sınar ve **KESİN** bulguda 1 ile çıkar (karar 36). `metinDenetimi.mjs` aynı sınamayı **içerik kayıtlarına** uygular ve bozulmuş metinde 1 ile çıkar (karar 39). `npm run build` şemanın kendisini uygular.
+
+**Sonuç ÇIKIŞ KODUNDAN okunur, çıktıdan değil.** Bir kez `npm run build 2>&1 | grep ... | tail -3` ile bakıldı; süzgeç hata satırını kesti ve yalnızca sondaki "Complete" satırları göründü. Derleme başarısız olduğu hâlde başarılı sanıldı ve hata ancak geliştirme sunucusu açılmayınca fark edildi. Doğru kullanım:
+
+```bash
+npm run build > /tmp/derleme.txt 2>&1; echo "çıkış: $?"
+```
+
+**Şema değiştikten sonra `astro sync` ayrıca çalıştırılır.** Derleme yalnızca bir sayfanın okuduğu koleksiyonları yükler; hiçbir sayfası olmayan koleksiyondaki bozuk kayıt sessiz kalabilir. `astro sync` bütün koleksiyonları senkronlar ve hepsini doğrular — geliştirme sunucusunun başlangıçta yaptığı işin aynısıdır. Sunucu açılmıyorsa ilk bakılacak yer burasıdır.
 
 ---
 
@@ -91,7 +120,13 @@ Doğrulama. `ilişkiDenetimi.mjs` türler arası `{ tür, kimlik }` atıfların�
 | `birleştirici.mjs` | Alan sahipliğiyle birleştirme, kararlı alan sırası, çift yazma koruması |
 | `sınıfÜret.mjs` | Sınıf, alt sınıf ve seviye kayıtları |
 | `büyüÜret.mjs` | Büyü kayıtları |
+| `ırkÜret.mjs` | Irk ve alt ırk kayıtları |
+| `geçmişÜret.mjs` | Geçmiş kayıtları ve ilham hedefleri |
+| `marifetÜret.mjs` | Marifet kayıtları, gereklilikler ve seçimler |
+| `tanrıÜret.mjs` | Tanrı kayıtları (Ruhban 1. seviyede seçer) |
 | `ilişkiDenetimi.mjs` | Türler arası atıf denetimi |
+| `terimDenetimi.mjs` | Arayüz etiketlerini oyunun yerelleştirmesine karşı sınar |
+| `metinDenetimi.mjs` | İçerik kayıtlarındaki metinleri oyunun yerelleştirmesine karşı sınar |
 
 `oyunVerisi.mjs`, `tooltipMetni.mjs` ve `birleştirici.mjs` doğrudan çalıştırılmaz; diğerleri onları kullanır.
 
@@ -107,7 +142,7 @@ Ayrıca raporlanan uyarılar:
 
 - **Türkçe karşılığı olmayan tanıtıcı** — metin İngilizceye düşürülmüştür, elle gözden geçirilmelidir. Sessizce yapılmaz.
 - **Çözülmemiş yer tutucu** — `[1]`, `[2]` metinde kalmıştır; ifade silaha bağlıdır ve çıkarma anında çözülemez.
-- **Sınıfa bağlanamayan büyü listesi** — liste adı hiçbir sınıfla eşleşmemiştir; ırk ve feat listeleri için beklenen durumdur.
+- **Sınıfa bağlanamayan büyü listesi** — liste adı hiçbir sınıfla eşleşmemiştir; ırk ve marifet listeleri için beklenen durumdur.
 - **Ad çakışması** — iki kayıt aynı kimliğe düşerse üretici **durur**. Sessiz üstyazma mümkün değildir.
 
 ---
@@ -122,10 +157,14 @@ Astro içerik koleksiyonlarını `.astro/data-store.json` içinde önbelleğe al
 rm -rf .astro
 ```
 
-Bu bir kez yaşandı: alt sınıf şemasına `büyüYeteneği` eklendikten sonra Mistik Okçu sayfasında boş bir künye satırı göründü. `npm run build` çıktısı doğruydu; yalnızca dev sunucusu yanlıştı. **Şüphede kalınca derlenmiş çıktıya bakılır**, dev sunucusuna değil.
+Bu bir kez yaşandı: alt sınıf şemasına büyü kabiliyeti alanı eklendikten sonra Mistik Okçu sayfasında boş bir künye satırı göründü. `npm run build` çıktısı doğruydu; yalnızca dev sunucusu yanlıştı. **Şüphede kalınca derlenmiş çıktıya bakılır**, dev sunucusuna değil.
 
 ## Bilinen sınırlar
 
 - **`Selectors` çözümlenmiyor.** Seviye kayıtlarının bir kısmı boştur çünkü kazanım `SelectSpells(<listeUUID>, …)` biçiminde verilir. Faz 5'e bırakıldı.
 - **Seviyesi olmayan yetenekler atlanır.** Vahşi Suret formları, Savaş Ustası manevraları ve Channel Divinity büyü listelerinde geçer ama `seviye` ve `okul` taşımaz; şemanın büyü türü onları kabul etmez.
 - **İkon dosyaları üretilmez.** Hat yalnızca `ikon` alanına yazılacak yolu üretir; görsellerin çıkarılması Faz 9'un işidir.
+- **`hasarTürü` miras zincirinden kirlenebiliyor.** Üretici `DamageType` alanını `using` zinciriyle yukarı yürüyerek bulur; kayıt türü yalnızca kendi `DescriptionParams` alanında değiştiriyorsa üst kaydın türü yazılır. Gölge Bıçağı bu yüzden **psişik** yerine **ateş** gösteriyor. Ölçülen kapsam: 216 büyünün 3'ünde alan metinle çelişiyor, 17'sinde alan boş olduğu hâlde metinde tür geçiyor. Faz 5'e bırakıldı.
+- **Irkların `SelectSpells` seçicileri çözülmüyor.** Yüce Elf ve Yüce Yarı-Elf bir cantrip seçer; bu bir kazanım değil seçim yönergesidir ve tek bir özelliğe karşılık gelmez. Beş ırkta rapor edilip atlanıyor.
+- **Etiketler çevrilmiyor.** `Tags/*.lsf` dosyaları ikili biçimde kalır. Irk boyutu için gereken tek etiketin kimliği `ırkÜret.mjs` içinde sabittir. Faz 6 eşya etiketleri için geniş çözüm gerekirse `convert-resources --input-format lsf --output-format lsx` adımı hatta eklenir ve o sabit kaldırılır.
+- **`Gustav`/`GustavDev` stats verisi çıkarılıyor ama etkisi Faz 6'ya kadar sınanmadı.** 6331 yeni kayıt gelir ve büyük kısmı eşyadır; `Spell_*` dosyalarında çakışma yoktur, `Passive.txt`'te dört `MAG_*_Technical_Passive` çakışır. Eşya fazında yeniden ölçülmelidir.

@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Corellon Larethian",
+    "en": "Corellon Larethian"
+  },
+  "adresParçası": {
+    "tr": "corellon-larethian",
+    "en": "corellon-larethian"
+  },
+  "özet": {
+    "tr": "Elflerin yaratıcısı Corellon Larethian, elf ulusunun tüm halklarını gözetir; sanat, büyü ve tabiat üzerinde çalışan kişilere nimetlerini sunar.",
+    "en": "Creator of the elves, Corellon Larethian oversees the elven pantheon as a whole, providing blessings to those who study art, magic, and nature."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/corellon-larethian.png",
+  "patchSürümü": "patch-8"
+}

@@ -1,0 +1,46 @@
+{
+  "ad": {
+    "tr": "Performansçı",
+    "en": "Performer"
+  },
+  "adresParçası": {
+    "tr": "performansçı",
+    "en": "performer"
+  },
+  "özet": {
+    "tr": "Müzikal Enstrüman Yeterliliği kazanırsın ve Karizman maksimum 20 olacak şekilde 1 artar.",
+    "en": "You gain Musical Instrument Proficiency, and your Charisma increases by 1, to a maximum of 20."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/performansçı.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": true,
+  "tekrarlanabilir": false,
+  "seçimler": [
+    {
+      "ad": {
+        "tr": "1 kabiliyet artır",
+        "en": "Increase 1 ability"
+      },
+      "seçenekler": [
+        {
+          "tr": "Karizma",
+          "en": "Charisma"
+        }
+      ]
+    }
+  ],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

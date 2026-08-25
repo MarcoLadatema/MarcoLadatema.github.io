@@ -1,0 +1,52 @@
+---
+import { getCollection } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { rehberAnaYolu } from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+
+/**
+ * Tanrı listesi. Detay sayfası yoktur — kayıt ad ve açıklamadan ibarettir
+ * ve ikisi de karta sığar (karar 55).
+ */
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+}
+
+const { dil, kimlik } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const tanrılar = (await getCollection("tanrılar")).sort((önceki, sonraki) =>
+  önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil),
+);
+---
+
+<RehberDüzeni
+  başlık={`${r.tanrılar.başlık} — ${r.bg3.başlık}`}
+  dil={dil}
+  konum={{ tür: "tanrıListesi", kimlik }}
+  açıklama={r.tanrılar.giriş}
+>
+  <a class="rehber-üst-bağlantı" href={rehberAnaYolu(dil, kimlik)}>
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {r.bg3.başlık}
+  </a>
+
+  <h1>{r.tanrılar.başlık}</h1>
+  <p class="rehber-giriş">{r.tanrılar.giriş}</p>
+
+  <ul class="kart-kılavuzu">
+    {
+      tanrılar.map((tanrı) => (
+        <li>
+          <div class="içerik-kartı içerik-kartı-durağan">
+            <span class="içerik-kartı-ad">{tanrı.data.ad[dil]}</span>
+            <span class="içerik-kartı-özet">{tanrı.data.özet[dil]}</span>
+          </div>
+        </li>
+      ))
+    }
+  </ul>
+</RehberDüzeni>

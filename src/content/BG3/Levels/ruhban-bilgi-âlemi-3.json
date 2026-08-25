@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-bilgi-âlemi",
   "seviye": 3,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Sakin Duygular",
+        "en": "Calm Emotions"
+      },
+      "açıklama": {
+        "tr": "İnsansılar Cezbedilemez, Korkutulamaz ya da hiddetlenemez.",
+        "en": "Humanoids can't be Charmed, Frightened, or become enraged."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kişi Sabitle",
+        "en": "Hold Person"
+      },
+      "açıklama": {
+        "tr": "İnsansı bir düşmanı Felç Eder. Hareket edemez, aksiyon alamaz ya da reaksiyon veremez. 3 m içindeki saldırılar her zaman Kritik Vuruşa neden olur.",
+        "en": "Hold a humanoid enemy still. They can't move, act or react. Attacks from within 3 m are always Critical Hits."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -14,8 +14,10 @@
         "tr": "Uzun Dinlenmeler seni bir huzur aurasıyla kaplayıp sana Sığınak verir.",
         "en": "Long Rests surround you with an aura of peace, granting you Sanctuary."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

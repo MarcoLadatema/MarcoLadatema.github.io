@@ -4,6 +4,40 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-harp-âlemi",
   "seviye": 7,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Taşten",
+        "en": "Stoneskin"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığın etini taş kadar sert yaparsın. Tüm büyülü olmayan Ezme, Delme ve Kesme hasarlarından yarı hasar alır.",
+        "en": "Turn a creature's flesh hard as stone. It takes only half the damage of all non-magical Bludgeoning, Piercing, and Slashing damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hareket Serbestliği",
+        "en": "Freedom of Movement"
+      },
+      "açıklama": {
+        "tr": "Bir müttefikini Sersemlikten çıkarırsın. Zorlu Arazi onu yavaşlatamaz ve büyüyle Felç Edilemez ya da Zapt Edilemez.",
+        "en": "Snap an ally out of any Stun. Difficult Terrain can't slow them down, and they can't be magically Paralysed or Restrained."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Savaş Ruhbanı Ekstra Saldırı Şarjı",
+        "en": "War Priest Extra Attack Charge(s)"
+      },
+      "toplam": 4
+    }
+  ]
 }

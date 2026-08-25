@@ -4,6 +4,28 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-harp-âlemi",
   "seviye": 2,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Güdümlü Darbe",
+        "en": "Guided Strike"
+      },
+      "açıklama": {
+        "tr": "Saldırı Zarına +10 bonus kazanırsın.",
+        "en": "You gain a +10 bonus to your Attack Roll."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Savaş Ruhbanı Ekstra Saldırı Şarjı",
+        "en": "War Priest Extra Attack Charge(s)"
+      },
+      "toplam": 3
+    }
+  ]
 }

@@ -8,8 +8,8 @@
     "en": "hunters-mark"
   },
   "özet": {
-    "tr": "Ona yaptığın her silahlı saldırıda fazladan [1] vermek için bir yaratığı avın olarak damgalarsın.",
-    "en": "Mark a creature as your quarry to deal an additional [1] whenever you hit it with a weapon attack."
+    "tr": "Ona yaptığın her silahlı saldırıda fazladan 1d6 silah hasarı vermek için bir yaratığı avın olarak damgalarsın.",
+    "en": "Mark a creature as your quarry to deal an additional 1d6 weapon damage whenever you hit it with a weapon attack."
   },
   "ikon": "/bg3/ikonlar/büyüler/avcının-damgası.png",
   "patchSürümü": "patch-8",
@@ -40,7 +40,7 @@
     "tr": "",
     "en": ""
   },
-  "koşullar": {
+  "gereklilikler": {
     "tr": "",
     "en": ""
   },

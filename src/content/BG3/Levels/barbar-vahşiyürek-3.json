@@ -7,6 +7,18 @@
   "kazanımlar": [
     {
       "ad": {
+        "tr": "Hayvanlarla Konuş",
+        "en": "Speak with Animals"
+      },
+      "açıklama": {
+        "tr": "Hayvanları anlama ve onlarla iletişim kurma yeteneği kazanırsın.",
+        "en": "Gain the ability to comprehend and communicate with beasts."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
         "tr": "1 özellik seç",
         "en": "Choose 1 feature"
       },
@@ -14,8 +26,31 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Ayı Kalbi",
+          "en": "Bear Heart"
+        },
+        {
+          "tr": "Kartal Kalbi",
+          "en": "Eagle Heart"
+        },
+        {
+          "tr": "Geyik Kalbi",
+          "en": "Elk Heart"
+        },
+        {
+          "tr": "Kaplan Kalbi",
+          "en": "Tiger Heart"
+        },
+        {
+          "tr": "Kurt Kalbi",
+          "en": "Wolf Heart"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

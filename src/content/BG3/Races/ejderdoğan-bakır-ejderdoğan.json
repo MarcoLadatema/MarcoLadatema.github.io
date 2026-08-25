@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Bakır Ejderdoğan",
+    "en": "Copper Dragonborn"
+  },
+  "adresParçası": {
+    "tr": "bakır-ejderdoğan",
+    "en": "copper-dragonborn"
+  },
+  "özet": {
+    "tr": "O kudretli yaratıklarla bir soy bağı olmamasına rağmen bu ejderdoğanlar, bakır ejderhaların altın-pembe rengine ve aşındırıcı nefeslerine sahiptir.",
+    "en": "Despite no ancestral links to the mighty creatures, these dragonborn share the pink-gold colouration and corrosive breath of copper dragons."
+  },
+  "ikon": "/bg3/ikonlar/alt-ırklar/ejderdoğan-bakır-ejderdoğan.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": "ejderdoğan",
+  "hız": 9,
+  "boyut": "orta",
+  "karanlıkGörüş": null,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Ejder Atası",
+        "en": "Draconic Ancestry"
+      },
+      "açıklama": {
+        "tr": "Kadim ejderhaların kanı damarlarında akıyor. Asit hasarına Dirençlisin.",
+        "en": "The blood of ancient dragons flows through your veins. You are Resistant to Acid damage."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Asit Nefesi",
+        "en": "Acid Breath"
+      },
+      "açıklama": {
+        "tr": "Bir asit konisi püskürtürsün.",
+        "en": "Spew forth a cone of acid."
+      },
+      "seviye": 1
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

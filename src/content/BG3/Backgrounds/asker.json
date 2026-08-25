@@ -8,28 +8,559 @@
     "en": "soldier"
   },
   "özet": {
-    "tr": "Orduda hizmet etmiş karakterler için atletizm ve sindirme geçmişi.",
-    "en": "An athletics and intimidation background for characters who served in an army."
+    "tr": "Savaş taktikleri ve dövüş konusunda eğitimlisin, bir milis grubu, paralı asker bölüğü veya subay birliğinde görev yaptın. Savaş alanında taktiksel ustalık ve cesaret göstermek, hünerlerini artırır.",
+    "en": "You are trained in battlefield tactics and combat, having served in a militia, mercenary company, or officer corps. Show smart tactics and bravery on the battlefield to enhance your prowess."
   },
-  "ikon": "/bg3/ikonlar/gecmisler/asker.png",
+  "ikon": "/bg3/ikonlar/geçmişler/asker.png",
   "patchSürümü": "patch-8",
-  "beceriYeterlilikleri": [
+  "yetenekYeterlilikleri": [
     "atletizm",
     "sindirme"
   ],
   "ilhamHedefleri": [
     {
       "ad": {
-        "tr": "Cesaret Gösterisi",
-        "en": "Show of Valour"
+        "tr": "Kimse Geride Bırakılmayacak",
+        "en": "No One Left Behind"
       },
       "açıklama": {
-        "tr": "Hedef tamamlandığında ilham puanı kazandırır.",
-        "en": "Grants an inspiration point when completed."
-      }
+        "tr": "Koruyu savunan herkesin ilk goblin saldırısından sağ çıktığından emin ol.",
+        "en": "Ensure all of the Grove's defenders survive the first goblin assault."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Silahları Çekin!",
+        "en": "To Arms!"
+      },
+      "açıklama": {
+        "tr": "Guex'e dövüşmeyi öğret.",
+        "en": "Help Guex learn how to fight."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Taht Kıran",
+        "en": "A Headless Horde"
+      },
+      "açıklama": {
+        "tr": "Goblin kampındaki her lideri öldür.",
+        "en": "Kill every leader in the goblin camp."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Dokuz Cehennem Savaşçıları",
+        "en": "Warrior of the Hells"
+      },
+      "açıklama": {
+        "tr": "Karlach'ı arayan tarikatçı liderini öldür.",
+        "en": "Kill the cultist leader seeking Karlach."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Emir Komuta Zinciri",
+        "en": "Chain of Command"
+      },
+      "açıklama": {
+        "tr": "Yanan handa Alazlı Yumruk'un emirlerini uygula.",
+        "en": "Follow Flaming Fist orders at the burning inn."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Fatihleri Fethet",
+        "en": "Conquer the Conquerors"
+      },
+      "açıklama": {
+        "tr": "Yağmacı Githyanki mangasını yen.",
+        "en": "Defeat the githyanki raiding squad."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Karanlığa Boğulmuş",
+        "en": "Drowned in the Dark"
+      },
+      "açıklama": {
+        "tr": "Abanozgöl'deki duergar devriyesini mağlup et.",
+        "en": "Defeat the duergar patrolling on the Ebonlake."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Asırlık Rekabet",
+        "en": "Centennial Rivalries"
+      },
+      "açıklama": {
+        "tr": "Arpçı pususunu tamamla.",
+        "en": "Complete the Harper ambush."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Ay Kalkanı",
+        "en": "Shield of the Moon"
+      },
+      "açıklama": {
+        "tr": "Isobel'den Selûne'nin kutsamasını al.",
+        "en": "Obtain Selûne's blessing from Isobel."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Gedikli Zırh",
+        "en": "Notched Armour"
+      },
+      "açıklama": {
+        "tr": "Öcügoblin Tüccarına hünerlerini göster.",
+        "en": "Show off your prowess to the bugbear merchant."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Savaş, Çocuklara Uygun Bir Yer Değil",
+        "en": "War is No Place for a Child"
+      },
+      "açıklama": {
+        "tr": "Arabella'ya, ebeveynlerinin başına gelenler hakkında yalan söyle.",
+        "en": "Lie to Arabella about her parents' fate."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Savaşın Gerçekleri",
+        "en": "Realities of War"
+      },
+      "açıklama": {
+        "tr": "Arabella'ya, ebeveynlerinin başına gelenleri anlat.",
+        "en": "Tell Arabella what happened to her parents."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Aile Katili",
+        "en": "Familicide"
+      },
+      "açıklama": {
+        "tr": "Thorm Ailesi'nin tüm üyelerini öldür.",
+        "en": "Kill all members of the Thorm family."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Elma Giren Eve Neşter Girmez",
+        "en": "An Apple a Day Keeps the Scalpel Away"
+      },
+      "açıklama": {
+        "tr": "Ameliyat edilmeden Cerrahı yen.",
+        "en": "Defeat the Surgeon without being operated upon."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "En İyi Saldırı Esasen Saçmalıktır",
+        "en": "The Best Offence is Virtually Nonsense"
+      },
+      "açıklama": {
+        "tr": "Thorm ailesinin bir üyesini silah kullanmadan yen.",
+        "en": "Defeat a member of the Thorm family without drawing steel."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Düşmanını Tanı",
+        "en": "Know Thine Enemy"
+      },
+      "açıklama": {
+        "tr": "Shar'ın İmtihanı'ndaki ayna sınavında kendini yen.",
+        "en": "Defeat yourself in the Gauntlet of Shar's mirror trial."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Gönderene Geri Gönder",
+        "en": "Return to Sender"
+      },
+      "açıklama": {
+        "tr": "Orthon'u öldürerek Raphael'e gönder.",
+        "en": "Kill the orthon, returning him to Raphael."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "İnanç Askeri",
+        "en": "Soldier of Faith"
+      },
+      "açıklama": {
+        "tr": "Gece Şarkısı'nı kurtar ve serbest bırak.",
+        "en": "Save and release Nightsong."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Paralı Asker",
+        "en": "Soldier of Fortune"
+      },
+      "açıklama": {
+        "tr": "Gece Şarkısı'nı Ketheric'e ver.",
+        "en": "Give Nightsong to Ketheric."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Saltık'ın İmhası",
+        "en": "Devastation of the Absolute"
+      },
+      "açıklama": {
+        "tr": "Ay Doğumu'na saldırıyı tamamla.",
+        "en": "Complete the assault on Moonrise."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Tam Yıkım",
+        "en": "Absolute Devastation"
+      },
+      "açıklama": {
+        "tr": "Son Işık'ı Yok Et.",
+        "en": "Destroy Last Light."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Ustaca İnfaz",
+        "en": "Masterful Execution"
+      },
+      "açıklama": {
+        "tr": "Tek bir savaş raundunda Gölgelanetli Topraklar ve etrafındaki boss'lardan birini öldür.",
+        "en": "Kill any of the bosses in and around the Shadow-Cursed Lands in a single round of combat."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Ayıklanacak Kılçık",
+        "en": "A Bone To Pick"
+      },
+      "açıklama": {
+        "tr": "Saldırı sırasında Ay Doğumu hapishanesindeki iskeletlerin üstesinden gel.",
+        "en": "Overcome the skeletons in Moonrise prison during the assault."
+      },
+      "act": "act2",
+      "tecrübePuanı": 95
+    },
+    {
+      "ad": {
+        "tr": "Bu Kokuya Bayılıyorum",
+        "en": "Love That Smell"
+      },
+      "açıklama": {
+        "tr": "Dip gnomlarına yardım et ve Çelik Devriye Dökümhanesi'ni patlatmak için rünbarutu bombasını kullan",
+        "en": "Aid the deep gnomes and use the runepowder bomb to blow up the Steel Watch Foundry."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Ganimetleri Paylaşmak",
+        "en": "Sharing the Spoils"
+      },
+      "açıklama": {
+        "tr": "Mültecilere bağışta bulun.",
+        "en": "Donate to the refugees."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Göreve Hazır",
+        "en": "Reporting for Duty"
+      },
+      "açıklama": {
+        "tr": "Kumandan Hafiftüy'e rapor ver.",
+        "en": "Report to Commander Lightfeather."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Kaotik Aktörleri Ortadan Kaldırmak",
+        "en": "Removing Chaotic Actors"
+      },
+      "açıklama": {
+        "tr": "Dip gnomu isyancılarının kellesini al.",
+        "en": "Remove the head of the deep gnome insurrectionists."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Acil İletişim",
+        "en": "Urgent Communications"
+      },
+      "açıklama": {
+        "tr": "Netherbeyin'le konuş.",
+        "en": "Commune with the Netherbrain."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Askerî Mahkeme",
+        "en": "Court Marshall"
+      },
+      "açıklama": {
+        "tr": "Alazlı Yumruk kaçağını ortaya çıkar.",
+        "en": "Expose the Flaming Fist deserter."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Efsanelerin Yüce Miğferi",
+        "en": "Great Helm of Legends"
+      },
+      "açıklama": {
+        "tr": "Balduran'ın Miğferi'ni bul.",
+        "en": "Find the Helm of Balduran."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Eski Kurtların Yeri",
+        "en": "Veteran's Hotspot"
+      },
+      "açıklama": {
+        "tr": "Elfşarkısı Meyhanesi'nde bir oda tut.",
+        "en": "Purchase a room at the Elfsong Tavern."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Uçuculukta Yenilikler",
+        "en": "Innovations in Volatility"
+      },
+      "açıklama": {
+        "tr": "Araj'a kanını ikinci kez ver.",
+        "en": "Give your blood to Araj a second time."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Çift Vuruş",
+        "en": "Double-Tap"
+      },
+      "açıklama": {
+        "tr": "Ethel Teyze'yi öldür... yine...",
+        "en": "Kill Auntie Ethel... again..."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Geçmişi Gömmek",
+        "en": "Putting the Past to Rest"
+      },
+      "açıklama": {
+        "tr": "Orin'i infaz et.",
+        "en": "Execute Orin."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Hızlı Çıkış",
+        "en": "Hot Exit"
+      },
+      "açıklama": {
+        "tr": "Umut Evi'nden kaç.",
+        "en": "Escape the House of Hope."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Karanlıktaki Bıçaklar",
+        "en": "Knives in the Dark"
+      },
+      "açıklama": {
+        "tr": "Shar Manastırı'ndaki yüzleşmeden sağ çık.",
+        "en": "Survive the confrontation in the Sharran Cloister."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Kral Katili",
+        "en": "Regicide"
+      },
+      "açıklama": {
+        "tr": "Gortash'i infaz et.",
+        "en": "Execute Gortash."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Pas Yığınını Tekmelemek",
+        "en": "Kicking the Rust Bucket"
+      },
+      "açıklama": {
+        "tr": "Bir Çelikkolcuyu yok et.",
+        "en": "Destroy a Steel Watcher."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Rudolph Van Richtölü Bedenimi Çiğnemen Lazım",
+        "en": "Rudolph Van Richtover My Dead Body"
+      },
+      "açıklama": {
+        "tr": "Ermiş Cazador'u yen.",
+        "en": "Defeat the Ascended Cazador."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Asırlardır Tek",
+        "en": "One for the Ages"
+      },
+      "açıklama": {
+        "tr": "On veya daha fazla düşmanı öldürdüğün bir savaştan sağ çık.",
+        "en": "Survive a fight in which you kill ten or more enemies."
+      },
+      "act": "genel",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Beşli Ölüm",
+        "en": "Pentacrush"
+      },
+      "açıklama": {
+        "tr": "Tek bir turda 5 düşman öldür.",
+        "en": "Kill 5 enemies in a single turn."
+      },
+      "act": "genel",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Stratejist",
+        "en": "Strategist"
+      },
+      "açıklama": {
+        "tr": "Tek bir vuruşta güçlü bir düşmanı öldür.",
+        "en": "Destroy a powerful foe in one strike."
+      },
+      "act": "genel",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Ağaç Yaşken Eğilir",
+        "en": "Start Them Young"
+      },
+      "açıklama": {
+        "tr": "Daha sıkı çalışmaları için tiefling çocuklara ilham ver.",
+        "en": "Inspire the tiefling children to train harder."
+      },
+      "act": "uygulanmamış",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Cesur Yürek",
+        "en": "Stalwart Heart"
+      },
+      "açıklama": {
+        "tr": "Rolan'ı kalıp Koru'yu korumaya ikna et.",
+        "en": "Persuade Rolan to stay and protect the grove."
+      },
+      "act": "uygulanmamış",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Lolth'un Son Gülüşü",
+        "en": "Lolth's Last Laugh"
+      },
+      "açıklama": {
+        "tr": "Viconia ve Shar müridi yandaşlarını yen.",
+        "en": "Defeat Viconia and her Sharran cohorts."
+      },
+      "act": "uygulanmamış",
+      "tecrübePuanı": 220
     }
   ],
-  "koşullar": {
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
     "tr": "Yok",
     "en": "None"
   },
@@ -43,7 +574,7 @@
   },
   "dezavantaj": {
     "tr": [
-      "Bilgi temelli becerisi yok"
+      "Bilgi temelli yetenek vermez"
     ],
     "en": [
       "Provides no knowledge-based skill"

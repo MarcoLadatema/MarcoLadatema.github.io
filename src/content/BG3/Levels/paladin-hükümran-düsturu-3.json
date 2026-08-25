@@ -4,6 +4,56 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-hükümran-düsturu",
   "seviye": 3,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Emir",
+        "en": "Command"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa kaçmasını, yaklaşmasını, durmasını, yere düşmesini ya da silahını düşürmesini emredersin.",
+        "en": "Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Zoraki Düello",
+        "en": "Compelled Duel"
+      },
+      "açıklama": {
+        "tr": "Bir düşmanı sadece sana saldırmaya zorlarsın, diğer hedeflere karşı Dezavantaj almasını sağlarsın.",
+        "en": "Force an enemy to attack only you, giving it Disadvantage against other targets."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Gidişatı Değiştir",
+        "en": "Turn the Tide"
+      },
+      "açıklama": {
+        "tr": "Bağırıp yakındaki tüm düşman olmayan yaratıkları iyileştirirsin.",
+        "en": "Shout out and heal all nearby non-enemy creatures."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Şampiyonun Meydan Okuması",
+        "en": "Champion Challenge"
+      },
+      "açıklama": {
+        "tr": "Etrafındaki düşmanlara meydan okursun, onları sadece sana saldırmaya zorlarsın. Başka hedeflere yapabilecekleri saldırılar Dezavantajlı olur.",
+        "en": "Challenge the enemies around you, compelling them to attack only you. Any attacks they might make against other targets have Disadvantage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

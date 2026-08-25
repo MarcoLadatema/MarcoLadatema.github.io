@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Helm",
+    "en": "Helm"
+  },
+  "adresParçası": {
+    "tr": "helm",
+    "en": "helm"
+  },
+  "özet": {
+    "tr": "Gözcü, tanrıların arasındaki ebedî nöbetçidir ve tüm düzlemlerdeki koruyucuları temsil eder. Bir asırdan uzun bir süre boyunca cemaatinin gitgide zayıflamasından sonra Helm, İkinci Ayrılış'la birlikte eski gücüne kavuşmuştur.",
+    "en": "The Watcher is an eternal sentry among the gods, representing guardians across the planes. After more than a century of fading worship, Helm's power was restored with the Second Sundering."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/helm.png",
+  "patchSürümü": "patch-8"
+}

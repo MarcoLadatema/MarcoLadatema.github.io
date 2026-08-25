@@ -14,11 +14,58 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Bulanıklaşma",
+          "en": "Blur"
+        },
+        {
+          "tr": "Delilik Tacı",
+          "en": "Crown of Madness"
+        },
+        {
+          "tr": "Kişi Sabitle",
+          "en": "Hold Person"
+        },
+        {
+          "tr": "Görünmezlik",
+          "en": "Invisibility"
+        },
+        {
+          "tr": "Ayna Suret",
+          "en": "Mirror Image"
+        },
+        {
+          "tr": "Heyula Kuvveti",
+          "en": "Phantasmal Force"
+        },
+        {
+          "tr": "Tasha'nın Çirkin Kahkahası",
+          "en": "Tasha's Hideous Laughter"
+        },
+        {
+          "tr": "Kişi Cezbet",
+          "en": "Charm Person"
+        },
+        {
+          "tr": "Renk Serpintisi",
+          "en": "Colour Spray"
+        },
+        {
+          "tr": "Kılık Değiştir",
+          "en": "Disguise Self"
+        },
+        {
+          "tr": "Uyku",
+          "en": "Sleep"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
     4,
     2
-  ]
+  ],
+  "kaynaklar": null
 }

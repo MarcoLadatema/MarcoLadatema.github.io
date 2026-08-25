@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Uyanık",
+    "en": "Alert"
+  },
+  "adresParçası": {
+    "tr": "uyanık",
+    "en": "alert"
+  },
+  "özet": {
+    "tr": "Öncelik zarına +5 bonus alır ve Gafil Avlanamazsın.",
+    "en": "You gain a +5 bonus to Initiative and can't be Surprised."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/uyanık.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

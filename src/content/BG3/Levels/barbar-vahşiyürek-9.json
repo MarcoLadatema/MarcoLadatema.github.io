@@ -4,6 +4,41 @@
   "sınıf": "barbar",
   "altSınıf": "barbar-vahşiyürek",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "1 özelliği değiştir",
+        "en": "Replace 1 feature"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Ayı Kalbi",
+          "en": "Bear Heart"
+        },
+        {
+          "tr": "Kartal Kalbi",
+          "en": "Eagle Heart"
+        },
+        {
+          "tr": "Geyik Kalbi",
+          "en": "Elk Heart"
+        },
+        {
+          "tr": "Kaplan Kalbi",
+          "en": "Tiger Heart"
+        },
+        {
+          "tr": "Kurt Kalbi",
+          "en": "Wolf Heart"
+        }
+      ]
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

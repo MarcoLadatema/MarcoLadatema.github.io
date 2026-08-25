@@ -4,6 +4,32 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-adanmışlık-düsturu",
   "seviye": 5,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Zayıf Onarım",
+        "en": "Lesser Restoration"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığın hastalığını, zehirlenmesini, felcini ya da körlüğünü tedavi edersin.",
+        "en": "Cure a creature from disease, poison, paralysis or blindness."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Sessizlik",
+        "en": "Silence"
+      },
+      "açıklama": {
+        "tr": "Ses geçirmez bir küre yaratırsın. İçindeki herkes Susturulur ve Ses hasarına Bağışık olur.",
+        "en": "Create a sound-proof sphere. All within are Silenced and Immune to Thunder damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

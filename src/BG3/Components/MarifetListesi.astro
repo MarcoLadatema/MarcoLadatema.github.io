@@ -1,0 +1,145 @@
+---
+import { getCollection } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { marifetYolu, rehberAnaYolu } from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+}
+
+const { dil, kimlik } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const marifetler = await getCollection("marifetler");
+const adaGöre = (önceki: { data: { ad: Record<Dil, string> } }, sonraki: { data: { ad: Record<Dil, string> } }) =>
+  önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil);
+
+/**
+ * Aile bağlarından kümeler çıkarılır. Zırh zinciri ve altı Büyü Acemisi
+ * varyantı düz alfabetik listede birbirinden kopuk düşüyordu; küme okuyucuya
+ * bunların tek bir yapı olduğunu gösterir.
+ */
+const kümeSahibi = new Map<string, string>();
+function kök(kimlikAdı: string): string {
+  let aday = kimlikAdı;
+  while (kümeSahibi.get(aday) !== undefined && kümeSahibi.get(aday) !== aday) {
+    aday = kümeSahibi.get(aday)!;
+  }
+  return aday;
+}
+function birleştir(soldaki: string, sağdaki: string): void {
+  const solKök = kök(soldaki);
+  const sağKök = kök(sağdaki);
+  if (solKök !== sağKök) kümeSahibi.set(sağKök, solKök);
+}
+
+for (const marifet of marifetler) kümeSahibi.set(marifet.id, marifet.id);
+for (const marifet of marifetler) {
+  for (const halka of marifet.data.aile) birleştir(marifet.id, halka.marifet.id);
+}
+
+const kümeler = new Map<string, typeof marifetler>();
+for (const marifet of marifetler) {
+  const temsilci = kök(marifet.id);
+  if (!kümeler.has(temsilci)) kümeler.set(temsilci, []);
+  kümeler.get(temsilci)!.push(marifet);
+}
+
+const aileliKümeler = [...kümeler.values()]
+  .filter((küme) => küme.length > 1)
+  .map((küme) => [...küme].sort(adaGöre))
+  .sort((önceki, sonraki) => önceki[0].data.ad[dil].localeCompare(sonraki[0].data.ad[dil], dil));
+
+const tekiller = [...kümeler.values()]
+  .filter((küme) => küme.length === 1)
+  .map((küme) => küme[0])
+  .sort(adaGöre);
+
+function künyeÖğeleri(veri: { kabiliyetPuanıVerir: boolean; tekrarlanabilir: boolean }): string[] {
+  const öğeler: string[] = [];
+  if (veri.kabiliyetPuanıVerir) öğeler.push(r.marifetler.kabiliyetPuanıVerir);
+  if (veri.tekrarlanabilir) öğeler.push(r.marifetler.tekrarlanabilir);
+  return öğeler;
+}
+---
+
+<RehberDüzeni
+  başlık={`${r.marifetler.başlık} — ${r.bg3.başlık}`}
+  dil={dil}
+  konum={{ tür: "marifetListesi", kimlik }}
+  açıklama={r.marifetler.giriş}
+>
+  <a class="rehber-üst-bağlantı" href={rehberAnaYolu(dil, kimlik)}>
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {r.bg3.başlık}
+  </a>
+
+  <h1>{r.marifetler.başlık}</h1>
+  <p class="rehber-giriş">{r.marifetler.giriş}</p>
+
+  {
+    aileliKümeler.length > 0 && (
+      <section class="alt-kayıt-bölümü">
+        <h2>{r.marifetler.ilgiliMarifetler}</h2>
+        <p class="rehber-giriş">{r.marifetler.aileGiriş}</p>
+        {aileliKümeler.map((küme) => (
+          <ul class="kart-kılavuzu marifet-ailesi">
+            {küme.map((marifet) => (
+              <li>
+                <a
+                  class="içerik-kartı"
+                  href={marifetYolu(dil, kimlik, {
+                    kimlik: marifet.id,
+                    adresParçası: marifet.data.adresParçası,
+                  })}
+                >
+                  <span class="içerik-kartı-ad">{marifet.data.ad[dil]}</span>
+                  <span class="içerik-kartı-özet">{marifet.data.özet[dil]}</span>
+                  {künyeÖğeleri(marifet.data).length > 0 && (
+                    <span class="içerik-kartı-künye">
+                      {künyeÖğeleri(marifet.data).map((öğe) => (
+                        <span class="künye-öğe">{öğe}</span>
+                      ))}
+                    </span>
+                  )}
+                </a>
+              </li>
+            ))}
+          </ul>
+        ))}
+      </section>
+    )
+  }
+
+  <section class="alt-kayıt-bölümü">
+    <h2>{r.marifetler.diğerBaşlık}</h2>
+    <ul class="kart-kılavuzu">
+      {
+        tekiller.map((marifet) => (
+          <li>
+            <a
+              class="içerik-kartı"
+              href={marifetYolu(dil, kimlik, {
+                kimlik: marifet.id,
+                adresParçası: marifet.data.adresParçası,
+              })}
+            >
+              <span class="içerik-kartı-ad">{marifet.data.ad[dil]}</span>
+              <span class="içerik-kartı-özet">{marifet.data.özet[dil]}</span>
+              {künyeÖğeleri(marifet.data).length > 0 && (
+                <span class="içerik-kartı-künye">
+                  {künyeÖğeleri(marifet.data).map((öğe) => (
+                    <span class="künye-öğe">{öğe}</span>
+                  ))}
+                </span>
+              )}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</RehberDüzeni>

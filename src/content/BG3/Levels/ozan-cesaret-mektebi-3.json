@@ -14,8 +14,10 @@
         "tr": "Dövüş İlhamı kullanabilir.",
         "en": "Can use Combat Inspiration."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

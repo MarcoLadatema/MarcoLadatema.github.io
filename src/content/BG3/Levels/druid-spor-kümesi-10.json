@@ -14,8 +14,37 @@
         "tr": "Simbiyotik Varlık aktifken, bir Yaylım Sporları bulutu oluşturabilirsin.",
         "en": "While Symbiotic Entity is active, you can create a cloud of Spreading Spores."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Dilophosaurus",
+        "en": "Wild Shape: Dilophosaurus"
+      },
+      "açıklama": {
+        "tr": "Aşındırıcı Tükürüğü ile bir hedefin Zırh Sınıfını azaltan bir dilophosaurus şeklini alırsın.",
+        "en": "Take the shape of a dilophosaurus whose Corrosive Spit can dissolve a target's Armour Class."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    },
+    {
+      "ad": {
+        "tr": "Mantar İstilası Şarjı",
+        "en": "Fungal Infestation Charge"
+      },
+      "toplam": 4
+    }
+  ]
 }

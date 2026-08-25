@@ -118,19 +118,26 @@ const veriKökü = join(oyunKökü, "Data");
 
 /** Rehberin okuduğu alt ağaçlar; mod klasörü adı desene dışarıdan verilir. */
 const İSTENEN_KLASÖRLER =
-  "(Stats|ClassDescriptions|Progressions|Races|Backgrounds|Feats|Lists|Levelmaps|Origins|Gods|Tags|TooltipExtras)";
+  "(Stats|ClassDescriptions|Progressions|Races|Backgrounds|Feats|Lists|Levelmaps|Origins|Gods|Tags|TooltipExtras|ActionResourceDefinitions|CharacterCreationPresets)";
 
 /**
  * Oyun verisi birden fazla mod katmanına bölünmüştür ve bölünme düzenli
  * değildir. `Shared` ve `SharedDev` temel içeriği taşır; **`GustavX` Patch 8
- * ile gelen içeriği** — 12 yeni alt sınıf dahil — ayrı bir pakette tutar.
+ * ile gelen içeriği** — 12 yeni alt sınıf dahil — ayrı bir pakette tutar;
+ * **`Gustav` ve `GustavDev`** ise ilham hedeflerini, Origin geçmişlerini ve
+ * Origin karakterleri 12 GB'lık `Gustav.pak` içinde saklar.
  *
  * Tek pakete bakmak veriyi sessizce eksiltir: Kem Silahşör'ün yokluğu
  * derlemeyi kırmaz, yalnızca sayfada görünmez.
+ *
+ * `Gustav.pak` aynı zamanda bir `Honour` katmanı taşır — Onur modunun stat
+ * üstyazımları. Desen onu DIŞARIDA bırakır; temel veriye karışırsa rehber
+ * yalnızca o zorluk düzeyinde geçerli değerler gösterir.
  */
 const KAYNAK_PAKETLER = [
   { dosya: "Shared.pak", modlar: "(Shared|SharedDev)" },
   { dosya: "GustavX.pak", modlar: "GustavX" },
+  { dosya: "Gustav.pak", modlar: "(Gustav|GustavDev)" },
 ];
 
 for (const { dosya, modlar } of KAYNAK_PAKETLER) {
@@ -140,6 +147,24 @@ for (const { dosya, modlar } of KAYNAK_PAKETLER) {
     join(HAM_VERİ_KÖKÜ, "Shared"),
     `^Public/${modlar}/${İSTENEN_KLASÖRLER}/.*`,
   );
+}
+
+/**
+ * Hikâye betikleri. Rehber oyunun senaryosunu anlatmaz; bu dosyalar tek bir
+ * şey için okunur: **ilham hedefinin hangi Act'ta yapılabildiği.**
+ *
+ * `BackgroundGoals.lsx` hedefin Act'ını taşımaz. Ama her hedefin kimliği,
+ * onu veren betiğin içinde geçer ve betik dosyalarının adı Act önekli olur
+ * (`Act1_GLO_Backgrounds_Goals.txt`). 542 hedefin 521'i böyle tek bir Act'a
+ * bağlanır — çıkarım değil, dosya adından okunan veri.
+ *
+ * 19 MB metin; `.pak` içinde derlenmiş `story.div.osi` ise okunmaz.
+ */
+const HİKÂYE_DESENİ = "^Mods/[^/]+/Story/RawFiles/Goals/.*\\.txt";
+
+for (const { dosya } of KAYNAK_PAKETLER) {
+  console.log(`${dosya} hikâye betikleri çıkarılıyor...`);
+  paketiÇıkar(join(veriKökü, dosya), join(HAM_VERİ_KÖKÜ, "Story"), HİKÂYE_DESENİ);
 }
 
 const yerelleştirmeler = [

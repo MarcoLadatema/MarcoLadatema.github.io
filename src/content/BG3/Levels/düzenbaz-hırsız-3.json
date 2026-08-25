@@ -14,7 +14,8 @@
         "tr": "Fazladan bir bonus aksiyon kazanırsın.",
         "en": "Gain an additional bonus action."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,10 @@
         "tr": "Düşme sanatında ustalaştın ve Düşme hasarına karşı direnç kazandın.",
         "en": "You've mastered the art of falling and gain resistance to Falling damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

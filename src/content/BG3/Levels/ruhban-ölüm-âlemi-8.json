@@ -4,6 +4,20 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-ölüm-âlemi",
   "seviye": 8,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İlahi Darbe: Çürüme",
+        "en": "Divine Strike: Necrotic"
+      },
+      "açıklama": {
+        "tr": "Her tur bir kez, yakın dövüş saldırısı yaptığında silahının Yakın Dövüş Silahı hasarı'na ek olarak 1d8 Çürüme hasarı verirsin.",
+        "en": "Once per turn deal 1d8 Necrotic damage in addition to your weapon's Melee Weapon damage when you make a melee attack."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

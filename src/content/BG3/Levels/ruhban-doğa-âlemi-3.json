@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-doğa-âlemi",
   "seviye": 3,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Kazık Çıkar",
+        "en": "Spike Growth"
+      },
+      "açıklama": {
+        "tr": "Zeminin bir kısmını küçük, sert kazıklara dönüştürürsün. Hareket hızı yarılanır. Kazıklar üzerinde yürüyen bir yaratık hareket ettiği her 1.5 m için 2d4 Delme hasarı alır.",
+        "en": "Shape a piece of ground into hard spikes. Movement is halved. A creature walking on the spikes takes 2d4 Piercing damage for every 1.5 m it moves."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kabukpost",
+        "en": "Barkskin"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı saldırılardan korursun. Zırh Sınıfını maksimum 16 olacak şekilde artırırsın.",
+        "en": "Protect a creature from attacks: increase its Armour Class up to 16."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -1,0 +1,563 @@
+{
+  "ad": {
+    "tr": "Halk Kahramanı",
+    "en": "Folk Hero"
+  },
+  "adresParçası": {
+    "tr": "halk-kahramanı",
+    "en": "folk-hero"
+  },
+  "özet": {
+    "tr": "Zorbalara ve canavarlara meydan okuyarak sıradan halkı koruyan bir kahramansın. Masumları yakınlardaki tehlikelerden korumak, efsanenin büyümesini sağlar.",
+    "en": "You're a champion of the common people, challenging tyrants and monsters to protect the helpless. Saving innocents in imminent danger will make your legend grow."
+  },
+  "ikon": "/bg3/ikonlar/geçmişler/halk-kahramanı.png",
+  "patchSürümü": "patch-8",
+  "yetenekYeterlilikleri": [
+    "hayvan-idaresi",
+    "hayatta-kalma"
+  ],
+  "ilhamHedefleri": [
+    {
+      "ad": {
+        "tr": "Kurtarıcı",
+        "en": "Liberator"
+      },
+      "açıklama": {
+        "tr": "Zihin kölesi balıkçıları zihinyüzenden kurtar.",
+        "en": "Liberate the enthralled fishermen from the mind flayer."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Küçüklerin Koruyucusu",
+        "en": "Protector of the Small"
+      },
+      "açıklama": {
+        "tr": "Mirkon'u harpilerden kurtar.",
+        "en": "Save Mirkon from the harpies."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Ruh Bekçisi",
+        "en": "Soul Warden"
+      },
+      "açıklama": {
+        "tr": "Nadira'yı öcügoblin suikastçıdan kurtar.",
+        "en": "Save Nadira from the bugbear assassin."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Unutulmuşların Muhafızı",
+        "en": "Guardian of the Forgotten"
+      },
+      "açıklama": {
+        "tr": "Tieflingleri goblinlerin saldırısından kurtar.",
+        "en": "Save the tieflings from the goblin assault."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Yılanlara Fısıldayan",
+        "en": "Snake Whisperer"
+      },
+      "açıklama": {
+        "tr": "Arabella'yı Kagha'dan ve onun yılanından koru.",
+        "en": "Protect Arabella from Kagha and her serpent."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Zamanında Kurtarmak",
+        "en": "A Timely Rescue"
+      },
+      "açıklama": {
+        "tr": "Findal'ı, onu kaçıran goblinlerden kurtar.",
+        "en": "Save Findal from the goblins who kidnapped him."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Dokuz Canlı Ozan",
+        "en": "The Bard with Nine Lives"
+      },
+      "açıklama": {
+        "tr": "Volo'yu goblin kampından kurtar.",
+        "en": "Rescue Volo from the goblin camp."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "En Talihsiz Gnom",
+        "en": "The Most Unfortunate Gnome"
+      },
+      "açıklama": {
+        "tr": "Gnomu yel değirmenindeki kaderinden kurtar.",
+        "en": "Rescue the gnome from his fate at the windmill."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Kıl Payı Kurtarılmak",
+        "en": "Saved by a Thread"
+      },
+      "açıklama": {
+        "tr": "Smythin'i ölümcül düşüşünden kurtar.",
+        "en": "Save Smythin from his lethal fall."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Ölümden Daha Kötü Bir Kader",
+        "en": "Fate Worse Than Death"
+      },
+      "açıklama": {
+        "tr": "Liam'ı goblin işkencecilerden kurtar.",
+        "en": "Save Liam from his goblin torturers."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Alevlerden Kurtulmuş",
+        "en": "Rescued from the Flames"
+      },
+      "açıklama": {
+        "tr": "Waukeen Hanı'ndan kurtarabildiğin herkesi kurtar.",
+        "en": "Save whoever you can from Waukeen's Rest."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Gerçeğin Maskesini Düşürmek",
+        "en": "Unmasking the Truth"
+      },
+      "açıklama": {
+        "tr": "Kocakarı'nın maskeli kölelerinden birisini özgür bırak.",
+        "en": "Free one of the Hag's masked thralls."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Ölümcül Bir Gayret",
+        "en": "A Lethal Endeavour"
+      },
+      "açıklama": {
+        "tr": "Baelen'i gümbürmantar bölgesinden dışarıya eşlik et.",
+        "en": "Escort Baelen out of the field of bibberbangs."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Zincir Kıran",
+        "en": "Breaker of Chains"
+      },
+      "açıklama": {
+        "tr": "Dip gnomlarını Nere'den ve duergarlardan kurtar.",
+        "en": "Save the deep gnomes from Nere and the duergar."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Bir Kahramandan Diğerine",
+        "en": "From One Hero to Another"
+      },
+      "açıklama": {
+        "tr": "Jaheira'yla buluş ve gözünden düşme.",
+        "en": "Meet Jaheira and stay in her good books."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Bir Ruh Daha Olmaz",
+        "en": "Not Another Soul"
+      },
+      "açıklama": {
+        "tr": "Gölge pususu sırasında tüm Arpçıları hayatta tut.",
+        "en": "Keep all Harpers alive during the ambush with the Shadows."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Efsaneyi Kurtarmak",
+        "en": "Saving the Prodigious"
+      },
+      "açıklama": {
+        "tr": "Rolan'ı Gölgelanetli Topraklar'dan kurtar.",
+        "en": "Save Rolan from the Shadow-Cursed Lands."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Güçsüze Yardım Etmek",
+        "en": "Helping the Little Guy"
+      },
+      "açıklama": {
+        "tr": "Mol'ün kargı-tahtası oyununu kazanmasına yardım et.",
+        "en": "Help Mol win the game of lanceboard."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Onları tutacak bir şey yok",
+        "en": "No Strings to Hold Them Back"
+      },
+      "açıklama": {
+        "tr": "Gnolleri kölelikten kurtar.",
+        "en": "Release the gnolls from their enslavement."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Sana Gülümsemek Çok Yakışıyor...",
+        "en": "A Smile Better Suits..."
+      },
+      "açıklama": {
+        "tr": "Alfira'nın sorusuna umut dolu bir cevap ver.",
+        "en": "Offer a hopeful response to Alfira's inquiry."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Sıra Dışı İtibar",
+        "en": "Uncommon Recognition"
+      },
+      "açıklama": {
+        "tr": "Öcügoblin tüccarına marifetlerini göster.",
+        "en": "Relate your feats to the bugbear merchant."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Büyüklük Onlara Hücum Ediyor",
+        "en": "Greatness Thrust Upon Them"
+      },
+      "açıklama": {
+        "tr": "Arabella'yı bul, kurtar ve kampına getir.",
+        "en": "Find, save, and bring Arabella to your camp."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Güç Yozlaştırır",
+        "en": "Power Corrupts"
+      },
+      "açıklama": {
+        "tr": "Yozlaşmış şehirdeki önemli bir şahsiyeti alt et.",
+        "en": "Defeat a major figure in the corrupted town."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Kaçak var!",
+        "en": "Breakout!"
+      },
+      "açıklama": {
+        "tr": "Kaç ve tüm Ay Doğumu mahkûmlarını kurtar.",
+        "en": "Break out and save all of the Moonrise prisoners."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Kaderlerle Tanışmak",
+        "en": "Meeting of Fates"
+      },
+      "açıklama": {
+        "tr": "Son Işık'taki yüzleşmede ya Isobel'in ya da Marcus'un tarafını tut.",
+        "en": "Side with either Isobel or Marcus during the confrontation in Last Light."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Artık Yardıma Muhtaç Değil",
+        "en": "Damsel No More"
+      },
+      "açıklama": {
+        "tr": "Gece Şarkısı'nı Serbest Bırak.",
+        "en": "Free Nightsong."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Güç Yozlaştırır... Kesinlikle",
+        "en": "Power Corrupts... Absolutely"
+      },
+      "açıklama": {
+        "tr": "Yozlaşmış şehirdeki tüm önemli şahsiyetleri alt et.",
+        "en": "Defeat all of the major figures in the corrupted town."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Ellerini Temiz Tutmak",
+        "en": "Keeping Your Hands Clean"
+      },
+      "açıklama": {
+        "tr": "Wulbren'in planıyla sivil zayiata sebep olmayı reddet.",
+        "en": "Refuse to cause collateral damage with Wulbren's plan."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "İçgüdülerine Güvenmek",
+        "en": "Trusting Your Instincts"
+      },
+      "açıklama": {
+        "tr": "Valeria'nın adice sonlandırılmış incelemesine devam et.",
+        "en": "Take up Valeria's shoddily concluded investigation."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Misafirperverlik Sağlamak",
+        "en": "Securing Hospitality"
+      },
+      "açıklama": {
+        "tr": "Gecekonducuların kovulmasını engelle.",
+        "en": "Save the squatters from being kicked out."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Bahis Bahistir",
+        "en": "A Bet Is a Bet"
+      },
+      "açıklama": {
+        "tr": "Baldur Geçidi'nde Lakrissa'yla buluş",
+        "en": "Meet with Lakrissa in Baldur's Gate."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Boyalı Kahraman",
+        "en": "Painted Hero"
+      },
+      "açıklama": {
+        "tr": "Oskar'dan portreni al.",
+        "en": "Obtain your portrait from Oskar."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Diplomatik Yardım",
+        "en": "Diplomatic Rescue"
+      },
+      "açıklama": {
+        "tr": "Mebus Florrick'i Ejder Kayası'ndan kurtar.",
+        "en": "Save Counsellor Florrick from Wyrm's Rock."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Ejderkatilleri",
+        "en": "Wyrmslayers"
+      },
+      "açıklama": {
+        "tr": "Ejder Köprüsü'nün pek de ölümsüz olmayan nöbetçisi Ansur'a meydan oku ve onu yen.",
+        "en": "Challenge and defeat Ansur, the not-so-immortal sentinel of Wyrm's Crossing."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Gerçek Parlıyor",
+        "en": "Truth Shines Through"
+      },
+      "açıklama": {
+        "tr": "Seri cinayetlerin ardındaki gerçek suçluyu bul.",
+        "en": "Find the true culprit behind the serial murders."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Kaybolan Masumiyet",
+        "en": "Innocence Lost"
+      },
+      "açıklama": {
+        "tr": "Oyuncakçının şeytanlığını ortaya çıkar.",
+        "en": "Expose the toy-maker's mischief."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Ölmüşlerle Empati Kurmak",
+        "en": "Empathy for the Fallen"
+      },
+      "açıklama": {
+        "tr": "Tabutçuyu bir ayrıcalık yapmaya ikna et.",
+        "en": "Convince the coffin-maker to make an exception."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Şarkıkuşu'nu Korumak",
+        "en": "Safeguarding the Songbird"
+      },
+      "açıklama": {
+        "tr": "Baldur Geçidi'nde şaşmaz Alfira'yla buluş.",
+        "en": "Meet the unflappable Alfira in Baldur's Gate."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Bir Daha Zincirlenmem",
+        "en": "Never To Be Chained Again"
+      },
+      "açıklama": {
+        "tr": "Lorroakan'ı yen ve Gece Şarkısı'nın intikamı almasını sağla.",
+        "en": "Defeat Lorroakan and let Nightsong execute her vengeance."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Her Şeye Rağmen",
+        "en": "Against All Odds"
+      },
+      "açıklama": {
+        "tr": "Yakalanmış tüm Gond Müritlerinin aile üyelerini kurtar.",
+        "en": "Rescue all the captured Gondians' family members."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Jüri'nin Sonu",
+        "en": "End of the Tribunal"
+      },
+      "açıklama": {
+        "tr": "Valeria'yı kurtar ve Cinayet Jürisi'ne son ver.",
+        "en": "Save Valeria and end the Murder Tribunal."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Kahraman İhtiyacı Var",
+        "en": "In Need of a Hero"
+      },
+      "açıklama": {
+        "tr": "Gond Müritlerinin tamamını başarılı şekilde Çelik Devriye Dökümhanesi'nden kurtar",
+        "en": "Successfully rescue all the Gondians from the Steel Watch Foundry."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Kurbanları Kurtarmak",
+        "en": "Freeing the Preyed"
+      },
+      "açıklama": {
+        "tr": "Hope'u mahkûmiyetten kurtar.",
+        "en": "Free Hope from captivity."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Zincirlenmiş, Talihsiz Ruhlar",
+        "en": "Chained, Unfortunate Souls"
+      },
+      "açıklama": {
+        "tr": "Vampir tohumunu Cazador'un ininden kurtar.",
+        "en": "Rescue the vampire spawn from Cazador's lair."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

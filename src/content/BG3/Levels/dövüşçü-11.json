@@ -14,8 +14,10 @@
         "tr": "Ana El silahınla saldırdıktan sonra iki ekstra saldırı yapabilirsin.",
         "en": "You can make two additional attacks after attacking with your main-hand weapon."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

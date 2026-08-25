@@ -4,6 +4,32 @@
   "sınıf": "kolcu",
   "altSınıf": "kolcu-avcı",
   "seviye": 11,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Yaylım Ateşi",
+        "en": "Volley"
+      },
+      "açıklama": {
+        "tr": "Yakındaki düşmanların üzerine bir dizi büyülü geniş başlı ok fırlatırsın.",
+        "en": "Fire a cascade of magical broadheads and bodkin arrows upon nearby foes."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kasırga Saldırısı",
+        "en": "Whirlwind Attack"
+      },
+      "açıklama": {
+        "tr": "Yakınındaki tüm düşmanlara saldırır, her biri için ayrı ayrı Saldırı Zarı atarsın.",
+        "en": "Strike out at all nearby foes, making separate attack rolls against each target."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

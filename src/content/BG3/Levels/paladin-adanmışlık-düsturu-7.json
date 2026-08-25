@@ -4,6 +4,20 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-adanmışlık-düsturu",
   "seviye": 7,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Adanmışlık Aurası",
+        "en": "Aura of Devotion"
+      },
+      "açıklama": {
+        "tr": "Sen ve yakınındaki müttefiklerin Cezbedilemezsiniz. Bilinçsiz kalırsan aura kaybolur.",
+        "en": "You and any nearby allies can't be Charmed. The aura disappears if you fall Unconscious."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

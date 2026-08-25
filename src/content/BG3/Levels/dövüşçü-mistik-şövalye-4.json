@@ -14,10 +14,45 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Yakan Eller",
+          "en": "Burning Hands"
+        },
+        {
+          "tr": "Kromatik Küre",
+          "en": "Chromatic Orb"
+        },
+        {
+          "tr": "Büyü Okları",
+          "en": "Magic Missile"
+        },
+        {
+          "tr": "Büyücü Zırhı",
+          "en": "Mage Armour"
+        },
+        {
+          "tr": "İyiden ve Kötüden Koruma",
+          "en": "Protection from Evil and Good"
+        },
+        {
+          "tr": "Kalkan",
+          "en": "Shield"
+        },
+        {
+          "tr": "Gök Gürültüsü Patlaması",
+          "en": "Thunderwave"
+        },
+        {
+          "tr": "Cadı Çarpması",
+          "en": "Witch Bolt"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
     3
-  ]
+  ],
+  "kaynaklar": null
 }

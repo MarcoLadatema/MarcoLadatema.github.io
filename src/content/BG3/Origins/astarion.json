@@ -15,12 +15,12 @@
   "patchSürümü": "patch-8",
   "ırk": "elf",
   "başlangıçSınıfı": "dövüşçü",
-  "geçmiş": "sarlatan",
+  "geçmiş": "şarlatan",
   "benzersizÖzellik": null,
   "oynanabilir": true,
   "avantaj": {
     "tr": [
-      "Yüksek çeviklik temelli beceri kontrolleri"
+      "Yüksek çeviklik temelli Yetenek Denemeleri"
     ],
     "en": [
       "Strong Dexterity-based skill checks"

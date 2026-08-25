@@ -14,7 +14,7 @@
   "ikon": "/bg3/ikonlar/sınıflar/sihirbaz.png",
   "patchSürümü": "patch-8",
   "hitZarı": "d6",
-  "birincilYetenek": [
+  "birincilKabiliyet": [
     "karizma"
   ],
   "kurtarmaYeterlilikleri": [
@@ -26,8 +26,16 @@
     "tr": "Hançerler, Dövüş Sopaları, Hafif Arbaletler",
     "en": "Daggers, Quarterstaffs, Light Crossbows"
   },
-  "büyüYeteneği": "karizma",
+  "büyüKabiliyeti": "karizma",
   "altSınıfSeviyesi": 1,
+  "önerilenDağıtım": {
+    "güç": 8,
+    "çeviklik": 13,
+    "dayanıklılık": 14,
+    "zeka": 12,
+    "bilgelik": 10,
+    "karizma": 15
+  },
   "sıra": 10,
   "avantaj": {
     "tr": [

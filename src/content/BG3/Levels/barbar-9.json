@@ -14,8 +14,18 @@
         "tr": "Hızlı ve emin vuruş yapmak için eğitildin. Bir Kritik Vuruş yaptığında standart ekstra kritik vuruş zarına ek olarak bir hasar zarı daha atarsın.",
         "en": "You've trained to strike swift and true. When you land a Critical Hit, you roll an extra damage die as well as the normal additional critical dice."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Hiddet Yüklenmesi",
+        "en": "Rage Charge"
+      },
+      "toplam": 4
+    }
+  ]
 }

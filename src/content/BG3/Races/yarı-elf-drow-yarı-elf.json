@@ -1,0 +1,68 @@
+{
+  "ad": {
+    "tr": "Drow Yarı-Elf",
+    "en": "Drow Half-Elf"
+  },
+  "adresParçası": {
+    "tr": "drow-yarı-elf",
+    "en": "drow-half-elf"
+  },
+  "özet": {
+    "tr": "Çoğu yarı-drow, Seldarine drowları ile yüzey ırkları arasındaki münasebet sonucu ortaya çıkmıştır. Yarı-drowlar birkaç büyülü armağana sahip olsa da genellikle Karanlıkaltı'nda yetiştirilmez.",
+    "en": "Most half-drow result from liaisons between Seldarine drow and surfacers. While half-drow inherited a few magical gifts, they aren't usually raised in the Underdark."
+  },
+  "ikon": "/bg3/ikonlar/alt-ırklar/yarı-elf-drow-yarı-elf.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": "yarı-elf",
+  "hız": 9,
+  "boyut": "orta",
+  "karanlıkGörüş": 12,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Raks Eden Işıklar",
+        "en": "Dancing Lights"
+      },
+      "açıklama": {
+        "tr": "9 m yarıçapı aydınlatırsın.",
+        "en": "Illuminate a 9 m radius."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Drow Büyüsü: Peri Ateşi",
+        "en": "Drow Magic: Faerie Fire"
+      },
+      "açıklama": {
+        "tr": "Işığın içindeki hedefler görünür hâle gelir ve onlara karşı atılan Saldırı Zarları Avantajlıdır.",
+        "en": "All targets within the light turn visible, and Attack Rolls against them have Advantage."
+      },
+      "seviye": 3
+    },
+    {
+      "ad": {
+        "tr": "Karanlık",
+        "en": "Darkness"
+      },
+      "açıklama": {
+        "tr": "İçindeki yaratıkları Tam Perdeleyen ve Kör Eden karanlık bir örtü yaratırsın. Yaratıkların örtünün içine ya da içinden dışına menzilli saldırı yapamaz.",
+        "en": "Create a dark shroud that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of it."
+      },
+      "seviye": 5
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

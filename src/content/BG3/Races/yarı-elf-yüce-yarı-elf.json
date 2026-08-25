@@ -1,0 +1,46 @@
+{
+  "ad": {
+    "tr": "Yüce Yarı-Elf",
+    "en": "High Half-Elf"
+  },
+  "adresParçası": {
+    "tr": "yüce-yarı-elf",
+    "en": "high-half-elf"
+  },
+  "özet": {
+    "tr": "Bu yarı-elf soyu hâlâ Fey Yabanı dokunuşuna sahiptir ve büyü konusunda eğitim almamış olanları bile bir miktar vahşi güce sahiptir.",
+    "en": "A touch of the Feywild remains in half-elves with this bloodline, and even those untrained in magic possess a hint of wild power."
+  },
+  "ikon": "/bg3/ikonlar/alt-ırklar/yarı-elf-yüce-yarı-elf.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": "yarı-elf",
+  "hız": 9,
+  "boyut": "orta",
+  "karanlıkGörüş": 12,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "1 bazbüyü seç",
+        "en": "Choose 1 cantrip"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "seviye": 1
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

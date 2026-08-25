@@ -4,12 +4,106 @@
   "sınıf": "ruhban",
   "altSınıf": null,
   "seviye": 9,
-  "kazanımlar": [],
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Sirayet",
+        "en": "Contagion"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı Zehirler ve ona ihtimale bağlı olarak seçtiğin bir hastalık verirsin.",
+        "en": "Poison a target and possibly afflict them with a disease of your choice."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İyiyi ve Kötüyü Defet",
+        "en": "Dispel Evil And Good"
+      },
+      "açıklama": {
+        "tr": "Garabetler, semaviler, elementaller, feyler, zebaniler ve hortlaklar sana karşı attıkları Saldırı Zarlarına Dezavantaj alır.",
+        "en": "Aberrations, celestials, elementals, fey, fiends, and undead have Disadvantage on Attack Rolls against you."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Alev Sütunu",
+        "en": "Flame Strike"
+      },
+      "açıklama": {
+        "tr": "İlahi bir ateş sütunu, hakarete uğramış meleklerin gazabı gibi göklerden kükreyerek yağar.",
+        "en": "Make a pillar of divine fire roar down from the heavens like the wrath of affronted angels."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Güçlü Onarım",
+        "en": "Greater Restoration"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa dokunur ve onu herhangi bir Cezbedilmeden, Taşlaştırmadan Sersemlemeden ya da lanetten arındırırsın.",
+        "en": "Touch a creature and negate any Charm, Petrification, Stun, or curse afflicting it."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Böcek Sürüsü",
+        "en": "Insect Plague"
+      },
+      "açıklama": {
+        "tr": "Çekirgeler menzilleri içerisindeki herkese saldırırlar, bölgeyi Zorlu Arazi hâline getirirler ve Tespit Denemelerine Dezavantaj verirler.",
+        "en": "Locusts attack everyone within range, make the area Difficult Terrain, and impose Disadvantage on Perception Checks."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Toplu Yaraları İyileştir",
+        "en": "Mass Cure Wounds"
+      },
+      "açıklama": {
+        "tr": "Seni ve yakındaki müttefiklerini iyileştiren sakinleştirici bir enerji mırıltısını serbest bırakırsın.",
+        "en": "Unleash a soothing hum of energy that heals you and nearby allies."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Düzlemsel Bağlama",
+        "en": "Planar Binding"
+      },
+      "açıklama": {
+        "tr": "Dünya dışı bir yaratığı hedef alıp bilincini kendi bilincine çapalarsın. Bir müttefik olarak seni takip eder ve senin için savaşır.",
+        "en": "Target an otherworldly creature and attach its consciousness to your own. It will follow and fight for you as an ally."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
   "büyüYuvaları": [
     4,
     3,
     3,
     3,
     1
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "İlahi Aktarım",
+        "en": "Channel Divinity"
+      },
+      "toplam": 2
+    }
   ]
 }

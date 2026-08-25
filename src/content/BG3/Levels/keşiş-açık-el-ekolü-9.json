@@ -4,6 +4,44 @@
   "sınıf": "keşiş",
   "altSınıf": "keşiş-açık-el-ekolü",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Ki Yankısı: Yumruk",
+        "en": "Ki Resonation: Punch"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa çıplak yumruğunla vurarak yaratığın vücudundaki ki enerjisinin senin ki enerjinle Yankılanmasını sağlarsın.",
+        "en": "Hit a creature with your bare fists, making the ki in its body Resonate with yours."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ki Yankısı: Yumruk (Bonus Aksiyon)",
+        "en": "Ki Resonation: Punch (Bonus Action)"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa çıplak yumruğunla vurarak yaratığın vücudundaki ki enerjisinin senin ki enerjinle Yankılanmasını sağlarsın.",
+        "en": "Hit a creature with your bare fists, making the ki in its body Resonate with yours."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ki Yankısı: Patlama",
+        "en": "Ki Resonation: Blast"
+      },
+      "açıklama": {
+        "tr": "Ki'si seninkiyle Yankılanan bir yaratığın ki enerjisini patlatırsın, yaratığa ve 5 m yakınındaki herkese vurursun.",
+        "en": "Detonate the ki of a creature Resonating with you, hitting the creature and anyone within 5 m of it."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

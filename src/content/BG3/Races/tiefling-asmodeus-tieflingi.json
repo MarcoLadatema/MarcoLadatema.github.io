@@ -1,0 +1,68 @@
+{
+  "ad": {
+    "tr": "Asmodeus Tieflingi",
+    "en": "Asmodeus Tiefling"
+  },
+  "adresParçası": {
+    "tr": "asmodeus-tieflingi",
+    "en": "asmodeus-tiefling"
+  },
+  "özet": {
+    "tr": "Cehennemin en derin katmanı olan Nessus'a tabi olan bu tieflingler, başşeytan Asmodeus'un zebani neslinden gelen ateşi ve karanlığı kuşanma kabiliyetine sahiptir.",
+    "en": "Bound to Nessus, the deepest layer of the Hells, these tieflings inherited the ability to wield fire and darkness from the archdevil Asmodeus' infernal bloodline."
+  },
+  "ikon": "/bg3/ikonlar/alt-ırklar/tiefling-asmodeus-tieflingi.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": "tiefling",
+  "hız": 9,
+  "boyut": "orta",
+  "karanlıkGörüş": 12,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Alev Yarat",
+        "en": "Produce Flame"
+      },
+      "açıklama": {
+        "tr": "Elindeki alev 9 m yarıçapında bir ışık yayar ve fırlatıldığında 1d8 Ateş hasarı verir.",
+        "en": "A flame in your hand sheds a light in a 9 m radius and deals 1d8 Fire damage when thrown."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Cehennem Mirası: Şeytani Sitem",
+        "en": "Infernal Legacy: Hellish Rebuke"
+      },
+      "açıklama": {
+        "tr": "Sonraki saldırganına 3d10 Ateş hasarı veren alevlerle tepki verirsin.",
+        "en": "React to your next attacker with flames that deal 3d10 Fire damage."
+      },
+      "seviye": 3
+    },
+    {
+      "ad": {
+        "tr": "Karanlık",
+        "en": "Darkness"
+      },
+      "açıklama": {
+        "tr": "İçindeki yaratıkları Tam Perdeleyen ve Kör Eden karanlık bir örtü yaratırsın. Yaratıkların örtünün içine ya da içinden dışına menzilli saldırı yapamaz.",
+        "en": "Create a dark shroud that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of it."
+      },
+      "seviye": 5
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

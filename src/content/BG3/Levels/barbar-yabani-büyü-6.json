@@ -4,6 +4,44 @@
   "sınıf": "barbar",
   "altSınıf": "barbar-yabani-büyü",
   "seviye": 6,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Destekleyici Büyü: Lütuf",
+        "en": "Bolstering Magic: Boon"
+      },
+      "açıklama": {
+        "tr": "Sen veya bir müttefikin Saldırı Zarlarına ve Kabiliyet Denemelerine +1d4 bonus alır.",
+        "en": "You or an ally receive a +1d4 bonus to Attack Rolls and Ability Checks."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Destekleyici Büyü: 1. Seviye Büyü Hanesi",
+        "en": "Bolstering Magic: Level 1 Spell Slot"
+      },
+      "açıklama": {
+        "tr": "Sen veya bir müttefikin bir 1 Seviye Büyü Hanesi kazanırsınız.",
+        "en": "You or an ally recover a Level 1 spell slot."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Destekleyici Büyü: 2. Seviye Büyü Hanesi",
+        "en": "Bolstering Magic: Level 2 Spell Slot"
+      },
+      "açıklama": {
+        "tr": "Sen veya bir müttefikin bir 2 Seviye Büyü Hanesi kazanırsınız.",
+        "en": "You or an ally recover a Level 2 spell slot."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -4,6 +4,45 @@
   "sınıf": "kolcu",
   "altSınıf": "kolcu-sürü-bekçisi",
   "seviye": 5,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Ağ",
+        "en": "Web"
+      },
+      "açıklama": {
+        "tr": "Bir alanı, içerisindeki yaratıkları yavaşlatan ve ihtimale bağlı olarak onları Ağa Saran kalın, tutuşabilir bir ağ ile kaplarsın.",
+        "en": "Cover an area in thick, flammable webbing that slows creatures within and possibly Enwebs them."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "1 özelliği değiştir",
+        "en": "Replace 1 feature"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Arı Lejyonu",
+          "en": "Legion of Bees"
+        },
+        {
+          "tr": "Denizanası Sürüsü",
+          "en": "Cloud of Jellyfish"
+        },
+        {
+          "tr": "Güve Sürüsü",
+          "en": "Flurry of Moths"
+        }
+      ]
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -173,7 +173,7 @@
 /* #region Bölüm ve sınıf kılavuzları */
 
 .bölüm-kılavuzu,
-.sınıf-kılavuzu {
+.kart-kılavuzu {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
   gap: 1rem;
@@ -183,7 +183,7 @@
 }
 
 .bölüm-kartı,
-.sınıf-kartı {
+.içerik-kartı {
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
@@ -200,26 +200,26 @@
 }
 
 .bölüm-kartı:hover,
-.sınıf-kartı:hover {
+.içerik-kartı:hover {
   border-color: var(--renk-vurgu);
   transform: translateY(-2px);
   color: var(--renk-metin);
 }
 
 .bölüm-kartı-ad,
-.sınıf-kartı-ad {
+.içerik-kartı-ad {
   font-size: 1.1rem;
   font-weight: 600;
 }
 
 .bölüm-kartı-özet,
-.sınıf-kartı-özet {
+.içerik-kartı-özet {
   font-size: 0.9rem;
   line-height: 1.5;
   color: var(--renk-metin-ikincil);
 }
 
-.sınıf-kartı-künye {
+.içerik-kartı-künye {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem;
@@ -407,6 +407,105 @@
 }
 
 .yuva-adet {
+  font-weight: 600;
+}
+
+/* #region Kabiliyet puanları sayfası */
+
+.kural-listesi {
+  margin: 0;
+  padding-left: 1.2rem;
+  line-height: 1.6;
+  color: var(--renk-metin-ikincil);
+}
+
+.kural-listesi li + li {
+  margin-top: 0.35rem;
+}
+
+.kabiliyet-hücresi {
+  font-variant-numeric: tabular-nums;
+}
+
+.kabiliyet-değer {
+  font-weight: 600;
+}
+
+/* Rol etiketi değerin altına iner; yan yana yazılırsa sayıya yapışır. */
+.kabiliyet-rol {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--renk-vurgu);
+}
+
+/* Tanrı kartı bağlantı değildir; detay sayfası yoktur. */
+.içerik-kartı-durağan {
+  cursor: default;
+}
+
+/* #endregion */
+
+/* İlham hedefinin verdiği tecrübe puanı adın yanında durur. */
+.hedef-tecrübe {
+  margin-left: 0.4rem;
+  padding: 0.05rem 0.35rem;
+  border-radius: 0.6rem;
+  background: var(--renk-yüzey-vurgu, rgba(255, 255, 255, 0.08));
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--renk-metin-ikincil);
+  white-space: nowrap;
+}
+
+/* Sonraki seviyelerde açılan ırk özellikleri adın yanında işaretlenir. */
+.özellik-seviye {
+  margin-left: 0.4rem;
+  padding: 0.05rem 0.35rem;
+  border-radius: 0.6rem;
+  background: var(--renk-yüzey-vurgu, rgba(255, 255, 255, 0.08));
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--renk-vurgu);
+  white-space: nowrap;
+}
+
+/* Seçim listeleri onsekiz maddeye kadar çıkabiliyor; kapalı gelir. */
+.kazanım-seçenekler {
+  margin-top: 0.15rem;
+  font-size: 0.75rem;
+  color: var(--renk-metin-ikincil);
+}
+
+.kazanım-seçenekler summary {
+  cursor: pointer;
+  color: var(--renk-vurgu);
+}
+
+.kazanım-seçenekler span {
+  display: block;
+  margin-top: 0.15rem;
+  line-height: 1.4;
+}
+
+/* Kaynaklar ad taşıdığı için yuvalar gibi tek satırda tutulmaz; alt alta dizilir. */
+.ilerleme-kaynaklar {
+  min-width: 9rem;
+}
+
+.kaynak {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.kaynak-ad {
+  font-size: 0.75rem;
+  color: var(--renk-metin-ikincil);
+}
+
+.kaynak-adet {
   font-weight: 600;
 }
 

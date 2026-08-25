@@ -14,8 +14,10 @@
         "tr": "Bir düşman bir müttefike saldırdığında, reaksiyonunu kullanarak düşmanın Saldırı Zarına Dezavantaj uygulayabilir ve bir ihtimal ıskalamasını sağlayabilirsin.",
         "en": "When an enemy attacks an ally, you can use your reaction to impose Disadvantage on the Attack Roll, possibly causing their attack to miss."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

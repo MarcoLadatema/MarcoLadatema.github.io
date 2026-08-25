@@ -4,6 +4,32 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-intikam-düsturu",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İvmelen",
+        "en": "Haste"
+      },
+      "açıklama": {
+        "tr": "Kendini ya da bir müttefikini hedef alırsın ve İvmelenirsiniz: Bir aksiyon kazanır, daha hızlı hareket eder ve Zırh Sınıfına +2 bonus alırsınız.",
+        "en": "Target yourself or an ally to become Hastened: gain an action, become faster and gain +2 to Armour Class."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Enerjiden Korun",
+        "en": "Protection from Energy"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa dokunarak Asit, Soğuk, Ateş, Yıldırım ya da Ses hasarı Direnci kazandırırsın.",
+        "en": "Touch a creature to grant it Resistance to Acid, Cold, Fire, Lightning, or Thunder damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

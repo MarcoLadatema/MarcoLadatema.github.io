@@ -14,8 +14,10 @@
         "tr": "Başkalarını iyileştirmek seni de iyileştirir. Başka bir yaratığa 1. Seviye veya daha yüksek bir iyileştirme büyüsü yaptığında 2 + büyünün seviyesine eşit Sağlık Puanı kazanırsın.",
         "en": "Healing others heals you as well. When you cast a healing spell of Level 1 or higher on another creature, you regain hit points equal to 2 + the spell's level."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

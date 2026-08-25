@@ -14,11 +14,13 @@
         "tr": "Hedeflerinin, sen Saklanıyorken yaptığın büyülerine karşı attıkları Kurtarma Atışları Dezavantajlıdır.",
         "en": "While you are Hidden, your targets have Disadvantage on Saving Throws against your spells."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
   "büyüYuvaları": [
     4,
     2
-  ]
+  ],
+  "kaynaklar": null
 }

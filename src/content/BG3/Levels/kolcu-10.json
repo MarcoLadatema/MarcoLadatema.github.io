@@ -7,14 +7,15 @@
   "kazanımlar": [
     {
       "ad": {
-        "tr": "1 özellik seç",
-        "en": "Choose 1 feature"
+        "tr": "Orta Yerde Gizlen",
+        "en": "Hide in Plain Sight"
       },
       "açıklama": {
-        "tr": "",
-        "en": ""
+        "tr": "Kendini ortama göre kamufle edip Görünmez olursun ve sabit durduğun sürece Gizlilik Denemelerine +10 alırsın.",
+        "en": "Camouflage yourself with your environment to become Invisible and gain a +10 bonus to Stealth Checks, as long as you stand still."
       },
-      "tür": "özellik"
+      "tür": "büyü",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,12 +26,35 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Kelle Avcısı",
+          "en": "Bounty Hunter"
+        },
+        {
+          "tr": "Perdenin Koruyucusu",
+          "en": "Keeper of the Veil"
+        },
+        {
+          "tr": "Büyü Kıran",
+          "en": "Mage Breaker"
+        },
+        {
+          "tr": "Kolcu Şövalye",
+          "en": "Ranger Knight"
+        },
+        {
+          "tr": "Kutsal Avcı",
+          "en": "Sanctified Stalker"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
     4,
     3,
     2
-  ]
+  ],
+  "kaynaklar": null
 }

@@ -14,8 +14,10 @@
         "tr": "Ses ya da Yıldırım hasarı zarı attığında İlahi Aktarımını kullanarak maksimum hasar verebilirsin.",
         "en": "When you roll Thunder or Lightning damage, you can use your Channel Divinity to deal maximum damage instead."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

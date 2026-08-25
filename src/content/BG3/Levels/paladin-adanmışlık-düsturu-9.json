@@ -4,6 +4,32 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-adanmışlık-düsturu",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Umut Işığı",
+        "en": "Beacon of Hope"
+      },
+      "açıklama": {
+        "tr": "Müttefiklerin iyileştirildiklerinde olabilecek maksimum Sağlık Puanını kazanırlar ve İrfan Kurtarma Atışlarında ve Ölüm Kurtarma Atışlarında Avantaj kazanırlar.",
+        "en": "Your allies will regain the maximum hit points possible when healed. They also gain Advantage on Wisdom Saving Throws and Death Saving Throws."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Lanet Kaldır",
+        "en": "Remove Curse"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa ya da nesneye dokunup ona musallat olan tüm Nazarları kaldırırsın.",
+        "en": "Touch a creature or object to remove all Curses and Hexes affecting it."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -4,6 +4,112 @@
   "sınıf": "druid",
   "altSınıf": "druid-spor-kümesi",
   "seviye": 2,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret",
+        "en": "Wild Shape"
+      },
+      "açıklama": {
+        "tr": "Büyü yoluyla bir hayvanın şeklini alırsın.",
+        "en": "Magically assume the shape of a beast."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Porsuk",
+        "en": "Wild Shape: Badger"
+      },
+      "açıklama": {
+        "tr": "Yerde Delik Açabilen bir dev porsuğun şeklini alırsın. Porsuk, 13 can puanı başlangıç sağlık puanına sahiptir. Bu miktar her iki druid seviyesi başına artar.",
+        "en": "Assume the shape of a giant badger that can Burrow into the ground. The badger has a starting health of 13 hit points that increases every two druid levels."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Örümcek",
+        "en": "Wild Shape: Spider"
+      },
+      "açıklama": {
+        "tr": "Düşmanlarını Ağa Düşürebilen bir dev örümceğin şeklini alırsın. Dev örümcek 20 can puanı başlangıç sağlık puanına sahiptir, bu miktar her iki druid seviyesi başına artar.",
+        "en": "Assume the shape of a giant spider that can Enweb enemies. The giant spider has a starting health of 20 hit points that increases every two druid levels."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Kurt",
+        "en": "Wild Shape: Wolf"
+      },
+      "açıklama": {
+        "tr": "Düşmanlarının Dikkatini Dağıtan ve müttefiklerini Galeyana Getiren bir azılı kurdun şeklini alırsın. Azılı kurt 18 can puanı başlangıç sağlık puanına sahiptir, bu miktar her iki druid seviyesi başına artar.",
+        "en": "Assume the shape of a dire wolf that can Incite allies and Distract enemies. The dire wolf has a starting health of 18 hit points that increases every two druid levels."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Suret: Kedi",
+        "en": "Wild Shape: Cat"
+      },
+      "açıklama": {
+        "tr": "Düşmanların dikkatini dağıtmak için Miyavlayan ve dikkat çekmeyen bir kedinin şeklini alırsın. 2 can puanı sahibidir.",
+        "en": "Take the shape of a cat that can avoid attention and Meow to distract enemies. It has 2 hit points."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Spor Halesi",
+        "en": "Halo of Spores"
+      },
+      "açıklama": {
+        "tr": "Hedefin üstüne çürüyük sporlardan bir bulur salıverirsin. Bu bir reaksiyon harcar, yani bu tur diğer reaksiyonlar tetiklenmez.",
+        "en": "Unleash a cloud of necrotic spores upon a target. This uses a reaction, so other reactions won't trigger this turn."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Simbiyotik Varlık",
+        "en": "Symbiotic Entity"
+      },
+      "açıklama": {
+        "tr": "Onlara sahipken Druid seviyen × 4 kadar geçici can puanı kazanır ve ekstra 1d6 Çürüme hasarı verirsin. Spor Halesini iki kat hasarlı gerçekleştirebilirsin.",
+        "en": "Gain your Druid level × 4 temporary hit points and deal an additional 1d6 Necrotic damage while you have them. Cast Halo of Spores with double damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kemik Ürpert",
+        "en": "Bone Chill"
+      },
+      "açıklama": {
+        "tr": "Sonraki turuna kadar hedefin iyileşmesini önlersin. Hedef Yığılmış karakterlere yardım edemez. Hortlak bir hedef Saldırı Zarlarına Dezavantaj alır.",
+        "en": "Prevent the target from healing until your next turn. The target cannot help Downed characters. An undead target receives Disadvantage on Attack Rolls."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    }
+  ]
 }

@@ -14,7 +14,8 @@
         "tr": "Sıradaki Kabiliyet Denemesinde Avantaj kazanmak için etkinleştir. Daha sonra Yabani Büyü dalgası şansını artırır.",
         "en": "Activate to gain Advantage on your next Ability Check. Increased chance of Wild Magic surge afterwards."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,10 @@
         "tr": "1. seviye ve üstü her büyü yapışında büyün taşabilir ve rastgele büyülü bir etkiyi tetikleyebilir.",
         "en": "Unruly magic sparks and fizzes through your veins. For sorcerers, each time you cast a spell of Level 1 or higher, your magic might surge and trigger a random magical effect. For barbarians, each time you rage a random magical effect will trigger."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

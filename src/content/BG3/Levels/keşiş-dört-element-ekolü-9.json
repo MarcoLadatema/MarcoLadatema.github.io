@@ -14,7 +14,8 @@
         "tr": "Elemental ki'ye olan aşinalığın derinleşiyor. Ofansif Dört Element özelliklerinin bazıları ekstra bir hasar zarı kazanır, Poyraz Kavrayışın ekstra bir yaratığı daha tutabilir ve Alev Fırtınasının Kalbi ekstra bir ışın daha ateşleyebilir.",
         "en": "Your affinity with elemental ki deepens. Several of your offensive Four Elements features deal an additional dice of damage, your Clench of the North Wind can hold an additional creature, and your Embrace of the Inferno fires an extra ray."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,67 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Poyraz Kavrayışı",
+          "en": "Clench of the North Wind"
+        },
+        {
+          "tr": "Alev Fırtınasının Kalbi",
+          "en": "Embrace of the Inferno"
+        },
+        {
+          "tr": "Zirve Gonku",
+          "en": "Gong of the Summit"
+        },
+        {
+          "tr": "Şiir Bıçağı",
+          "en": "Blade of Rime"
+        },
+        {
+          "tr": "Dağ Soğuğu",
+          "en": "Chill of the Mountain"
+        },
+        {
+          "tr": "Ateş Yılanın Dişleri",
+          "en": "Fangs of the Fire Snake"
+        },
+        {
+          "tr": "Dört Gök Gürültüsü Yumruğu",
+          "en": "Fist of Four Thunders"
+        },
+        {
+          "tr": "Yılmaz Hava Yumruğu",
+          "en": "Fist of Unbroken Air"
+        },
+        {
+          "tr": "Gale Ruhlarının Akını",
+          "en": "Rush of the Gale Spirits"
+        },
+        {
+          "tr": "Buzu Şekillendirme",
+          "en": "Shaping of the Ice"
+        },
+        {
+          "tr": "Elemental Denge Küresi",
+          "en": "Sphere of Elemental Balance"
+        },
+        {
+          "tr": "Süpüren Kor Saldırısı",
+          "en": "Sweeping Cinder Strike"
+        },
+        {
+          "tr": "Fırtınanın Dokunuşu",
+          "en": "Touch of the Storm"
+        },
+        {
+          "tr": "Su Kırbacı",
+          "en": "Water Whip"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -14,7 +14,8 @@
         "tr": "Üstünlük Zarın 1z10 boyutuna ulaşır.",
         "en": "The size of your Superiority Dice increases to 1d10."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +26,75 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Komutan Darbesi",
+          "en": "Commander's Strike"
+        },
+        {
+          "tr": "Silahsızlandırma Saldırısı",
+          "en": "Disarming Attack"
+        },
+        {
+          "tr": "Dikkat Dağıtan Darbe",
+          "en": "Distracting Strike"
+        },
+        {
+          "tr": "Kaçınma Ayak Hareketleri",
+          "en": "Evasive Footwork"
+        },
+        {
+          "tr": "Yanıltıcı Saldırı",
+          "en": "Feinting Attack"
+        },
+        {
+          "tr": "Kışkırtıcı Saldırı",
+          "en": "Goading Attack"
+        },
+        {
+          "tr": "Manevra Saldırısı",
+          "en": "Manoeuvring Attack"
+        },
+        {
+          "tr": "Tehditkâr Saldırı",
+          "en": "Menacing Attack"
+        },
+        {
+          "tr": "Hassas Saldırı",
+          "en": "Precision Attack"
+        },
+        {
+          "tr": "İtici Saldırı",
+          "en": "Pushing Attack"
+        },
+        {
+          "tr": "Toparlanma",
+          "en": "Rally"
+        },
+        {
+          "tr": "Hazırcevap",
+          "en": "Riposte"
+        },
+        {
+          "tr": "Süpürücü Saldırı",
+          "en": "Sweeping Attack"
+        },
+        {
+          "tr": "Sendeleten Saldırı",
+          "en": "Trip Attack"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Üstünlük Zarı",
+        "en": "Superiority Die"
+      },
+      "toplam": 5
+    }
+  ]
 }

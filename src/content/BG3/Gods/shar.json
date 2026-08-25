@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Shar",
+    "en": "Shar"
+  },
+  "adresParçası": {
+    "tr": "shar",
+    "en": "shar"
+  },
+  "özet": {
+    "tr": "Karanlığın en yüce ilahı olan Shar, gece, sırlar ve kayıplar üzerindeki gücünden her zaman korkulan bir tanrıça olmuştur. Ay tanrıçası ikiz kız kardeşi Selûne ile ebedî bir çekişmeye hapsolmuştur.",
+    "en": "As the greater deity of darkness, Shar is feared for her power over the night, secrets, and loss. She is locked in eternal conflict with her twin sister Selûne, goddess of the moon."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/shar.png",
+  "patchSürümü": "patch-8"
+}

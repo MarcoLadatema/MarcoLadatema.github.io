@@ -14,7 +14,8 @@
         "tr": "Reflekslerin herhangi bir zırh kadar etkili. Zırh kuşanmamışken İrfan Etkenini Zırh Sınıfına eklersin.",
         "en": "Your reflexes are as effective as any armour. While not wearing armour, you add your Wisdom Modifier to your Armour Class."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,7 +26,8 @@
         "tr": "Keşiş Silahıyla ve silahsız saldırılarla saldırdığında eğer Çevikliğin daha yüksekse Kuvvet yerine Çeviklik kullanırsın.",
         "en": "Attacks with Monk Weapons and unarmed attacks scale with your Dexterity instead of your Strength if your Dexterity is higher."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -33,10 +35,11 @@
         "en": "Martial Arts: Deft Strikes"
       },
       "açıklama": {
-        "tr": "Keşiş Silahlarıyla ve silahsız saldırılarla yapılan saldırılar, normal hasarları daha yüksek değilse [1] verir.",
-        "en": "Attacks with Monk Weapons and unarmed attacks deal [1], unless their normal damage is higher."
+        "tr": "Keşiş Silahlarıyla ve silahsız saldırılarla yapılan saldırılar, normal hasarları daha yüksek değilse 1d4 Ezme hasarı (3. seviyeden 1d6, 9. seviyeden 1d8) verir.",
+        "en": "Attacks with Monk Weapons and unarmed attacks deal 1d4 Bludgeoning damage (1d6 from level 3, 1d8 from level 9), unless their normal damage is higher."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -47,7 +50,8 @@
         "tr": "Bir Keşiş Silahıyla ya da silahsız saldırı yaptıktan sonra bonus aksiyon olarak başka bir silahsız saldırı yapabilirsin.",
         "en": "After making an attack with a Monk Weapon or while unarmed, you can make another unarmed attack as a bonus action."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -58,7 +62,8 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -69,8 +74,43 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yeterlilik"
+      "tür": "yeterlilik",
+      "seçenekler": [
+        {
+          "tr": "Akrobasi",
+          "en": "Acrobatics"
+        },
+        {
+          "tr": "Atletizm",
+          "en": "Athletics"
+        },
+        {
+          "tr": "Tarih Bilgisi",
+          "en": "History"
+        },
+        {
+          "tr": "Sezgi",
+          "en": "Insight"
+        },
+        {
+          "tr": "Din Kültürü",
+          "en": "Religion"
+        },
+        {
+          "tr": "Gizlilik",
+          "en": "Stealth"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Ki Puanları",
+        "en": "Ki Point(s)"
+      },
+      "toplam": 2
+    }
+  ]
 }

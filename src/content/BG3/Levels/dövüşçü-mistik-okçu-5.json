@@ -5,5 +5,14 @@
   "altSınıf": "dövüşçü-mistik-okçu",
   "seviye": 5,
   "kazanımlar": [],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Mistik Ok",
+        "en": "Arcane Arrow"
+      },
+      "toplam": 4
+    }
+  ]
 }

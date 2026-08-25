@@ -4,6 +4,20 @@
   "sınıf": "sihirbaz",
   "altSınıf": "sihirbaz-ejder-kökenli",
   "seviye": 11,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Uç",
+        "en": "Fly"
+      },
+      "açıklama": {
+        "tr": "Hedef konuma uçarsın.",
+        "en": "Fly to a target position."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -4,6 +4,20 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-yaşam-âlemi",
   "seviye": 8,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İlahi Darbe: Işıltı",
+        "en": "Divine Strike: Radiant"
+      },
+      "açıklama": {
+        "tr": "Parıldayan bir ışıltıyla kaplanmış silahınla bir düşmana vurursun.",
+        "en": "Strike a foe with your weapon as it becomes wreathed in gleaming radiance."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

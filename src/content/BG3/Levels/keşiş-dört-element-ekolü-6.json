@@ -14,8 +14,67 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Poyraz Kavrayışı",
+          "en": "Clench of the North Wind"
+        },
+        {
+          "tr": "Alev Fırtınasının Kalbi",
+          "en": "Embrace of the Inferno"
+        },
+        {
+          "tr": "Zirve Gonku",
+          "en": "Gong of the Summit"
+        },
+        {
+          "tr": "Şiir Bıçağı",
+          "en": "Blade of Rime"
+        },
+        {
+          "tr": "Dağ Soğuğu",
+          "en": "Chill of the Mountain"
+        },
+        {
+          "tr": "Ateş Yılanın Dişleri",
+          "en": "Fangs of the Fire Snake"
+        },
+        {
+          "tr": "Dört Gök Gürültüsü Yumruğu",
+          "en": "Fist of Four Thunders"
+        },
+        {
+          "tr": "Yılmaz Hava Yumruğu",
+          "en": "Fist of Unbroken Air"
+        },
+        {
+          "tr": "Gale Ruhlarının Akını",
+          "en": "Rush of the Gale Spirits"
+        },
+        {
+          "tr": "Buzu Şekillendirme",
+          "en": "Shaping of the Ice"
+        },
+        {
+          "tr": "Elemental Denge Küresi",
+          "en": "Sphere of Elemental Balance"
+        },
+        {
+          "tr": "Süpüren Kor Saldırısı",
+          "en": "Sweeping Cinder Strike"
+        },
+        {
+          "tr": "Fırtınanın Dokunuşu",
+          "en": "Touch of the Storm"
+        },
+        {
+          "tr": "Su Kırbacı",
+          "en": "Water Whip"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

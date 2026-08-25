@@ -24,7 +24,7 @@
     "tr": "Faz 2'de oyun verisinden doldurulacak.",
     "en": "To be filled from game data in Phase 2."
   },
-  "koşullar": {
+  "gereklilikler": {
     "tr": "Yok",
     "en": "None"
   },

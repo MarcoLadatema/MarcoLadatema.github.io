@@ -4,6 +4,40 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-harp-âlemi",
   "seviye": 3,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Büyülü Silah",
+        "en": "Magic Weapon"
+      },
+      "açıklama": {
+        "tr": "Bir silaha mistik enerji aşılarsın. Silah büyülü olur, Saldırı Zarlarına ve Hasar Zarlarına +1 bonus alır.",
+        "en": "Infuse a weapon with arcane energy. The weapon becomes magical, receiving a +1 bonus to Attack and Damage Rolls."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ruhani Silah",
+        "en": "Spiritual Weapon"
+      },
+      "açıklama": {
+        "tr": "Yanındaki düşmanlarına saldıran, havada süzülen ruhani bir silah çağırırsın.",
+        "en": "Summon a floating, spectral weapon that attacks your enemies alongside you."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Savaş Ruhbanı Ekstra Saldırı Şarjı",
+        "en": "War Priest Extra Attack Charge(s)"
+      },
+      "toplam": 3
+    }
+  ]
 }

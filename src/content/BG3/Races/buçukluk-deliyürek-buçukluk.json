@@ -1,0 +1,46 @@
+{
+  "ad": {
+    "tr": "Deliyürek Buçukluk",
+    "en": "Strongheart Halfling"
+  },
+  "adresParçası": {
+    "tr": "deliyürek-buçukluk",
+    "en": "strongheart-halfling"
+  },
+  "özet": {
+    "tr": "Efsaneye göre deliyüreklere sağlamlıklarını veren şey cüce kanıdır. Zehirlere dirençli ve bedenen dayanaklı olan bu buçukluklar kendilerini çok rahat savunabilirler.",
+    "en": "Legend has it that dwarven blood gave stronghearts their hardiness. Resistant to poison and wellsprings of endurance, these halflings easily hold their own."
+  },
+  "ikon": "/bg3/ikonlar/alt-ırklar/buçukluk-deliyürek-buçukluk.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": "buçukluk",
+  "hız": 7.5,
+  "boyut": "küçük",
+  "karanlıkGörüş": null,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Deliyürek Mukavemeti",
+        "en": "Strongheart Resilience"
+      },
+      "açıklama": {
+        "tr": "Zehirlenmeye karşı Kurtarma Atışlarında Avantaj sahibisin ve Zehir hasarına karşı dirençlisin.",
+        "en": "You have Advantage on Saving Throws against Poison and Resistance to Poison damage."
+      },
+      "seviye": 1
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

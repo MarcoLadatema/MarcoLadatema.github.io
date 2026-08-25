@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Hareketli",
+    "en": "Mobile"
+  },
+  "adresParçası": {
+    "tr": "hareketli",
+    "en": "mobile"
+  },
+  "özet": {
+    "tr": "Hareket Hızın artar, Depar aksiyonunu kullandığında zorlu arazi seni yavaşlatmaz. Bir yakın dövüş saldırısından sonra yürürsen hedefine Fırsat Saldırısı kazandırmazsın.",
+    "en": "Your movement speed increases, and difficult terrain doesn't slow you down when you Dash. If you move after making a melee attack, you don't provoke Opportunity Attacks from your target."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/hareketli.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

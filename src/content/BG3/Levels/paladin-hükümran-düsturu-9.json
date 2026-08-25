@@ -4,6 +4,32 @@
   "sınıf": "paladin",
   "altSınıf": "paladin-hükümran-düsturu",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Zindelik Bekçisi",
+        "en": "Warden of Vitality"
+      },
+      "açıklama": {
+        "tr": "Bu aura devam ettiği sürece kendini ya da yakınındaki müttefiklerini iyileştirmek için bonus aksiyon olarak Zindelik Tazele büyüsünü yapabilirsin.",
+        "en": "While this aura lasts, you can cast Restore Vitality as a bonus action to heal yourself or nearby allies."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ruh Muhafızlar",
+        "en": "Spirit Guardians"
+      },
+      "açıklama": {
+        "tr": "Seni koruması için ruhları çağırırsın. Yakınındaki düşmanlar her tur 3d8 Işıltı hasarı veya 3d8 Çürüme hasarı alırlar ve hareket hızları yarılanır.",
+        "en": "Call forth spirits to protect you. Nearby enemies take 3d8 Radiant damage or 3d8 Necrotic damage per turn, and their movement speed is halved."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

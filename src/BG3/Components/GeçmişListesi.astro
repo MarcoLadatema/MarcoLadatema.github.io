@@ -1,0 +1,112 @@
+---
+import { getCollection } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { geçmişYolu, rehberAnaYolu } from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+}
+
+const { dil, kimlik } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const geçmişler = await getCollection("geçmişler");
+
+const adaGöre = (
+  önceki: { data: { ad: Record<Dil, string> } },
+  sonraki: { data: { ad: Record<Dil, string> } },
+) => önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil);
+
+const seçilebilirler = geçmişler.filter((kayıt) => !kayıt.data.hikâyeyeÖzgü).sort(adaGöre);
+const hikâyeGeçmişleri = geçmişler.filter((kayıt) => kayıt.data.hikâyeyeÖzgü).sort(adaGöre);
+
+interface KartVerisi {
+  yetenekYeterlilikleri: string[];
+  ilhamHedefleri: unknown[];
+}
+
+/** Künye iki listede de aynı biçimde gösterilir; ayrım yalnızca başlıktadır. */
+function künyeÖğeleri(veri: KartVerisi): string[] {
+  const öğeler = veri.yetenekYeterlilikleri.map((yetenek) => r.yetenekler[yetenek]);
+  if (veri.ilhamHedefleri.length > 0) {
+    öğeler.push(`${veri.ilhamHedefleri.length} ${r.geçmişler.hedefSayısı}`);
+  }
+  return öğeler;
+}
+---
+
+<RehberDüzeni
+  başlık={`${r.geçmişler.başlık} — ${r.bg3.başlık}`}
+  dil={dil}
+  konum={{ tür: "geçmişListesi", kimlik }}
+  açıklama={r.geçmişler.giriş}
+>
+  <a class="rehber-üst-bağlantı" href={rehberAnaYolu(dil, kimlik)}>
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {r.bg3.başlık}
+  </a>
+
+  <h1>{r.geçmişler.başlık}</h1>
+  <p class="rehber-giriş">{r.geçmişler.giriş}</p>
+
+  <ul class="kart-kılavuzu">
+    {
+      seçilebilirler.map((geçmiş) => (
+        <li>
+          <a
+            class="içerik-kartı"
+            href={geçmişYolu(dil, kimlik, {
+              kimlik: geçmiş.id,
+              adresParçası: geçmiş.data.adresParçası,
+            })}
+          >
+            <span class="içerik-kartı-ad">{geçmiş.data.ad[dil]}</span>
+            <span class="içerik-kartı-özet">{geçmiş.data.özet[dil]}</span>
+            {künyeÖğeleri(geçmiş.data).length > 0 && (
+              <span class="içerik-kartı-künye">
+                {künyeÖğeleri(geçmiş.data).map((öğe) => (
+                  <span class="künye-öğe">{öğe}</span>
+                ))}
+              </span>
+            )}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+
+  {
+    hikâyeGeçmişleri.length > 0 && (
+      <section class="alt-kayıt-bölümü">
+        <h2>{r.geçmişler.hikâyeBaşlık}</h2>
+        <p class="rehber-giriş">{r.geçmişler.hikâyeGiriş}</p>
+        <ul class="kart-kılavuzu">
+          {hikâyeGeçmişleri.map((geçmiş) => (
+            <li>
+              <a
+                class="içerik-kartı"
+                href={geçmişYolu(dil, kimlik, {
+                  kimlik: geçmiş.id,
+                  adresParçası: geçmiş.data.adresParçası,
+                })}
+              >
+                <span class="içerik-kartı-ad">{geçmiş.data.ad[dil]}</span>
+                <span class="içerik-kartı-özet">{geçmiş.data.özet[dil]}</span>
+                {künyeÖğeleri(geçmiş.data).length > 0 && (
+                  <span class="içerik-kartı-künye">
+                    {künyeÖğeleri(geçmiş.data).map((öğe) => (
+                      <span class="künye-öğe">{öğe}</span>
+                    ))}
+                  </span>
+                )}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+</RehberDüzeni>

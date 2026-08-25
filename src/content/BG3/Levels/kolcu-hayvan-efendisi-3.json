@@ -4,6 +4,20 @@
   "sınıf": "kolcu",
   "altSınıf": "kolcu-hayvan-efendisi",
   "seviye": 3,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Kolcunun Yoldaşı",
+        "en": "Ranger's Companion"
+      },
+      "açıklama": {
+        "tr": "Maceralarına eşlik edip seninle birlikte savaşabilecek bir hayvan yoldaş kazanırsın.",
+        "en": "Gain a beast companion that accompanies you on your adventures and fights alongside you."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

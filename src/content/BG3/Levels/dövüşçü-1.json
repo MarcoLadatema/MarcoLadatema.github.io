@@ -7,6 +7,18 @@
   "kazanımlar": [
     {
       "ad": {
+        "tr": "Soluklanma",
+        "en": "Second Wind"
+      },
+      "açıklama": {
+        "tr": "Dayanıklılık gücünü kullanarak kendini iyileştirirsin.",
+        "en": "Draw on your stamina to heal yourself."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
         "tr": "2 yetenek seç",
         "en": "Choose 2 skills"
       },
@@ -14,7 +26,41 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yeterlilik"
+      "tür": "yeterlilik",
+      "seçenekler": [
+        {
+          "tr": "Akrobasi",
+          "en": "Acrobatics"
+        },
+        {
+          "tr": "Hayvan İdaresi",
+          "en": "Animal Handling"
+        },
+        {
+          "tr": "Atletizm",
+          "en": "Athletics"
+        },
+        {
+          "tr": "Tarih Bilgisi",
+          "en": "History"
+        },
+        {
+          "tr": "Sezgi",
+          "en": "Insight"
+        },
+        {
+          "tr": "Gözdağı",
+          "en": "Intimidation"
+        },
+        {
+          "tr": "Tespit",
+          "en": "Perception"
+        },
+        {
+          "tr": "Yaban İrfanı",
+          "en": "Survival"
+        }
+      ]
     },
     {
       "ad": {
@@ -25,8 +71,35 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Okçuluk",
+          "en": "Archery"
+        },
+        {
+          "tr": "Savunma",
+          "en": "Defence"
+        },
+        {
+          "tr": "Düello",
+          "en": "Duelling"
+        },
+        {
+          "tr": "Büyük Silahlı Dövüş",
+          "en": "Great Weapon Fighting"
+        },
+        {
+          "tr": "Koruma",
+          "en": "Protection"
+        },
+        {
+          "tr": "Çifte Silahlı Dövüş",
+          "en": "Two-Weapon Fighting"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

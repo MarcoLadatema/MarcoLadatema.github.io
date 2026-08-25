@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Laduguer",
+    "en": "Laduguer"
+  },
+  "adresParçası": {
+    "tr": "laduguer",
+    "en": "laduguer"
+  },
+  "özet": {
+    "tr": "Sürgün, duergarın zalim koruyucusudur. Onun ruhbanları, duergar topluluğunun mutlak yöneticileridir ve müritlerinin soğuk ve katı davranmasını sağlarlar.",
+    "en": "The Exile is the tyrannical patron of the duergar. His clerics are the unquestioned rulers of duergar society, enforcing cold and callous behaviour among his worshippers."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/laduguer.png",
+  "patchSürümü": "patch-8"
+}

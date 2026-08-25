@@ -4,9 +4,151 @@
   "sınıf": "ruhban",
   "altSınıf": null,
   "seviye": 3,
-  "kazanımlar": [],
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Destek",
+        "en": "Aid"
+      },
+      "açıklama": {
+        "tr": "Müttefiklerini iyileştirir ve sağlık puanlarını maksimum 5 can puanı artırır.",
+        "en": "Heal your allies and increase their hit point maximum by 5 hit points."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Körlük",
+        "en": "Blindness"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı Kör Eder. Bu yaratığa karşı atılan Saldırı Zarları Avantajlıdır ve yaratığın saldırıları Dezavantajlıdır.",
+        "en": "Blind a creature. Attack Rolls against it have Advantage and the foe attacks with Disadvantage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Sakin Duygular",
+        "en": "Calm Emotions"
+      },
+      "açıklama": {
+        "tr": "İnsansılar Cezbedilemez, Korkutulamaz ya da hiddetlenemez.",
+        "en": "Humanoids can't be Charmed, Frightened, or become enraged."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kabiliyet Geliştir",
+        "en": "Enhance Ability"
+      },
+      "açıklama": {
+        "tr": "Bir müttefikine büyülü bir efsun bahşedersin. Seçtiği bir Kabiliyetle yapacağı Kabiliyet Denemelerine Avantaj kazanır.",
+        "en": "Bestow a magical enhancement upon an ally. They gain Advantage on Ability Checks with a chosen Ability."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kişi Sabitle",
+        "en": "Hold Person"
+      },
+      "açıklama": {
+        "tr": "İnsansı bir düşmanı Felç Eder. Hareket edemez, aksiyon alamaz ya da reaksiyon veremez. 3 m içindeki saldırılar her zaman Kritik Vuruşa neden olur.",
+        "en": "Hold a humanoid enemy still. They can't move, act or react. Attacks from within 3 m are always Critical Hits."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Zayıf Onarım",
+        "en": "Lesser Restoration"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığın hastalığını, zehirlenmesini, felcini ya da körlüğünü tedavi edersin.",
+        "en": "Cure a creature from disease, poison, paralysis or blindness."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Şifa Duası",
+        "en": "Prayer of Healing"
+      },
+      "açıklama": {
+        "tr": "Görebildiğin tüm müttefiklerini iyileştirirsin.",
+        "en": "Heal all allies you can see."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Zehir Koruması",
+        "en": "Protection from Poison"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa dokunup tüm zehirleri etkisiz hâle getirirsin ve ona zehirli etkilere karşı koruma bahşedersin.",
+        "en": "Touch a creature to neutralise all poisons affecting it, and grant it protection against poisonous influences."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Sessizlik",
+        "en": "Silence"
+      },
+      "açıklama": {
+        "tr": "Ses geçirmez bir küre yaratırsın. İçindeki herkes Susturulur ve Ses hasarına Bağışık olur.",
+        "en": "Create a sound-proof sphere. All within are Silenced and Immune to Thunder damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ruhani Silah",
+        "en": "Spiritual Weapon"
+      },
+      "açıklama": {
+        "tr": "Yanındaki düşmanlarına saldıran, havada süzülen ruhani bir silah çağırırsın.",
+        "en": "Summon a floating, spectral weapon that attacks your enemies alongside you."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Muhafaza Bağı",
+        "en": "Warding Bond"
+      },
+      "açıklama": {
+        "tr": "Müttefikini muhafaza edersin. Tüm hasarlara karşı Direnç kazanır ve Zırh Sınıfı ile Kurtarma Atışlarına +1 bonus alırlar. Müttefik her hasar aldığında sen de aynı hasarı alırsın.",
+        "en": "Ward an ally. They gain Resistance to all damage, and a +1 bonus to their Armour Class and Saving Throws. Each time the ally takes damage, you take the same amount of damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
   "büyüYuvaları": [
     4,
     2
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "İlahi Aktarım",
+        "en": "Channel Divinity"
+      },
+      "toplam": 1
+    }
   ]
 }

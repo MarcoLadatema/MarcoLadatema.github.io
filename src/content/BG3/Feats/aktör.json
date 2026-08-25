@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Aktör",
+    "en": "Actor"
+  },
+  "adresParçası": {
+    "tr": "aktör",
+    "en": "actor"
+  },
+  "özet": {
+    "tr": "Karizma puanın maksimum 20 olacak şekilde 1 puan artar. Yeterlilik Bonusun da Aldatma ve Performans Denemeleri için ikiye katlanır.",
+    "en": "Your Charisma increases by 1, to a maximum of 20. Your Proficiency Bonus is also doubled for Deception and Performance Checks."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/aktör.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": true,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

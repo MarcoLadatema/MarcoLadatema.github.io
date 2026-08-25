@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Tempus",
+    "en": "Tempus"
+  },
+  "adresParçası": {
+    "tr": "tempus",
+    "en": "tempus"
+  },
+  "özet": {
+    "tr": "Muharebe Tanrısı Tempus, savaşı ve askerleri denetler. O, onurlu bir dövüşün vücut bulmuş hâlidir ve gereksiz bir şekilde kan dökmeyi kınar.",
+    "en": "Tempus is the Lord of Battles, overseeing war and its soldiers. He is the embodiment of honourable combat, and condemns needless bloodlust."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/tempus.png",
+  "patchSürümü": "patch-8"
+}

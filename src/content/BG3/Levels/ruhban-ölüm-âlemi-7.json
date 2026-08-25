@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-ölüm-âlemi",
   "seviye": 7,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Viran",
+        "en": "Blight"
+      },
+      "açıklama": {
+        "tr": "Bitkiler bu büyüden maksimum hasar alırlar ve bu büyüye karşı yaptıkları Kurtarma Atışına Dezavantajlıdırlar.",
+        "en": "Plants take maximum damage from this spell, and have Disadvantage on the Saving Throw against it."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ölüm Muhafazası",
+        "en": "Death Ward"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı ölümden kurtarır. Sonraki sefere hasar aldığında Sağlık Puanı 0'a düşer, bilinçli hâlde kalır ve sağlık puanı 1 olur.",
+        "en": "Protect a creature from death. The next time damage would reduce it to 0 hit points, it remains conscious with 1 hit point left."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

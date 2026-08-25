@@ -11,10 +11,11 @@
         "en": "Manifestation of Body"
       },
       "açıklama": {
-        "tr": "Ellerin düşmanlarının bedenlerinden ki enerjisi emer. Silahsız saldırıların ekstra [1] verir.",
-        "en": "Your hands sap the ki from your enemies' bodies. Your unarmed attacks deal an additional [1]."
+        "tr": "Ellerin düşmanlarının bedenlerinden ki enerjisi emer. Silahsız saldırıların ekstra 1d4 + İrfan Etkeni Çürüme hasarı verir.",
+        "en": "Your hands sap the ki from your enemies' bodies. Your unarmed attacks deal an additional 1d4 + Wisdom Modifier Necrotic damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -22,10 +23,11 @@
         "en": "Manifestation of Mind"
       },
       "açıklama": {
-        "tr": "Saldırıların, düşmanlarının zihinlerine akan ki enerjisine müdahale eder. Silahsız saldırıların ekstra [1] verir.",
-        "en": "Your strikes interrupt the ki flow to your enemies' minds. Your unarmed attacks deal an additional [1]."
+        "tr": "Saldırıların, düşmanlarının zihinlerine akan ki enerjisine müdahale eder. Silahsız saldırıların ekstra 1d4 + İrfan Etkeni Psişik hasarı verir.",
+        "en": "Your strikes interrupt the ki flow to your enemies' minds. Your unarmed attacks deal an additional 1d4 + Wisdom Modifier Psychic damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -33,11 +35,25 @@
         "en": "Manifestation of Soul"
       },
       "açıklama": {
-        "tr": "Darbelerini bedeninin dışındaki ki enerjisiyle aşılarsın. Silahsız saldırıların ekstra [1] verir.",
-        "en": "Infuse your strikes with ki from outside your body. Your unarmed attacks deal an additional [1]."
+        "tr": "Darbelerini bedeninin dışındaki ki enerjisiyle aşılarsın. Silahsız saldırıların ekstra 1d4 + İrfan Etkeni Işıltı hasarı verir.",
+        "en": "Infuse your strikes with ki from outside your body. Your unarmed attacks deal an additional 1d4 + Wisdom Modifier Radiant damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Beden Bütünlüğü",
+        "en": "Wholeness of Body"
+      },
+      "açıklama": {
+        "tr": "Ki Puanlarının yarısını geri kazanırsın ve geçici bir Beden Bütünlüğü durumuna girer, ki puanlarını geri kazanır ve ekstra bir bonus aksiyon alırsın.",
+        "en": "Regain half your Ki Points and enter a temporary state of Wholeness where you regain ki points and have an extra bonus action."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

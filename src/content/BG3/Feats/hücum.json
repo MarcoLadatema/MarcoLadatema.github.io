@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Hücum",
+    "en": "Charger"
+  },
+  "adresParçası": {
+    "tr": "hücum",
+    "en": "charger"
+  },
+  "özet": {
+    "tr": "Hücum: Silah Saldırısı ve Hücum: İtme kazanırsın.",
+    "en": "You gain Charger: Weapon Attack and Charger: Shove."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/hücum.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

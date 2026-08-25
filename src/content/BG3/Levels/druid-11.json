@@ -4,7 +4,68 @@
   "sınıf": "druid",
   "altSınıf": null,
   "seviye": 11,
-  "kazanımlar": [],
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İyileştir",
+        "en": "Heal"
+      },
+      "açıklama": {
+        "tr": "Bir hedefin yaralarını iyileştirir, Körlüğünü ve her hastalığını yok edersin.",
+        "en": "Heal a target's wounds and remove Blindness and any diseases."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kahramanlar Sofrası",
+        "en": "Heroes' Feast"
+      },
+      "açıklama": {
+        "tr": "Sen ve etrafındaki herkes zehirlenemez, hastalanamaz ya da korkutulamaz. Sağlık Puanın artar ve İrfan Kurtarma Atışlarını Avantajlı yaparsın.",
+        "en": "You and everyone around can't be poisoned, diseased, or frightened. Your HP increases, and you make Wisdom Saves with Advantage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Güneş Işını",
+        "en": "Sunbeam"
+      },
+      "açıklama": {
+        "tr": "Parlak bir ışık ışını yoluna çıkan tüm yaratıkları Kör Eder ve kavurur.",
+        "en": "A beam of brilliant light sears and Blinds all creatures in its path."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Diken Duvarı",
+        "en": "Wall of Thorns"
+      },
+      "açıklama": {
+        "tr": "Bükülmüş, çarpık, Dolanan sarmaşıklarla çevirili bir duvar yaratırsın.",
+        "en": "Create a wall of pliable, twisted thorns surrounded by Entangling vines."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Rüzgârda Yürü",
+        "en": "Wind Walk"
+      },
+      "açıklama": {
+        "tr": "Kendini ve yakınındaki tüm parti üyelerini saldırılardan kaçınmak için küçük bir sis bulutuna dönüştürürsün.",
+        "en": "Transform yourself and all nearby party members into tiny clouds of mist to avoid attacks."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
   "büyüYuvaları": [
     4,
     3,
@@ -12,5 +73,6 @@
     3,
     2,
     1
-  ]
+  ],
+  "kaynaklar": null
 }

@@ -1,0 +1,66 @@
+{
+  "ad": {
+    "tr": "Büyü Nişancısı",
+    "en": "Spell Sniper"
+  },
+  "adresParçası": {
+    "tr": "büyü-nişancısı",
+    "en": "spell-sniper"
+  },
+  "özet": {
+    "tr": "Bir Bazbüyü öğrenirsin ve Kritik Vuruş yapmak için atman gereken Zar sonucu 1 azalır. Bu etki istiflenebilir.",
+    "en": "You learn a cantrip, and the number you need to roll a Critical Hit with spells is reduced by 1. This effect can stack."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/büyü-nişancısı.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [
+    {
+      "ad": {
+        "tr": "1 bazbüyü seç",
+        "en": "Choose 1 cantrip"
+      },
+      "seçenekler": [
+        {
+          "tr": "Kemik Ürpert",
+          "en": "Bone Chill"
+        },
+        {
+          "tr": "Mistik Patlama",
+          "en": "Eldritch Blast"
+        },
+        {
+          "tr": "Alev Oku",
+          "en": "Fire Bolt"
+        },
+        {
+          "tr": "Dondurma Işını",
+          "en": "Ray of Frost"
+        },
+        {
+          "tr": "Şokkavra",
+          "en": "Shocking Grasp"
+        },
+        {
+          "tr": "Dikenli Kamçı",
+          "en": "Thorn Whip"
+        }
+      ]
+    }
+  ],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -4,7 +4,80 @@
   "sınıf": "ruhban",
   "altSınıf": null,
   "seviye": 11,
-  "kazanımlar": [],
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Bıçak Bariyeri",
+        "en": "Blade Barrier"
+      },
+      "açıklama": {
+        "tr": "Bölgeyi Zorlu Araziye döndüren ve yaklaşacak kadar aptal olan herkese hasar veren, jilet kadar keskin bıçaklardan oluşan bir falanks duvarı çağırırsın.",
+        "en": "Summon a wall of razor-sharp blades that turns the area into Difficult Terrain and damages anyone foolish enough to come close."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hortlak Yarat",
+        "en": "Create Undead"
+      },
+      "açıklama": {
+        "tr": "Yanınızda savaşan iğrenç bir mumya hâlinde bir ceset kaldırırsın.",
+        "en": "Raise a corpse as a heinous mummy that fights by your side."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Şer",
+        "en": "Harm"
+      },
+      "açıklama": {
+        "tr": "Bir hedefin maksimum sağlık puanını düşürür. Ama asla 1 sağlık puanının altına inmez.",
+        "en": "Reduce a target's maximum hit points, but never below 1."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İyileştir",
+        "en": "Heal"
+      },
+      "açıklama": {
+        "tr": "Bir hedefin yaralarını iyileştirir, Körlüğünü ve her hastalığını yok edersin.",
+        "en": "Heal a target's wounds and remove Blindness and any diseases."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kahramanlar Sofrası",
+        "en": "Heroes' Feast"
+      },
+      "açıklama": {
+        "tr": "Sen ve etrafındaki herkes zehirlenemez, hastalanamaz ya da korkutulamaz. Sağlık Puanın artar ve İrfan Kurtarma Atışlarını Avantajlı yaparsın.",
+        "en": "You and everyone around can't be poisoned, diseased, or frightened. Your HP increases, and you make Wisdom Saves with Advantage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Düzlemsel Müttefik",
+        "en": "Planar Ally"
+      },
+      "açıklama": {
+        "tr": "Yardım için dünya dışı varlıklardan birine seslenirsin.",
+        "en": "Beseech one of these otherworldly entities for aid."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
   "büyüYuvaları": [
     4,
     3,
@@ -12,5 +85,14 @@
     3,
     2,
     1
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "İlahi Aktarım",
+        "en": "Channel Divinity"
+      },
+      "toplam": 2
+    }
   ]
 }

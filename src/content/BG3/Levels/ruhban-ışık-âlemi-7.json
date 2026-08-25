@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-ışık-âlemi",
   "seviye": 7,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İnanç Muhafızı",
+        "en": "Guardian of Faith"
+      },
+      "açıklama": {
+        "tr": "Yakındaki düşmanlara saldıran ilahi bir muhafız çağırırsın. Her hasar verdiğinde muhafız aynı miktarda sağlık puanı kaybeder.",
+        "en": "Call forth a divine guardian that attacks nearby enemies. Every time it deals damage, the guardian loses an equal amount of hit points."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Ateş Duvarı",
+        "en": "Wall of Fire"
+      },
+      "açıklama": {
+        "tr": "Çok yaklaşan herkesi yakan, alaz alaz yanan bir ateş duvarı yaratırsın.",
+        "en": "Create a blazing wall of fire, burning anyone who dares stand too close."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

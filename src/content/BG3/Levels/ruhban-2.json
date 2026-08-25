@@ -4,8 +4,30 @@
   "sınıf": "ruhban",
   "altSınıf": null,
   "seviye": 2,
-  "kazanımlar": [],
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Hortlak Defet",
+        "en": "Turn Undead"
+      },
+      "açıklama": {
+        "tr": "Seni görebilen tüm hortlakları Defetmek için dua edersin.",
+        "en": "Pray to Turn all undead that can see you."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
   "büyüYuvaları": [
     3
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "İlahi Aktarım",
+        "en": "Channel Divinity"
+      },
+      "toplam": 1
+    }
   ]
 }

@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Zindan Meraklısı",
+    "en": "Dungeon Delver"
+  },
+  "adresParçası": {
+    "tr": "zindan-meraklısı",
+    "en": "dungeon-delver"
+  },
+  "özet": {
+    "tr": "Saklanmış nesnelerin varlığını tespit etmek üzere yaptığın Tespit Denemelerine, tuzaklardan kaçınmak ya da tuzaklara direnmek için yaptığın Kurtarma Atışlarına Avantaj kazanırsın. Tuzakların verdiği hasara Dirençli olursun.",
+    "en": "You gain Advantage on Perception Checks made to detect hidden objects and on Saving Throws made to avoid or resist traps. You gain Resistance to the damage dealt by traps."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/zindan-meraklısı.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

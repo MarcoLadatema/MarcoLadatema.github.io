@@ -1,0 +1,79 @@
+{
+  "ad": {
+    "tr": "Yarı-Ork",
+    "en": "Half-Orc"
+  },
+  "adresParçası": {
+    "tr": "yarı-ork",
+    "en": "half-orc"
+  },
+  "özet": {
+    "tr": "Yoğun duygulara sahip yaratıklar olan yarı-orklar düşünmekten ziyade eyleme geçmeye meyillidir. Bazen bedenlerindeki yanan hiddet onları savaşmaya iter, bazen de yüreklerini dolduran sevgi onları büyük bir iyilik yapmaya teşvik eder.",
+    "en": "Creatures of intense emotion, half-orcs are more inclined to act than contemplate - whether the rage burning their bodies compels them to fight, or the love filling their hearts inspires acts of incredible kindness."
+  },
+  "ikon": "/bg3/ikonlar/ırklar/yarı-ork.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": null,
+  "hız": 9,
+  "boyut": "orta",
+  "karanlıkGörüş": 12,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Karagörü",
+        "en": "Darkvision"
+      },
+      "açıklama": {
+        "tr": "Karanlıkta 12 m uzaklığa kadar görebilirsin.",
+        "en": "You can see in the dark up to 12 m."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Amansız Dayanım",
+        "en": "Relentless Endurance"
+      },
+      "açıklama": {
+        "tr": "0 Sağlık Puanına erişirsen Yığılmak yerine 1 can puanı kazanırsın.",
+        "en": "If you reach 0 hit points, you regain 1 hit points instead of becoming Downed."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Vahşi Saldırılar",
+        "en": "Savage Attacks"
+      },
+      "açıklama": {
+        "tr": "Yakın dövüş silah saldırısıyla Kritik Vuruş yaptığında ekstra bir silah hasarı zarı atarsın.",
+        "en": "When you land a Critical Hit with a melee weapon attack, you deal an extra dice of weapon damage."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Gözdağı Yeterliliği",
+        "en": "Intimidation Proficiency"
+      },
+      "açıklama": {
+        "tr": "Yeterlilik Bonusunu attığın tüm Gözdağı zarlarına eklersin.",
+        "en": "Add your Proficiency Bonus to any Intimidation roll."
+      },
+      "seviye": 1
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

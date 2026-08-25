@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-fırtına-âlemi",
   "seviye": 7,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Buz Fırtınası",
+        "en": "Ice Storm"
+      },
+      "açıklama": {
+        "tr": "Gökyüzünden dolu ve buz fırtınası püskürtürsün, yeri kaplarsın ve menzil içindeki tüm nesnelere ve yaratıklara hasar verirsin.",
+        "en": "Impel a storm of hail and ice to crash from the sky, covering the ground and striking all objects and creatures within range."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hareket Serbestliği",
+        "en": "Freedom of Movement"
+      },
+      "açıklama": {
+        "tr": "Bir müttefikini Sersemlikten çıkarırsın. Zorlu Arazi onu yavaşlatamaz ve büyüyle Felç Edilemez ya da Zapt Edilemez.",
+        "en": "Snap an ally out of any Stun. Difficult Terrain can't slow them down, and they can't be magically Paralysed or Restrained."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

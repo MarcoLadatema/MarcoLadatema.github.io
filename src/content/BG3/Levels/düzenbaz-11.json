@@ -14,8 +14,10 @@
         "tr": "Yeterli olduğun bir Yetenekle Kabiliyet Denemesi yaptığında zarda gelebilecek en düşük sonuç 10 olur.",
         "en": "When you make an Ability Check with a Skill you are Proficient with, the lowest result you can roll on the die is 10."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

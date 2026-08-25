@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Dip Gnomu",
+    "en": "Deep Gnome"
+  },
+  "adresParçası": {
+    "tr": "dip-gnomu",
+    "en": "deep-gnome"
+  },
+  "özet": {
+    "tr": "Yüzeydeki kuzenlerinden daha ihtiyatlı olan dip gnomları, karagörü ve gizlilik yetenekleri sayesinde Karanlıkaltı'nda hayatta kalır.",
+    "en": "More guarded than their surface cousins, deep gnomes survive in the Underdark with darkvision and skilful stealth."
+  },
+  "ikon": "/bg3/ikonlar/alt-ırklar/gnom-dip-gnomu.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": "gnom",
+  "hız": 7.5,
+  "boyut": "küçük",
+  "karanlıkGörüş": 24,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Üstün Karagörü",
+        "en": "Superior Darkvision"
+      },
+      "açıklama": {
+        "tr": "Karanlıkta 24 m uzaklığa kadar görebilirsin.",
+        "en": "You can see in the dark up to 24 m."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Taş Kamuflaj",
+        "en": "Stone Camouflage"
+      },
+      "açıklama": {
+        "tr": "Gizlilik Denemelerinde Avantajın olur.",
+        "en": "You have Advantage on Stealth Checks."
+      },
+      "seviye": 1
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

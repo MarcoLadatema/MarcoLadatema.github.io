@@ -37,24 +37,24 @@ function altSınıfSayısı(sınıfKimliği: string): number {
   <h1>{r.sınıflar.başlık}</h1>
   <p class="rehber-giriş">{r.sınıflar.giriş}</p>
 
-  <ul class="sınıf-kılavuzu">
+  <ul class="kart-kılavuzu">
     {
       sınıflar.map((sınıf) => (
         <li>
           <a
-            class="sınıf-kartı"
+            class="içerik-kartı"
             href={sınıfYolu(dil, kimlik, {
               kimlik: sınıf.id,
               adresParçası: sınıf.data.adresParçası,
             })}
           >
-            <span class="sınıf-kartı-ad">{sınıf.data.ad[dil]}</span>
-            <span class="sınıf-kartı-özet">{sınıf.data.özet[dil]}</span>
-            <span class="sınıf-kartı-künye">
+            <span class="içerik-kartı-ad">{sınıf.data.ad[dil]}</span>
+            <span class="içerik-kartı-özet">{sınıf.data.özet[dil]}</span>
+            <span class="içerik-kartı-künye">
               <span class="künye-öğe">{sınıf.data.hitZarı}</span>
               <span class="künye-öğe">
-                {sınıf.data.birincilYetenek
-                  .map((yetenek) => r.yetenekler[yetenek])
+                {sınıf.data.birincilKabiliyet
+                  .map((kabiliyet) => r.kabiliyetler[kabiliyet])
                   .join(", ")}
               </span>
               <span class="künye-öğe">

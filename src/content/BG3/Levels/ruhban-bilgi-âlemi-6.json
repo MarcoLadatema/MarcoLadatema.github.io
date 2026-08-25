@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-bilgi-âlemi",
   "seviye": 6,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Düşünce Oku",
+        "en": "Read Thoughts"
+      },
+      "açıklama": {
+        "tr": "Belirli yaratıklarla konuşurken onların aklından geçenleri okumak için zihnini odaklarsın.",
+        "en": "Focus your mind to read the thoughts of certain creatures while talking to them."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hayvanlarla Konuş",
+        "en": "Speak with Animals"
+      },
+      "açıklama": {
+        "tr": "Hayvanları anlama ve onlarla iletişim kurma yeteneği kazanırsın.",
+        "en": "Gain the ability to comprehend and communicate with beasts."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

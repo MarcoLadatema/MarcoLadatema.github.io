@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Ilmater",
+    "en": "Ilmater"
+  },
+  "adresParçası": {
+    "tr": "ılmater",
+    "en": "ilmater"
+  },
+  "özet": {
+    "tr": "Ağlayan Tanrı, mazlumları ve ezilenleri korur. Ruhbanları her türlü ızdırabı hafifletmeye yeminlidir, bunun için gerekirse o ızdırabı üstlenirler.",
+    "en": "The Crying God protects the oppressed and persecuted. His clergy is sworn to alleviate suffering, even if that means taking on that pain personally."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/ılmater.png",
+  "patchSürümü": "patch-8"
+}

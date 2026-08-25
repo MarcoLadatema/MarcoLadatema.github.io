@@ -5,5 +5,14 @@
   "altSınıf": "druid-ay-kümesi",
   "seviye": 3,
   "kazanımlar": [],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Vahşi Suret Kullanımı",
+        "en": "Wild Shape Charge"
+      },
+      "toplam": 2
+    }
+  ]
 }

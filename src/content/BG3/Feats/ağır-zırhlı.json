@@ -1,0 +1,42 @@
+{
+  "ad": {
+    "tr": "Ağır Zırhlı",
+    "en": "Heavily Armoured"
+  },
+  "adresParçası": {
+    "tr": "ağır-zırhlı",
+    "en": "heavily-armoured"
+  },
+  "özet": {
+    "tr": "Ağır Zırhlarda Zırh Yeterliliği kazanırsın ve Kuvvet puanın maksimum 20 olacak şekilde 1 puan artar.",
+    "en": "You gain Armour Proficiency with Heavy Armour and your Strength increases by 1, to a maximum of 20."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/ağır-zırhlı.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "Orta Zırhlar Yeterliliği",
+    "en": "Medium Armour Proficiency"
+  },
+  "kabiliyetPuanıVerir": true,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [
+    {
+      "marifet": "ağır-zırh-ustası",
+      "bağ": "açar"
+    },
+    {
+      "marifet": "ortalama-zırhlı",
+      "bağ": "önkoşul"
+    }
+  ],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

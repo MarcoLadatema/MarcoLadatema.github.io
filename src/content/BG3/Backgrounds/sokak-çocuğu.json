@@ -1,0 +1,563 @@
+{
+  "ad": {
+    "tr": "Sokak Çocuğu",
+    "en": "Urchin"
+  },
+  "adresParçası": {
+    "tr": "sokak-çocuğu",
+    "en": "urchin"
+  },
+  "özet": {
+    "tr": "Fakir ve kasvetli bir çocukluk geçirdikten sonra yok hâlinle bile bir şeyler ortaya çıkarabiliyorsun. Sokak sanatını kullanmak önündeki yolculukta şevkini artırır.",
+    "en": "After surviving a poor and bleak childhood, you know how to make the most out of very little. Using your street smarts bolsters your spirit for the journey ahead."
+  },
+  "ikon": "/bg3/ikonlar/geçmişler/sokak-çocuğu.png",
+  "patchSürümü": "patch-8",
+  "yetenekYeterlilikleri": [
+    "el-çabukluğu",
+    "gizlenme"
+  ],
+  "ilhamHedefleri": [
+    {
+      "ad": {
+        "tr": "Açlık Hiç Geçmez",
+        "en": "Hunger Never Fades"
+      },
+      "açıklama": {
+        "tr": "Raphael'in Umut Evi'nde tabağını doldur.",
+        "en": "Fill your plate at Raphael's House of Hope."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Aile Önce Gelir",
+        "en": "Family Comes First"
+      },
+      "açıklama": {
+        "tr": "Meli'yi madalyon hakkındaki gerçeği söylemeye ikna et.",
+        "en": "Encourage Meli to tell the truth about the amulet."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Ben Buradayken Olmaz",
+        "en": "Not On My Watch"
+      },
+      "açıklama": {
+        "tr": "Arabella'yı Kagha'dan ve onun yılanından kurtar.",
+        "en": "Save Arabella from Kagha and her serpent."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Kavalcıyı Katletmek",
+        "en": "Slaying the Piper"
+      },
+      "açıklama": {
+        "tr": "Mirkon'u harpilerden kurtar",
+        "en": "Rescue Mirkon from the harpies."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Kurnaz Şeytan",
+        "en": "Artful Dodger"
+      },
+      "açıklama": {
+        "tr": "Yüzüğünü alarak Mattis'in saygısını kazan.",
+        "en": "Earn Mattis' respect by taking his ring."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Putperestlik",
+        "en": "Idolatry"
+      },
+      "açıklama": {
+        "tr": "Mol'e Silvanus Heykelciğini çalmasında yardım et.",
+        "en": "Help Mol steal the Idol of Silvanus."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Saadet Zinciri",
+        "en": "Pyramid Scheme"
+      },
+      "açıklama": {
+        "tr": "Ogreleri altın vermeden senin için çalışmaya ikna et.",
+        "en": "Convince the ogres to work for you without giving them gold."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Sağlam Bir Yatırım",
+        "en": "Paying It Forward"
+      },
+      "açıklama": {
+        "tr": "Mol'e Baldur Geçidi'nde bir lonca kuracak parayı ver.",
+        "en": "Give Mol money to found a guild in Baldur's Gate."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Kendinden Olanı Koru",
+        "en": "Protect Your Own"
+      },
+      "açıklama": {
+        "tr": "Barth'tan kolyeyi alan çocuğu koru.",
+        "en": "Protect the child who took the locket from Barth."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Masum Doğmak",
+        "en": "Born Innocent"
+      },
+      "açıklama": {
+        "tr": "Puhuayı yavrusunu goblinlerden kurtar.",
+        "en": "Save the owlbear cub from the goblins."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Saygınlığın Değeri Nedir?",
+        "en": "What Price Dignity?"
+      },
+      "açıklama": {
+        "tr": "Kemikkıran'dan ayak parmağı yüzüğünü yakalanmadan çal.",
+        "en": "Steal the toe ring from Crusher without getting caught."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Kiralık Kahraman",
+        "en": "Hero for Hire"
+      },
+      "açıklama": {
+        "tr": "Zhentarim hayatta kalanlarından biraz sikke al.",
+        "en": "Get some coin out of the Zhentarim survivors."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Yanında Götüremezsin",
+        "en": "You Can't Take It with You"
+      },
+      "açıklama": {
+        "tr": "Cesetleri nehre atılmadan önce Zalimocak'taki ölü gnomları yağmala.",
+        "en": "Loot the dead gnomes in Grymforge before their corpses are thrown into the river."
+      },
+      "act": "act1",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Bakmak Yok!",
+        "en": "No Peeking!"
+      },
+      "açıklama": {
+        "tr": "Halis Ruh Z'rell'in gerçek niyetini okumasına engel ol.",
+        "en": "Block out True Soul Z'rell from reading your true intentions."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Kalbi Çocuk",
+        "en": "Child at Heart"
+      },
+      "açıklama": {
+        "tr": "Oliver'la iki saklambaç oyununu da oyna.",
+        "en": "Play both games of hide and seek with Oliver."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Öksüz Dostu",
+        "en": "Orphan Camaraderie"
+      },
+      "açıklama": {
+        "tr": "Mol'ün kargı-tahtası oyununu kazanmasına yardım et.",
+        "en": "Help Mol win the game of lanceboard."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Vahşileşti",
+        "en": "Gone Feral"
+      },
+      "açıklama": {
+        "tr": "Zihin kontrolündeki gnolleri, sahiplerinden kurtar.",
+        "en": "Free the mind-controlled gnolls from their master."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Yabancılara Karşı Dikkatli",
+        "en": "Wary of Strangers"
+      },
+      "açıklama": {
+        "tr": "Şüpheli içeceği içmeyi reddet.",
+        "en": "Refuse to drink the suspicious drink."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Yeni Mazlum",
+        "en": "Newly Downtrodden"
+      },
+      "açıklama": {
+        "tr": "Goblinleri Ketheric'in gazabından kurtar.",
+        "en": "Spare the goblins from Ketheric's wrath."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "İki Kez Küçümsenmiş, İki Kez Terk Edilmiş",
+        "en": "Twice Scorned, Twice Abandoned"
+      },
+      "açıklama": {
+        "tr": "Minthara'yı onu kaçıranlardan kurtar.",
+        "en": "Rescue Minthara from her captors."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Kaçış",
+        "en": "Bugging Out"
+      },
+      "açıklama": {
+        "tr": "Wulbren'in Ay Doğumu'ndan kaçmasına yardım et.",
+        "en": "Help Wulbren escape Moonrise."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Sokak Kedileri",
+        "en": "Alley Cats"
+      },
+      "açıklama": {
+        "tr": "Hem Asil hem de iribaş avcısı kedilerle tanış.",
+        "en": "Meet both the lordly cat and the tadpole-hunting cat."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Unutulmayacak",
+        "en": "Will Not Be Forgotten"
+      },
+      "açıklama": {
+        "tr": "Zindandan kaç.",
+        "en": "Escape the Oubliette."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Günlük Sevap",
+        "en": "Good Deed of the Day"
+      },
+      "açıklama": {
+        "tr": "Gece Şarkısı'nı Serbest Bırak.",
+        "en": "Free Nightsong."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "İsyankâr Evre",
+        "en": "Rebellious Phase"
+      },
+      "açıklama": {
+        "tr": "Balthazar'a İhanet Et.",
+        "en": "Betray Balthazar."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Korkaklıkta Güç Vardır",
+        "en": "Strength in Cowardice"
+      },
+      "açıklama": {
+        "tr": "Orthon'u seni bağışlamaya ikna et, şimdilik...",
+        "en": "Convince the orthon to spare you, for now..."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Acemi Optisyen",
+        "en": "Amateur Optician"
+      },
+      "açıklama": {
+        "tr": "Mol'ün göz bandını bul.",
+        "en": "Find Mol's eyepatch."
+      },
+      "act": "act2",
+      "tecrübePuanı": 95
+    },
+    {
+      "ad": {
+        "tr": "Çocuk Güvenliği",
+        "en": "Child Safety"
+      },
+      "açıklama": {
+        "tr": "Arfur'u tuzaklı oyuncaklarıyla ifşa et.",
+        "en": "Expose Arfur for his booby-trapped toys."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Hiçbir Şeyi Geri Verme",
+        "en": "Give Nothing Back"
+      },
+      "açıklama": {
+        "tr": "Büyük ahırdan bağışları al.",
+        "en": "Take donations from the big barn."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Mal Bulanındır",
+        "en": "Finders Keepers"
+      },
+      "açıklama": {
+        "tr": "Gecekonducuların geçici evlerini tutmalarına yardım et.",
+        "en": "Help the squatters keep their temporary abode."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Verebildiğini Ver",
+        "en": "Spare What You Can"
+      },
+      "açıklama": {
+        "tr": "Büyük ahıra bağışta bulun.",
+        "en": "Give a donation to the big barn."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Düzgün Bir Loca, Nihayet",
+        "en": "Proper Lodging, Finally"
+      },
+      "açıklama": {
+        "tr": "Elfşarkısı Meyhanesi'nde bir oda kazan.",
+        "en": "Obtain a room at the Elfsong Tavern."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Evim Güzel Evim",
+        "en": "Home Sweet Home"
+      },
+      "açıklama": {
+        "tr": "Baldur Geçidi'nde Mahzenaltı'na gir.",
+        "en": "Delve into the Undercellar of Baldur's Gate."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Gidişini ve Ceplerini Rahatlatma",
+        "en": "Easing His Leave, and His Pockets"
+      },
+      "açıklama": {
+        "tr": "Alazlı Yumruk kaçağına şantaj yap.",
+        "en": "Blackmail the Flaming Fist deserter."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Hayatın Bir Parçası",
+        "en": "Part of Life"
+      },
+      "açıklama": {
+        "tr": "Tabutçuyu bir ayrıcalık yapmaya ikna et.",
+        "en": "Convince the coffin maker to make an exception."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "İyi Niyet",
+        "en": "Good Intentions"
+      },
+      "açıklama": {
+        "tr": "Nina'ya ayininde yardım et.",
+        "en": "Help Nina with her ritual."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Köşe Bucak Geçerek",
+        "en": "Through Nooks and Crannies"
+      },
+      "açıklama": {
+        "tr": "Ejder Kayası'na geçiş belgesi veya davetiye olmadan gir.",
+        "en": "Enter Wyrm's Rock without a pass or invitation."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Soğuk Yenen Yemek",
+        "en": "A Dish Served Cold"
+      },
+      "açıklama": {
+        "tr": "Çelik Devriye Dökümhanesi'ni yok et.",
+        "en": "Destroy the Steel Watch Foundry."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Üstlerine Asla Güvenme",
+        "en": "Never Trust Those Above You"
+      },
+      "açıklama": {
+        "tr": "Gortash'i onunla anlaşma yapmadan yen.",
+        "en": "Defeat Gortash without making a deal with him."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Aileyi Sevmek",
+        "en": "Cherishing Family"
+      },
+      "açıklama": {
+        "tr": "Jaheira'yı ailesinin şehirde kalmasına izin vermeye ikna et.",
+        "en": "Convince Jaheira to let her family stay in the city."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Çelik Zalimler Yok Oluyor!",
+        "en": "Down with the Steel Oppressors!"
+      },
+      "açıklama": {
+        "tr": "Bir Çelikkolcuyu yen.",
+        "en": "Defeat a Steel Watcher."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Ethel'in Soğuması",
+        "en": "Estrangement of Ethel"
+      },
+      "açıklama": {
+        "tr": "Ethel Teyze'yi kalıcı olarak yen.",
+        "en": "Defeat Auntie Ethel permanently."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Kurnaz Şifre Kırıcılar",
+        "en": "Cunning Code Crackers"
+      },
+      "açıklama": {
+        "tr": "Gizli parolayı keşfet ve Avery'nin gizli atölyesine gir.",
+        "en": "Discover the secret passphrase and enter Avery's secret workshop."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Vanra'yı Bulmak",
+        "en": "Finding Vanra"
+      },
+      "açıklama": {
+        "tr": "Lora'nın kaçırılmış çocuğunu bul ve kurtar.",
+        "en": "Find and free Lora's abducted child."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

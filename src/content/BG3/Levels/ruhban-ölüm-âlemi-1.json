@@ -14,7 +14,32 @@
         "tr": "Sadece bir hedefe etki edebilen Ölüm Büyüsü bazbüyülerin ekstra bir hedefe daha etki edebilir.",
         "en": "Your Necromancy cantrips that only target 1 creature can target an additional creature."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Suni Yaşam",
+        "en": "False Life"
+      },
+      "açıklama": {
+        "tr": "7 geçici can puanı kazanırsın.",
+        "en": "Gain 7 temporary hit points."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Hastalık Işını",
+        "en": "Ray of Sickness"
+      },
+      "açıklama": {
+        "tr": "İhtimale bağlı olarak hedefi Zehirler.",
+        "en": "Possibly Poisons the target."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +50,23 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Patlayan Sinirler",
+          "en": "Bursting Sinew"
+        },
+        {
+          "tr": "Kemik Ürpert",
+          "en": "Bone Chill"
+        },
+        {
+          "tr": "Ölülerin Çağrısı",
+          "en": "Toll the Dead"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

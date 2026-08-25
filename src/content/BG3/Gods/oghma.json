@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Oghma",
+    "en": "Oghma"
+  },
+  "adresParçası": {
+    "tr": "oghma",
+    "en": "oghma"
+  },
+  "özet": {
+    "tr": "Oghma, bilgiyi ozanlar ve ruhban sınıfı aracılığıyla dünyayla paylaşan ilham ve icat tanrısıdır. Diğer pek çok ilahın aksine, Oghma tarafına bakmadan herkesi ruhban sınıfına kabul eder.",
+    "en": "Oghma is the god of inspiration and invention, sharing knowledge with the world through his bards and clerics. Unlike many other deities, Oghma accepts all moral alignments into his clergy."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/oghma.png",
+  "patchSürümü": "patch-8"
+}

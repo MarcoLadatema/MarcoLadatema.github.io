@@ -14,7 +14,140 @@
         "tr": "Âleminden gelen büyülere sahip olursun. Büyüler Hep Hazırdır.",
         "en": "You gain spells from your domain. They are Always Prepared."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Yaraları İyileştir",
+        "en": "Cure Wounds"
+      },
+      "açıklama": {
+        "tr": "Dokunabildiğin bir yaratığı iyileştirirsin.",
+        "en": "Heal a creature you can touch."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İlahi Sille",
+        "en": "Guiding Bolt"
+      },
+      "açıklama": {
+        "tr": "Bu hedefe karşı atılan bir sonraki Saldırı Zarı Avantajlıdır.",
+        "en": "The next Attack Roll against this target has Advantage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İyileştirici Söz",
+        "en": "Healing Word"
+      },
+      "açıklama": {
+        "tr": "Görebildiğin bir yaratığı iyileştirirsin.",
+        "en": "Heal a creature you can see."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Yara Aç",
+        "en": "Inflict Wounds"
+      },
+      "açıklama": {
+        "tr": "Ellerini dolduran çürüme enerjisi ile bir yaratığı çürütürsün.",
+        "en": "Putrefy a creature with the necrotic energy filling your hands."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İnanç Kalkanı",
+        "en": "Shield of Faith"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı saldırılardan korursun: Yaratığın Zırh Sınıfını 2 artırırsın.",
+        "en": "Protect a creature from attacks: increase its Armour Class by 2."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Felaket",
+        "en": "Bane"
+      },
+      "açıklama": {
+        "tr": "En fazla 3 yaratık Saldırı Zarlarına ve Kurtarma Atışlarına -1d4 ceza alır.",
+        "en": "Up to 3 creatures receive a -1d4 penalty to Attack Rolls and Saving Throws."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Kutsama",
+        "en": "Bless"
+      },
+      "açıklama": {
+        "tr": "En fazla 3 yaratığı kutsarsın. Saldırı Zarlarına ve Kurtarma Atışlarına +1d4 bonus kazanırlar.",
+        "en": "Bless up to 3 creatures. They gain a +1d4 bonus to Attack Rolls and Saving Throws."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Emir",
+        "en": "Command"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa kaçmasını, yaklaşmasını, durmasını, yere düşmesini ya da silahını düşürmesini emredersin.",
+        "en": "Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Su Yarat veya Yok Et",
+        "en": "Create or Destroy Water"
+      },
+      "açıklama": {
+        "tr": "Yağmur yağdırır veya su bazlı bir yüzeyi yok edersin.",
+        "en": "Call forth rain or destroy a water-based surface."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "İyiden ve Kötüden Koruma",
+        "en": "Protection from Evil and Good"
+      },
+      "açıklama": {
+        "tr": "Bir müttefikini garabetlerin, semavilerin, elementallerin, feylerin, zebanilerin ve hortlakların saldırılarına ve güçlerine karşı korursun.",
+        "en": "Protect an ally against the attacks and powers of aberrations, celestials, elementals, fey, fiends, and undead."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Barınak",
+        "en": "Sanctuary"
+      },
+      "açıklama": {
+        "tr": "Sen bir düşmana saldırana ya da zarar verene kadar sen ya da bir müttefikin hedef alınamazsınız. Yine de alan büyülerinden hasar alabilirsin.",
+        "en": "You or an ally cannot be targeted until you attack or harm a creature. You can still take damage from area spells."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,7 +158,29 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yeterlilik"
+      "tür": "yeterlilik",
+      "seçenekler": [
+        {
+          "tr": "Tarih Bilgisi",
+          "en": "History"
+        },
+        {
+          "tr": "Sezgi",
+          "en": "Insight"
+        },
+        {
+          "tr": "Sıhhiye",
+          "en": "Medicine"
+        },
+        {
+          "tr": "İkna",
+          "en": "Persuasion"
+        },
+        {
+          "tr": "Din Kültürü",
+          "en": "Religion"
+        }
+      ]
     },
     {
       "ad": {
@@ -36,10 +191,49 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Silah Muhafazası",
+          "en": "Blade Ward"
+        },
+        {
+          "tr": "Patlayan Sinirler",
+          "en": "Bursting Sinew"
+        },
+        {
+          "tr": "Rehberlik",
+          "en": "Guidance"
+        },
+        {
+          "tr": "Işık",
+          "en": "Light"
+        },
+        {
+          "tr": "Alev Yarat",
+          "en": "Produce Flame"
+        },
+        {
+          "tr": "Direnç",
+          "en": "Resistance"
+        },
+        {
+          "tr": "Kutsal Alev",
+          "en": "Sacred Flame"
+        },
+        {
+          "tr": "Gözbağı",
+          "en": "Thaumaturgy"
+        },
+        {
+          "tr": "Ölülerin Çağrısı",
+          "en": "Toll the Dead"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
     2
-  ]
+  ],
+  "kaynaklar": null
 }

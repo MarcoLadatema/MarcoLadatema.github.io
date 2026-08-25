@@ -4,6 +4,20 @@
   "sınıf": "keşiş",
   "altSınıf": "keşiş-gölge-ekolü",
   "seviye": 5,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gölge Pelerini",
+        "en": "Cloak of Shadows"
+      },
+      "açıklama": {
+        "tr": "Perdelenmiş isen kendini gölgelerle sarmalayıp Görünmez olursun.",
+        "en": "Wrap yourself in shadows to become Invisible if you are obscured."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

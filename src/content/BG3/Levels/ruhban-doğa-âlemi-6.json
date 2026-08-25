@@ -14,8 +14,10 @@
         "tr": "Sen veya bir müttefikin Asit, Soğuk, Ateş, Yıldırım ya da Ses hasarı aldığında, saldırının hasarını yarıya indirmek için reaksiyonunu kullanabilirsin.",
         "en": "When you or an ally gets hit with Acid, Cold, Fire, Lightning, or Thunder damage, you can use your reaction to halve the attack's damage."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Siyah Ejderdoğan",
+    "en": "Black Dragonborn"
+  },
+  "adresParçası": {
+    "tr": "siyah-ejderdoğan",
+    "en": "black-dragonborn"
+  },
+  "özet": {
+    "tr": "O kudretli yaratıklarla bir soy bağı olmamasına rağmen bu ejderdoğanlar, siyah ejderhaların kömür karası rengine ve foslayan asit nefeslerine sahiptir.",
+    "en": "Despite no ancestral links to the mighty creatures, these dragonborn share the charcoal colouration and fizzling, acrid breath of black dragons."
+  },
+  "ikon": "/bg3/ikonlar/alt-ırklar/ejderdoğan-siyah-ejderdoğan.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": "ejderdoğan",
+  "hız": 9,
+  "boyut": "orta",
+  "karanlıkGörüş": null,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Ejder Atası",
+        "en": "Draconic Ancestry"
+      },
+      "açıklama": {
+        "tr": "Kadim ejderhaların kanı damarlarında akıyor. Asit hasarına Dirençlisin.",
+        "en": "The blood of ancient dragons flows through your veins. You are Resistant to Acid damage."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Asit Nefesi",
+        "en": "Acid Breath"
+      },
+      "açıklama": {
+        "tr": "Bir asit konisi püskürtürsün.",
+        "en": "Spew forth a cone of acid."
+      },
+      "seviye": 1
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

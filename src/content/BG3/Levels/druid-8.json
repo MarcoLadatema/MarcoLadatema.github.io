@@ -14,7 +14,8 @@
         "tr": "",
         "en": ""
       },
-      "tür": "yetenek-puanı"
+      "tür": "marifet",
+      "seçenekler": []
     }
   ],
   "büyüYuvaları": [
@@ -22,5 +23,6 @@
     3,
     3,
     2
-  ]
+  ],
+  "kaynaklar": null
 }

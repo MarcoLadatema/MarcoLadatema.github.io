@@ -1,0 +1,599 @@
+{
+  "ad": {
+    "tr": "Pir",
+    "en": "Sage"
+  },
+  "adresParçası": {
+    "tr": "pir",
+    "en": "sage"
+  },
+  "özet": {
+    "tr": "Bitmek tükenmek bilmeyen bir bilgi açlığıyla çok okudun. Dünyanın nadir ilimlerini öğrenmek, bu bilgileri daha yüce bir amaç için kullanmak konusunda sana ilham verir.",
+    "en": "You are curious and well-read, with an unending thirst for knowledge. Learning about rare lore of the world will inspire you to put this knowledge to greater purpose."
+  },
+  "ikon": "/bg3/ikonlar/geçmişler/pir.png",
+  "patchSürümü": "patch-8",
+  "yetenekYeterlilikleri": [
+    "gizemler",
+    "tarih"
+  ],
+  "ilhamHedefleri": [
+    {
+      "ad": {
+        "tr": "Ayrılışın Sırları",
+        "en": "Secrets of the Sundering"
+      },
+      "açıklama": {
+        "tr": "Ölü Tanrılar Kitabı'nı aç ve oku.",
+        "en": "Unlock and read the Book of Dead Gods."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Gölge Druidlerin Sırları",
+        "en": "Secrets of the Shadow Druids"
+      },
+      "açıklama": {
+        "tr": "Faldorn'un İlahisi'ni keşfet ve oku.",
+        "en": "Discover and read Faldorn's Canticle."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Hareketlendirici",
+        "en": "Reanimator"
+      },
+      "açıklama": {
+        "tr": "Gale'ın, onu diriltmen için verdiği talimatları doğru şekilde uygula.",
+        "en": "Correctly follow Gale's instructions to resurrect him."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Koru'nun Kökleri",
+        "en": "Roots of the Grove"
+      },
+      "açıklama": {
+        "tr": "Druid duvar resimlerinden bölge tarihini öğren.",
+        "en": "Learn local history from the druidic frescos."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Açılan Evreler",
+        "en": "The Phases Unfold"
+      },
+      "açıklama": {
+        "tr": "Karanlıkaltı'na giden kapıyı mühürleyen ay bulmacasını çöz.",
+        "en": "Solve the moon puzzle sealing the door to the Underdark."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Liderin Sırları",
+        "en": "Secrets of the High Chieftain"
+      },
+      "açıklama": {
+        "tr": "Volo'nun Goblin Rehberi'ni Oku",
+        "en": "Read Volo's Guide to Goblins."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Münferit Bir Örümcek",
+        "en": "A Solitary Spider"
+      },
+      "açıklama": {
+        "tr": "Örümcek büyücüsünün kuyunun dibinde bulunan günlüğünü oku.",
+        "en": "Read the arachnomancer's journals at the bottom of the well."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Ölüm Büyücüsünün Sırları",
+        "en": "Secrets of the Necromancer"
+      },
+      "açıklama": {
+        "tr": "Thay cildinin garip doğasını keşfet.",
+        "en": "Discover the strange nature of the Thayan tome."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Tüm Bilgiler Sahip Olmaya Değerdir",
+        "en": "All Knowledge Is Worth Having"
+      },
+      "açıklama": {
+        "tr": "Thay ölüm büyüsü cildini okumayı bitir.",
+        "en": "Finish reading the Thayan tome of necromancy."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Benim Olmuyorsa Kimsenin...",
+        "en": "If I Can't Have It..."
+      },
+      "açıklama": {
+        "tr": "Üç drow büyücüden Adamantin Demirhanesinin sırlarını öğren.",
+        "en": "Discover the secrets of the Adamantine Forge from all three drow wizards."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Doğal Bir İttifak",
+        "en": "A Natural Alliance"
+      },
+      "açıklama": {
+        "tr": "Druidleri ve Arpçı zırhını kabul et.",
+        "en": "Recognise the druid and Harper armour."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Matronun Sırları",
+        "en": "Secrets of the Matron"
+      },
+      "açıklama": {
+        "tr": "Bir drow matronu tarafından yazılmış anlaşılması zor metni oku",
+        "en": "Read the obscure text by a drow matron."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Sussur Ağacının Sırları",
+        "en": "Secrets of the Sussur Tree"
+      },
+      "açıklama": {
+        "tr": "Sussur Çiçeği kullanarak Mistik Taretini etkisiz kıl.",
+        "en": "Disable an arcane turret using a sussur flower."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Yasaklı Mistik Büyü",
+        "en": "The Forbidden Arcane"
+      },
+      "açıklama": {
+        "tr": "Omeluum'un illithid büyüsü hakkındaki notlarını oku.",
+        "en": "Read Omeluum's notes on illithid magic."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Ölüm Büyücüsünün Sırları",
+        "en": "Secrets of the Necromancer"
+      },
+      "açıklama": {
+        "tr": "Balthazar'ın gizli çalışma odası bilmecesini çöz.",
+        "en": "Solve Balthazar's secret study puzzle."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Surlardalar!",
+        "en": "They're in the Walls!"
+      },
+      "açıklama": {
+        "tr": "\"Et sesinin\" ne olduğunu bul.",
+        "en": "Discover what the 'meat sound' is."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Tanınmayacak Şekilde Bozulmuş",
+        "en": "Corrupted Beyond Recognition"
+      },
+      "açıklama": {
+        "tr": "Ölü druidin gölgelanetinin nasıl ortaya çıktığına dair günlüğünü bul ve oku.",
+        "en": "Find and read the dead druid's journal about how the shadow curse came to be."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Theska'lı Taktik Uzmanı",
+        "en": "Theskan Tactician"
+      },
+      "açıklama": {
+        "tr": "Mol'ün kargı-tahtası oyununu kazanmasına yardım et.",
+        "en": "Help Mol win the game of lanceboard."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Groteske Biraz Fazla Aşina...",
+        "en": "A Little Too Familiar with the Grotesque..."
+      },
+      "açıklama": {
+        "tr": "Balthazar'ın gizli çalışma odası bilmecesini hata yapmadan çöz.",
+        "en": "Solve Balthazar's secret study puzzle without making a mistake."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Hipokratiklik Bitti",
+        "en": "Hippocratic No More"
+      },
+      "açıklama": {
+        "tr": "Cerrahın araştırma notlarını bul.",
+        "en": "Find the surgeon's research notes."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Kaybın İlkeleri",
+        "en": "Tenets of Loss"
+      },
+      "açıklama": {
+        "tr": "Shar Müridi Mabedi'ne giren yolu aç.",
+        "en": "Open the way into the Sharran Sanctuary."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Sevmek ve Kaybetmek",
+        "en": "To Have Loved and Lost"
+      },
+      "açıklama": {
+        "tr": "Ketheric'in utanç kaynağını bul.",
+        "en": "Discover the source of Ketheric's shame."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Sönmüş Kıvılcım",
+        "en": "Snuffed Spark"
+      },
+      "açıklama": {
+        "tr": "Ölü aasimarın günlüğünü bul.",
+        "en": "Find the dead aasimar's journal."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Tarih Asla Unutmaz",
+        "en": "History Never Forgets"
+      },
+      "açıklama": {
+        "tr": "Shar'ın İmtihanı'na giden yolu aç.",
+        "en": "Open the way into the Gauntlet of Shar."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Thorm Aile Sırları",
+        "en": "Thorm Family Secrets"
+      },
+      "açıklama": {
+        "tr": "Ketheric'in aile üyelerinin kaderlerini keşfet.",
+        "en": "Discover the fate of Ketheric's family members."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Uykucuyu Uyandırmak",
+        "en": "Waking the Sleeper"
+      },
+      "açıklama": {
+        "tr": "Büyü Sanatı'nı katatonik uykusundan uyandır.",
+        "en": "Wake Art from his catatonic slumber."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Yerel Geleneklere Dâhil Olmak",
+        "en": "Partaking in Local Customs"
+      },
+      "açıklama": {
+        "tr": "Shar Müridi Mabedi'nde ayin yap.",
+        "en": "Perform the ritual in the Sharran Sanctuary."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Ayhanımı'nın Logosu",
+        "en": "Emblem of the Moonmaiden"
+      },
+      "açıklama": {
+        "tr": "Gece Şarkısı hakkındaki gerçeği keşfet.",
+        "en": "Discover the truth about Nightsong."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Sıçan Kral",
+        "en": "Rat King"
+      },
+      "açıklama": {
+        "tr": "Shar'ın İmtihanı'ndaki sayısız farenin ardındaki gerçeği keşfet.",
+        "en": "Discover the truth behind the numerous rats in the Gauntlet of Shar."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Beyin Patlaması!",
+        "en": "Brain Blast!"
+      },
+      "açıklama": {
+        "tr": "Zihinyüzen kolonisindeki zihin bilmecesini başarıyla tamamla.",
+        "en": "Successfully complete the mind puzzle in the mind flayer colony."
+      },
+      "act": "act2",
+      "tecrübePuanı": 95
+    },
+    {
+      "ad": {
+        "tr": "Ekstra-Düzlemsel Ajanın Asistanı",
+        "en": "Assistant to the Extra-Planar Agent"
+      },
+      "açıklama": {
+        "tr": "Valeria'nın seri katil incelemesine devam et.",
+        "en": "Take up Valeria's serial killer investigation."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Kalbin Bilgisi",
+        "en": "Knowledge of the Heart"
+      },
+      "açıklama": {
+        "tr": "Bir yoldaşınla olan ilişkine farklı ve yeni bir bakış açısıyla yaklaş.",
+        "en": "Get a fresh perspective on your relationship with a companion."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Yeni Normal",
+        "en": "New Normal"
+      },
+      "açıklama": {
+        "tr": "Bir Çelikkolcunun seni taramasına izin ver.",
+        "en": "Let yourself be scanned by a Steel Watcher."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Anlaşmanın Kanı",
+        "en": "Blood of the Covenant"
+      },
+      "açıklama": {
+        "tr": "Araj'ın kan deneylerinin nasıl gittiğini öğren.",
+        "en": "Found out how Araj's blood experiments are going."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Bir Büyük Ödül!",
+        "en": "A Grand Prize!"
+      },
+      "açıklama": {
+        "tr": "Akabi'nin oyununu çöz ve 'büyük' ödülü kazan.",
+        "en": "Figure out Akabi's scheme and obtain the 'grand' prize."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Büyük Başın Derdi",
+        "en": "Heavy is the Head"
+      },
+      "açıklama": {
+        "tr": "Balduran'ın Miğferi'ni bul.",
+        "en": "Find the Helm of Balduran."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Egzotik Bir Kiralama",
+        "en": "An Exotic Charter"
+      },
+      "açıklama": {
+        "tr": "Umut Evi portalına erişim kazan.",
+        "en": "Obtain access to the House of Hope portal."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Köprünün Adaşı",
+        "en": "Crossing's Namesake"
+      },
+      "açıklama": {
+        "tr": "Ejder Köprüsü'nün altındaki ölümsüz nöbetçiyi keşfet.",
+        "en": "Discover the undying sentinel underneath Wyrm's Crossing."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Kötü ve Harika Bir Görüntü",
+        "en": "A Foul and Awesome Display"
+      },
+      "açıklama": {
+        "tr": "Wulbren'in rünbarutu bombasını kullan.",
+        "en": "Use Wulbren's runepowder bomb."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Kötülük Ustasının Taç Giyme Töreni",
+        "en": "Coronation of the Dreadmaster"
+      },
+      "açıklama": {
+        "tr": "Ejder Kayası'nda Gortash'le buluş ve taç giyme törenini izle.",
+        "en": "Meet Gortash in Wyrm's Rock and witness his coronation."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Rönesans Dehası",
+        "en": "Rennaissant Ingenuity"
+      },
+      "açıklama": {
+        "tr": "Baskı makinesine güç veren makineyi bul.",
+        "en": "Uncover the machinery powering the printing press."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Üyelik Kabulü",
+        "en": "Membership Admittance"
+      },
+      "açıklama": {
+        "tr": "Yüksek İdrak Cemiyeti'ne katılmak iste.",
+        "en": "Ask to join the Society of Brilliance."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Geri Dönen Kaptan",
+        "en": "The Returned Cap'n"
+      },
+      "açıklama": {
+        "tr": "Gerçek Kaptan Grisly'yi tüm korsan ihtişamıyla gör.",
+        "en": "Behold the true Captain Grisly in all her piratical glory."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Tarihin Tekerrürünü Durdurmak",
+        "en": "Stopping the Repetition of History"
+      },
+      "açıklama": {
+        "tr": "Lorroakan'ı yen.",
+        "en": "Defeat Lorroakan."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Uygun Yöntemleri Kullanmak",
+        "en": "Using the Proper Means"
+      },
+      "açıklama": {
+        "tr": "Hakiki Fesih Meşalesi'ni bul ve kullan.",
+        "en": "Find and use the Torch of Revocation."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Zamanımızın Karsus'u",
+        "en": "The Karsus of Our Times"
+      },
+      "açıklama": {
+        "tr": "Gece Şarkısı'nı Lorroakan'a ver.",
+        "en": "Give Nightsong to Lorroakan."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Mezardan Gelen Fısıltılar",
+        "en": "Whispers from the Grave"
+      },
+      "açıklama": {
+        "tr": "Ölülerle konuşarak bilgi topla.",
+        "en": "Glean some wisdom from speaking with the dead."
+      },
+      "act": "genel",
+      "tecrübePuanı": 25
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

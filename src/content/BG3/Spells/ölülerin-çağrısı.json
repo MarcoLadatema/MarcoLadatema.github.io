@@ -8,8 +8,8 @@
     "en": "toll-the-dead"
   },
   "özet": {
-    "tr": "Yaklaşmakta olan felaketin habercisi olursun. Hedefin sağlık puanı fulse [1] verirsin.",
-    "en": "Ring the bell of impending doom. If the target is at full health, you deal [1] instead."
+    "tr": "Yaklaşmakta olan felaketin habercisi olursun. Hedefin sağlık puanı fulse 1d8 Çürüme hasarı (5. seviyeden 2d8, 10. seviyeden 3d8) verirsin.",
+    "en": "Ring the bell of impending doom. If the target is at full health, you deal 1d8 Necrotic damage (2d8 from level 5, 3d8 from level 10) instead."
   },
   "ikon": "/bg3/ikonlar/büyüler/ölülerin-çağrısı.png",
   "patchSürümü": "patch-8",
@@ -40,7 +40,7 @@
     "tr": "",
     "en": ""
   },
-  "koşullar": {
+  "gereklilikler": {
     "tr": "",
     "en": ""
   },

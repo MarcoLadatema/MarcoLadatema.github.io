@@ -14,7 +14,32 @@
         "tr": "Sürün Avcının Damgası ile damgalanan yaratıklara ekstra hasar verir.",
         "en": "Your swarm deals additional damage to creatures marked by your Hunter's Mark."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Büyücü Eli",
+        "en": "Mage Hand"
+      },
+      "açıklama": {
+        "tr": "Nesneleri manipüle edebilen ve nesnelerle etkileşime girebilen hayalet bir el oluşturursun.",
+        "en": "Create a spectral hand that can manipulate and interact with objects."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Peri Ateşi",
+        "en": "Faerie Fire"
+      },
+      "açıklama": {
+        "tr": "Işığın içindeki hedefler görünür hâle gelir ve onlara karşı atılan Saldırı Zarları Avantajlıdır.",
+        "en": "All targets within the light turn visible, and Attack Rolls against them have Advantage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
     },
     {
       "ad": {
@@ -25,8 +50,23 @@
         "tr": "",
         "en": ""
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Arı Lejyonu",
+          "en": "Legion of Bees"
+        },
+        {
+          "tr": "Denizanası Sürüsü",
+          "en": "Cloud of Jellyfish"
+        },
+        {
+          "tr": "Güve Sürüsü",
+          "en": "Flurry of Moths"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

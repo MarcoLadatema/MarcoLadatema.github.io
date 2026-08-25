@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import type { Dil } from "../../i18n/çeviriAraçları";
+import { marifetListesiYolu } from "../adresHaritası";
 import { rehberÇevirisi } from "../çeviri";
 
 /**
@@ -14,13 +15,15 @@ import { rehberÇevirisi } from "../çeviri";
 
 interface Props {
   dil: Dil;
+  /** Marifet kazanımlarını rehberin marifet listesine bağlamak için gerekir. */
+  rehberKimliği: string;
   sınıfKimliği: string;
   altSınıfKimliği?: string;
   /** Alt sınıfın açıldığı seviye; tabloda ayrı bir işaret satırı olur. */
   altSınıfSeviyesi?: number;
 }
 
-const { dil, sınıfKimliği, altSınıfKimliği, altSınıfSeviyesi } = Astro.props;
+const { dil, rehberKimliği, sınıfKimliği, altSınıfKimliği, altSınıfSeviyesi } = Astro.props;
 const r = rehberÇevirisi(dil);
 
 const EN_YÜKSEK_SEVİYE = 12;
@@ -59,11 +62,24 @@ const satırlar = Array.from({ length: EN_YÜKSEK_SEVİYE }, (_, sıra) => {
     yuvalar: (hamYuvalar ?? [])
       .map((adet, sıra) => ({ büyüSeviyesi: sıra + 1, adet }))
       .filter((yuva) => yuva.adet > 0),
+    /*
+     * Kaynaklar da yuvalar gibi birikir ve alt sınıf kendi kaynağını
+     * veriyorsa (Yıldız Kümesi'nin harita puanı) o geçerlidir. İki liste
+     * ada göre birleştirilir; alt sınıfınki üstünde durur.
+     */
+    kaynaklar: [
+      ...(altSınıfKaydı?.data.kaynaklar ?? []),
+      ...(sınıfKaydı?.data.kaynaklar ?? []).filter(
+        (kaynak) =>
+          !(altSınıfKaydı?.data.kaynaklar ?? []).some((ü) => ü.ad[dil] === kaynak.ad[dil]),
+      ),
+    ],
   };
 });
 
 const altSınıfSütunuVarMı = altSınıfKimliği !== undefined;
 const yuvaSütunuVarMı = satırlar.some((satır) => satır.yuvalar.length > 0);
+const kaynakSütunuVarMı = satırlar.some((satır) => satır.kaynaklar.length > 0);
 ---
 
 <section class="ilerleme">
@@ -77,6 +93,7 @@ const yuvaSütunuVarMı = satırlar.some((satır) => satır.yuvalar.length > 0);
           <th scope="col" class="ilerleme-seviye">{r.ilerleme.seviye}</th>
           <th scope="col">{r.ilerleme.kazanımlar}</th>
           {altSınıfSütunuVarMı && <th scope="col">{r.ilerleme.altSınıfKazanımları}</th>}
+          {kaynakSütunuVarMı && <th scope="col">{r.ilerleme.kaynaklar}</th>}
           {yuvaSütunuVarMı && <th scope="col">{r.ilerleme.büyüYuvaları}</th>}
         </tr>
       </thead>
@@ -96,9 +113,26 @@ const yuvaSütunuVarMı = satırlar.some((satır) => satır.yuvalar.length > 0);
                 )}
                 {satır.kazanımlar.map((kazanım) => (
                   <div class="kazanım">
-                    <span class="kazanım-ad">{kazanım.ad[dil]}</span>
+                    {/* Marifet kazanımı belirli bir marifeti göstermez; oyuncu
+                        listeden seçer. Bu yüzden bağ liste sayfasına gider. */}
+                    {kazanım.tür === "marifet" ? (
+                      <a class="kazanım-ad kazanım-bağlantı" href={marifetListesiYolu(dil, rehberKimliği)}>
+                        {kazanım.ad[dil]}
+                      </a>
+                    ) : (
+                      <span class="kazanım-ad">{kazanım.ad[dil]}</span>
+                    )}
                     {kazanım.açıklama[dil] !== "" && (
                       <span class="kazanım-açıklama">{kazanım.açıklama[dil]}</span>
+                    )}
+                    {/* Seçim kazanımlarında liste uzun olabilir; katlanır durur. */}
+                    {kazanım.seçenekler.length > 0 && (
+                      <details class="kazanım-seçenekler">
+                        <summary>
+                          {r.ilerleme.seçenek.replace("{sayı}", String(kazanım.seçenekler.length))}
+                        </summary>
+                        <span>{kazanım.seçenekler.map((seçenek) => seçenek[dil]).join(", ")}</span>
+                      </details>
                     )}
                   </div>
                 ))}
@@ -114,8 +148,30 @@ const yuvaSütunuVarMı = satırlar.some((satır) => satır.yuvalar.length > 0);
                       {kazanım.açıklama[dil] !== "" && (
                         <span class="kazanım-açıklama">{kazanım.açıklama[dil]}</span>
                       )}
+                      {kazanım.seçenekler.length > 0 && (
+                        <details class="kazanım-seçenekler">
+                          <summary>
+                            {r.ilerleme.seçenek.replace("{sayı}", String(kazanım.seçenekler.length))}
+                          </summary>
+                          <span>{kazanım.seçenekler.map((seçenek) => seçenek[dil]).join(", ")}</span>
+                        </details>
+                      )}
                     </div>
                   ))}
+                </td>
+              )}
+              {kaynakSütunuVarMı && (
+                <td class="ilerleme-kaynaklar">
+                  {satır.kaynaklar.length === 0 ? (
+                    <span class="ilerleme-boş">{r.ilerleme.boş}</span>
+                  ) : (
+                    satır.kaynaklar.map((kaynak) => (
+                      <span class="kaynak">
+                        <span class="kaynak-ad">{kaynak.ad[dil]}</span>
+                        <span class="kaynak-adet">{kaynak.toplam}</span>
+                      </span>
+                    ))
+                  )}
                 </td>
               )}
               {yuvaSütunuVarMı && (

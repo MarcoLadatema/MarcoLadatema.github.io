@@ -4,6 +4,20 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-hilekârlık-âlemi",
   "seviye": 2,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Kopya Çağır",
+        "en": "Invoke Duplicity"
+      },
+      "açıklama": {
+        "tr": "Düşmanlarının dikkatini bir illüzyonla dağıtırsın. İllüzyonun 3 m yakınındayken sen ve müttefiklerinin Saldırı Zarları Avantajlı olur.",
+        "en": "Distract your enemies with an illusion. Within 3 m of the illusion, Attack Rolls have Advantage for you and your allies."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

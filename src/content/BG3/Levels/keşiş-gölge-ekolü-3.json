@@ -4,6 +4,80 @@
   "sınıf": "keşiş",
   "altSınıf": "keşiş-gölge-ekolü",
   "seviye": 3,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Gölge Sanatı: Saklan",
+        "en": "Shadow Arts: Hide"
+      },
+      "açıklama": {
+        "tr": "Başarılı Gizlilik denemeleri yaparak düşmanlarından saklanırsın. Karanlıkta kal ve düşmanların görüş hattından uzak dur. Saldırmak ya da büyü yapmak konumunu açık eder.",
+        "en": "Hide from enemies by succeeding Stealth checks. Stick to the dark and avoid enemy sightlines. Attacking or casting a spell will reveal your location."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Gölge Sanatları: İz Bırakmadan Geç",
+        "en": "Shadow Arts: Pass Without Trace"
+      },
+      "açıklama": {
+        "tr": "Sana ve yakınındaki yoldaşlarına Gizlilik Denemelerinde +10 bonus veren gölge ve sessizlik örtüsü çağırırsın.",
+        "en": "Call forth a veil of shadows and silence that gives you and all nearby companions a +10 bonus to Stealth Checks."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Gölge Sanatı: Karanlık",
+        "en": "Shadow Arts: Darkness"
+      },
+      "açıklama": {
+        "tr": "İçindeki yaratıkları Tam Perdeleyen ve Kör Eden karanlık bir örtü yaratırsın. Yaratıkların örtünün içine ya da içinden dışına menzilli saldırı yapamaz.",
+        "en": "Create a dark shroud that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of it."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Gölge Sanatı: Karanlık Görüş",
+        "en": "Shadow Arts: Darkvision"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığa karanlıkta 12 m menzile kadar görme kabiliyeti verirsin.",
+        "en": "Grant a creature the ability to see in the dark out to a range of 12 m."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Küçük İllüzyon",
+        "en": "Minor Illusion"
+      },
+      "açıklama": {
+        "tr": "Yakındaki yaratıkları incelemeye iten bir illüzyon yaratırsın.",
+        "en": "Create an illusion that compels nearby creatures to investigate."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Gölge Sanatı: Sessizlik",
+        "en": "Shadow Arts: Silence"
+      },
+      "açıklama": {
+        "tr": "Ses geçirmez bir küre yaratırsın. İçindeki herkes Susturulur ve Ses hasarına Bağışık olur.",
+        "en": "Create a sound-proof sphere. All within are Silenced and Immune to Thunder damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

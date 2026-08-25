@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-yaşam-âlemi",
   "seviye": 3,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Destek",
+        "en": "Aid"
+      },
+      "açıklama": {
+        "tr": "Müttefiklerini iyileştirir ve sağlık puanlarını maksimum 5 can puanı artırır.",
+        "en": "Heal your allies and increase their hit point maximum by 5 hit points."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Zayıf Onarım",
+        "en": "Lesser Restoration"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığın hastalığını, zehirlenmesini, felcini ya da körlüğünü tedavi edersin.",
+        "en": "Cure a creature from disease, poison, paralysis or blindness."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

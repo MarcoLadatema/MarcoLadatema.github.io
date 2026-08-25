@@ -4,6 +4,20 @@
   "sınıf": "düzenbaz",
   "altSınıf": "düzenbaz-deli-fişek",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Caka",
+        "en": "Panache"
+      },
+      "açıklama": {
+        "tr": "Düşmanlarını ayartmak için bir İkna denemesi yaparsın, karşı taraf da buna bir Sezgi denemesiyle karşılık verir. Başarısız olan düşmanlar Caka: Dezavantaj alır, başarısız olan ama düşmanın olmayan diğerleri Cezbedilir.",
+        "en": "Roll a Persuasion check to beguile a humanoid, who must contest it with an Insight check. Enemies who fail gain Panache: Disadvantage; others who fail become Charmed."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

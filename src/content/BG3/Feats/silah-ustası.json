@@ -1,0 +1,182 @@
+{
+  "ad": {
+    "tr": "Silah Ustası",
+    "en": "Weapon Master"
+  },
+  "adresParçası": {
+    "tr": "silah-ustası",
+    "en": "weapon-master"
+  },
+  "özet": {
+    "tr": "Seçtiğin dört silahla Yeterlilik kazanırsın ve Kuvvet ya da Çeviklik puanından birini, maksimum 20 olacak şekilde 1 puan artırırsın.",
+    "en": "You gain Proficiency with four weapons of your choice, and your Strength or Dexterity increases by 1, to a maximum of 20."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/silah-ustası.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": true,
+  "tekrarlanabilir": false,
+  "seçimler": [
+    {
+      "ad": {
+        "tr": "1 kabiliyet artır",
+        "en": "Increase 1 ability"
+      },
+      "seçenekler": [
+        {
+          "tr": "Kuvvet",
+          "en": "Strength"
+        },
+        {
+          "tr": "Çeviklik",
+          "en": "Dexterity"
+        }
+      ]
+    },
+    {
+      "ad": {
+        "tr": "4 özellik seç",
+        "en": "Choose 4 features"
+      },
+      "seçenekler": [
+        {
+          "tr": "Savaş Baltası Yeterliliği",
+          "en": "Battleaxe Proficiency"
+        },
+        {
+          "tr": "Sopa Yeterliliği",
+          "en": "Club Proficiency"
+        },
+        {
+          "tr": "Hançer Yeterliliği",
+          "en": "Dagger Proficiency"
+        },
+        {
+          "tr": "Zincirli Topuz Yeterliliği",
+          "en": "Flail Proficiency"
+        },
+        {
+          "tr": "Sırıklı Kılıç Yeterliliği",
+          "en": "Glaive Proficiency"
+        },
+        {
+          "tr": "Dev-Balta Yeterliliği",
+          "en": "Greataxe Proficiency"
+        },
+        {
+          "tr": "Dev-Sopa Yeterliliği",
+          "en": "Greatclub Proficiency"
+        },
+        {
+          "tr": "Dev-kılıç Yeterliliği",
+          "en": "Greatsword Proficiency"
+        },
+        {
+          "tr": "Teber Yeterliliği",
+          "en": "Halberd Proficiency"
+        },
+        {
+          "tr": "El Arbaleti Yeterliliği",
+          "en": "Hand Crossbow Proficiency"
+        },
+        {
+          "tr": "El Baltası Yeterliliği",
+          "en": "Handaxe Proficiency"
+        },
+        {
+          "tr": "Ağır Arbalet Yeterliliği",
+          "en": "Heavy Crossbow Proficiency"
+        },
+        {
+          "tr": "Cirit Yeterliliği",
+          "en": "Javelin Proficiency"
+        },
+        {
+          "tr": "Hafif Arbalet Yeterliliği",
+          "en": "Light Crossbow Proficiency"
+        },
+        {
+          "tr": "Hafif Çekiç Yeterliliği",
+          "en": "Light Hammer Proficiency"
+        },
+        {
+          "tr": "Uzun Yay Yeterliliği",
+          "en": "Longbow Proficiency"
+        },
+        {
+          "tr": "Uzun-Kılıç Yeterliliği",
+          "en": "Longsword Proficiency"
+        },
+        {
+          "tr": "Gürz Yeterliliği",
+          "en": "Mace Proficiency"
+        },
+        {
+          "tr": "Tokmak Yeterliliği",
+          "en": "Maul Proficiency"
+        },
+        {
+          "tr": "Çivili Topuz Yeterliliği",
+          "en": "Morningstar Proficiency"
+        },
+        {
+          "tr": "Kargı Yeterliliği",
+          "en": "Pike Proficiency"
+        },
+        {
+          "tr": "Dövüş Sopası Yeterliliği",
+          "en": "Quarterstaff Proficiency"
+        },
+        {
+          "tr": "Epe Yeterliliği",
+          "en": "Rapier Proficiency"
+        },
+        {
+          "tr": "Eğri Kılıç Yeterliliği",
+          "en": "Scimitar Proficiency"
+        },
+        {
+          "tr": "Kısa Yay Yeterliliği",
+          "en": "Shortbow Proficiency"
+        },
+        {
+          "tr": "Kısa-Kılıç Yeterliliği",
+          "en": "Shortsword Proficiency"
+        },
+        {
+          "tr": "Orak Yeterliliği",
+          "en": "Sickle Proficiency"
+        },
+        {
+          "tr": "Mızrak Yeterliliği",
+          "en": "Spear Proficiency"
+        },
+        {
+          "tr": "Trident Yeterliliği",
+          "en": "Trident Proficiency"
+        },
+        {
+          "tr": "Savaş Çekici Yeterliliği",
+          "en": "Warhammer Proficiency"
+        },
+        {
+          "tr": "Savaş Kazması Yeterliliği",
+          "en": "War Pick Proficiency"
+        }
+      ]
+    }
+  ],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

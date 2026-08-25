@@ -1,0 +1,57 @@
+{
+  "ad": {
+    "tr": "Buçukluk",
+    "en": "Halfling"
+  },
+  "adresParçası": {
+    "tr": "buçukluk",
+    "en": "halfling"
+  },
+  "özet": {
+    "tr": "Küçük ancak maharetli buçukluklar, her zaman evlerinin ve ocaklarının konforunu tercih eder ama doğuştan gelen şansları ve çeviklikleri onları iyi birer maceracı yapar.",
+    "en": "Small yet capable, halflings prefer the comforts of home and hearth - but their natural luck and dexterity makes them fine adventurers."
+  },
+  "ikon": "/bg3/ikonlar/ırklar/buçukluk.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": null,
+  "hız": 7.5,
+  "boyut": "küçük",
+  "karanlıkGörüş": null,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Buçukluk Şansı",
+        "en": "Halfling Luck"
+      },
+      "açıklama": {
+        "tr": "Bir Saldırı Zarı, Kabiliyet Denemesi veya Kurtarma Atışı için attığın zar 1 gelirse zarı yeniden atabilirsin ama yeni zar sonucunu kullanmak zorundasın.",
+        "en": "When you roll a 1 on an Attack Roll, Ability Check, or Saving Throw, you can reroll the die and must use the new roll."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Cesur",
+        "en": "Brave"
+      },
+      "açıklama": {
+        "tr": "Korkutulmaya karşı attığın Kurtarma Atışlarında Avantaj sahibisin.",
+        "en": "You have Advantage on Saving Throws against being Frightened."
+      },
+      "seviye": 1
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

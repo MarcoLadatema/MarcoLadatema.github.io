@@ -1,7 +1,15 @@
 ---
 import { getEntry } from "astro:content";
 import type { Dil } from "../../i18n/çeviriAraçları";
-import { rehberlerYolu, sınıfListesiYolu } from "../adresHaritası";
+import {
+  kabiliyetlerYolu,
+  marifetListesiYolu,
+  geçmişListesiYolu,
+  rehberlerYolu,
+  sınıfListesiYolu,
+  tanrıListesiYolu,
+  ırkListesiYolu,
+} from "../adresHaritası";
 import { rehberÇevirisi } from "../çeviri";
 import RehberDüzeni from "./RehberDüzeni.astro";
 
@@ -15,6 +23,38 @@ const r = rehberÇevirisi(dil);
 
 const rehber = await getEntry("rehberler", kimlik);
 if (!rehber) throw new Error(`Rehber kaydı bulunamadı: ${kimlik}`);
+
+/**
+ * Bölümler oyunun kendi ayrımına göre gruplanır: sınıf, ırk ve geçmiş
+ * karakter oluşturulurken seçilir; marifet ise yalnızca belirli seviye
+ * atlamalarında. Dördünü tek listede eşit göstermek bu farkı gizler.
+ *
+ * Yeni bölüm ilgili gruba eklenir; sıra sayfadaki sırayı belirler.
+ */
+const bölümGrupları = [
+  {
+    başlık: r.bg3.karakterOluşturma,
+    giriş: r.bg3.karakterOluşturmaGiriş,
+    bölümler: [
+      { başlık: r.sınıflar.başlık, giriş: r.sınıflar.giriş, yol: sınıfListesiYolu(dil, kimlik) },
+      { başlık: r.ırklar.başlık, giriş: r.ırklar.giriş, yol: ırkListesiYolu(dil, kimlik) },
+      { başlık: r.geçmişler.başlık, giriş: r.geçmişler.giriş, yol: geçmişListesiYolu(dil, kimlik) },
+      {
+        başlık: r.kabiliyetlerSayfası.başlık,
+        giriş: r.kabiliyetlerSayfası.giriş,
+        yol: kabiliyetlerYolu(dil, kimlik),
+      },
+      { başlık: r.tanrılar.başlık, giriş: r.tanrılar.giriş, yol: tanrıListesiYolu(dil, kimlik) },
+    ],
+  },
+  {
+    başlık: r.bg3.seviyeİlerlemesi,
+    giriş: r.bg3.seviyeİlerlemesiGiriş,
+    bölümler: [
+      { başlık: r.marifetler.başlık, giriş: r.marifetler.giriş, yol: marifetListesiYolu(dil, kimlik) },
+    ],
+  },
+];
 ---
 
 <RehberDüzeni
@@ -31,14 +71,24 @@ if (!rehber) throw new Error(`Rehber kaydı bulunamadı: ${kimlik}`);
   <h1>{r.bg3.başlık}</h1>
   <p class="rehber-giriş">{r.bg3.giriş}</p>
 
-  <ul class="bölüm-kılavuzu">
-    <li>
-      <a class="bölüm-kartı" href={sınıfListesiYolu(dil, kimlik)}>
-        <span class="bölüm-kartı-ad">{r.sınıflar.başlık}</span>
-        <span class="bölüm-kartı-özet">{r.sınıflar.giriş}</span>
-      </a>
-    </li>
-  </ul>
+  {
+    bölümGrupları.map((grup) => (
+      <section class="bölüm-grubu">
+        <h2>{grup.başlık}</h2>
+        <p class="rehber-giriş">{grup.giriş}</p>
+        <ul class="bölüm-kılavuzu">
+          {grup.bölümler.map((bölüm) => (
+            <li>
+              <a class="bölüm-kartı" href={bölüm.yol}>
+                <span class="bölüm-kartı-ad">{bölüm.başlık}</span>
+                <span class="bölüm-kartı-özet">{bölüm.giriş}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
 
   <div class="rehber-bilgi-kutusu">
     <h2>{r.bg3.hazırlanıyorBaşlık}</h2>

@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Selûne",
+    "en": "Selûne"
+  },
+  "adresParçası": {
+    "tr": "selûne",
+    "en": "sel-ne"
+  },
+  "özet": {
+    "tr": "Aya, yıldızlara ve seyrüsefere Gümüş Leydi başkanlık eder. Gökler üzerindeki gücüne, dünyayı ebedî karanlığa sürüklemeye çalışan kız kardeşi Shar tarafından sürekli olarak meydan okunmaktadır.",
+    "en": "The Lady of Silver presides over the moon, stars, and navigation. Her power over the heavens is constantly challenged by her sister Shar, who seeks to plunge the world into eternal shadow."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/selûne.png",
+  "patchSürümü": "patch-8"
+}

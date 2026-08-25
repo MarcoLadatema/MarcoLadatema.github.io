@@ -14,7 +14,7 @@
   "ikon": "/bg3/ikonlar/sınıflar/druid.png",
   "patchSürümü": "patch-8",
   "hitZarı": "d8",
-  "birincilYetenek": [
+  "birincilKabiliyet": [
     "bilgelik"
   ],
   "kurtarmaYeterlilikleri": [
@@ -30,8 +30,16 @@
     "tr": "Sopalar, Hançerler, Ciritler, Gürzler, Dövüş Sopaları, Eğri Kılıçlar, Oraklar, Mızraklar",
     "en": "Clubs, Daggers, Javelins, Maces, Quarterstaffs, Scimitars, Sickles, Spears"
   },
-  "büyüYeteneği": "bilgelik",
+  "büyüKabiliyeti": "bilgelik",
   "altSınıfSeviyesi": 2,
+  "önerilenDağıtım": {
+    "güç": 10,
+    "çeviklik": 14,
+    "dayanıklılık": 13,
+    "zeka": 8,
+    "bilgelik": 15,
+    "karizma": 12
+  },
   "sıra": 4,
   "avantaj": {
     "tr": [

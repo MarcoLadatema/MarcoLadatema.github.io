@@ -14,10 +14,33 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Kişi Cezbet",
+          "en": "Charm Person"
+        },
+        {
+          "tr": "Renk Serpintisi",
+          "en": "Colour Spray"
+        },
+        {
+          "tr": "Kılık Değiştir",
+          "en": "Disguise Self"
+        },
+        {
+          "tr": "Tasha'nın Çirkin Kahkahası",
+          "en": "Tasha's Hideous Laughter"
+        },
+        {
+          "tr": "Uyku",
+          "en": "Sleep"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
     3
-  ]
+  ],
+  "kaynaklar": null
 }

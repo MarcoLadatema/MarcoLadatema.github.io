@@ -4,6 +4,28 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-harp-âlemi",
   "seviye": 8,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "İlahi Darbe: Silah",
+        "en": "Divine Strike: Weapon"
+      },
+      "açıklama": {
+        "tr": "Her tur bir kez yakın dövüş silahının hasarına ek olarak 1d8 Yakın Dövüş Silahı hasarı verirsin.",
+        "en": "Once per turn deal 1d8 Melee Weapon damage in addition to your melee weapon damage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Savaş Ruhbanı Ekstra Saldırı Şarjı",
+        "en": "War Priest Extra Attack Charge(s)"
+      },
+      "toplam": 5
+    }
+  ]
 }

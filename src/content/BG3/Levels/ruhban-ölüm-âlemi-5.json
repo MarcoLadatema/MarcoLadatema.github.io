@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-ölüm-âlemi",
   "seviye": 5,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Ölü Hareketlendir",
+        "en": "Animate Dead"
+      },
+      "açıklama": {
+        "tr": "Bir cesetten hortlak bir hizmetkâr yaratırsın.",
+        "en": "Create an undead servant from a corpse."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Vampir Dokunuşu",
+        "en": "Vampiric Touch"
+      },
+      "açıklama": {
+        "tr": "Bir düşmana dokunup yaşam enerjisini sönümlersin ve bunun yarısı kadar sağlık puanı kazanırsın.",
+        "en": "Touch an enemy to siphon their life force and regain half as many hit points."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

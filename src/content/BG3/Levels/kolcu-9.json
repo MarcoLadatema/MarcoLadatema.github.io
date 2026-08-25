@@ -14,12 +14,103 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Yaylım Çağır",
+          "en": "Conjure Barrage"
+        },
+        {
+          "tr": "Gün Işığı",
+          "en": "Daylight"
+        },
+        {
+          "tr": "Yıldırım Oku",
+          "en": "Lightning Arrow"
+        },
+        {
+          "tr": "Bitki Büyüt",
+          "en": "Plant Growth"
+        },
+        {
+          "tr": "Enerjiden Korun",
+          "en": "Protection from Energy"
+        },
+        {
+          "tr": "Kabukpost",
+          "en": "Barkskin"
+        },
+        {
+          "tr": "Karagörü",
+          "en": "Darkvision"
+        },
+        {
+          "tr": "Zayıf Onarım",
+          "en": "Lesser Restoration"
+        },
+        {
+          "tr": "İz Bırakmadan Geç",
+          "en": "Pass Without Trace"
+        },
+        {
+          "tr": "Zehir Koruması",
+          "en": "Protection from Poison"
+        },
+        {
+          "tr": "Sessizlik",
+          "en": "Silence"
+        },
+        {
+          "tr": "Kazık Çıkar",
+          "en": "Spike Growth"
+        },
+        {
+          "tr": "Hayvan Dostluğu",
+          "en": "Animal Friendship"
+        },
+        {
+          "tr": "Yaraları İyileştir",
+          "en": "Cure Wounds"
+        },
+        {
+          "tr": "Tuzaklı Saldırı",
+          "en": "Ensnaring Strike"
+        },
+        {
+          "tr": "Sis Bulutu",
+          "en": "Fog Cloud"
+        },
+        {
+          "tr": "Şifalı Yemiş",
+          "en": "Goodberry"
+        },
+        {
+          "tr": "Diken Sağanağı",
+          "en": "Hail of Thorns"
+        },
+        {
+          "tr": "Avcının Damgası",
+          "en": "Hunter's Mark"
+        },
+        {
+          "tr": "Büyük Sıçrama",
+          "en": "Enhance Leap"
+        },
+        {
+          "tr": "Uzun Bacak",
+          "en": "Longstrider"
+        },
+        {
+          "tr": "Hayvanlarla Konuş",
+          "en": "Speak with Animals"
+        }
+      ]
     }
   ],
   "büyüYuvaları": [
     4,
     3,
     2
-  ]
+  ],
+  "kaynaklar": null
 }

@@ -15,13 +15,19 @@ export const HAM_VERİ_KÖKÜ = "src/BG3/RawData";
 
 /**
  * Oyun verisi birden fazla mod klasörüne bölünmüştür ve bölünme düzenli
- * değildir: geçmişler yalnızca `Shared`'da, feat'ler yalnızca `SharedDev`'de
- * durur, Patch 8'in eklediği 12 alt sınıf ise yalnızca `GustavX`'te.
+ * değildir: temel geçmişler yalnızca `Shared`'da, feat'ler yalnızca
+ * `SharedDev`'de durur, Patch 8'in eklediği 12 alt sınıf yalnızca
+ * `GustavX`'te, ilham hedefleri ve Origin geçmişleri ise yalnızca
+ * `Gustav`/`GustavDev`'de.
  *
  * Sıra anlamlıdır — aynı `UUID` birden fazla kaynakta varsa sonraki üstyazar.
- * `GustavX` en yeni katmandır ve sona gelir.
+ * `GustavX` en yeni katmandır ve sona gelir; `Gustav`/`GustavDev` ondan önce
+ * durur ki Patch 8 içeriği çakışmada kazansın.
+ *
+ * `Honour` katmanı BİLEREK dışarıdadır: Onur modunun stat üstyazımlarını
+ * taşır ve temel veriye karışırsa rehber yanlış değerler gösterir.
  */
-export const MOD_KLASÖRLERİ = ["Shared", "SharedDev", "GustavX"];
+export const MOD_KLASÖRLERİ = ["Shared", "SharedDev", "Gustav", "GustavDev", "GustavX"];
 
 // #region .lsx okuma
 
@@ -266,8 +272,8 @@ export function statKayıtları(dosyaAdı) {
 /**
  * Türkçe adı kayıt kimliğine çevirir.
  *
- * Türkçe karakterler **korunur** — standart §9 asciileştirmeyi yasaklar
- * (`basarilar` her iki dilde de yanlış okunur). §10 dosya adının Türkçe
+ * Türkçe karakterler **korunur** — standart 9 asciileştirmeyi yasaklar
+ * (`basarilar` her iki dilde de yanlış okunur). 10 dosya adının Türkçe
  * `kebab-case` olmasını ister.
  */
 export function kimliğeÇevir(ad) {

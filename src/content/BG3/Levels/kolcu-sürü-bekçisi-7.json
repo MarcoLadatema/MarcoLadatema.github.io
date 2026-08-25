@@ -14,8 +14,43 @@
         "tr": "Sürünün bir kısmını seni havaya yükseltecek bir kütle şeklinde yoğunlaştırırsın, sana 3 m uçma hızı kazandırır ve yüzey etkilerinden korur.",
         "en": "You can condense part of your swarm into a focused mass that lifts you up, granting you a flying speed of 3 m and protecting you from surface effects."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "1 özelliği değiştir",
+        "en": "Replace 1 feature"
+      },
+      "açıklama": {
+        "tr": "",
+        "en": ""
+      },
+      "tür": "özellik",
+      "seçenekler": [
+        {
+          "tr": "Arı Lejyonu",
+          "en": "Legion of Bees"
+        },
+        {
+          "tr": "Denizanası Sürüsü",
+          "en": "Cloud of Jellyfish"
+        },
+        {
+          "tr": "Güve Sürüsü",
+          "en": "Flurry of Moths"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Kıvranan Akıntı",
+        "en": "Writhing Current"
+      },
+      "toplam": 3
+    }
+  ]
 }

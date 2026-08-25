@@ -1,0 +1,90 @@
+{
+  "ad": {
+    "tr": "Githyanki",
+    "en": "Githyanki"
+  },
+  "adresParçası": {
+    "tr": "githyanki",
+    "en": "githyanki"
+  },
+  "özet": {
+    "tr": "Zihinyüzen köleliğinden kaynaklı bir zalimlikle githyankiler Astral Deniz'de kırmızı ejderhaların sırtında gezerler, gümüş kılıçları ve psionik kudretleriyle her türlü illithid belasına karşı koyarlar.",
+    "en": "With a ruthlessness borne from mind flayer enslavement, githyanki ride the Astral Sea atop red dragons, bringing their silver swords and psionic might to bear against any trace of the illithid menace."
+  },
+  "ikon": "/bg3/ikonlar/ırklar/githyanki.png",
+  "patchSürümü": "patch-8",
+  "üstIrk": null,
+  "hız": 9,
+  "boyut": "orta",
+  "karanlıkGörüş": null,
+  "özellikler": [
+    {
+      "ad": {
+        "tr": "Savaş Dehası",
+        "en": "Martial Prodigy"
+      },
+      "açıklama": {
+        "tr": "Bir ömür boyunca durmaksızın yaptığın idmanlar sana Hafif ve Orta Zırhlarda Zırh Yeterliliği verirken kısa-kılıç, uzun-kılıç ve dev-kılıçlarla Yeterlilik sağlar.",
+        "en": "A lifetime of relentless training gave you Armour Proficiency with Light and Medium Armour, as well as Proficiency with the Shortsword, Longsword, and Greatsword."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Astral Kültür",
+        "en": "Astral Knowledge"
+      },
+      "açıklama": {
+        "tr": "Seçtiğin bir Kabiliyetin tüm Yetenekleriyle Yeterlilik kazanırsın.",
+        "en": "Gain Proficiency in all Skills of a chosen Ability."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Githyanki Psionikleri: Büyücü Eli",
+        "en": "Githyanki Psionics: Mage Hand"
+      },
+      "açıklama": {
+        "tr": "Nesneleri manipüle edebilen ve nesnelerle etkileşime girebilen görünmez bir el oluşturursun.",
+        "en": "Create an invisible spectral hand that can manipulate and interact with objects."
+      },
+      "seviye": 1
+    },
+    {
+      "ad": {
+        "tr": "Githyanki Psionikleri: Sıçrama",
+        "en": "Githyanki Psionics: Jump"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığın sıçrama mesafesini üç katına çıkarırsın.",
+        "en": "Triple a creature's jumping distance."
+      },
+      "seviye": 3
+    },
+    {
+      "ad": {
+        "tr": "Sis Sıçraması",
+        "en": "Misty Step"
+      },
+      "açıklama": {
+        "tr": "Siyah bir sisle çevrelenerek, görebildiğin boş bir alana ışınlanırsın.",
+        "en": "Surrounded by silver mist, you teleport to an unoccupied space you can see."
+      },
+      "seviye": 5
+    }
+  ],
+  "hikâyeyeÖzgü": false,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

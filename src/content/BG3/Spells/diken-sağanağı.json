@@ -8,8 +8,8 @@
     "en": "hail-of-thorns"
   },
   "özet": {
-    "tr": "Dikenler hedefe [1] verir ve sonra patlar. Patlama, o hedefe ve etrafındaki yaratıklara ekstra 1d10 Delme hasarı verir.",
-    "en": "The thorns deal [1] to the target and then explode. The explosion deals an additional 1d10 Piercing damage to the target and surrounding creatures."
+    "tr": "Dikenler hedefe Menzilli Silah hasarı verir ve sonra patlar. Patlama, o hedefe ve etrafındaki yaratıklara ekstra 1d10 Delme hasarı verir.",
+    "en": "The thorns deal Ranged Weapon damage to the target and then explode. The explosion deals an additional 1d10 Piercing damage to the target and surrounding creatures."
   },
   "ikon": "/bg3/ikonlar/büyüler/diken-sağanağı.png",
   "patchSürümü": "patch-8",
@@ -38,7 +38,7 @@
     "tr": "",
     "en": ""
   },
-  "koşullar": {
+  "gereklilikler": {
     "tr": "",
     "en": ""
   },

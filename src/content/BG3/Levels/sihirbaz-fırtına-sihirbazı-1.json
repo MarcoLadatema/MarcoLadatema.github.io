@@ -14,8 +14,10 @@
         "tr": "1. Seviye veya daha yüksek seviye bir büyü yaptıktan sonra turunun sonuna kadar Fırsat Saldırısı tetiklemeden bonus aksiyon olarak Uçabilirsin.",
         "en": "After you cast a Level 1 spell or higher you can Fly as a bonus action until the end of your turn without receiving Opportunity Attacks."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

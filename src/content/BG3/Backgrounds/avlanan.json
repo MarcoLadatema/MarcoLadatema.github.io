@@ -1,0 +1,695 @@
+{
+  "ad": {
+    "tr": "Avlanan",
+    "en": "Haunted One"
+  },
+  "adresParçası": {
+    "tr": "avlanan",
+    "en": "haunted-one"
+  },
+  "özet": {
+    "tr": "Kılıç veya büyüyle yok edilemeyen kötü bir an, kişi veya bir şey zihnine dadandı ve çevre görüne etki ediyor. Maceran seni nereye götürürse onu oraya götürüyorsun. Belki de o seni götürüyor.",
+    "en": "A wicked moment, person, or thing that cannot be slain by sword or spell haunts your mind and flickers in your peripheral vision. You carry it wherever your adventure takes you - or perhaps it carries you."
+  },
+  "ikon": "/bg3/ikonlar/geçmişler/avlanan.png",
+  "patchSürümü": "patch-8",
+  "yetenekYeterlilikleri": [
+    "tıp",
+    "sindirme"
+  ],
+  "ilhamHedefleri": [
+    {
+      "ad": {
+        "tr": "Uyumak, Belki de Dokunaçlı Rüyalar Görmektir",
+        "en": "To Sleep, Perchance To Dream Tentacled Dreams"
+      },
+      "açıklama": {
+        "tr": "Çivilenip kalmış olan zihinyüzenin gözlerini sonsuza dek kapat.",
+        "en": "Close the pinned mind flayer's eyes forever."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Yabancı Aşinalık",
+        "en": "Unfamiliar Familiarity"
+      },
+      "açıklama": {
+        "tr": "Çürüyük'ü mezarından çıkar.",
+        "en": "Release Withers from his tomb."
+      },
+      "act": "act1",
+      "tecrübePuanı": 20
+    },
+    {
+      "ad": {
+        "tr": "Arkadaşları Kavuşturmak",
+        "en": "Reuniting Friends"
+      },
+      "açıklama": {
+        "tr": "Brynna'yla Andrick'i öldürerek onları ölen yoldaşlarına kavuştur.",
+        "en": "Kill Brynna and Andrick, reuniting them with their fallen companion."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Güzelim Yamyam Eti",
+        "en": "Good Ol' Long Pig"
+      },
+      "açıklama": {
+        "tr": "Pişmiş cücenin bir parçasını ye.",
+        "en": "Eat a chunk of the cooked dwarf."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "İştahını Bastır",
+        "en": "Subdue Thine Appetites"
+      },
+      "açıklama": {
+        "tr": "Kara Dürtü'ne diren.",
+        "en": "Resist your Dark Urge."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "İştahını Dindir",
+        "en": "Indulge Thine Appetites"
+      },
+      "açıklama": {
+        "tr": "Kara Dürtü'nü takip et.",
+        "en": "Follow your Dark Urge."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "İşte Şimdi Parti Oldu!",
+        "en": "Now It's a Party!"
+      },
+      "açıklama": {
+        "tr": "Çalıntı birayı zehirleyerek goblinleri katlet.",
+        "en": "Poison the stolen ale, slaughtering the goblins."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Kana Susamışlık Yaratıkları",
+        "en": "Creatures of Bloodlust"
+      },
+      "açıklama": {
+        "tr": "Ogre paralı askerleri, düşmanlarının cesetlerini ödeme olarak kullanarak işe al.",
+        "en": "Recruit the ogre mercenaries, using the corpses of your enemies as payment."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Pokeri İki Elle Tutmak",
+        "en": "Grabbing the Poker with Both Hands"
+      },
+      "açıklama": {
+        "tr": "Liam'a kendin işkence yap.",
+        "en": "Torture Liam yourself."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Telleri Kesmek",
+        "en": "Snipping the Chords"
+      },
+      "açıklama": {
+        "tr": "Alfira'yı soğukkanlı bir şekilde öldür.",
+        "en": "Kill Alfira in cold blood."
+      },
+      "act": "act1",
+      "tecrübePuanı": 25
+    },
+    {
+      "ad": {
+        "tr": "Ateş İçin Taze Çıra",
+        "en": "Fresh Kindle for the Fire"
+      },
+      "açıklama": {
+        "tr": "Sıkışmış Benryn'i yanmaya terk et.",
+        "en": "Leave the pinned Benryn to burn."
+      },
+      "act": "act1",
+      "tecrübePuanı": 30
+    },
+    {
+      "ad": {
+        "tr": "Ahlaki Açıdan Makul Katliam",
+        "en": "Morally Acceptable Massacre"
+      },
+      "açıklama": {
+        "tr": "Goblinlerin kanını dök.",
+        "en": "Spill the blood of the goblins."
+      },
+      "act": "act1",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Kana Susamışlıkta Dostluk",
+        "en": "Camaraderie in Bloodthirst"
+      },
+      "açıklama": {
+        "tr": "Tieflinglerin kanını dök.",
+        "en": "Spill the blood of the tieflings."
+      },
+      "act": "act1",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Yeni Yönetim",
+        "en": "New Management"
+      },
+      "açıklama": {
+        "tr": "Glut için Mikonit Hükümdarını öldür.",
+        "en": "Kill the Myconid Sovereign for Glut."
+      },
+      "act": "act1",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Yılanın Başı",
+        "en": "Head of the Snake"
+      },
+      "açıklama": {
+        "tr": "Nere'nin kellesini al.",
+        "en": "Take Nere's head."
+      },
+      "act": "act1",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Aşırı Kolay",
+        "en": "Too Easy"
+      },
+      "açıklama": {
+        "tr": "İşe yaramaz goblinleri infaz et.",
+        "en": "Execute the useless goblins."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Sineklik",
+        "en": "Fly-Swatter"
+      },
+      "açıklama": {
+        "tr": "Hileci periyi öldür.",
+        "en": "Kill the trickster pixie."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Zorlayan Sorumluluk",
+        "en": "Forcing Responsibility"
+      },
+      "açıklama": {
+        "tr": "Goblinden kemiğini getirmesini talep et.",
+        "en": "Demand that the goblin fetch his bone."
+      },
+      "act": "act2",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Bıçak Altında",
+        "en": "Under the Knife"
+      },
+      "açıklama": {
+        "tr": "Cerrahı kendi köle hemşirelerini kullanarak öldür.",
+        "en": "Kill the surgeon using his own servile nurses."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Duygulu Lobotomi",
+        "en": "Soulful Lobotomy"
+      },
+      "açıklama": {
+        "tr": "Minthara'ya işkence yaparak eski boş kabuk hâline döndür.",
+        "en": "Torture Minthara, reducing her to a husk of her former self."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Gnolleri Kim Saldı?",
+        "en": "Who Let the Gnolls Out"
+      },
+      "açıklama": {
+        "tr": "Gnolleri tasmalarından kurtar.",
+        "en": "Release the gnolls from their leashes."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Gölgelerle Yüzmek",
+        "en": "Swimming with the Shadows"
+      },
+      "açıklama": {
+        "tr": "Zhent kaçakçısını limandan atlamaya zorla.",
+        "en": "Force the Zhent smuggler to jump off the docks."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Ölçülü Olmamak Önemlidir",
+        "en": "Lack of Moderation is Key"
+      },
+      "açıklama": {
+        "tr": "İçki İmalatçısını kendi içkisiyle öldür.",
+        "en": "Kill the brewer with his own brew."
+      },
+      "act": "act2",
+      "tecrübePuanı": 60
+    },
+    {
+      "ad": {
+        "tr": "Ay Tutulması",
+        "en": "Lunar Eclipse"
+      },
+      "açıklama": {
+        "tr": "Son Işık koruyucusunu öldür.",
+        "en": "Kill the protector of Last Light."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Cesedin Kanını Boşaltmak",
+        "en": "Bleeding the Corpse Dry"
+      },
+      "açıklama": {
+        "tr": "Ölüm büyücüsünü öldür.",
+        "en": "Kill the necromancer."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Kanlı Ay",
+        "en": "Blood Moon"
+      },
+      "açıklama": {
+        "tr": "Ay'ın kızını öldür.",
+        "en": "Kill the daughter of the moon."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Katil Şiiri",
+        "en": "Killer Poetry"
+      },
+      "açıklama": {
+        "tr": "Orthon'u sahte bir kural boşluğu ile kandır.",
+        "en": "Trick the orthon with a false loophole."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Kendini Cezalandırma",
+        "en": "Self-Flagellation"
+      },
+      "açıklama": {
+        "tr": "Shar'ın sınavında kendi ayna kopyanı öldür.",
+        "en": "Kill your mirror-self in Shar's trial."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Zorunlu Emeklilik",
+        "en": "Forced Retirement"
+      },
+      "açıklama": {
+        "tr": "Jaheira'nın kariyerini sonsuza dek bitir.",
+        "en": "End Jaheira's career permanently."
+      },
+      "act": "act2",
+      "tecrübePuanı": 75
+    },
+    {
+      "ad": {
+        "tr": "Üçlünün En Zayıfı",
+        "en": "Lesser of the Three"
+      },
+      "açıklama": {
+        "tr": "Myrkul'un elçisini öldür.",
+        "en": "Kill the envoy of Myrkul."
+      },
+      "act": "act2",
+      "tecrübePuanı": 95
+    },
+    {
+      "ad": {
+        "tr": "Beklenmedik Ebeveynlik",
+        "en": "Unexpected Parenting"
+      },
+      "açıklama": {
+        "tr": "Bir yenidoğan zihinyüzene beyin ver.",
+        "en": "Feed a brain to the newborn mind flayer."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Çoğunun İlki",
+        "en": "First of Many"
+      },
+      "açıklama": {
+        "tr": "Fâni formunun bir heykelini iste.",
+        "en": "Request a statue of your mortal form."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Kansız Coşku",
+        "en": "Exsanguinated Ecstacy"
+      },
+      "açıklama": {
+        "tr": "Naoise'nin müstehcen teklifini kabul et.",
+        "en": "Accept Naoise's lewd proposition."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Şahsi İlişkiler",
+        "en": "Personal Relations"
+      },
+      "açıklama": {
+        "tr": "Orin'in bir taklidiyle tanış.",
+        "en": "Meet one of Orin's impersonations."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Yılanın Başını Küçükken Ez",
+        "en": "Kill 'Em While They're Young"
+      },
+      "açıklama": {
+        "tr": "Yenidoğan zihinyüzeni infaz et.",
+        "en": "Execute the newborn mind flayer."
+      },
+      "act": "act3",
+      "tecrübePuanı": 135
+    },
+    {
+      "ad": {
+        "tr": "Kan ile Yazılmış",
+        "en": "Written in Blood"
+      },
+      "açıklama": {
+        "tr": "Orin'in müttefiklik teklifini kabul et.",
+        "en": "Accept Orin's proposition of alliance."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Kan İzi",
+        "en": "Trail of Blood"
+      },
+      "açıklama": {
+        "tr": "Salyalı'nın tüm parçalarını topla.",
+        "en": "Collect all the pieces of Dribbles."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Pisliği Temizlemek",
+        "en": "Cleaning up the Scum"
+      },
+      "açıklama": {
+        "tr": "İki karşıt kaçakçı gurubunu da öldür.",
+        "en": "Kill both of the opposing smuggling factions."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Taklitçiyi Öldürmek",
+        "en": "Culling the Imitator"
+      },
+      "açıklama": {
+        "tr": "Özenti suikastçıyı öldür.",
+        "en": "Kill the wannabe assassin."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Zayıf Varlıklara Zayıf Armağanlar",
+        "en": "Weak Gifts for Weak Beings"
+      },
+      "açıklama": {
+        "tr": "Tanrılara sunulan değersiz adakları kendin için al.",
+        "en": "Take the measly offerings to the gods for yourself."
+      },
+      "act": "act3",
+      "tecrübePuanı": 170
+    },
+    {
+      "ad": {
+        "tr": "Bir Adım Fazla",
+        "en": "A Step Too Far"
+      },
+      "açıklama": {
+        "tr": "Valeria'yı kurtararak Bhaal'ın lütuflarını reddet.",
+        "en": "Save Valeria, rejecting Bhaal's gifts."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Eve Dönüş",
+        "en": "Homecoming"
+      },
+      "açıklama": {
+        "tr": "Baldur Geçidi'nin altındaki Bhaal Tapınağı'nı keşfet.",
+        "en": "Discover the Temple of Bhaal beneath Baldur's Gate."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Gecikmiş Katliam",
+        "en": "An Overdue Slaughter"
+      },
+      "açıklama": {
+        "tr": "Mistik Leşçilin hayatında gecikmiş bir doruk noktası yarat.",
+        "en": "Pull off a long-overdue climax to the life of Mystic Carrion."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Hayal Edilemez Bir Katliam",
+        "en": "A Massacre Beyond Imagining"
+      },
+      "açıklama": {
+        "tr": "Wulbren'in gizli silahıyla Çelik Devriye Dökümhanesi'ni yok et.",
+        "en": "Annihilate the Steel Watch Foundry with Wulbren's secret weapon."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Kara El'i Kırmak",
+        "en": "Shattering the Black Hand"
+      },
+      "açıklama": {
+        "tr": "Zorba Bozuntusunu Öldür",
+        "en": "Kill the would-be tyrant."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Katli Yeniden Tatmak",
+        "en": "Re-tasting the Kill"
+      },
+      "açıklama": {
+        "tr": "Ethel'i; o inatçı, bataklık skandalı kocakarıyı ikinci kez öldür.",
+        "en": "Kill Ethel a second time - that stubborn, swampy scandal of a hag."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Masumiyetin Ölümü",
+        "en": "Death of Innocence"
+      },
+      "açıklama": {
+        "tr": "Bhaal'ın Menfur Suikastçısı ol.",
+        "en": "Become the Unholy Assassin of Bhaal."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Soyunu Garanti Altına Al",
+        "en": "Securing Your Line"
+      },
+      "açıklama": {
+        "tr": "Bhaal'ın birincil soyundan ol.",
+        "en": "Become the primary descendant of Bhaal."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Yüksekten Düşenler",
+        "en": "How High They Fall"
+      },
+      "açıklama": {
+        "tr": "Egoist ölümsüz bozuntusunu öldür.",
+        "en": "Kill the egotistic would-be immortal."
+      },
+      "act": "act3",
+      "tecrübePuanı": 220
+    },
+    {
+      "ad": {
+        "tr": "Bhaaltohumu Artık Yok",
+        "en": "Bhaalspawn No More"
+      },
+      "açıklama": {
+        "tr": "Mirasını reddet.",
+        "en": "Reject your legacy."
+      },
+      "act": "act3",
+      "tecrübePuanı": 275
+    },
+    {
+      "ad": {
+        "tr": "Bhaaltohumunun Dönüşü",
+        "en": "Return of the Bhaalspawn"
+      },
+      "açıklama": {
+        "tr": "Mirasını kabullen.",
+        "en": "Embrace your legacy."
+      },
+      "act": "act3",
+      "tecrübePuanı": 275
+    },
+    {
+      "ad": {
+        "tr": "Tohum Temizleme Ekibi",
+        "en": "Spawn Cleanup Crew"
+      },
+      "açıklama": {
+        "tr": "Bhaal'ın sefil mirasını alt et.",
+        "en": "Defeat Bhaal's wretched legacy."
+      },
+      "act": "act3",
+      "tecrübePuanı": 275
+    },
+    {
+      "ad": {
+        "tr": "Acı Üniforması",
+        "en": "Panoply of Agony"
+      },
+      "açıklama": {
+        "tr": "Bir düşmanı her hasar türünü kullanarak öldür.",
+        "en": "Defeat an enemy using every type of damage."
+      },
+      "act": "genel",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Cinayetler Serisi",
+        "en": "Killing Spree"
+      },
+      "açıklama": {
+        "tr": "Tek bir rauntta 5 düşman öldür.",
+        "en": "Kill 5 enemies in a single round."
+      },
+      "act": "genel",
+      "tecrübePuanı": 50
+    },
+    {
+      "ad": {
+        "tr": "Düşman Ateşi",
+        "en": "Unfriendly Fire"
+      },
+      "açıklama": {
+        "tr": "Tek bir rauntta 5 tarafsız yaratığı yen.",
+        "en": "Defeat 5 neutral creatures in a single round."
+      },
+      "act": "genel",
+      "tecrübePuanı": 95
+    }
+  ],
+  "hikâyeyeÖzgü": true,
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

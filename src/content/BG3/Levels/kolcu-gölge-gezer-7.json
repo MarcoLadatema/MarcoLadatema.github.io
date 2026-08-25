@@ -14,8 +14,10 @@
         "tr": "Avının zihin yöneten güçlerine karşı direnme kabiliyetini çok geliştirdin. İrfan ve Zekâ Kurtarma Atışlarında Yeterlilik sahibi olursun.",
         "en": "You have honed your ability to resist the mind-altering powers of your prey. You gain Proficiency in Wisdom and Intelligence Saving Throws."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

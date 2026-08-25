@@ -14,8 +14,18 @@
         "tr": "İçgüdülerini en üst mertebeye geliştirdin. +3 Öncelik bonusu kazanırsın ve Gafil Avlanamazsın.",
         "en": "You have honed your instincts to the utmost degree. You gain a +3 bonus to Initiative and can't be Surprised."
       },
-      "tür": "özellik"
+      "tür": "özellik",
+      "seçenekler": []
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Hiddet Yüklenmesi",
+        "en": "Rage Charge"
+      },
+      "toplam": 4
+    }
+  ]
 }

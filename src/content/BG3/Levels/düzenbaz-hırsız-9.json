@@ -4,6 +4,20 @@
   "sınıf": "düzenbaz",
   "altSınıf": "düzenbaz-hırsız",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Mutlak Gizlenme",
+        "en": "Supreme Sneak"
+      },
+      "açıklama": {
+        "tr": "Çevreye tamamıyla uyarak Görünmez ol.",
+        "en": "Blend into the environment so completely that you become Invisible."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

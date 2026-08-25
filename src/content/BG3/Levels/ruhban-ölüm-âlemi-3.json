@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-ölüm-âlemi",
   "seviye": 3,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Körlük",
+        "en": "Blindness"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı Kör Eder. Bu yaratığa karşı atılan Saldırı Zarları Avantajlıdır ve yaratığın saldırıları Dezavantajlıdır.",
+        "en": "Blind a creature. Attack Rolls against it have Advantage and the foe attacks with Disadvantage."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Zayıflatma Işını",
+        "en": "Ray of Enfeeblement"
+      },
+      "açıklama": {
+        "tr": "Bir düşmanı zayıflatırsın: Kuvvet kullanan silah saldırılarıyla yarı hasar verir.",
+        "en": "Weaken a foe: they deal half damage with weapon attacks using Strength."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

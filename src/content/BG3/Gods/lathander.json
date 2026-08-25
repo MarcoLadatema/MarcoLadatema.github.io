@@ -1,0 +1,16 @@
+{
+  "ad": {
+    "tr": "Lathander",
+    "en": "Lathander"
+  },
+  "adresParçası": {
+    "tr": "lathander",
+    "en": "lathander"
+  },
+  "özet": {
+    "tr": "Şafak Lordu, şafağın ve baharın, doğumun ve başlangıçların tanrısıdır. Yeni başlayacak yolculukları ve hayatları kutsamak için adı zikredilir. Müritleri büyümeyi ve yenilenmeyi kucaklar ve hortlaklardan nefret eder.",
+    "en": "The Morninglord is the god of the dawn and spring, of birth and beginnings. He is invoked to christen both new ventures and new life. His followers embrace growth and renewal, and despise the undead."
+  },
+  "ikon": "/bg3/ikonlar/tanrılar/lathander.png",
+  "patchSürümü": "patch-8"
+}

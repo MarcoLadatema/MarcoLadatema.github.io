@@ -4,6 +4,20 @@
   "sınıf": "sihirbaz",
   "altSınıf": "sihirbaz-gölge-büyüsü",
   "seviye": 6,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Uğursuz Tazı",
+        "en": "Hound of Ill Omen"
+      },
+      "açıklama": {
+        "tr": "Karanlıktan bir yaratık çağırırsın.",
+        "en": "Summon forth a creature of darkness."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

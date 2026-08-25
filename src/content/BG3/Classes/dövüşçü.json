@@ -14,7 +14,7 @@
   "ikon": "/bg3/ikonlar/sınıflar/dövüşçü.png",
   "patchSürümü": "patch-8",
   "hitZarı": "d10",
-  "birincilYetenek": [
+  "birincilKabiliyet": [
     "güç"
   ],
   "kurtarmaYeterlilikleri": [
@@ -31,8 +31,16 @@
     "tr": "Basit Silahlar, Savaş Silahları",
     "en": "Simple Weapons, Martial Weapons"
   },
-  "büyüYeteneği": null,
+  "büyüKabiliyeti": null,
   "altSınıfSeviyesi": 3,
+  "önerilenDağıtım": {
+    "güç": 15,
+    "çeviklik": 13,
+    "dayanıklılık": 14,
+    "zeka": 10,
+    "bilgelik": 12,
+    "karizma": 8
+  },
   "sıra": 5,
   "avantaj": {
     "tr": [

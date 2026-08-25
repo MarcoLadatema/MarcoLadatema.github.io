@@ -4,6 +4,32 @@
   "sınıf": "ruhban",
   "altSınıf": "ruhban-bilgi-âlemi",
   "seviye": 9,
-  "kazanımlar": [],
-  "büyüYuvaları": null
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Kişiye Hükmet",
+        "en": "Dominate Person"
+      },
+      "açıklama": {
+        "tr": "Bir insansının yanında savaşmasını sağlarsın. Yaratık her hasar aldığında senin hâkimiyetine karşı İrfan Kurtarma Atışı yapar. Müttefiklere hükmedilemez.",
+        "en": "Make a humanoid fight alongside you. Every time the creature takes damage, it makes a Wisdom Saving Throw against your domination. Allies cannot be dominated."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    },
+    {
+      "ad": {
+        "tr": "Telekinezi",
+        "en": "Telekinesis"
+      },
+      "açıklama": {
+        "tr": "Bir yaratığı ya da nesneyi düşünce gücünle 18 m fırlatırsın. Her tur büyü hanesi harcamadan tekrar Telekinezi kullanabilirsin.",
+        "en": "Throw a creature or object up to 18 m with a thought. Once per turn, you can use Telekinesis again without expending a spell slot."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
+  "büyüYuvaları": null,
+  "kaynaklar": null
 }

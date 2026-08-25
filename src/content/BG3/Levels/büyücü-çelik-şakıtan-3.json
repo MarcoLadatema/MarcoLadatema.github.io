@@ -14,8 +14,211 @@
         "tr": "",
         "en": ""
       },
-      "tür": "büyü"
+      "tür": "büyü",
+      "seçenekler": [
+        {
+          "tr": "Mistik Kilit",
+          "en": "Arcane Lock"
+        },
+        {
+          "tr": "Körlük",
+          "en": "Blindness"
+        },
+        {
+          "tr": "Bulanıklaşma",
+          "en": "Blur"
+        },
+        {
+          "tr": "Hançer Bulutu",
+          "en": "Cloud of Daggers"
+        },
+        {
+          "tr": "Delilik Tacı",
+          "en": "Crown of Madness"
+        },
+        {
+          "tr": "Karanlık",
+          "en": "Darkness"
+        },
+        {
+          "tr": "Karagörü",
+          "en": "Darkvision"
+        },
+        {
+          "tr": "Düşünce Sez",
+          "en": "Detect Thoughts"
+        },
+        {
+          "tr": "Büyüt/Küçült",
+          "en": "Enlarge/Reduce"
+        },
+        {
+          "tr": "Alev Küresi",
+          "en": "Flaming Sphere"
+        },
+        {
+          "tr": "Ani Rüzgâr",
+          "en": "Gust of Wind"
+        },
+        {
+          "tr": "Kişi Sabitle",
+          "en": "Hold Person"
+        },
+        {
+          "tr": "Görünmezlik",
+          "en": "Invisibility"
+        },
+        {
+          "tr": "Tıklat",
+          "en": "Knock"
+        },
+        {
+          "tr": "Büyülü Silah",
+          "en": "Magic Weapon"
+        },
+        {
+          "tr": "Melf'in Asit Oku",
+          "en": "Melf's Acid Arrow"
+        },
+        {
+          "tr": "Ayna Suret",
+          "en": "Mirror Image"
+        },
+        {
+          "tr": "Sis Sıçraması",
+          "en": "Misty Step"
+        },
+        {
+          "tr": "Heyula Kuvveti",
+          "en": "Phantasmal Force"
+        },
+        {
+          "tr": "Zayıflatma Işını",
+          "en": "Ray of Enfeeblement"
+        },
+        {
+          "tr": "Kavurucu Işın",
+          "en": "Scorching Ray"
+        },
+        {
+          "tr": "Görünmezi Gör",
+          "en": "See Invisibility"
+        },
+        {
+          "tr": "Gölge Bıçağı",
+          "en": "Shadow Blade"
+        },
+        {
+          "tr": "Parçala",
+          "en": "Shatter"
+        },
+        {
+          "tr": "Ağ",
+          "en": "Web"
+        },
+        {
+          "tr": "Yakan Eller",
+          "en": "Burning Hands"
+        },
+        {
+          "tr": "Kişi Cezbet",
+          "en": "Charm Person"
+        },
+        {
+          "tr": "Kromatik Küre",
+          "en": "Chromatic Orb"
+        },
+        {
+          "tr": "Renk Serpintisi",
+          "en": "Colour Spray"
+        },
+        {
+          "tr": "Kılık Değiştir",
+          "en": "Disguise Self"
+        },
+        {
+          "tr": "Hızlı Geri Çekilme",
+          "en": "Expeditious Retreat"
+        },
+        {
+          "tr": "Suni Yaşam",
+          "en": "False Life"
+        },
+        {
+          "tr": "Tüy Düşüşü",
+          "en": "Feather Fall"
+        },
+        {
+          "tr": "Evcil Çağır",
+          "en": "Find Familiar"
+        },
+        {
+          "tr": "Sis Bulutu",
+          "en": "Fog Cloud"
+        },
+        {
+          "tr": "Yağ",
+          "en": "Grease"
+        },
+        {
+          "tr": "Buz Hançeri",
+          "en": "Ice Knife"
+        },
+        {
+          "tr": "Büyük Sıçrama",
+          "en": "Enhance Leap"
+        },
+        {
+          "tr": "Uzun Bacak",
+          "en": "Longstrider"
+        },
+        {
+          "tr": "Büyücü Zırhı",
+          "en": "Mage Armour"
+        },
+        {
+          "tr": "Büyü Okları",
+          "en": "Magic Missile"
+        },
+        {
+          "tr": "İyiden ve Kötüden Koruma",
+          "en": "Protection from Evil and Good"
+        },
+        {
+          "tr": "Hastalık Işını",
+          "en": "Ray of Sickness"
+        },
+        {
+          "tr": "Kalkan",
+          "en": "Shield"
+        },
+        {
+          "tr": "Uyku",
+          "en": "Sleep"
+        },
+        {
+          "tr": "Tasha'nın Çirkin Kahkahası",
+          "en": "Tasha's Hideous Laughter"
+        },
+        {
+          "tr": "Gök Gürültüsü Patlaması",
+          "en": "Thunderwave"
+        },
+        {
+          "tr": "Cadı Çarpması",
+          "en": "Witch Bolt"
+        }
+      ]
     }
   ],
-  "büyüYuvaları": null
+  "büyüYuvaları": null,
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Keskinsolo Gücü",
+        "en": "Bladesong Power"
+      },
+      "toplam": 2
+    }
+  ]
 }

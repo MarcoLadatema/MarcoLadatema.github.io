@@ -4,9 +4,38 @@
   "sınıf": "paladin",
   "altSınıf": null,
   "seviye": 6,
-  "kazanımlar": [],
+  "kazanımlar": [
+    {
+      "ad": {
+        "tr": "Koruma Aurası",
+        "en": "Aura of Protection"
+      },
+      "açıklama": {
+        "tr": "Sen ve yakınındaki müttefiklerin Kurtarma Atışlarına +Karizma Etkeni (en az 1) bonus alırsınız. Bilinçsiz kalırsan aura kaybolur.",
+        "en": "You and any nearby allies gain a +Charisma Modifier (minimum 1) bonus to Saving Throws. The aura disappears if you fall Unconscious."
+      },
+      "tür": "büyü",
+      "seçenekler": []
+    }
+  ],
   "büyüYuvaları": [
     4,
     2
+  ],
+  "kaynaklar": [
+    {
+      "ad": {
+        "tr": "Kutsal Eller Kullanımları",
+        "en": "Lay on Hands Charge(s)"
+      },
+      "toplam": 4
+    },
+    {
+      "ad": {
+        "tr": "Düstur Aktarımı Kullanımı",
+        "en": "Channel Oath Charge"
+      },
+      "toplam": 1
+    }
   ]
 }

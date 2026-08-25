@@ -1,0 +1,33 @@
+{
+  "ad": {
+    "tr": "Büyülü Savaşçı",
+    "en": "War Caster"
+  },
+  "adresParçası": {
+    "tr": "büyülü-savaşçı",
+    "en": "war-caster"
+  },
+  "özet": {
+    "tr": "Bir büyü üzerindeki Konsantrasyonunu devam ettirmek için atacağın Kurtarma Atışlarını Avantajlı olarak yaparsın. Menzil dışına çıkan düşmanlara karşı Şokkavra büyüsünü reaksiyon olarak yaparsın.",
+    "en": "You gain Advantage on Saving Throws to maintain Concentration on a spell. You can also use a reaction to cast Shocking Grasp at a target moving out of melee range."
+  },
+  "ikon": "/bg3/ikonlar/marifetler/büyülü-savaşçı.png",
+  "patchSürümü": "patch-8",
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "kabiliyetPuanıVerir": false,
+  "tekrarlanabilir": false,
+  "seçimler": [],
+  "aile": [],
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}
