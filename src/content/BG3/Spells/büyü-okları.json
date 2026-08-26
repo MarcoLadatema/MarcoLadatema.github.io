@@ -26,12 +26,15 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "güç",
+  "hasarTürleri": [
+    "güç"
+  ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan bir dart yaratırsın.",
     "en": "Create an additional dart per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "dövüşçü",

@@ -6,7 +6,13 @@ import {
   tanıtıcı,
   çeviriDeposu,
 } from "./oyunVerisi.mjs";
-import { boşSayaç, kaydıBirleştir, çeviriRaporuMetni, özet } from "./birleştirici.mjs";
+import {
+  boşSayaç,
+  budamaRaporuMetni,
+  kaydıBirleştir,
+  çeviriRaporuMetni,
+  özet,
+} from "./birleştirici.mjs";
 
 /**
  * Tanrı kayıtlarını oyun verisinden üretir.
@@ -89,6 +95,9 @@ if (özetsizler.length > 0) {
   console.log(`\nAçıklaması olmayan tanrı: ${özetsizler.length}`);
   console.log(`  ${özetsizler.join(", ")}`);
 }
+
+const budamaRaporu = budamaRaporuMetni();
+if (budamaRaporu) console.log(budamaRaporu);
 
 const çeviriRaporu = çeviriRaporuMetni(çeviri.rapor());
 if (çeviriRaporu) console.log(çeviriRaporu);

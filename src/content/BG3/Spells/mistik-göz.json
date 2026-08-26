@@ -26,9 +26,12 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "psişik",
+  "hasarTürleri": [
+    "psişik"
+  ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü"
   ],

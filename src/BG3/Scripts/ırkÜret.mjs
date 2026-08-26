@@ -13,6 +13,7 @@ import {
   boşSayaç,
   boşYorumBlokları,
   kaydıBirleştir,
+  budamaRaporuMetni,
   çeviriRaporuMetni,
   özet,
 } from "./birleştirici.mjs";
@@ -694,6 +695,9 @@ if (çözülemeyenSeçiciler.size > 0) {
   console.log(`\nÇözülemeyen seçici: ${çözülemeyenSeçiciler.size}`);
   console.log(`  ${[...çözülemeyenSeçiciler].join(", ")}`);
 }
+
+const budamaRaporu = budamaRaporuMetni();
+if (budamaRaporu) console.log(budamaRaporu);
 
 const çeviriRaporu = çeviriRaporuMetni(çeviri.rapor());
 if (çeviriRaporu) console.log(çeviriRaporu);

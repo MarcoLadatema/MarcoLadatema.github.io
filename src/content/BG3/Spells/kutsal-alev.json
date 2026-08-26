@@ -26,9 +26,12 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "ışıma",
+  "hasarTürleri": [
+    "ışıma"
+  ],
   "kurtarmaZarı": "çeviklik",
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "ozan",
     "ruhban"

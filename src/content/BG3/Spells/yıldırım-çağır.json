@@ -26,12 +26,15 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "yıldırım",
+  "hasarTürleri": [
+    "yıldırım"
+  ],
   "kurtarmaZarı": "çeviklik",
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 1d10 Yıldırım hasarı verir.",
     "en": "Deals an additional 1d10 Lightning damage per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "druid",
     "ozan",

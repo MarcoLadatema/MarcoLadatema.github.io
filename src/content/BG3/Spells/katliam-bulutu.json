@@ -26,12 +26,15 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "zehir",
+  "hasarTürleri": [
+    "zehir"
+  ],
   "kurtarmaZarı": "dayanıklılık",
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 1d8 Zehir hasarı verir.",
     "en": "Deals an additional 1d8 Poison damage per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "druid",

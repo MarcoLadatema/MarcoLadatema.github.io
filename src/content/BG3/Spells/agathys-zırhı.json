@@ -26,12 +26,15 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": null,
+  "hasarTürleri": [
+    "soğuk"
+  ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 5 geçici can puanı kazanır ve fazladan 5 Soğuk hasarı verirsin.",
     "en": "Gain an additional 5 temporary hit points and deal an additional 5 Cold damage per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "ozan",
     "sehhar"

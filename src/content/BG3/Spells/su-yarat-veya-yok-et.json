@@ -26,12 +26,13 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": null,
+  "hasarTürleri": [],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": {
     "tr": "Yüksek seviyelerde daha büyük bir alanı etkiler.",
     "en": "Affects a larger area at higher levels."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "druid",
     "ruhban",

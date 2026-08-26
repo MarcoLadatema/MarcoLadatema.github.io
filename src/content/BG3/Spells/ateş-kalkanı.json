@@ -26,9 +26,13 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "ateş",
+  "hasarTürleri": [
+    "ateş",
+    "soğuk"
+  ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "ozan",

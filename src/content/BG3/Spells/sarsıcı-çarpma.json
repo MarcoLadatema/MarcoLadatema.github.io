@@ -25,9 +25,12 @@
   "bileşenler": [
     "sözel"
   ],
-  "hasarTürü": "psişik",
+  "hasarTürleri": [
+    "psişik"
+  ],
   "kurtarmaZarı": "bilgelik",
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "sehhar"
   ],

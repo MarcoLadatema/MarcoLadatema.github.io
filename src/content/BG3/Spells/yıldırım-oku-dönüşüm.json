@@ -26,9 +26,12 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "yıldırım",
+  "hasarTürleri": [
+    "yıldırım"
+  ],
   "kurtarmaZarı": "çeviklik",
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "kolcu"
   ],

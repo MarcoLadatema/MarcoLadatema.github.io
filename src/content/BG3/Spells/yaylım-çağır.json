@@ -26,9 +26,10 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": null,
+  "hasarTürleri": [],
   "kurtarmaZarı": "çeviklik",
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "kolcu"
   ],

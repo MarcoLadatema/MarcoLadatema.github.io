@@ -1,0 +1,51 @@
+{
+  "ad": {
+    "tr": "Githyanki Psionikleri: Sıçrama",
+    "en": "Githyanki Psionics: Jump"
+  },
+  "adresParçası": {
+    "tr": "githyanki-psionikleri-sıçrama",
+    "en": "githyanki-psionics-jump"
+  },
+  "özet": {
+    "tr": "Bir yaratığın sıçrama mesafesini üç katına çıkarırsın.",
+    "en": "Triple a creature's jumping distance."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/githyanki-psionikleri-sıçrama.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "1.5 m",
+    "en": "1.5 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": true,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürleri": [],
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "anaBüyü": "büyük-sıçrama",
+  "sınıflar": [],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

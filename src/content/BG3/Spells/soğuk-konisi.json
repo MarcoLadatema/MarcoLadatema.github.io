@@ -26,9 +26,12 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "soğuk",
+  "hasarTürleri": [
+    "soğuk"
+  ],
   "kurtarmaZarı": "dayanıklılık",
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "druid",

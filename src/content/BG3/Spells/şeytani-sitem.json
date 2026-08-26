@@ -15,7 +15,7 @@
   "patchSürümü": "patch-8",
   "seviye": 1,
   "okul": "yıkım",
-  "kullanımSüresi": "eylem",
+  "kullanımSüresi": "tepki",
   "menzil": {
     "tr": "Kendine",
     "en": "Self"
@@ -26,12 +26,15 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "ateş",
+  "hasarTürleri": [
+    "ateş"
+  ],
   "kurtarmaZarı": "çeviklik",
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 1d10 Ateş hasarı verir.",
     "en": "Deals an additional 1d10 Fire damage per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "ozan",
     "paladin",

@@ -25,9 +25,12 @@
   "bileşenler": [
     "sözel"
   ],
-  "hasarTürü": "ışıma",
+  "hasarTürleri": [
+    "ışıma"
+  ],
   "kurtarmaZarı": "dayanıklılık",
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "paladin"
   ],

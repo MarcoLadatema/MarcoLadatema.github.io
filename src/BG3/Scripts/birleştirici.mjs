@@ -33,16 +33,51 @@ function jsonOku(yol) {
  * Alanları şemadaki sırayla yazar. Sıra kararlı olmazsa her çalıştırma
  * anlamsız bir `git diff` üretir ve gerçek değişiklik gürültüde kaybolur.
  */
-function alanlarıSırala(nesne, sıra) {
+/**
+ * Bu çalıştırmada budanan alan adları — hangi dosyada kaç kez.
+ *
+ * Budama, şema geliştikçe kaçınılmazdır ama sessiz olursa tehlikelidir:
+ * `alanSırası`'na yazmayı unutulan bir alan, her kayıttan silinir. Bu yüzden
+ * budanan her ad toplanır ve üretici raporunda görünür.
+ */
+const budananlar = new Map();
+
+/**
+ * Alanları şema sırasına dizer ve **sırada olmayanları budar.**
+ *
+ * `alanSırası` kaydın tam alan listesidir; dışında kalan bir anahtar, artık
+ * üretilmeyen eski bir alandır. Budanmazsa şema alanı yeniden adlandırmak
+ * imkânsız hale gelir — eski ad dosyada kalır ve ancak içerik klasörü
+ * silinerek temizlenir.
+ */
+function alanlarıSırala(nesne, sıra, yol) {
   const sonuç = {};
   for (const alan of sıra) {
     if (alan in nesne) sonuç[alan] = nesne[alan];
   }
-  // Şema sırasında olmayan alan varsa kaybolmasın; sona eklenir.
   for (const alan of Object.keys(nesne)) {
-    if (!(alan in sonuç)) sonuç[alan] = nesne[alan];
+    if (alan in sonuç) continue;
+    if (!budananlar.has(alan)) budananlar.set(alan, []);
+    budananlar.get(alan).push(yol);
   }
   return sonuç;
+}
+
+/**
+ * Budama raporu; `çeviriRaporuMetni()` gibi metni döndürür, basmak
+ * üreticinin işidir.
+ *
+ * @returns basılacak metin; budanan alan yoksa boş dizge
+ */
+export function budamaRaporuMetni() {
+  if (budananlar.size === 0) return "";
+
+  const satırlar = ["\nŞema sırasında olmadığı için budanan alan:"];
+  for (const [alan, yollar] of budananlar) {
+    satırlar.push(`  ${alan} — ${yollar.length} kayıt`);
+  }
+  satırlar.push("  Yeniden adlandırma değilse alanSırası eksik demektir.");
+  return satırlar.join("\n");
 }
 
 /**
@@ -146,7 +181,7 @@ export function kaydıBirleştir({ yol, üretilen, betiğinAlanları, yeniKayıt
 
   eksikleriTopla(sonuç);
 
-  const sıralı = alanlarıSırala(sonuç, alanSırası);
+  const sıralı = alanlarıSırala(sonuç, alanSırası, yol);
   const metin = `${JSON.stringify(sıralı, null, 2)}\n`;
 
   if (mevcut !== null && metin === safeOku(yol)) return "değişmedi";

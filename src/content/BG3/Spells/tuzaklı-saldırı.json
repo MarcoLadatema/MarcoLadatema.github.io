@@ -17,20 +17,21 @@
   "okul": "çağırma",
   "kullanımSüresi": "eylem",
   "menzil": {
-    "tr": "Menzilli silah menzili",
-    "en": "Ranged weapon range"
+    "tr": "Kendine",
+    "en": "Self"
   },
   "konsantrasyon": true,
   "ritüel": false,
   "bileşenler": [
     "sözel"
   ],
-  "hasarTürü": null,
+  "hasarTürleri": [],
   "kurtarmaZarı": "güç",
   "üstSeviyeEtkisi": {
     "tr": "Tuzağa Düşürülmüş durumu her seviyede fazladan 1d6 Delme hasarı verir.",
     "en": "Ensnared condition deals an additional 1d6 Piercing damage per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "kolcu",
     "paladin"

@@ -26,9 +26,12 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "nekrotik",
+  "hasarTürleri": [
+    "nekrotik"
+  ],
   "kurtarmaZarı": "bilgelik",
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "dövüşçü",

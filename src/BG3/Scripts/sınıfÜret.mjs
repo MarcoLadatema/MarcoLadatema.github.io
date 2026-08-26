@@ -13,6 +13,7 @@ import {
   boşSayaç,
   boşYorumBlokları,
   kaydıBirleştir,
+  budamaRaporuMetni,
   çeviriRaporuMetni,
   özet,
 } from "./birleştirici.mjs";
@@ -206,7 +207,15 @@ const büyüListeleri = new Map(
  *
  * Öte yandan sınıf kabiliyetleri de motorda büyü olarak tanımlıdır: Keşiş'in
  * Sabırlı Savunma ve Rüzgâr Adımı kabiliyetleri büyü listesinde durur. Onları
- * ayıran şey `Level` ve `SpellSchool` alanlarının **boş** olmasıdır.
+ * ayıran şey `SpellSchool` alanının olmamasıdır — bir büyü okulu, kabiliyetin
+ * değil büyünün özelliğidir.
+ *
+ * Ölçüt önce `Level` alanını da arıyordu ve okuyucunun iptal düzeltmesiyle
+ * yanlış tarafa düştü: disiplinler `data "Level" ""` yazarak seviyeyi iptal
+ * eder (Ki harcarlar, yuva değil) ama okullarını korurlar. Seviye şartı Dört
+ * Element Ekolü'nü büyü yapmayan bir alt sınıf sayıyordu; oysa oyun o alt
+ * sınıfın büyü kabiliyetini İrfan olarak beyan eder ve disiplinlerin kurtarma
+ * zorluğu İrfan'a bağlıdır (karar 61).
  */
 function gerçekBüyüListesiMi(listeKimliği) {
   const büyüler = büyüListeleri.get(listeKimliği);
@@ -215,7 +224,7 @@ function gerçekBüyüListesiMi(listeKimliği) {
   return büyüler.some((büyü) => {
     for (const okuyucu of büyüOkuyucuları) {
       if (!okuyucu.varMı(büyü)) continue;
-      return okuyucu.alan(büyü, "Level") !== null && okuyucu.alan(büyü, "SpellSchool") !== null;
+      return okuyucu.alan(büyü, "SpellSchool") !== null;
     }
     return false;
   });
@@ -1132,6 +1141,9 @@ function seviyeKayıtlarınıÜret(kayıtlar, sınıfKimliği, altSınıfKimliğ
 console.log(`Sınıflar     : ${özet(sayaçlar.sınıflar)}`);
 console.log(`Alt sınıflar : ${özet(sayaçlar.altSınıflar)}`);
 console.log(`Seviyeler    : ${özet(sayaçlar.seviyeler)}`);
+
+const budamaRaporu = budamaRaporuMetni();
+if (budamaRaporu) console.log(budamaRaporu);
 
 const çeviriRaporu = çeviriRaporuMetni(çeviri.rapor());
 if (çeviriRaporu) console.log(çeviriRaporu);

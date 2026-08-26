@@ -26,12 +26,15 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "ateş",
+  "hasarTürleri": [
+    "psişik"
+  ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": {
     "tr": "Bu büyüyü 3. ya da 4. seviye büyü hanesi kullanarak yapmak bonusunu 1d8 Psişik hasarı, 5. ya da 6. seviye büyü hanesi kullanarak yapmak 2d8 Psişik hasarı artırır.",
     "en": "Casting this spell using a Level 3 or 4 spell slot will increase the bonus by 1d8 Psychic damage, and casting using a Level 5 or 6 spell slot will increase it by 2d8 Psychic damage."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "dövüşçü",

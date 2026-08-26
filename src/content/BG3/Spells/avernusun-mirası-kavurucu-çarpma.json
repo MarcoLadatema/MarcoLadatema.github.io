@@ -25,12 +25,12 @@
   "bileşenler": [
     "sözel"
   ],
-  "hasarTürü": "ateş",
+  "hasarTürleri": [
+    "ateş"
+  ],
   "kurtarmaZarı": null,
-  "üstSeviyeEtkisi": {
-    "tr": "Başlangıç hasarı her seviyede 1d6 Ateş hasarı artar.",
-    "en": "The initial damage increases by 1d6 Fire damage per level."
-  },
+  "üstSeviyeEtkisi": null,
+  "anaBüyü": "kavurucu-çarpma",
   "sınıflar": [],
   "nasılAlınır": {
     "tr": "",

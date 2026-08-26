@@ -25,18 +25,21 @@
   "bileşenler": [
     "hareket"
   ],
-  "hasarTürü": "soğuk",
+  "hasarTürleri": [
+    "soğuk",
+    "delici"
+  ],
   "kurtarmaZarı": "çeviklik",
   "üstSeviyeEtkisi": {
     "tr": "Patlama her seviyede fazladan 1d6 Soğuk hasarı verir.",
     "en": "The explosion deals an additional 1d6 Cold damage per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "druid",
     "dövüşçü",
     "düzenbaz",
-    "keşiş",
     "ozan",
     "sihirbaz"
   ],

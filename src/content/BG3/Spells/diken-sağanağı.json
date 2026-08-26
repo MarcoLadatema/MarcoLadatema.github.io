@@ -25,12 +25,15 @@
   "bileşenler": [
     "sözel"
   ],
-  "hasarTürü": "delici",
+  "hasarTürleri": [
+    "delici"
+  ],
   "kurtarmaZarı": "çeviklik",
   "üstSeviyeEtkisi": {
     "tr": "Patlama her seviyede fazladan 1d10 Delme hasarı verir.",
     "en": "The explosion deals an additional 1d10 Piercing damage per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "kolcu"
   ],

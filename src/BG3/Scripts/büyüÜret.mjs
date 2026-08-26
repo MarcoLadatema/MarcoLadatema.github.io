@@ -10,6 +10,7 @@ import { tooltipÇözücüsü } from "./tooltipMetni.mjs";
 import {
   boşSayaç,
   boşYorumBlokları,
+  budamaRaporuMetni,
   kaydıBirleştir,
   çeviriRaporuMetni,
   özet,
@@ -153,6 +154,23 @@ const üstSeviyeŞablonları = new Map(
   ).map((kayıt) => [kayıt.kimlik, kayıt.metinTanıtıcısı]),
 );
 
+/**
+ * Kesinti (reaksiyon) kayıtları.
+ *
+ * Reaksiyon bedeli büyünün kendisinde **yazmaz**: Şeytani Sitem'in `UseCosts`
+ * alanı yalnızca `SpellSlotsGroup` der ve eylem türü hiç geçmez. Bedeli ayrı
+ * bir `InterruptData` kaydı taşır ve büyü ona `InterruptPrototype` alanıyla
+ * işaret eder. `Interrupt.txt` hiç okunmadığı için Şeytani Sitem sayfada
+ * "Aksiyon" görünecekti (Faz 5a kapsam denetimi).
+ */
+const kesintiler = statKayıtları("Interrupt.txt");
+
+function tepkiMi(büyüAdı) {
+  const kesinti = büyüAlanı(büyüAdı, "InterruptPrototype");
+  if (!kesinti) return false;
+  return (kesintiler.alan(kesinti, "Cost") ?? "").includes("ReactionActionPoint");
+}
+
 const büyüListeleri = birleşikLsxKayıtları("Lists/SpellLists.lsx", "SpellList", ({ gövde }) => ({
   kimlik: öznitelik(gövde, "UUID"),
   ad: öznitelik(gövde, "Name") ?? "",
@@ -253,7 +271,10 @@ for (const liste of büyüListeleri) {
 
 // #region Alan çözümleme
 
-function kullanımSüresi(büyüAdı) {
+function kullanımSüresi(büyüAdı, varyantlar) {
+  /* Kesinti kaydı büyünün kendi bedelini geçersiz kılar; tepki oradan gelir. */
+  if (varyantlar.some(tepkiMi)) return "tepki";
+
   const maliyet = büyüAlanı(büyüAdı, "UseCosts") ?? "";
   for (const [anahtar, karşılık] of KULLANIM_SÜRELERİ) {
     if (maliyet.includes(anahtar)) return karşılık;
@@ -298,8 +319,40 @@ function kurtarmaZarı(büyüAdı) {
   return null;
 }
 
-function hasarTürü(büyüAdı) {
-  return HASAR_TÜRLERİ[(büyüAlanı(büyüAdı, "DamageType") ?? "").trim()] ?? null;
+/**
+ * Büyünün hasar türleri.
+ *
+ * `DamageType` tek değer tutar ve bazı kayıtlarda hiç yoktur. İki eksiği var:
+ *
+ * Birincisi, türetilmiş kayıtlar alanı `data "DamageType" ""` yazarak
+ * **iptal eder** — Gölge Bıçağı böyle yapar ve psişik hasarını yalnızca
+ * `DescriptionParams` alanında söyler. Okuyucu iptali artık zincirde yukarı
+ * yürüyerek geri getirmiyor, ama boşluğu dolduracak yer metindir.
+ *
+ * İkincisi, çift hasarlı büyüler alana sığmaz: Hadar'ın Açlığı soğuk ve asit
+ * verir. `DealDamage(...)` ifadeleri türlerin hepsini sırayla listeler.
+ */
+function hasarTürleri(büyüAdı) {
+  const bulunan = [];
+  const ekle = (karşılık) => {
+    if (karşılık && !bulunan.includes(karşılık)) bulunan.push(karşılık);
+  };
+
+  ekle(HASAR_TÜRLERİ[(büyüAlanı(büyüAdı, "DamageType") ?? "").trim()]);
+
+  /*
+   * Alan doluyken de metne bakılır: `DamageType` **birincil** türü tutar,
+   * ikincil tür yalnızca hasar ifadelerinde görünür. Buz Hançeri delme,
+   * Buz Fırtınası ezme, Böcek Sürüsü delme hasarını böyle ekler.
+   */
+  for (const alanAdı of ["TooltipDamageList", "DescriptionParams"]) {
+    const öncekiSayı = bulunan.length;
+    for (const eş of (büyüAlanı(büyüAdı, alanAdı) ?? "").matchAll(/DealDamage\(([^)]*)\)/g)) {
+      for (const parça of eş[1].split(",")) ekle(HASAR_TÜRLERİ[parça.trim()]);
+    }
+    if (bulunan.length > öncekiSayı) break;
+  }
+  return bulunan;
 }
 
 /** Tooltip metinleri iki üretici arasında paylaşılır; bkz. tooltipMetni.mjs */
@@ -311,36 +364,59 @@ const metin = (tanıtıcı, kaynak, parametreler) => tooltip.metin(tanıtıcı, 
 // #region Üretim
 
 const sayaç = boşSayaç();
-const atlananlar = { seviyesiz: [], okulsuz: [], adsız: [], seviyesiYüksek: [] };
+const atlananlar = { büyüDeğil: [], okulsuz: [], adsız: [], seviyesiYüksek: [] };
 const kimlikler = new Map();
 
 const tümBüyüler = [...new Set(büyüListeleri.flatMap((liste) => liste.büyüler))];
 const adaylar = tümBüyüler.filter(büyüVarMı);
 const adayKümesi = new Set(adaylar);
 
+/** Gösterim adı hem birleştirme ölçütüdür hem kaydın alanı; iki kez çözülmez. */
+const adBelleği = new Map();
+
+function gösterimAdı(büyüAdı) {
+  if (!adBelleği.has(büyüAdı)) {
+    adBelleği.set(büyüAdı, metin(büyüAlanı(büyüAdı, "DisplayName"), büyüAdı));
+  }
+  return adBelleği.get(büyüAdı);
+}
+
+function aynıAd(soldaki, sağdaki) {
+  return Boolean(soldaki && sağdaki && soldaki.tr === sağdaki.tr && soldaki.en === sağdaki.en);
+}
+
 /**
  * Aynı büyünün varyantlarını tek kayda indirger.
  *
- * `Target_Darkness_DrowMagic` drow ırkının yuva harcamadan kullandığı
- * Karanlık'tır ve `using Target_Darkness` ile tanımlanmıştır. Rehberde
- * ikisi tek sayfadır; ayrı kayıt olsalardı aynı adı taşıyıp çakışırlardı.
+ * Ölçüt iki koşulludur: **aynı `using` kökü ve aynı gösterim adı.**
  *
- * Ölçüt `using` zinciridir, ad benzerliği değil: "Yıldırım Oku" hem
- * `Zone_LightningBolt` hem `Projectile_LightningArrow` için resmî çeviridir
- * ama bunlar farklı büyülerdir ve aralarında miras bağı yoktur — ayrı kalırlar.
+ * Zincir tek başına yetmiyordu. Duergar'ın yuva harcamadan kullandığı Büyüt,
+ * `using` ile ana kayıttan türer ve oyunda da "Büyüt" adıyla görünür — tek
+ * sayfa olmaları doğrudur. Dört Element Ekolü disiplinleri ise aynı biçimde
+ * türetilmiştir ama oyun onlara **kendi adlarını** verir:
+ * `Projectile_RayOfFrost_Monk`'un adı Buz Işını değil "Dağ Soğuğu"dur.
+ * Yalnızca zincire bakan ölçüt bu 13 yeteneği ana büyünün içinde eritiyor,
+ * varlıklarını rehberden tümüyle siliyordu (Faz 5 açılış denetimi).
+ *
+ * Ad tek başına da yetmez: "Yıldırım Oku" hem `Zone_LightningBolt` hem
+ * `Projectile_LightningArrow` için resmî çeviridir ama aralarında miras bağı
+ * yoktur — zincir koşulu onları ayrı tutar (karar 30).
  */
 function kökBüyü(büyüAdı) {
+  const ad = gösterimAdı(büyüAdı);
   let şimdiki = büyüAdı;
   const görülen = new Set([şimdiki]);
   for (;;) {
     const üst = büyününÜstü(şimdiki);
     if (!üst || !adayKümesi.has(üst) || görülen.has(üst)) break;
+    if (!aynıAd(gösterimAdı(üst), ad)) break;
     görülen.add(üst);
     şimdiki = üst;
   }
   // Döngüsel `using` bağlarında (Shield'in Wizard/Sorcerer çifti gibi) hiçbir
   // kayıt kök değildir; kararlı bir seçim için ad sırası kullanılır.
-  return görülen.size > 1 && büyününÜstü(şimdiki) && adayKümesi.has(büyününÜstü(şimdiki))
+  const üst = büyününÜstü(şimdiki);
+  return görülen.size > 1 && üst && adayKümesi.has(üst) && aynıAd(gösterimAdı(üst), ad)
     ? [...görülen].sort()[0]
     : şimdiki;
 }
@@ -355,34 +431,47 @@ for (const büyüAdı of adaylar) {
 /**
  * Şemanın ilk geçişi: hangi kayıtların büyü sayıldığını belirler.
  *
- * Büyü türü `seviye` (0–6) ve `okul` alanlarını zorunlu tutar. Oyunun büyü
- * listelerinde bu ikisini taşımayan kabiliyetler de geçer — Vahşi Suret
- * formları, Savaş Ustası manevraları, Channel Divinity. Bunlar motor
- * açısından büyüdür ama rehber açısından değildir; nereye ait oldukları
- * Faz 5'te kararlaşacak.
+ * Ayraç oyunun kendi beyanıdır: **`SpellFlags` içindeki `IsSpell`.** Oyunun
+ * büyü listelerinde büyü olmayan kayıtlar da geçer — Vahşi Suret formları,
+ * Savaş Ustası manevraları, Channel Divinity, Kurnaz Aksiyon, Gizli Saldırı.
+ * Bunlar motor açısından büyüdür, rehber açısından sınıf yeteneğidir ve kendi
+ * koleksiyonlarına aittir (karar 58).
+ *
+ * Bayrak, alan varlığına bakan ölçütlerden güvenilir çıktı: seviyesiz 181
+ * adayın 177'si bayrağı taşımıyor ve hiçbiri büyü değil.
  */
 const geçerliler = [];
+const bazbüyüSayılanlar = [];
+
 for (const [büyüAdı, varyantlar] of kökler) {
-  const ad = metin(büyüAlanı(büyüAdı, "DisplayName"), büyüAdı);
+  const ad = gösterimAdı(büyüAdı);
   if (!ad) {
     atlananlar.adsız.push(büyüAdı);
     continue;
   }
 
-  const hamSeviye = büyüAlanı(büyüAdı, "Level");
-  if (hamSeviye === null) {
-    atlananlar.seviyesiz.push(büyüAdı);
-    continue;
-  }
-  const seviye = Number(hamSeviye);
-  if (seviye > EN_YÜKSEK_BÜYÜ_SEVİYESİ) {
-    atlananlar.seviyesiYüksek.push(`${büyüAdı} (${seviye})`);
+  if (!bayraklar(büyüAdı).includes("IsSpell")) {
+    atlananlar.büyüDeğil.push(büyüAdı);
     continue;
   }
 
   const okul = OKULLAR[(büyüAlanı(büyüAdı, "SpellSchool") ?? "").trim()];
   if (!okul) {
     atlananlar.okulsuz.push(büyüAdı);
+    continue;
+  }
+
+  /*
+   * `Level` alanı olmayan büyü bazbüyüdür. Bazbüyülerin çoğu `Level "0"`
+   * yazar ama hepsi yazmaz: Gözbağı ve Gürültülü Kılıç alanı hiç taşımıyor
+   * ve seviyesizliği eleme ölçütü sayan eski kural ikisini de düşürüyordu.
+   * Gürültülü Kılıç neredeyse her büyücü sınıfının listesindedir.
+   */
+  const hamSeviye = büyüAlanı(büyüAdı, "Level");
+  if (hamSeviye === null) bazbüyüSayılanlar.push(büyüAdı);
+  const seviye = hamSeviye === null ? 0 : Number(hamSeviye);
+  if (seviye > EN_YÜKSEK_BÜYÜ_SEVİYESİ) {
+    atlananlar.seviyesiYüksek.push(`${büyüAdı} (${seviye})`);
     continue;
   }
 
@@ -411,6 +500,42 @@ for (const [temelKimlik, kayıtlar] of adaGöre) {
     kayıt.kimlik = kayıtlar.length === 1 ? temelKimlik : `${temelKimlik}-${kayıt.okul}`;
     if (kayıtlar.length > 1) okulEklenenler.push(`${kayıt.kimlik} (${kayıt.ad.en})`);
   }
+}
+
+/**
+ * Doğuştan biçimin türetildiği ana büyü (karar 60).
+ *
+ * Ad ayrımı kuralı bu kayıtları ayırdıktan sonra aralarındaki bağ kayboluyor:
+ * "Drow Büyüsü: Peri Ateşi" ile "Peri Ateşi" iki ayrı sayfa oluyor ve hiçbiri
+ * ötekini tanımıyor. Zincirde büyü sayılan **en yakın** ata bağ olarak yazılır.
+ *
+ * `using` zinciri tek başına ölçüt değildir — oyun şablonu yeniden kullanmak
+ * için de kullanır. Gölge Bıçağı `using "Shout_FlameBlade"` ile tanımlıdır ama
+ * Alev Kılıcı'nın doğuştan biçimi değil, ayrı bir büyüdür; Quasit Çağır da
+ * Evcil Çağır'ın biçimi değildir. İkinci koşul oyunun kendi adlandırma
+ * desenidir: verilen yetenek **"<kaynak>: <yetenek>"** diye adlanır ve önek
+ * yeteneği veren şeyi söyler — Drow Büyüsü, Githyanki Psionikleri, Yıldız
+ * Haritası, Cania'nın Mirası. Şablonu yeniden kullanan büyülerin böyle bir
+ * öneki yoktur.
+ */
+const üretilenKimlikler = new Map(geçerliler.map((kayıt) => [kayıt.büyüAdı, kayıt.kimlik]));
+
+function verilmişYetenekAdı(ad) {
+  return ad.tr.includes(": ") && ad.en.includes(": ");
+}
+
+function anaBüyününKimliği(büyüAdı, ad) {
+  if (!verilmişYetenekAdı(ad)) return null;
+
+  const görülen = new Set([büyüAdı]);
+  let aday = büyününÜstü(büyüAdı);
+  while (aday && !görülen.has(aday)) {
+    görülen.add(aday);
+    const kimlik = üretilenKimlikler.get(aday);
+    if (kimlik) return kimlik;
+    aday = büyününÜstü(aday);
+  }
+  return null;
 }
 
 for (const { büyüAdı, varyantlar, ad, seviye, okul, kimlik } of geçerliler) {
@@ -443,14 +568,15 @@ for (const { büyüAdı, varyantlar, ad, seviye, okul, kimlik } of geçerliler) 
     patchSürümü: PATCH_SÜRÜMÜ,
     seviye,
     okul,
-    kullanımSüresi: kullanımSüresi(büyüAdı),
+    kullanımSüresi: kullanımSüresi(büyüAdı, varyantlar),
     menzil: menzil(büyüAdı),
     konsantrasyon: bayraklar(büyüAdı).includes("IsConcentration"),
     ritüel: Boolean(büyüAlanı(büyüAdı, "RitualCosts")),
     bileşenler: bileşenler(büyüAdı),
-    hasarTürü: hasarTürü(büyüAdı),
+    hasarTürleri: hasarTürleri(büyüAdı),
     kurtarmaZarı: kurtarmaZarı(büyüAdı),
     üstSeviyeEtkisi: üstSeviye,
+    anaBüyü: anaBüyününKimliği(büyüAdı, ad),
     // Varyantlar farklı listelerden gelir; sınıf kümesi hepsinin birleşimidir.
     sınıflar: [
       ...new Set(varyantlar.flatMap((ad) => [...(büyününSınıfları.get(ad) ?? [])])),
@@ -481,9 +607,10 @@ for (const { büyüAdı, varyantlar, ad, seviye, okul, kimlik } of geçerliler) 
       "konsantrasyon",
       "ritüel",
       "bileşenler",
-      "hasarTürü",
+      "hasarTürleri",
       "kurtarmaZarı",
       "üstSeviyeEtkisi",
+      "anaBüyü",
       "sınıflar",
       "nasılAlınır",
       "gereklilikler",
@@ -506,8 +633,12 @@ if (okulEklenenler.length > 0) {
   console.log(`  ad çakıştığı için kimliğine okul eklenen: ${okulEklenenler.join(", ")}`);
 }
 
+if (bazbüyüSayılanlar.length > 0) {
+  console.log(`  Level alanı olmadığı için bazbüyü sayılan: ${bazbüyüSayılanlar.join(", ")}`);
+}
+
 for (const [başlık, liste] of [
-  ["seviyesi olmayan", atlananlar.seviyesiz],
+  ["IsSpell bayrağı yok (sınıf yeteneği)", atlananlar.büyüDeğil],
   ["okulu olmayan", atlananlar.okulsuz],
   ["adı çözülemeyen", atlananlar.adsız],
   ["seviyesi 6'dan yüksek", atlananlar.seviyesiYüksek],
@@ -528,6 +659,9 @@ if (eşleşmeyenListeler.length > 0) {
 if (çözülemeyenMenziller.size > 0) {
   console.log(`\nÇözülemeyen menzil değeri: ${[...çözülemeyenMenziller].slice(0, 8).join(", ")}`);
 }
+
+const budamaRaporu = budamaRaporuMetni();
+if (budamaRaporu) console.log(budamaRaporu);
 
 const çeviriRaporu = çeviriRaporuMetni(çeviri.rapor());
 if (çeviriRaporu) console.log(çeviriRaporu);

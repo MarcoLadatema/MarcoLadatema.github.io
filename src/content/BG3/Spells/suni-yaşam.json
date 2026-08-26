@@ -26,12 +26,13 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": null,
+  "hasarTürleri": [],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 5 geçici can puanı kazanırsın.",
     "en": "Gain an additional 5 temporary hit points per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "dövüşçü",

@@ -26,14 +26,16 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "yıldırım",
+  "hasarTürleri": [
+    "yıldırım"
+  ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "dövüşçü",
     "düzenbaz",
-    "keşiş",
     "sihirbaz"
   ],
   "nasılAlınır": {

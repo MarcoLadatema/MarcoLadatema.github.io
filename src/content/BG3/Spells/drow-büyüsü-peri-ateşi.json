@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Drow Büyüsü: Peri Ateşi",
+    "en": "Drow Magic: Faerie Fire"
+  },
+  "adresParçası": {
+    "tr": "drow-büyüsü-peri-ateşi",
+    "en": "drow-magic-faerie-fire"
+  },
+  "özet": {
+    "tr": "Işığın içindeki hedefler görünür hâle gelir ve onlara karşı atılan Saldırı Zarları Avantajlıdır.",
+    "en": "All targets within the light turn visible, and Attack Rolls against them have Advantage."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/drow-büyüsü-peri-ateşi.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürleri": [],
+  "kurtarmaZarı": "çeviklik",
+  "üstSeviyeEtkisi": {
+    "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
+    "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "anaBüyü": "peri-ateşi",
+  "sınıflar": [],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

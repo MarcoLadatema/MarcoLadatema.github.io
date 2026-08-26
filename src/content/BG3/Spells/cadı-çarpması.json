@@ -26,12 +26,15 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "yıldırım",
+  "hasarTürleri": [
+    "yıldırım"
+  ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": {
     "tr": "Başlangıç hasarı her seviyede 1d12 Yıldırım hasarı artar.",
     "en": "The initial damage increases by 1d12 Lightning damage per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "dövüşçü",

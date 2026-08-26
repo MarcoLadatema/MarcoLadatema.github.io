@@ -26,9 +26,12 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "zehir",
+  "hasarTürleri": [
+    "zehir"
+  ],
   "kurtarmaZarı": "dayanıklılık",
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "druid",

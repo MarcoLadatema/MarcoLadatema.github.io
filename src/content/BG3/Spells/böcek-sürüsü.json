@@ -26,12 +26,16 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "zehir",
+  "hasarTürleri": [
+    "zehir",
+    "delici"
+  ],
   "kurtarmaZarı": "dayanıklılık",
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 1d10 Delme hasarı verir.",
     "en": "Deals an additional 1d10 Piercing damage per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "druid",
     "ruhban",

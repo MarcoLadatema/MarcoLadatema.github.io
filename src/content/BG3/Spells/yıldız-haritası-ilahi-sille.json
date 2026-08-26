@@ -1,0 +1,55 @@
+{
+  "ad": {
+    "tr": "Yıldız Haritası: İlahi Sille",
+    "en": "Star Map: Guiding Bolt"
+  },
+  "adresParçası": {
+    "tr": "yıldız-haritası-ilahi-sille",
+    "en": "star-map-guiding-bolt"
+  },
+  "özet": {
+    "tr": "Bu hedefe karşı atılan bir sonraki Saldırı Zarı Avantajlıdır.",
+    "en": "The next Attack Roll against this target has Advantage."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/yıldız-haritası-ilahi-sille.png",
+  "patchSürümü": "patch-8",
+  "seviye": 1,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürleri": [
+    "ışıma"
+  ],
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "anaBüyü": "ilahi-sille",
+  "sınıflar": [
+    "druid"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

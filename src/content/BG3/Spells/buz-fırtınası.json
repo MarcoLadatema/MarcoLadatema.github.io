@@ -26,12 +26,16 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "soğuk",
+  "hasarTürleri": [
+    "soğuk",
+    "ezici"
+  ],
   "kurtarmaZarı": "çeviklik",
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 1d8 Ezme hasarı verir.",
     "en": "Deals an additional 1d8 Bludgeoning damage per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "druid",

@@ -26,12 +26,13 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": null,
+  "hasarTürleri": [],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 1d8 can puanı iyileştirir.",
     "en": "Heals an additional 1d8 hit points per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "druid",
     "ozan",

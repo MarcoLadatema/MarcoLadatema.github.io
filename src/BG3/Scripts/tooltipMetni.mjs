@@ -66,7 +66,7 @@ export function tooltipÇözücüsü(çeviri) {
   const hasarAdıÖnbelleği = new Map();
 
   /**
-   * Hasar türünün oyundaki resmî Türkçe adı. Şemadaki `hasarTürü` enum'unun
+   * Hasar türünün oyundaki resmî Türkçe adı. Şemadaki `hasarTürleri` enum'unun
    * değerleri iç kimliktir ve oyunun terimleriyle örtüşmez — oyun "Işıltı"
    * derken enum `ışıma` der. Ekranda görünecek metin buradan gelir (karar 6).
    */

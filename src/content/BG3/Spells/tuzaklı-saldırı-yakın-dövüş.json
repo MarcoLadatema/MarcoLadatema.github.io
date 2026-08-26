@@ -25,12 +25,13 @@
   "bileşenler": [
     "sözel"
   ],
-  "hasarTürü": null,
+  "hasarTürleri": [],
   "kurtarmaZarı": "güç",
   "üstSeviyeEtkisi": {
     "tr": "Tuzağa Düşürülmüş durumu her seviyede fazladan 1d6 Delme hasarı verir.",
     "en": "Ensnared condition deals an additional 1d6 Piercing damage per level."
   },
+  "anaBüyü": null,
   "sınıflar": [],
   "nasılAlınır": {
     "tr": "",
