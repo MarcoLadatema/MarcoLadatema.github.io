@@ -96,9 +96,7 @@
   :root:not([data-tema]) ::-webkit-scrollbar-thumb {
     background: #d0dce8;
   }
-  :root:not([data-tema])
-    .mini-platform-kart
-    i[style*="color: rgb(255, 255, 255)"],
+  :root:not([data-tema]) .mini-platform-kart i[style*="color: rgb(255, 255, 255)"],
   :root:not([data-tema]) .mini-platform-kart i[style*="color: #ffffff"],
   :root:not([data-tema]) #one-cikan-ikon[style*="color: rgb(255, 255, 255)"],
   :root:not([data-tema]) #one-cikan-ikon[style*="color: #ffffff"] {

@@ -58,10 +58,7 @@ const ingilizce = JSON.parse(readFileSync("src/BG3/en.json", "utf8"));
 /** Oyunun Türkçe sözlüğünde bu metin birebir geçiyor mu? */
 const türkçeSözlük = new Set();
 {
-  const metin = readFileSync(
-    "src/BG3/RawData/Loca/Localization/Turkish/turkish.xml",
-    "utf8",
-  );
+  const metin = readFileSync("src/BG3/RawData/Loca/Localization/Turkish/turkish.xml", "utf8");
   for (const eş of metin.matchAll(/contentuid="[^"]+"[^>]*>([^<]*)</g)) {
     türkçeSözlük.add(eş[1].trim());
   }

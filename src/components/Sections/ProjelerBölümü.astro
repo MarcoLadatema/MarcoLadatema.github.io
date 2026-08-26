@@ -28,11 +28,7 @@ const kategorirenkler: Record<string, { kenar: string; metin: string }> = {
 };
 ---
 
-<TemelDüzen
-  başlık={t.projeler.başlık}
-  dil={dil}
-  açıklama={t.ogAçıklamalar.projeler}
->
+<TemelDüzen başlık={t.projeler.başlık} dil={dil} açıklama={t.ogAçıklamalar.projeler}>
   <h1>{t.projeler.başlık}</h1>
 
   <div class="projeler-izgara">
@@ -57,18 +53,13 @@ const kategorirenkler: Record<string, { kenar: string; metin: string }> = {
               <div class="proje-karti-başlık">{proje.data.ad[dil]}</div>
               <div class="proje-karti-açıklama">{proje.data.açıklama[dil]}</div>
               <div class="proje-karti-etiketler">
-                <span
-                  class="etiket"
-                  style={`border-color: ${renk.kenar}; color: ${renk.metin};`}
-                >
+                <span class="etiket" style={`border-color: ${renk.kenar}; color: ${renk.metin};`}>
                   {t.kategoriler[proje.data.kategori]}
                 </span>
                 <span class={`etiket etiket-${proje.data.durum}`}>
                   {
                     t.durumlar[
-                      proje.data.durum === "rafa-kaldirildi"
-                        ? "rafaKaldirildi"
-                        : proje.data.durum
+                      proje.data.durum === "rafa-kaldirildi" ? "rafaKaldirildi" : proje.data.durum
                     ]
                   }
                 </span>

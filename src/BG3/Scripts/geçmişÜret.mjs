@@ -11,7 +11,13 @@ import {
   yerTutucuVarMı,
   çeviriDeposu,
 } from "./oyunVerisi.mjs";
-import { boşSayaç, boşYorumBlokları, kaydıBirleştir, özet } from "./birleştirici.mjs";
+import {
+  boşSayaç,
+  boşYorumBlokları,
+  kaydıBirleştir,
+  çeviriRaporuMetni,
+  özet,
+} from "./birleştirici.mjs";
 
 /**
  * Geçmiş kayıtlarını ve ilham hedeflerini oyun verisinden üretir.
@@ -292,9 +298,7 @@ const kayıtKimlikleri = new Map();
 function kimliğiKaydet(oyunKimliği, dosyaKimliği, oyunAdı) {
   for (const [varOlan, kimlik] of kayıtKimlikleri) {
     if (kimlik === dosyaKimliği && varOlan !== oyunKimliği) {
-      throw new Error(
-        `Kimlik çakışması: "${dosyaKimliği}" iki kayda birden düşüyor (${oyunAdı}).`,
-      );
+      throw new Error(`Kimlik çakışması: "${dosyaKimliği}" iki kayda birden düşüyor (${oyunAdı}).`);
     }
   }
   kayıtKimlikleri.set(oyunKimliği, dosyaKimliği);
@@ -352,9 +356,17 @@ for (const geçmiş of geçmişler) {
       ...boşYorumBlokları(),
     },
     alanSırası: [
-      "ad", "adresParçası", "özet", "ikon", "patchSürümü",
-      "yetenekYeterlilikleri", "ilhamHedefleri", "hikâyeyeÖzgü",
-      "gereklilikler", "avantaj", "dezavantaj",
+      "ad",
+      "adresParçası",
+      "özet",
+      "ikon",
+      "patchSürümü",
+      "yetenekYeterlilikleri",
+      "ilhamHedefleri",
+      "hikâyeyeÖzgü",
+      "gereklilikler",
+      "avantaj",
+      "dezavantaj",
     ],
   });
   sayaç[durum] += 1;
@@ -364,9 +376,7 @@ for (const geçmiş of geçmişler) {
 
 // #region Rapor
 
-const yazılanlar = geçmişler.filter(
-  (g) => (geçmişinHedefleri.get(g.kimlik) ?? []).length > 0,
-);
+const yazılanlar = geçmişler.filter((g) => (geçmişinHedefleri.get(g.kimlik) ?? []).length > 0);
 const seçilebilir = yazılanlar.filter((g) => !HİKÂYE_KATMANLARI.has(g.katman)).length;
 
 console.log(`Geçmiş: ${özet(sayaç)}`);
@@ -431,5 +441,8 @@ if (kesilmişler.length > 0) {
   console.log(`\nOyuna girmediği için atlanan geçmiş: ${kesilmişler.length}`);
   console.log(`  ${kesilmişler.join(", ")}`);
 }
+
+const çeviriRaporu = çeviriRaporuMetni(çeviri.rapor());
+if (çeviriRaporu) console.log(çeviriRaporu);
 
 // #endregion

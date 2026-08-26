@@ -13,9 +13,7 @@ const t = çeviriAl(dil);
 
 const başarılar = await getCollection("başarılar");
 
-const sıralıBaşarılar = başarılar.sort(
-  (a, b) => parseInt(b.data.tarih) - parseInt(a.data.tarih),
-);
+const sıralıBaşarılar = başarılar.sort((a, b) => parseInt(b.data.tarih) - parseInt(a.data.tarih));
 
 const türikonu: Record<string, string> = {
   ödül: "ti-trophy",
@@ -36,11 +34,7 @@ const türetiketi: Record<string, string> = {
 };
 ---
 
-<TemelDüzen
-  başlık={t.başarılar.başlık}
-  dil={dil}
-  açıklama={t.ogAçıklamalar.başarılar}
->
+<TemelDüzen başlık={t.başarılar.başlık} dil={dil} açıklama={t.ogAçıklamalar.başarılar}>
   <h1>{t.başarılar.başlık}</h1>
 
   <div class="zaman-cizelgesi">

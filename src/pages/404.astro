@@ -53,16 +53,12 @@ const en = çeviriAl("en");
     const butonMetin = document.getElementById("hata-buton-metin");
     const buton = document.getElementById("hata-buton") as HTMLAnchorElement;
     if (başlık) başlık.textContent = sayfaVeri?.dataset[`${dil}Baslik`] ?? "";
-    if (açıklama)
-      açıklama.textContent = sayfaVeri?.dataset[`${dil}Aciklama`] ?? "";
-    if (butonMetin)
-      butonMetin.textContent = sayfaVeri?.dataset[`${dil}Buton`] ?? "";
+    if (açıklama) açıklama.textContent = sayfaVeri?.dataset[`${dil}Aciklama`] ?? "";
+    if (butonMetin) butonMetin.textContent = sayfaVeri?.dataset[`${dil}Buton`] ?? "";
     if (buton) buton.href = dil === "tr" ? "/tr/" : "/en/";
   }
 
   const kaydedilmiş = localStorage.getItem("dil") as "tr" | "en" | null;
-  const tarayıcıDili: "tr" | "en" = navigator.language?.startsWith("tr")
-    ? "tr"
-    : "en";
+  const tarayıcıDili: "tr" | "en" = navigator.language?.startsWith("tr") ? "tr" : "en";
   dilUygula(kaydedilmiş ?? tarayıcıDili);
 </script>

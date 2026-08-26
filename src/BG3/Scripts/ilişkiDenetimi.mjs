@@ -74,9 +74,7 @@ for (const yol of jsonDosyaları(İÇERİK_KÖKÜ)) {
     }
 
     if (!kimlikler.has(bağ.kimlik)) {
-      hatalar.push(
-        `${yol}: "${bağ.tür}" türünde "${bağ.kimlik}" adlı kayıt yok`,
-      );
+      hatalar.push(`${yol}: "${bağ.tür}" türünde "${bağ.kimlik}" adlı kayıt yok`);
     }
   }
 }

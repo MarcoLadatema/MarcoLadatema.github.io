@@ -20,9 +20,7 @@ interface RehberKaydı {
   altYol: Record<Dil, string>;
 }
 
-const rehberler: RehberKaydı[] = [
-  { kimlik: "bg3", altYol: { tr: "bg3", en: "bg3" } },
-];
+const rehberler: RehberKaydı[] = [{ kimlik: "bg3", altYol: { tr: "bg3", en: "bg3" } }];
 
 /** Rehberin ana sayfasının altındaki sabit sayfalar. */
 const lisansSlugu: Record<Dil, string> = { tr: "lisans", en: "license" };

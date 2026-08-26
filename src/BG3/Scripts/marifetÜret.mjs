@@ -9,7 +9,13 @@ import {
   çeviriDeposu,
 } from "./oyunVerisi.mjs";
 import { tooltipÇözücüsü } from "./tooltipMetni.mjs";
-import { boşSayaç, boşYorumBlokları, kaydıBirleştir, özet } from "./birleştirici.mjs";
+import {
+  boşSayaç,
+  boşYorumBlokları,
+  kaydıBirleştir,
+  çeviriRaporuMetni,
+  özet,
+} from "./birleştirici.mjs";
 
 /**
  * Marifet kayıtlarını oyun verisinden üretir.
@@ -67,16 +73,12 @@ const marifetler = birleşikLsxKayıtları("Feats/Feats.lsx", "Feat", ({ kendiG�
  * bağlanır; `Feats.lsx` hiçbir metin tanıtıcısı taşımaz.
  */
 const açıklamalar = new Map(
-  birleşikLsxKayıtları(
-    "Feats/FeatDescriptions.lsx",
-    "FeatDescription",
-    ({ kendiGövdesi }) => ({
-      kimlik: öznitelik(kendiGövdesi, "UUID"),
-      marifet: öznitelik(kendiGövdesi, "FeatId"),
-      adTanıtıcısı: tanıtıcı(kendiGövdesi, "DisplayName"),
-      açıklamaTanıtıcısı: tanıtıcı(kendiGövdesi, "Description"),
-    }),
-  ).map((açıklama) => [açıklama.marifet, açıklama]),
+  birleşikLsxKayıtları("Feats/FeatDescriptions.lsx", "FeatDescription", ({ kendiGövdesi }) => ({
+    kimlik: öznitelik(kendiGövdesi, "UUID"),
+    marifet: öznitelik(kendiGövdesi, "FeatId"),
+    adTanıtıcısı: tanıtıcı(kendiGövdesi, "DisplayName"),
+    açıklamaTanıtıcısı: tanıtıcı(kendiGövdesi, "Description"),
+  })).map((açıklama) => [açıklama.marifet, açıklama]),
 );
 
 // #endregion
@@ -97,7 +99,10 @@ const açıklamalar = new Map(
  * — bu gözden kaçtığı için dört marifet yanlış işaretlenmişti.
  */
 function sabitKabiliyetPuanı(marifet) {
-  for (const pasifAdı of marifet.pasifler.split(";").map((p) => p.trim()).filter(Boolean)) {
+  for (const pasifAdı of marifet.pasifler
+    .split(";")
+    .map((p) => p.trim())
+    .filter(Boolean)) {
     const boosts = pasifTanımları.alan(pasifAdı, "Boosts") ?? "";
     if (/Ability\(\s*\w+\s*,\s*\d+/.test(boosts)) return true;
   }
@@ -169,9 +174,7 @@ const kayıtKimlikleri = new Map();
 function kimliğiKaydet(oyunKimliği, dosyaKimliği, oyunAdı) {
   for (const [varOlan, kimlik] of kayıtKimlikleri) {
     if (kimlik === dosyaKimliği && varOlan !== oyunKimliği) {
-      throw new Error(
-        `Kimlik çakışması: "${dosyaKimliği}" iki kayda birden düşüyor (${oyunAdı}).`,
-      );
+      throw new Error(`Kimlik çakışması: "${dosyaKimliği}" iki kayda birden düşüyor (${oyunAdı}).`);
     }
   }
   kayıtKimlikleri.set(oyunKimliği, dosyaKimliği);
@@ -221,7 +224,9 @@ function aileBağları(marifet) {
   }
 
   // Sıra kararlı olmazsa her çalıştırma anlamsız bir `git diff` üretir.
-  bağlar.sort((a, b) => a.bağ.localeCompare(b.bağ, "tr") || a.marifet.localeCompare(b.marifet, "tr"));
+  bağlar.sort(
+    (a, b) => a.bağ.localeCompare(b.bağ, "tr") || a.marifet.localeCompare(b.marifet, "tr"),
+  );
   return bağlar;
 }
 
@@ -236,28 +241,43 @@ function aileBağları(marifet) {
 const yetenekListeleri = new Map(
   birleşikLsxKayıtları("Lists/SkillLists.lsx", "SkillList", ({ gövde }) => ({
     kimlik: öznitelik(gövde, "UUID"),
-    öğeler: (öznitelik(gövde, "Skills") ?? "").split(",").map((x) => x.trim()).filter(Boolean),
+    öğeler: (öznitelik(gövde, "Skills") ?? "")
+      .split(",")
+      .map((x) => x.trim())
+      .filter(Boolean),
   })).map((l) => [l.kimlik, l.öğeler]),
 );
 
 const kabiliyetListeleri = new Map(
   birleşikLsxKayıtları("Lists/AbilityLists.lsx", "AbilityList", ({ gövde }) => ({
     kimlik: öznitelik(gövde, "UUID"),
-    öğeler: (öznitelik(gövde, "Abilities") ?? "").split(",").map((x) => x.trim()).filter(Boolean),
+    öğeler: (öznitelik(gövde, "Abilities") ?? "")
+      .split(",")
+      .map((x) => x.trim())
+      .filter(Boolean),
   })).map((l) => [l.kimlik, l.öğeler]),
 );
 
 const büyüListeleri = new Map(
   birleşikLsxKayıtları("Lists/SpellLists.lsx", "SpellList", ({ gövde }) => ({
     kimlik: öznitelik(gövde, "UUID"),
-    öğeler: (öznitelik(gövde, "Spells") ?? "").split(";").map((x) => x.trim()).filter(Boolean),
+    öğeler: (öznitelik(gövde, "Spells") ?? "")
+      .split(";")
+      .map((x) => x.trim())
+      .filter(Boolean),
   })).map((l) => [l.kimlik, l.öğeler]),
 );
 
 const büyüOkuyucuları = [
-  "Spell_Target.txt", "Spell_Projectile.txt", "Spell_ProjectileStrike.txt",
-  "Spell_Shout.txt", "Spell_Zone.txt", "Spell_Throw.txt",
-  "Spell_Teleportation.txt", "Spell_Rush.txt", "Spell_Wall.txt",
+  "Spell_Target.txt",
+  "Spell_Projectile.txt",
+  "Spell_ProjectileStrike.txt",
+  "Spell_Shout.txt",
+  "Spell_Zone.txt",
+  "Spell_Throw.txt",
+  "Spell_Teleportation.txt",
+  "Spell_Rush.txt",
+  "Spell_Wall.txt",
 ].map((dosya) => statKayıtları(dosya));
 
 function büyüAlanı(büyüAdı, alanAdı) {
@@ -270,12 +290,24 @@ function büyüAlanı(büyüAdı, alanAdı) {
 }
 
 const YETENEK_İNGİLİZCESİ = {
-  Acrobatics: "Acrobatics", AnimalHandling: "Animal Handling", Arcana: "Arcana",
-  Athletics: "Athletics", Deception: "Deception", History: "History",
-  Insight: "Insight", Intimidation: "Intimidation", Investigation: "Investigation",
-  Medicine: "Medicine", Nature: "Nature", Perception: "Perception",
-  Performance: "Performance", Persuasion: "Persuasion", Religion: "Religion",
-  SleightOfHand: "Sleight of Hand", Stealth: "Stealth", Survival: "Survival",
+  Acrobatics: "Acrobatics",
+  AnimalHandling: "Animal Handling",
+  Arcana: "Arcana",
+  Athletics: "Athletics",
+  Deception: "Deception",
+  History: "History",
+  Insight: "Insight",
+  Intimidation: "Intimidation",
+  Investigation: "Investigation",
+  Medicine: "Medicine",
+  Nature: "Nature",
+  Perception: "Perception",
+  Performance: "Performance",
+  Persuasion: "Persuasion",
+  Religion: "Religion",
+  SleightOfHand: "Sleight of Hand",
+  Stealth: "Stealth",
+  Survival: "Survival",
 };
 
 const çözülemeyenSeçenekler = new Set();
@@ -300,11 +332,31 @@ function bazbüyüListesiMi(listeKimliği) {
  * sınıf üreticisindeki `SEÇİM_KALIPLARI` ile aynı desen.
  */
 const SEÇİM_KALIPLARI = {
-  SelectSpells: { tr: "{adet} büyü seç", enTekil: "Choose {adet} spell", enÇoğul: "Choose {adet} spells" },
-  SelectSpellsBazbüyü: { tr: "{adet} bazbüyü seç", enTekil: "Choose {adet} cantrip", enÇoğul: "Choose {adet} cantrips" },
-  SelectPassives: { tr: "{adet} özellik seç", enTekil: "Choose {adet} feature", enÇoğul: "Choose {adet} features" },
-  SelectSkills: { tr: "{adet} yetenek seç", enTekil: "Choose {adet} skill", enÇoğul: "Choose {adet} skills" },
-  SelectAbilities: { tr: "{adet} kabiliyet artır", enTekil: "Increase {adet} ability", enÇoğul: "Increase {adet} abilities" },
+  SelectSpells: {
+    tr: "{adet} büyü seç",
+    enTekil: "Choose {adet} spell",
+    enÇoğul: "Choose {adet} spells",
+  },
+  SelectSpellsBazbüyü: {
+    tr: "{adet} bazbüyü seç",
+    enTekil: "Choose {adet} cantrip",
+    enÇoğul: "Choose {adet} cantrips",
+  },
+  SelectPassives: {
+    tr: "{adet} özellik seç",
+    enTekil: "Choose {adet} feature",
+    enÇoğul: "Choose {adet} features",
+  },
+  SelectSkills: {
+    tr: "{adet} yetenek seç",
+    enTekil: "Choose {adet} skill",
+    enÇoğul: "Choose {adet} skills",
+  },
+  SelectAbilities: {
+    tr: "{adet} kabiliyet artır",
+    enTekil: "Increase {adet} ability",
+    enÇoğul: "Increase {adet} abilities",
+  },
 };
 
 function seçenekAdları(yönerge, listeKimliği) {
@@ -421,7 +473,11 @@ function gereklilikMetni(marifet) {
   const kabiliyet = ham.match(/^FeatRequirementAbilityGreaterEqual\('(\w+)'\s*,\s*(\d+)\)$/);
   if (kabiliyet) {
     const ad = sözlükten(kabiliyet[1]);
-    if (ad) return { tr: `${ad.tr} ${kabiliyet[2]} veya üzeri`, en: `${ad.en} ${kabiliyet[2]} or higher` };
+    if (ad)
+      return {
+        tr: `${ad.tr} ${kabiliyet[2]} veya üzeri`,
+        en: `${ad.en} ${kabiliyet[2]} or higher`,
+      };
   }
 
   const yeterlilik = ham.match(/^FeatRequirementProficiency\('(\w+)'\)$/);
@@ -475,9 +531,19 @@ for (const marifet of marifetler) {
       ...boşYorumBlokları(),
     },
     alanSırası: [
-      "ad", "adresParçası", "özet", "ikon", "patchSürümü",
-      "gereklilikler", "kabiliyetPuanıVerir", "tekrarlanabilir",
-      "seçimler", "aile", "ilişkiler", "avantaj", "dezavantaj",
+      "ad",
+      "adresParçası",
+      "özet",
+      "ikon",
+      "patchSürümü",
+      "gereklilikler",
+      "kabiliyetPuanıVerir",
+      "tekrarlanabilir",
+      "seçimler",
+      "aile",
+      "ilişkiler",
+      "avantaj",
+      "dezavantaj",
     ],
   });
   sayaç[durum] += 1;
@@ -499,7 +565,6 @@ console.log(
 console.log(`  tekrarlanabilir: ${marifetler.filter((f) => f.tekrarlanabilir).length}`);
 const aileliler = marifetler.filter((f) => aileBağları(f).length > 0);
 console.log(`  aile bağı olan: ${aileliler.length}`);
-
 
 const gereklilikliler = marifetler.filter((f) => f.gereklilik);
 if (gereklilikliler.length > 0) {
@@ -532,5 +597,8 @@ if (çözülemeyenSeçenekler.size > 0) {
 
 const seçimliler = marifetler.filter((f) => seçimler(f).length > 0);
 console.log(`\nSeçim yaptıran marifet: ${seçimliler.length}`);
+
+const çeviriRaporu = çeviriRaporuMetni(çeviri.rapor());
+if (çeviriRaporu) console.log(çeviriRaporu);
 
 // #endregion

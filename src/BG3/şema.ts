@@ -38,14 +38,7 @@ const çokDilliListe = z
  */
 const patchSürümü = z.enum(["patch-8"]);
 
-const kabiliyet = z.enum([
-  "güç",
-  "çeviklik",
-  "dayanıklılık",
-  "zeka",
-  "bilgelik",
-  "karizma",
-]);
+const kabiliyet = z.enum(["güç", "çeviklik", "dayanıklılık", "zeka", "bilgelik", "karizma"]);
 
 /**
  * Oyunun "Skill" karşılığı **Yetenek**'tir, "Ability" karşılığı
@@ -78,14 +71,7 @@ const zırhTürü = z.enum(["hafif", "orta", "ağır", "kalkan"]);
 const boyut = z.enum(["küçük", "orta"]);
 const zorluk = z.enum(["gezgin", "dengeli", "taktik", "onur"]);
 
-const nadirlik = z.enum([
-  "sıradan",
-  "nadir-olmayan",
-  "nadir",
-  "çok-nadir",
-  "efsanevi",
-  "hikâye",
-]);
+const nadirlik = z.enum(["sıradan", "nadir-olmayan", "nadir", "çok-nadir", "efsanevi", "hikâye"]);
 
 const büyüOkulu = z.enum([
   "koruma",
@@ -98,12 +84,7 @@ const büyüOkulu = z.enum([
   "dönüşüm",
 ]);
 
-const kullanımSüresi = z.enum([
-  "eylem",
-  "bonus-eylem",
-  "tepki",
-  "uzun-hazırlık",
-]);
+const kullanımSüresi = z.enum(["eylem", "bonus-eylem", "tepki", "uzun-hazırlık"]);
 
 const bileşen = z.enum(["sözel", "hareket", "malzeme"]);
 
@@ -136,13 +117,7 @@ const hasarTürü = z.enum([
   "psişik",
 ]);
 
-const kazanımTürü = z.enum([
-  "özellik",
-  "büyü",
-  "yeterlilik",
-  "marifet",
-  "ekipman",
-]);
+const kazanımTürü = z.enum(["özellik", "büyü", "yeterlilik", "marifet", "ekipman"]);
 
 const ilişkiTürü = z.enum(["sinerji", "alternatif"]);
 
@@ -288,9 +263,7 @@ const seviyeKayıtları = koleksiyon(
       }),
     ),
     büyüYuvaları: z.array(z.number()).nullable(),
-    kaynaklar: z
-      .array(z.object({ ad: çokDilliMetin, toplam: z.number() }))
-      .nullable(),
+    kaynaklar: z.array(z.object({ ad: çokDilliMetin, toplam: z.number() })).nullable(),
   }),
 );
 
@@ -319,9 +292,7 @@ const marifetler = koleksiyon(
     kabiliyetPuanıVerir: z.boolean(),
     tekrarlanabilir: z.boolean(),
     /** Marifetin seçtirdikleri: hangi listeden kaç tane (karar 54). */
-    seçimler: z.array(
-      z.object({ ad: çokDilliMetin, seçenekler: z.array(çokDilliMetin) }),
-    ),
+    seçimler: z.array(z.object({ ad: çokDilliMetin, seçenekler: z.array(çokDilliMetin) })),
     /**
      * Marifetler arası **mekanik** bağ; betik üretir. Zırh zinciri oyunun
      * `Requirements` alanından, aynı marifetin sınıfa göre değişen biçimleri
@@ -457,9 +428,7 @@ const originKarakterler = koleksiyon(
     ırk: reference("ırklar"),
     başlangıçSınıfı: reference("sınıflar"),
     geçmiş: reference("geçmişler"),
-    benzersizÖzellik: z
-      .object({ ad: çokDilliMetin, açıklama: çokDilliMetin })
-      .nullable(),
+    benzersizÖzellik: z.object({ ad: çokDilliMetin, açıklama: çokDilliMetin }).nullable(),
     oynanabilir: z.boolean(),
   }),
 );

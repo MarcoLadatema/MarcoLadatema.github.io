@@ -15,9 +15,7 @@ interface Props {
 const { dil, t, diğerDilAdresi } = Astro.props;
 const sayfaYolu = decodeURIComponent(Astro.url.pathname);
 const normalleştirilmişYol =
-  sayfaYolu.endsWith("/") && sayfaYolu !== `/${dil}/`
-    ? sayfaYolu.slice(0, -1)
-    : sayfaYolu;
+  sayfaYolu.endsWith("/") && sayfaYolu !== `/${dil}/` ? sayfaYolu.slice(0, -1) : sayfaYolu;
 
 const bağlantılar = [
   { ad: t.gezinti.anaSayfa, yol: `/${dil}/` },
@@ -30,8 +28,7 @@ const bağlantılar = [
 ];
 
 const diğerDil = dil === "tr" ? "en" : "tr";
-const mevcutYol =
-  diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil));
+const mevcutYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil));
 ---
 
 <nav class="gezinti">
@@ -44,10 +41,7 @@ const mevcutYol =
     {
       bağlantılar.map((bağlantı) => (
         <li>
-          <a
-            href={bağlantı.yol}
-            class={normalleştirilmişYol === bağlantı.yol ? "aktif" : ""}
-          >
+          <a href={bağlantı.yol} class={normalleştirilmişYol === bağlantı.yol ? "aktif" : ""}>
             {bağlantı.ad}
           </a>
         </li>
@@ -74,11 +68,7 @@ const mevcutYol =
         <span>{t.ayarlar.açık}</span>
       </button>
 
-      <button
-        class="tema-seçenek"
-        data-tema="otomatik"
-        aria-label="Otomatik tema"
-      >
+      <button class="tema-seçenek" data-tema="otomatik" aria-label="Otomatik tema">
         <i class="ti ti-settings-automation" aria-hidden="true"></i>
         <span>{t.ayarlar.otomatik}</span>
       </button>
@@ -132,10 +122,7 @@ const mevcutYol =
     {
       bağlantılar.map((bağlantı) => (
         <li>
-          <a
-            href={bağlantı.yol}
-            class={normalleştirilmişYol === bağlantı.yol ? "aktif" : ""}
-          >
+          <a href={bağlantı.yol} class={normalleştirilmişYol === bağlantı.yol ? "aktif" : ""}>
             {bağlantı.ad}
           </a>
         </li>
@@ -172,10 +159,7 @@ const mevcutYol =
     // Menünün ve hamburgerin dışına tıklamak menüyü kapatır; ayarlar
     // panelindeki davranışın aynısıdır.
     document.addEventListener("click", (olay) => {
-      if (
-        !mobilMenü.contains(olay.target as Node) &&
-        !hamburger.contains(olay.target as Node)
-      ) {
+      if (!mobilMenü.contains(olay.target as Node) && !hamburger.contains(olay.target as Node)) {
         mobilMenüyüKapat();
       }
     });
@@ -225,15 +209,11 @@ const mevcutYol =
 
   function aktifSeçeneğiGüncelle(seçim: TemaSeçimi) {
     document.querySelectorAll(".tema-seçenek").forEach((btn) => {
-      btn.classList.toggle(
-        "aktif",
-        (btn as HTMLElement).dataset.tema === seçim,
-      );
+      btn.classList.toggle("aktif", (btn as HTMLElement).dataset.tema === seçim);
     });
   }
 
-  const kayıtlıTema =
-    (localStorage.getItem("tema") as TemaSeçimi) ?? "otomatik";
+  const kayıtlıTema = (localStorage.getItem("tema") as TemaSeçimi) ?? "otomatik";
   temayıUygula(kayıtlıTema);
   aktifSeçeneğiGüncelle(kayıtlıTema);
 
@@ -246,15 +226,12 @@ const mevcutYol =
     });
   });
 
-  window
-    .matchMedia("(prefers-color-scheme: dark)")
-    .addEventListener("change", () => {
-      const mevcutSeçim =
-        (localStorage.getItem("tema") as TemaSeçimi) ?? "otomatik";
-      if (mevcutSeçim === "otomatik") {
-        temayıUygula("otomatik");
-      }
-    });
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
+    const mevcutSeçim = (localStorage.getItem("tema") as TemaSeçimi) ?? "otomatik";
+    if (mevcutSeçim === "otomatik") {
+      temayıUygula("otomatik");
+    }
+  });
 
   // Ayarlar paneli sayfa geçişi sonrası
   if (ayarlarPaneli && localStorage.getItem("ayarlar-paneli-açık") === "true") {
@@ -265,9 +242,7 @@ const mevcutYol =
 
   document.querySelectorAll(".dil-seçenek").forEach((link) => {
     link.addEventListener("click", () => {
-      const seçilenDil = (link as HTMLAnchorElement).href.includes("/en/")
-        ? "en"
-        : "tr";
+      const seçilenDil = (link as HTMLAnchorElement).href.includes("/en/") ? "en" : "tr";
       localStorage.setItem("dil", seçilenDil);
       localStorage.setItem("ayarlar-paneli-açık", "true");
     });
@@ -296,10 +271,7 @@ const mevcutYol =
       document
         .querySelectorAll(".boyut-seçenek")
         .forEach((diğer) =>
-          diğer.classList.toggle(
-            "aktif",
-            (diğer as HTMLElement).dataset.boyut === seçilenBoyut,
-          ),
+          diğer.classList.toggle("aktif", (diğer as HTMLElement).dataset.boyut === seçilenBoyut),
         );
     });
   });

@@ -8,11 +8,17 @@ Astro tabanlı kişisel site ve oyun rehberleri. GitHub Pages üzerinden `marcol
 
 ## Komutlar
 
-| Komut | İş |
-| --- | --- |
-| `npm run dev` | Geliştirme sunucusu |
-| `npm run build` | Üretim derlemesi |
-| `npm run preview` | Derlenmiş çıktıyı önizle |
+| Komut                  | İş                       |
+| ---------------------- | ------------------------ |
+| `npm run dev`          | Geliştirme sunucusu      |
+| `npm run build`        | Üretim derlemesi         |
+| `npm run preview`      | Derlenmiş çıktıyı önizle |
+| `npm run format`       | Prettier ile biçimlendir |
+| `npm run format:check` | Biçim denetimi, yazmadan |
+
+**Biçimlendirme Prettier'a bırakılmıştır** — `printWidth: 100`, yapılandırma `.prettierrc.json`. Kod, stil ve markdown kapsanır. **`src/content/` kapsam dışıdır ve bu kasıtlıdır:** Prettier kısa dizileri tek satıra toplar (`"büyüYuvaları": [2]`), üreticiler ise `JSON.stringify` ile yazar ve toplamaz — ikisi de dokunursa 977 kayıt her üretici çalıştırmasında ileri geri değişir ve "üretim ikinci çalıştırmada hiçbir dosyaya dokunmuyor" güvencesi çöker. Tam liste `.prettierignore` içindedir.
+
+Denetim CI'a bağlı **değildir**; bozuk biçim yayını durdurmaz.
 
 **Push öncesi `npm run build` çalıştır.** Site tek bir derlemeden çıkar; rehberdeki bozuk bir içerik kaydı şema doğrulamasına takılırsa tüm sitenin yayını durur. Hatayı yerelde yakalamak, GitHub Actions'ta yakalamaktan ucuzdur.
 
@@ -53,14 +59,14 @@ Oyun rehberlerinde ekranda görünen **hiçbir terim uydurulmaz.** Oyunun resmî
 
 Bu kural üç kez çiğnendi ve üçünde de yanlış terim yayına girdi:
 
-| Uydurulan | Oyunun terimi |
-| --- | --- |
-| Yetenek (kabiliyet anlamında) | **Kabiliyet** |
-| Featler | **Marifetler** |
-| Beceri Yeterlilikleri | **Yetenek Yeterlilikleri** |
-| Karanlıkta Görüş | **Karagörü** |
-| Koşullar | **Gereklilikler** |
-| Karakter Oluşturma | **Karakter Yaratımı** |
+| Uydurulan                     | Oyunun terimi              |
+| ----------------------------- | -------------------------- |
+| Yetenek (kabiliyet anlamında) | **Kabiliyet**              |
+| Featler                       | **Marifetler**             |
+| Beceri Yeterlilikleri         | **Yetenek Yeterlilikleri** |
+| Karanlıkta Görüş              | **Karagörü**               |
+| Koşullar                      | **Gereklilikler**          |
+| Karakter Oluşturma            | **Karakter Yaratımı**      |
 
 Hepsinin oyunda karşılığı vardı; hiçbiri aranmamıştı.
 

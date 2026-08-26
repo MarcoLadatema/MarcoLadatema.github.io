@@ -1,12 +1,7 @@
 import { getCollection } from "astro:content";
 import type { Dil } from "./çeviriAraçları";
 
-export type BölümAnahtarı =
-  | "projeler"
-  | "başarılar"
-  | "blog"
-  | "sosyalMedya"
-  | "iletişim";
+export type BölümAnahtarı = "projeler" | "başarılar" | "blog" | "sosyalMedya" | "iletişim";
 
 /**
  * Bölümlerin dile göre adres parçaları. Sitedeki her yol buradan üretilir;
@@ -37,11 +32,7 @@ export function bölümYolu(dil: Dil, anahtar: BölümAnahtarı): string {
   return `/${dil}/${bölümSlugu(dil, anahtar)}`;
 }
 
-export function kayıtYolu(
-  dil: Dil,
-  anahtar: BölümAnahtarı,
-  kayıtSlugu: string,
-): string {
+export function kayıtYolu(dil: Dil, anahtar: BölümAnahtarı, kayıtSlugu: string): string {
   return `${bölümYolu(dil, anahtar)}/${kayıtSlugu}`;
 }
 
@@ -67,9 +58,7 @@ export function bölümÇöz(yol: string): ÇözülmüşYol | null {
   if (!diller.includes(dilParçası as Dil)) return null;
   const dil = dilParçası as Dil;
 
-  const anahtar = bölümAnahtarları().find(
-    (aday) => bölümSlugu(dil, aday) === bölümParçası,
-  );
+  const anahtar = bölümAnahtarları().find((aday) => bölümSlugu(dil, aday) === bölümParçası);
   if (!anahtar) return null;
 
   return { dil, anahtar, kayıtSlugu: kayıtParçası };
@@ -97,8 +86,7 @@ async function blogSluguÇevir(
 
   const anahtar = yazıAnahtarı(kaynakYazı.id, kaynakDil);
   const hedefYazı = yazılar.find(
-    (yazı) =>
-      yazı.data.dil === hedefDil && yazıAnahtarı(yazı.id, hedefDil) === anahtar,
+    (yazı) => yazı.data.dil === hedefDil && yazıAnahtarı(yazı.id, hedefDil) === anahtar,
   );
 
   return hedefYazı ? hedefYazı.data.slug : null;
@@ -108,10 +96,7 @@ async function blogSluguÇevir(
  * Verilen adresin hedef dildeki karşılığını üretir. Karşılığı bulunamayan
  * kayıtlarda o bölümün liste sayfasına, çözülemeyen adreslerde ana sayfaya düşer.
  */
-export async function diğerDilYolu(
-  yol: string,
-  hedefDil: Dil,
-): Promise<string> {
+export async function diğerDilYolu(yol: string, hedefDil: Dil): Promise<string> {
   const çözüm = bölümÇöz(yol);
   if (!çözüm) return `/${hedefDil}/`;
 
@@ -120,9 +105,7 @@ export async function diğerDilYolu(
 
   if (anahtar === "blog") {
     const hedefSlug = await blogSluguÇevir(kayıtSlugu, dil, hedefDil);
-    return hedefSlug
-      ? kayıtYolu(hedefDil, anahtar, hedefSlug)
-      : bölümYolu(hedefDil, anahtar);
+    return hedefSlug ? kayıtYolu(hedefDil, anahtar, hedefSlug) : bölümYolu(hedefDil, anahtar);
   }
 
   // Proje adları iki dilde de aynı ürün adıdır; slug dile göre ayrışmaz.

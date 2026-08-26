@@ -23,23 +23,23 @@ Bunun yerine **dikey dilim** yaklaşımı uygulanır: önce tek bir içerik tür
 
 ## Faz genel görünümü
 
-| Faz | Ad                          | Bağımlılık | Çıktı                                        |
-| --- | --------------------------- | ---------- | -------------------------------------------- |
-| 0   | Kuruluş ✅                   | —          | Website içinde ayrılabilir rehber iskeleti   |
-| 1   | Veri Şeması ✅               | 0          | Doğrulanmış şema tanımları                   |
-| 2   | Veri Çıkarma Altyapısı ✅    | 1          | Ham oyun verisinden JSON üreten hat          |
-| 3   | Dikey Dilim — Sınıflar ✅    | 2          | Uçtan uca çalışan sınıf bölümü               |
-| 4   | Irklar, Geçmişler, Marifetler ✅ | 3      | Karakter yaratımı verisi tamam               |
-| 5   | Büyü Veritabanı             | 3          | 216 büyü kaydının doğrulanması ve yorumu      |
-| 6   | Eşya Veritabanı             | 3          | Build'e etki eden eşyalar                    |
-| 7   | Güçlendirmeler ve Origin    | 6          | Kalıcı güçlendirmeler, karaktere özel içerik |
-| 8   | Yorum Katmanı               | 4, 5, 6, 7 | Multiclass rehberi ve build önerileri        |
-| 9   | Görseller ve Arayüz         | 3          | İkonlar, filtre, arama                       |
-| 10  | Yayın                       | Tümü       | Topluluğa açık rehber                        |
+| Faz | Ad                               | Bağımlılık | Çıktı                                        |
+| --- | -------------------------------- | ---------- | -------------------------------------------- |
+| 0   | Kuruluş ✅                       | —          | Website içinde ayrılabilir rehber iskeleti   |
+| 1   | Veri Şeması ✅                   | 0          | Doğrulanmış şema tanımları                   |
+| 2   | Veri Çıkarma Altyapısı ✅        | 1          | Ham oyun verisinden JSON üreten hat          |
+| 3   | Dikey Dilim — Sınıflar ✅        | 2          | Uçtan uca çalışan sınıf bölümü               |
+| 4   | Irklar, Geçmişler, Marifetler ✅ | 3          | Karakter yaratımı verisi tamam               |
+| 5   | Büyü Veritabanı                  | 3          | 216 büyü kaydının doğrulanması ve yorumu     |
+| 6   | Eşya Veritabanı                  | 3          | Build'e etki eden eşyalar                    |
+| 7   | Güçlendirmeler ve Origin         | 6          | Kalıcı güçlendirmeler, karaktere özel içerik |
+| 8   | Yorum Katmanı                    | 4, 5, 6, 7 | Multiclass rehberi ve build önerileri        |
+| 9   | Görseller ve Arayüz              | 3          | İkonlar, filtre, arama                       |
+| 10  | Yayın                            | Tümü       | Topluluğa açık rehber                        |
 
 ---
 
-## Faz 0 — Kuruluş — **tamamlandı (20 Ağustos 2026)**
+## Faz 0 — Kuruluş ✅ **kapandı (20 Ağustos 2026)**
 
 **Amaç:** Mevcut Website projesinin içinde, boş ama yayınlanan ve **ayrılabilirlik kuralına uyan** bir rehber iskeleti kurmak. Deploy hattı, i18n yapılandırması ve temel düzen zaten çalışıyor; bu faz onların üzerine rehberin kendi ayrık alanını açar.
 
@@ -84,7 +84,7 @@ Bunun yerine **dikey dilim** yaklaşımı uygulanır: önce tek bir içerik tür
 
 ---
 
-## Faz 1 — Veri Şeması — **tamamlandı (22 Ağustos 2026)**
+## Faz 1 — Veri Şeması ✅ **kapandı (22 Ağustos 2026)**
 
 **Amaç:** Tüm içerik türlerinin alan listelerini tasarlamak ve Zod şemalarına dökmek. Bu, projenin en kritik fazıdır — yanlış şema, sonraki her fazı zehirler.
 
@@ -102,11 +102,11 @@ Bunun yerine **dikey dilim** yaklaşımı uygulanır: önce tek bir içerik tür
 
 ### Kapanış denetimi — 22 Ağustos 2026
 
-| Koşul | Kanıt |
-| --- | --- |
+| Koşul                                             | Kanıt                                                                                                                                    |
+| ------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
 | `content.config.ts` tüm koleksiyonları tanımlıyor | Tek `import` satırı + `...rehberKoleksiyonları` yayılımı; `src/BG3/şema.ts` 13 koleksiyon dışa aktarıyor (12 tür + rehber tanıtım kaydı) |
-| Her tür için en az üç örnek kayıt şemayı geçiyor | 12 klasörde toplam 38 kayıt; `npm run build` 34 sayfa, sıfır hata, sıfır uyarı |
-| Ölçüt belgesi yazılmış | `Decisions/VeriŞeması.md` — dört maddelik sınama ve iki sınır noktası |
+| Her tür için en az üç örnek kayıt şemayı geçiyor  | 12 klasörde toplam 38 kayıt; `npm run build` 34 sayfa, sıfır hata, sıfır uyarı                                                           |
+| Ölçüt belgesi yazılmış                            | `Decisions/VeriŞeması.md` — dört maddelik sınama ve iki sınır noktası                                                                    |
 
 Faz 1 çıkış koşullu `TODO:` / `FIXME:` etiketi kalmadı. `.refine()` ve ilişki denetimi kasten bozularak sınandı; ikisi de doğru hatayı verip derlemeyi durdurdu.
 
@@ -141,7 +141,7 @@ Faz 1 çıkış koşullu `TODO:` / `FIXME:` etiketi kalmadı. `.refine()` ve ili
 
 ---
 
-## Faz 2 — Veri Çıkarma Altyapısı — **tamamlandı (22 Ağustos 2026)**
+## Faz 2 — Veri Çıkarma Altyapısı ✅ **kapandı (22 Ağustos 2026)**
 
 **Amaç:** Oyun dosyalarından JSON üreten, tekrar çalıştırılabilir bir hat kurmak.
 
@@ -185,12 +185,12 @@ Faz 1 çıkış koşullu `TODO:` / `FIXME:` etiketi kalmadı. `.refine()` ve ili
 
 **Üretici betikleri yazıldı.** Dört dosya, `src/BG3/Scripts/` altında:
 
-| Dosya | İşi |
-| --- | --- |
-| `oyunVerisiÇıkar.mjs` | Oyunu Steam kaydından bulur, `.pak`'lardan seçmeli çıkarır, `.loca`'yı XML'e çevirir |
-| `oyunVerisi.mjs` | Ortak okuma katmanı: `.lsx` düğümleri, `.loca` sözlüğü, `using` zincirini çözen stats okuyucusu |
-| `birleştirici.mjs` | Karar 28a — alan sahipliğiyle birleştirme ve kararlı alan sırası |
-| `sınıfÜret.mjs` | Sınıf ailesini üretir |
+| Dosya                 | İşi                                                                                             |
+| --------------------- | ----------------------------------------------------------------------------------------------- |
+| `oyunVerisiÇıkar.mjs` | Oyunu Steam kaydından bulur, `.pak`'lardan seçmeli çıkarır, `.loca`'yı XML'e çevirir            |
+| `oyunVerisi.mjs`      | Ortak okuma katmanı: `.lsx` düğümleri, `.loca` sözlüğü, `using` zincirini çözen stats okuyucusu |
+| `birleştirici.mjs`    | Karar 28a — alan sahipliğiyle birleştirme ve kararlı alan sırası                                |
+| `sınıfÜret.mjs`       | Sınıf ailesini üretir                                                                           |
 
 **Üretim sonucu:** 12 sınıf, 46 alt sınıf, 493 seviye kaydı, 188 kazanım. `npm run build` 34 sayfa, içerik hatası yok; `ilişkiDenetimi.mjs` geçiyor.
 
@@ -210,13 +210,13 @@ Kapsam kararı: ad çakışmasında kimliğe okul eklenir (karar 30). Seviyesi o
 
 ### Kapanış denetimi — 22 Ağustos 2026
 
-| Koşul | Kanıt |
-| --- | --- |
-| Betik şemayı geçen JSON üretiyor | Klasörler silinip sıfırdan üretildi: 763 kayıt. `npm run build` → `[ERROR]` satırı 0, 34 sayfa |
-| İki dilli | 763 kaydın tüm `{tr,en}` alanları tarandı; **tek taraflı dolu alan yok**. İki dilde de boş 464 alan insana aittir |
-| Doğrulanabilir | `ilişkiDenetimi.mjs` geçiyor; üreticiler eksik çeviriyi, çözülemeyen ifadeyi ve bağlanamayan listeyi raporluyor |
-| Yeniden çalıştırma bozmuyor | İkinci çalıştırmada 763/763 "değişmedi" |
-| Elle yazılan alanlar korunuyor | İki negatif sınama: `barbar.json`'da `hitZarı` `d4` yapıldı, `ateş-topu.json`'da `seviye`/`okul`/`konsantrasyon` bozuldu. Hepsi düzeltildi, elle yazılan alanlar korundu, diğer kayıtlara dokunulmadı |
+| Koşul                            | Kanıt                                                                                                                                                                                                 |
+| -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Betik şemayı geçen JSON üretiyor | Klasörler silinip sıfırdan üretildi: 763 kayıt. `npm run build` → `[ERROR]` satırı 0, 34 sayfa                                                                                                        |
+| İki dilli                        | 763 kaydın tüm `{tr,en}` alanları tarandı; **tek taraflı dolu alan yok**. İki dilde de boş 464 alan insana aittir                                                                                     |
+| Doğrulanabilir                   | `ilişkiDenetimi.mjs` geçiyor; üreticiler eksik çeviriyi, çözülemeyen ifadeyi ve bağlanamayan listeyi raporluyor                                                                                       |
+| Yeniden çalıştırma bozmuyor      | İkinci çalıştırmada 763/763 "değişmedi"                                                                                                                                                               |
+| Elle yazılan alanlar korunuyor   | İki negatif sınama: `barbar.json`'da `hitZarı` `d4` yapıldı, `ateş-topu.json`'da `seviye`/`okul`/`konsantrasyon` bozuldu. Hepsi düzeltildi, elle yazılan alanlar korundu, diğer kayıtlara dokunulmadı |
 
 Faz 2 çıkış koşullu `TODO:` / `FIXME:` etiketi kalmadı.
 
@@ -251,13 +251,13 @@ Faz 2 çıkış koşullu `TODO:` / `FIXME:` etiketi kalmadı.
 
 Faz 1'den devralınan borçlar karar 28d'nin kapsam daraltması yüzünden bu fazda tümüyle çözülmedi. Sahipsiz kalmasınlar diye türlerine göre dağıtıldı:
 
-| Borç | Gittiği faz |
-| --- | --- |
-| Irk, geçmiş ve feat fixture'larının Türkçe metinleri; ırkların yetenek bonusu ve geçmişlerin yeterlilikleri varsayımları | Faz 4 |
-| Eşya fixture'ları; uyum (attunement), silah eylemleri ve hasar alanı biçimi varsayımları | Faz 6 |
-| Origin karakterlerin ırk/sınıf/geçmiş eşleşmeleri; güçlendirme fixture'ları; başarım fixture'ları ve **başarım metinlerinin kaynağı kararı (karar 27)**; onur modu farkları ve zorluk adları | Faz 7 |
-| Build önerisi fixture'ları | Faz 8 |
-| `Selectors` çözümlemesi ve `büyüOkulu` / `hasarTürü` gösterim metinlerinin oyunun terimlerine hizalanması | Faz 5 |
+| Borç                                                                                                                                                                                         | Gittiği faz |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| Irk, geçmiş ve feat fixture'larının Türkçe metinleri; ırkların yetenek bonusu ve geçmişlerin yeterlilikleri varsayımları                                                                     | Faz 4       |
+| Eşya fixture'ları; uyum (attunement), silah eylemleri ve hasar alanı biçimi varsayımları                                                                                                     | Faz 6       |
+| Origin karakterlerin ırk/sınıf/geçmiş eşleşmeleri; güçlendirme fixture'ları; başarım fixture'ları ve **başarım metinlerinin kaynağı kararı (karar 27)**; onur modu farkları ve zorluk adları | Faz 7       |
+| Build önerisi fixture'ları                                                                                                                                                                   | Faz 8       |
+| `Selectors` çözümlemesi ve `büyüOkulu` / `hasarTürü` gösterim metinlerinin oyunun terimlerine hizalanması                                                                                    | Faz 5       |
 
 Bu türlerin fazları geldiğinde aynı hat tekrarlanır; `sınıfÜret.mjs` ve `büyüÜret.mjs` desen olarak kullanılır.
 
@@ -269,7 +269,7 @@ Bu türlerin fazları geldiğinde aynı hat tekrarlanır; `sınıfÜret.mjs` ve 
 
 ---
 
-## Faz 3 — Dikey Dilim: Sınıflar — **tamamlandı (23 Ağustos 2026)**
+## Faz 3 — Dikey Dilim: Sınıflar ✅ **kapandı (23 Ağustos 2026)**
 
 **Amaç:** Tek bir içerik türünü uçtan uca bitirerek deseni kanıtlamak.
 
@@ -310,7 +310,7 @@ Hatanın türü kayda değer: **eksik veri derlemeyi kırmadı, şemayı geçti,
 
 **İki dilli yönlendirme gerçek veriyle sınandı.** `/tr/…/sınıflar/sihirbaz/yabani-büyü` ↔ `/en/…/classes/sorcerer/wild-magic` geçişi ve `hreflang` etiketleri doğru. Çakışan iki "Yabani Büyü" ayrı adreslerde ayrı içerik veriyor.
 
-**Boş seviyeler dolduruldu.** Tabloda kazanımsız görünen seviye 71'den 36'ya indi; kalanların 12'si alt sınıf seçim seviyesidir ve tabloda ayrı satır olarak işaretlenir. `Selectors` yönergeleri sayı düzeyinde çözüldü — "4 bazbüyü seç", "2 büyü seç". Bazbüyü ayrımı liste adına değil listedeki büyülerin kendi `Level` alanına bakılarak yapılır. Büyü adlarının listelenmesi ve büyü sayfalarına bağlanması hâlâ Faz 5'tedir.
+**Boş seviyeler dolduruldu.** Tabloda kazanımsız görünen seviye 71'den 36'ya indi; kalanların 12'si alt sınıf seçim seviyesidir ve tabloda ayrı satır olarak işaretlenir. `Selectors` yönergeleri sayı düzeyinde çözüldü — "4 bazbüyü seç", "2 büyü seç". Bazbüyü ayrımı liste adına değil listedeki büyülerin kendi `Level` alanına bakılarak yapılır. Büyü adlarının listelenmesi ve büyü sayfalarına bağlanması o tarihte Faz 5'e bırakıldı; **adlar Faz 4'te listelendi** (315 kazanım seçenek listesi taşıyor) ve Faz 5'e kalan yalnızca o adları büyü sayfalarına bağlamaktır.
 
 **Warlock büyü yapmıyor sanılıyordu.** Sayfalara bakılırken Sehhar'ın künyesinde "Büyü yapmaz" yazdığı görüldü. İki sebep vardı: pakt yuvaları `SpellSlot` değil **`WarlockSpellSlot`** adını kullanıyor, ve `ActionResourceOverride` değeri artırmıyor **atıyor** — pakt yuvaları birikmez, en yüksek seviyeye taşınır. İkisi de modellendi; Sehhar artık Karizma büyücüsü ve tablosu doğru.
 
@@ -336,15 +336,15 @@ Hatanın türü kayda değer: **eksik veri derlemeyi kırmadı, şemayı geçti,
 
 Denetim **derlenmiş çıktı üzerinde** yapıldı; bu fazda dev sunucusunun derlemeden ayrışabildiği görüldüğü için dev sunucusu kanıt sayılmadı.
 
-| Koşul | Kanıt |
-| --- | --- |
-| Sayfalar iki dilde var | `dist` altında her dilde 12 sınıf + 58 alt sınıf sayfası |
-| Tam ilerleme okunuyor | 140 sayfanın tamamında tablo **tam 12 satır**; eksik satırlı tablo yok |
-| İki dilde ayrı içerik | Barbar/Barbarian, Sehhar/Warlock, Keşiş/Monk ayrı; her sayfada 2 `hreflang` |
-| Sayfa gövdesi dolu | `<h1>` olmayan sayfa yok; künye 6–7 satır |
-| Derleme temiz | `[ERROR]` satırı 0, 176 sayfa |
-| Atıflar sağlam | `ilişkiDenetimi.mjs` geçiyor |
-| Üretim kararlı | İki üretici de ikinci çalıştırmada 859 kaydın hiçbirine dokunmuyor |
+| Koşul                  | Kanıt                                                                       |
+| ---------------------- | --------------------------------------------------------------------------- |
+| Sayfalar iki dilde var | `dist` altında her dilde 12 sınıf + 58 alt sınıf sayfası                    |
+| Tam ilerleme okunuyor  | 140 sayfanın tamamında tablo **tam 12 satır**; eksik satırlı tablo yok      |
+| İki dilde ayrı içerik  | Barbar/Barbarian, Sehhar/Warlock, Keşiş/Monk ayrı; her sayfada 2 `hreflang` |
+| Sayfa gövdesi dolu     | `<h1>` olmayan sayfa yok; künye 6–7 satır                                   |
+| Derleme temiz          | `[ERROR]` satırı 0, 176 sayfa                                               |
+| Atıflar sağlam         | `ilişkiDenetimi.mjs` geçiyor                                                |
+| Üretim kararlı         | İki üretici de ikinci çalıştırmada 859 kaydın hiçbirine dokunmuyor          |
 
 Faz 3 çıkış koşullu `TODO:` / `FIXME:` etiketi kalmadı.
 
@@ -361,14 +361,14 @@ Faz 3 çıkış koşullu `TODO:` / `FIXME:` etiketi kalmadı.
 
 Bu fazın en önemli çıktısı sayfalar değil, sayfaların ortaya çıkardığı veri hatalarıdır. **Altısı da otomatik denetimden geçiyordu:** derleme başarılı, şema doğrulaması temiz, ilişki denetimi geçiyor. Hepsi ancak oyunu bilen birinin sayfaya bakmasıyla görüldü.
 
-| Hata | Nasıl görüldü |
-| --- | --- |
-| `GustavX` katmanı hiç okunmamış — 12 alt sınıf eksik | Sehhar'ın alt sınıf listesinde Kem Silahşör yoktu |
-| Stats katman birleştirmesi değiştiriyordu, genişletmiyordu — 12 büyü elendi | Katman eklenince büyü sayısı artacağına düştü |
-| `oyunVerisiÇıkar.mjs` hiç çalışmamış (mutlak yol) | Katman eklerken betik ilk kez çalıştırıldı |
-| Warlock büyü yapmıyor sanılıyordu (`WarlockSpellSlot`, `ActionResourceOverride`) | Sehhar künyesinde "Büyü yapmaz" yazıyordu |
-| Terminoloji ters — oyun "Yetenek" derken Skill'i kastediyor | Künyedeki "Yetenek" başlığı sorgulandı |
-| Astro bileşen adı ASCII başlamalı — etiket düz metin basılıyordu | Tablo sayfada `<İlerlemeTablosu … />` diye göründü |
+| Hata                                                                             | Nasıl görüldü                                      |
+| -------------------------------------------------------------------------------- | -------------------------------------------------- |
+| `GustavX` katmanı hiç okunmamış — 12 alt sınıf eksik                             | Sehhar'ın alt sınıf listesinde Kem Silahşör yoktu  |
+| Stats katman birleştirmesi değiştiriyordu, genişletmiyordu — 12 büyü elendi      | Katman eklenince büyü sayısı artacağına düştü      |
+| `oyunVerisiÇıkar.mjs` hiç çalışmamış (mutlak yol)                                | Katman eklerken betik ilk kez çalıştırıldı         |
+| Warlock büyü yapmıyor sanılıyordu (`WarlockSpellSlot`, `ActionResourceOverride`) | Sehhar künyesinde "Büyü yapmaz" yazıyordu          |
+| Terminoloji ters — oyun "Yetenek" derken Skill'i kastediyor                      | Künyedeki "Yetenek" başlığı sorgulandı             |
+| Astro bileşen adı ASCII başlamalı — etiket düz metin basılıyordu                 | Tablo sayfada `<İlerlemeTablosu … />` diye göründü |
 
 **Alınan ders yol haritasına yazılıyor:** veri fazlarında "üretici çalıştı, derleme geçti" yeterli kanıt değildir. Kalan tür fazlarında (4–7) her tür için sayfalara bakılarak gözden geçirme adımı zorunludur.
 
@@ -378,14 +378,21 @@ Bu fazın en önemli çıktısı sayfalar değil, sayfaların ortaya çıkardı�
 - **Alt sınıfa kendi sayfasını vermemek.** En az sayfayı verirdi ama Faz 1 şeması alt sınıfı sayfalı tür olarak tasarlamıştı ve 58 alt sınıf tek sayfaya yığılırdı.
 - **Açılır kutuyla alt sınıf seçici.** Tek ekranda toplardı ama istemci JavaScript'i gerektirir ve alt sınıfların paylaşılabilir adresi olmazdı.
 - **`Hidden` bayrağını kazanım süzgeci yapmak.** Oyun `RageUnlock`'u da gizli işaretliyor; barbarın 1. seviyesinden Hiddet düşerdi.
-- **Şemadaki enum adlarını oyunun terimlerine çevirmek** (`yetenek` → `kabiliyet`). Gerekçesi güçlü ama 12 sınıf kaydını, üreticiyi ve bileşenleri etkiler; açık konu olarak `VeriŞeması.md`'ye yazıldı.
+- ~~**Şemadaki enum adlarını oyunun terimlerine çevirmek**~~ (`yetenek` → `kabiliyet`). Gerekçesi güçlü ama 12 sınıf kaydını, üreticiyi ve bileşenleri etkiler; açık konu olarak `VeriŞeması.md`'ye yazıldı. **Ret Faz 4'te bozuldu (karar 36)** — iş yapıldı; artık `kabiliyet` Ability'yi, `yetenek` Skill'i karşılıyor. Reddin gerekçesi maliyetti, doğruluk değildi; Faz 4 zaten aynı kayıtlara dokunduğu için maliyet düştü.
 - **Bileşen adını takma adla kullanmak** (`import SeviyeTablosu from "./İlerlemeTablosu.astro"`). Dosya adı en doğru kelimeyi korurdu ama "dosya adı bileşen adıyla aynıdır" kuralını delerdi.
 
 ### Sonraki fazlara taşınan
 
-- **58 alt sınıfın avantaj/dezavantaj yorumları boş.** Sınıflarınki yazıldı ve gözden geçirildi; alt sınıflar Faz 8'in yorum katmanına bırakıldı.
-- **Çevirisiz tanıtıcı sayacı yanıltıcı.** Sonradan elenen kayıtlar için yapılan aramaları da sayıyor. Faz 4'te yalnızca yazılan kayıtları sayacak biçimde düzeltilir.
-- **Sınıf kaynakları tabloda gösterilmiyor.** Hiddet, Ki puanı, Mistik Atış, Üstünlük Zarı gibi kaynaklar `ActionResource` ile veriliyor ama tablo yalnızca büyü yuvasını gösteriyor. Faz 9'un arayüz olgunlaştırma işine bırakıldı.
+Üç madde devredildi. Akıbetleri 25 Ağustos 2026'da, Faz 4 kapandıktan sonra tek tek doğrulandı.
+
+- **58 alt sınıfın avantaj/dezavantaj yorumları boş.** Sınıflarınki yazıldı ve gözden geçirildi; alt sınıflar Faz 8'in yorum katmanına bırakıldı. **Hâlâ açık** — 58 kaydın 58'i boş. Faz 8 yalnızca Faz 4'ün 92 kaydını sayıyordu; alt sınıflar o listeye işlendi ve fazın gerçek yükü 150 kayda çıktı.
+- **Çevirisiz tanıtıcı sayacı yanıltıcı.** Sonradan elenen kayıtlar için yapılan aramaları da sayıyor. Çıkış koşulu Faz 4'tü ve **Faz 4 bu işi yapmadan kapandı; madde hiçbir faza devrolmadan sahipsiz kaldı.** Kapanışın ardından düzeltildi: `metin()` işarete tanıtıcıyı yazıyor, `kaydıBirleştir` işareti kayıt dosyaya yazılırken topluyor ve siliyor. Tek yazma hunisi orası olduğu için altı üretici de kapsanır. Rapor `birleştirici.mjs`'in `çeviriRaporuMetni()` işlevine taşındı ve **üç sayıyı ayrı basıyor:** yazılan kayıtlara giren (bugün 0), yalnızca aranan (27), hiçbir dilde bulunamayan (0).
+
+  Aynı düzeltmede ikinci bir sessizlik kapandı: raporu **yalnızca `sınıfÜret` ve `büyüÜret` basıyordu.** Diğer dördünde Türkçesi olmayan bir tanıtıcı bir kayda girse hiçbir yerde görünmezdi. Artık altısı da aynı raporu veriyor.
+
+  **Ders:** çıkış koşulu bir faz olan madde, o faz kapanırken tek tek gözden geçirilmezse buharlaşır; kapanış denetimi devralınan maddeleri de kapsamalıdır.
+
+- **Sınıf kaynakları tabloda gösterilmiyor.** Hiddet, Ki puanı, Mistik Atış, Üstünlük Zarı gibi kaynaklar `ActionResource` ile veriliyor ama tablo yalnızca büyü yuvasını gösteriyor. Faz 9'a bırakılmıştı; **Faz 4'te yapıldı.** Seviye kayıtları `kaynaklar` alanı kazandı ve tablo, kaynak taşıyan sınıflarda koşullu bir sütun basıyor.
 
 ---
 
@@ -399,16 +406,16 @@ Bu fazın en önemli çıktısı sayfalar değil, sayfaların ortaya çıkardı�
 
 Koşul, bg3.wiki'nin karakter yaratımı adım listesine karşı tek tek sınandı:
 
-| Yaratım adımı | Karşılığı |
-| --- | --- |
-| Irk (11 kök + 28 alt ırk) | 40 kayıt |
-| Sınıf (12) ve alt sınıf (58) | Faz 3'te üretildi, bu fazda doğrulandı |
-| Geçmiş (11) | 12 kayıt (11 seçilebilir + Avlanan) |
-| **Kabiliyet puanı dağıtımı** | Kabiliyet Puanları sayfası (karar 55) |
-| **Tanrı seçimi** (Ruhban, 1. seviye) | 24 tanrı kaydı (karar 55) |
-| Yetenek seçimi | Sınıf sayfalarında seçenekleriyle (karar 47) |
-| Origin seçimi | Faz 7'ye tanımlı |
-| Görünüm | Kozmetik, kapsam dışı |
+| Yaratım adımı                        | Karşılığı                                    |
+| ------------------------------------ | -------------------------------------------- |
+| Irk (11 kök + 28 alt ırk)            | 40 kayıt                                     |
+| Sınıf (12) ve alt sınıf (58)         | Faz 3'te üretildi, bu fazda doğrulandı       |
+| Geçmiş (11)                          | 12 kayıt (11 seçilebilir + Avlanan)          |
+| **Kabiliyet puanı dağıtımı**         | Kabiliyet Puanları sayfası (karar 55)        |
+| **Tanrı seçimi** (Ruhban, 1. seviye) | 24 tanrı kaydı (karar 55)                    |
+| Yetenek seçimi                       | Sınıf sayfalarında seçenekleriyle (karar 47) |
+| Origin seçimi                        | Faz 7'ye tanımlı                             |
+| Görünüm                              | Kozmetik, kapsam dışı                        |
 
 Son iki adım denetimin kendisinde bulundu: kabiliyet dağıtımı ile tanrı seçimi yaratım ekranındaydı ve rehberde karşılıkları yoktu. Faz onlar eklenmeden kapatılmadı.
 
@@ -426,12 +433,12 @@ Bunlar denendi ya da önerildi ve gerekçeleriyle bırakıldı; yeniden tartış
 
 ### Yapılanlar (23 Ağustos 2026)
 
-| İş | Sonuç |
-| --- | --- |
-| `ırkÜret.mjs` | **41 kayıt** — 11 kök, 28 alt ırk, 2 hikâyeye özgü |
-| `geçmişÜret.mjs` | **22 kayıt** — 11 seçilebilir, 11 Origin'e özgü, **542 ilham hedefi** |
-| `marifetÜret.mjs` | **41 kayıt** |
-| Sayfalar | 176 → **390** |
+| İş                 | Sonuç                                                                  |
+| ------------------ | ---------------------------------------------------------------------- |
+| `ırkÜret.mjs`      | **41 kayıt** — 11 kök, 28 alt ırk, 2 hikâyeye özgü                     |
+| `geçmişÜret.mjs`   | **22 kayıt** — 11 seçilebilir, 11 Origin'e özgü, **542 ilham hedefi**  |
+| `marifetÜret.mjs`  | **41 kayıt**                                                           |
+| Sayfalar           | 176 → **390**                                                          |
 | Faz 1 fixture'ları | 7 dosya silindi; `elf` ve `insan` silinip üreticiye yeniden yazdırıldı |
 
 Alınan kararlar: **32** (Gustav katmanları), **33** (hikâyeye özgü kayıtlar), **34** (ırk adres zinciri), **35** (feat koşulları insana ait). Ayrıntı `Decisions/ProjeKararları.md`.
@@ -454,15 +461,15 @@ Sayfalara bakmadan bulunamayacak üç şey çıktı ve üçü de otomatik deneti
 
 Sayfalar açıldıktan sonra yapılan gözden geçirme, **karar 6'nın uygulanmadığını** ortaya çıkardı. Yedi arayüz terimi elle uydurulmuştu ve hepsinin oyunda karşılığı vardı:
 
-| Uydurulan | Oyunun terimi |
-| --- | --- |
-| Featler | **Marifetler** |
-| Beceri Yeterlilikleri | **Yetenek Yeterlilikleri** |
-| Karanlıkta Görüş | **Karagörü** |
-| Irk Özellikleri | **Özellikler** |
-| Koşullar | **Gereklilikler** |
-| Karakter Oluşturma | **Karakter Yaratımı** |
-| Orta Zırh / Kalkan | **Orta Zırhlar / Kalkanlar** |
+| Uydurulan             | Oyunun terimi                |
+| --------------------- | ---------------------------- |
+| Featler               | **Marifetler**               |
+| Beceri Yeterlilikleri | **Yetenek Yeterlilikleri**   |
+| Karanlıkta Görüş      | **Karagörü**                 |
+| Irk Özellikleri       | **Özellikler**               |
+| Koşullar              | **Gereklilikler**            |
+| Karakter Oluşturma    | **Karakter Yaratımı**        |
+| Orta Zırh / Kalkan    | **Orta Zırhlar / Kalkanlar** |
 
 Şema enum'ları da izledi: `beceri` → `yetenek`, `yetenek` → `kabiliyet`, `yetenek-puanı` → `marifet`, `feat` → `marifet`.
 
@@ -478,12 +485,12 @@ Aynı gözden geçirmede üç işlevsel hata daha düzeltildi:
 
 Veri bulguları yukarıda; bunlar **çalışma biçiminden** doğan hatalardır ve ayrı tutulur çünkü önlemleri de farklıdır.
 
-| Hata | Ne oldu | Önlem |
-| --- | --- | --- |
-| **Zincirleme yeniden adlandırma ters sırada** | `beceri → yetenek` ve `yetenek → kabiliyet` bu sırayla uygulandı; ikinci adım birincinin ürettiği adları da yakaladı ve iki enum aynı adı aldı. Depo derlenmez hâle geldi. | Zincir **kuyruktan başa** uygulanır. Yer tutucu çözüm değildir — `§yetenek` içindeki `yetenek` hâlâ eşleşir. `VeriŞeması.md` terminoloji bölümüne yazıldı. |
-| **Toplu metin değiştirmenin kapsam taşması** | `feat → marifet` kaydırması içerik klasörü adını (`Feats` → `Marifets`) ve **oyunun kendi dosya yollarını** (`Feats/Feats.lsx`) da değiştirdi. Sıralamayla ilgisi yok; sorun dokunulmaması gereken bölgelerde çalıştırmaktı. | Birden fazla dosyayı tek seferde değiştiren betik yazılmaz; düzenleme araçlarıyla dosya dosya ilerlenir. Onarım da öyle yapıldı. |
-| **Doğrulama çıktısının süzülmesi** | `npm run build 2>&1 \| grep … \| tail -3` kullanıldı; hata satırı listenin başındaydı ve kesildi, yalnızca "Complete" satırları göründü. Derleme başarısızken üç kez "temiz" bildirildi. | Sonuç **çıkış kodundan** okunur. `HatKullanımı.md`'ye yazıldı. |
-| **Denetim betiğinin sessiz yanlış sonucu** | Hasar türü denetimi "0 bulgu" dedi; betikteki bir kaçış hatası yüzünden hiçbir metni taramamıştı. Gerçek sayı 3 çelişki + 17 boş alandı. | Bir denetim **sıfır bulgu** raporluyorsa önce betiğin gerçekten çalıştığı doğrulanır — taranan kayıt sayısı da basılır. |
+| Hata                                          | Ne oldu                                                                                                                                                                                                                      | Önlem                                                                                                                                                      |
+| --------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Zincirleme yeniden adlandırma ters sırada** | `beceri → yetenek` ve `yetenek → kabiliyet` bu sırayla uygulandı; ikinci adım birincinin ürettiği adları da yakaladı ve iki enum aynı adı aldı. Depo derlenmez hâle geldi.                                                   | Zincir **kuyruktan başa** uygulanır. Yer tutucu çözüm değildir — `§yetenek` içindeki `yetenek` hâlâ eşleşir. `VeriŞeması.md` terminoloji bölümüne yazıldı. |
+| **Toplu metin değiştirmenin kapsam taşması**  | `feat → marifet` kaydırması içerik klasörü adını (`Feats` → `Marifets`) ve **oyunun kendi dosya yollarını** (`Feats/Feats.lsx`) da değiştirdi. Sıralamayla ilgisi yok; sorun dokunulmaması gereken bölgelerde çalıştırmaktı. | Birden fazla dosyayı tek seferde değiştiren betik yazılmaz; düzenleme araçlarıyla dosya dosya ilerlenir. Onarım da öyle yapıldı.                           |
+| **Doğrulama çıktısının süzülmesi**            | `npm run build 2>&1 \| grep … \| tail -3` kullanıldı; hata satırı listenin başındaydı ve kesildi, yalnızca "Complete" satırları göründü. Derleme başarısızken üç kez "temiz" bildirildi.                                     | Sonuç **çıkış kodundan** okunur. `HatKullanımı.md`'ye yazıldı.                                                                                             |
+| **Denetim betiğinin sessiz yanlış sonucu**    | Hasar türü denetimi "0 bulgu" dedi; betikteki bir kaçış hatası yüzünden hiçbir metni taramamıştı. Gerçek sayı 3 çelişki + 17 boş alandı.                                                                                     | Bir denetim **sıfır bulgu** raporluyorsa önce betiğin gerçekten çalıştığı doğrulanır — taranan kayıt sayısı da basılır.                                    |
 
 Dördü de aynı kökten geliyor: **sonucu kanıtlamadan doğru varsaymak.** Üçü kullanıcı tarafından, biri betik tarafından yakalandı.
 
@@ -493,12 +500,12 @@ Yukarıdaki ilk iki hata "onarıldı" diye kapatılmıştı. Kapatılmamıştı.
 
 İzi sürülünce kapsam çıktı:
 
-| Bulgu | Sayı |
-| --- | --- |
-| Oyunun kendi cümlesi bizim kaydımızda bozulmuş | **9 kayıt** |
-| `sınıfÜret.mjs`'de yanlış etiket kalıbı (`SelectSkills` → "kabiliyet seç") | 2 kalıp, **19 etiket** |
-| Elle yazılmış yorumda karışan terim | 4 metin |
-| Yeniden adlandırmadan kalan öksüz alan | 1 (`kabiliyetYeterlilikleri`) |
+| Bulgu                                                                      | Sayı                          |
+| -------------------------------------------------------------------------- | ----------------------------- |
+| Oyunun kendi cümlesi bizim kaydımızda bozulmuş                             | **9 kayıt**                   |
+| `sınıfÜret.mjs`'de yanlış etiket kalıbı (`SelectSkills` → "kabiliyet seç") | 2 kalıp, **19 etiket**        |
+| Elle yazılmış yorumda karışan terim                                        | 4 metin                       |
+| Yeniden adlandırmadan kalan öksüz alan                                     | 1 (`kabiliyetYeterlilikleri`) |
 
 Kalıbın kendi dosyasında çelişki görünüyordu: Türkçesi "kabiliyet seç" derken İngilizcesi "Choose {adet} skill" diyordu. Kimse bakmamıştı.
 
@@ -526,12 +533,12 @@ Rehberdeki İngilizce metinler kullanılarak sınıflar, ırklar, geçmişler ve
 
 **Bulunan hatalar ve kapatılma biçimleri:**
 
-| Bulgu | Karar |
-| --- | --- |
-| Cüce soyu Küçük gösteriliyordu; oyunda Orta | 44 |
-| On "Origin geçmişi" oyuna hiç girmemişti | 43 |
-| Altın Cüce, Orman Elfi, Orman Yarı-Elfi, Yarı-Ork özellik kaybediyordu | 45 |
-| 177 sınıf seviyesi toplam 442 kazanımını göstermiyordu | 46 |
+| Bulgu                                                                  | Karar |
+| ---------------------------------------------------------------------- | ----- |
+| Cüce soyu Küçük gösteriliyordu; oyunda Orta                            | 44    |
+| On "Origin geçmişi" oyuna hiç girmemişti                               | 43    |
+| Altın Cüce, Orman Elfi, Orman Yarı-Elfi, Yarı-Ork özellik kaybediyordu | 45    |
+| 177 sınıf seviyesi toplam 442 kazanımını göstermiyordu                 | 46    |
 
 **Ders:** ilk iki gözden geçirme veriyi kendi içinde tutarlı buldu; bu tur onu **dışarıdan** sınadı ve en büyük iki eksiği o buldu. Üretici raporları ikisini de söylüyordu — "tanınmayan seçim yönergesi: AddSpells" satırı aylardır çıktının içindeydi. **Üretici raporunun her satırı okunmalıdır; "bilinen gürültü" diye geçilen satır bir eksiklik bildirimidir.**
 
@@ -539,16 +546,16 @@ Karşılaştırma yapılan kaynaklar `Decisions/VeriŞeması.md` içinde listeli
 
 ### Dördüncü gözden geçirme: kapsam denetimi
 
-Kullanıcının sorusu doğrudandı: *"defalarca kez yanıldık… şu anda da eksik bilgi veriyor muyuz?"* Cevap evetti ve bu kez tahminle değil **sayarak** bulundu.
+Kullanıcının sorusu doğrudandı: _"defalarca kez yanıldık… şu anda da eksik bilgi veriyor muyuz?"_ Cevap evetti ve bu kez tahminle değil **sayarak** bulundu.
 
 Kapsam dört katmanda sayıldı — paket, mod katmanı, dosya, yönerge. Yordamın tamamı `Decisions/VeriŞeması.md` içindedir ve her veri fazında tekrarlanmalıdır.
 
-| Katman | Sonuç |
-| --- | --- |
-| Paket (48 adet) | Temiz — açılmayan tek paket `Patch8_HotFix9.pak`, içinde veri yok |
-| Mod katmanı | Temiz — hedef veriyi taşıyan tüm katmanlar okunuyor |
-| Dosya | **Kayıp vardı** — 73 dosya adının 22'si okunuyordu; bir klasör hiç çıkarılmıyordu |
-| Yönerge | **Kayıp vardı** — dört yönerge işlenmiyor, üçü listesini açmıyordu |
+| Katman          | Sonuç                                                                             |
+| --------------- | --------------------------------------------------------------------------------- |
+| Paket (48 adet) | Temiz — açılmayan tek paket `Patch8_HotFix9.pak`, içinde veri yok                 |
+| Mod katmanı     | Temiz — hedef veriyi taşıyan tüm katmanlar okunuyor                               |
+| Dosya           | **Kayıp vardı** — 73 dosya adının 22'si okunuyordu; bir klasör hiç çıkarılmıyordu |
+| Yönerge         | **Kayıp vardı** — dört yönerge işlenmiyor, üçü listesini açmıyordu                |
 
 Kapatılanlar: kararlar **47** (seçim listeleri), **48** (kaynak ilerlemesi), **49** (kalan iki yönerge), **50** (tooltip ifadeleri). Bunlarla birlikte sınıf ve ırk tablolarındaki **her** yönerge işleniyor; üreticinin "tanınmayan seçim yönergesi" satırı artık hiç basılmıyor ve 216 büyünün hiçbirinde çözülmemiş yer tutucu kalmadı.
 
@@ -558,18 +565,18 @@ Bu 12 pasif de kapatıldı: çözücü toplama, çarpma, bölme ve `max()` taş�
 
 Kullanıcı dört somut soru sordu ve dördü de gerçek bir kusura işaret etti. Üçü veriyi yanlış gösteriyordu, biri gösterim koduydu.
 
-| Soru | Bulgu | Karar |
-| --- | --- | --- |
-| "Sinsi Saldırı Yükü" diye bir kaynak var mı? | Var ama oyun onu **gizliyor**; 87 kaynağın 59'u iç sayaç | 51 |
-| Çabuk Ayaklar'ın açıklaması neden boş? | `[3]` yer tutucusu dolmuyordu; indeksleme kuralı çözüldü | 45 (genişletildi) |
-| Alt sınıf seçimleri neden görünmüyor? | Veri vardı; **alt sınıf sütunu** `seçenekler` bloğunu render etmiyordu | — |
-| Irklar özelliklerini seviye seviye vermiyor mu? | Veriyor; üretici `Level` alanını hiç okumuyordu | 52 |
+| Soru                                            | Bulgu                                                                  | Karar             |
+| ----------------------------------------------- | ---------------------------------------------------------------------- | ----------------- |
+| "Sinsi Saldırı Yükü" diye bir kaynak var mı?    | Var ama oyun onu **gizliyor**; 87 kaynağın 59'u iç sayaç               | 51                |
+| Çabuk Ayaklar'ın açıklaması neden boş?          | `[3]` yer tutucusu dolmuyordu; indeksleme kuralı çözüldü               | 45 (genişletildi) |
+| Alt sınıf seçimleri neden görünmüyor?           | Veri vardı; **alt sınıf sütunu** `seçenekler` bloğunu render etmiyordu | —                 |
+| Irklar özelliklerini seviye seviye vermiyor mu? | Veriyor; üretici `Level` alanını hiç okumuyordu                        | 52                |
 
 ### Altıncı gözden geçirme: "seviye" neyin seviyesi?
 
-Kullanıcı ilham hedeflerindeki "seviye" başlıklarını sorguladı: *"oyunda ilham hedeflerinin seviyeleri ile ilgili bir şey görmemiştim."* Görmemişti çünkü **öyle bir kavram yok** — alan tecrübe tablosundaki satır numarasıydı (karar 53).
+Kullanıcı ilham hedeflerindeki "seviye" başlıklarını sorguladı: _"oyunda ilham hedeflerinin seviyeleri ile ilgili bir şey görmemiştim."_ Görmemişti çünkü **öyle bir kavram yok** — alan tecrübe tablosundaki satır numarasıydı (karar 53).
 
-Ardından dört hedefin Act'ı belirlenemedi diye işaretlenince şunu söyledi: *"bu hedeflerin mutlaka Act'leri belli olmalı, prosedürel olmayan hikâyeli bir oyunda her şey mutlaka bir yerde kayıtlıdır."*
+Ardından dört hedefin Act'ı belirlenemedi diye işaretlenince şunu söyledi: _"bu hedeflerin mutlaka Act'leri belli olmalı, prosedürel olmayan hikâyeli bir oyunda her şey mutlaka bir yerde kayıtlıdır."_
 
 **Haklıydı ve aramayı sürdürmek doğru sonucu verdi** — ama beklenenden farklı bir sonuç. Hedefler `DB_GLO_Backgrounds_Goal` yüklemiyle bir **ada** kaydediliyor ve adın öneki Act'ı veriyor. İlk desenim kayıtların dördüncü argümanlı biçimini kaçırdığı için 9 hedefi "kayıtsız" sanmıştı; desen düzeltilince sayı 4'e indi ve orada durdu.
 
@@ -579,9 +586,9 @@ O dördünün kaydı gerçekten yok — çünkü **oyunda tetiklenmiyorlar.** bg
 
 ### Yedinci gözden geçirme: tek sinyale güvenmek
 
-Kullanıcı Avlanan geçmişinde üç hedefin "Giriş" bölümünde görünmesini sorguladı: *"bu ilham hedefleri giriş bölümünde tamamlanabilecek gibi durmuyorlar."*
+Kullanıcı Avlanan geçmişinde üç hedefin "Giriş" bölümünde görünmesini sorguladı: _"bu ilham hedefleri giriş bölümünde tamamlanabilecek gibi durmuyorlar."_
 
-Durmuyorlardı. Kapsamı **yalnızca kayıt adının önekinden** okuyordum ve o üç hedefin adı `Act0_HauntedOne_…` diye başlıyordu. Ama kayıtları `GLO_Backgrounds.txt`'in *global* bölümündeydi ve tetikleyicileri `HauntedOne_RoundKillTracking` — bir savaş sayacı. `Act0` adda kalmış bir artıktı.
+Durmuyorlardı. Kapsamı **yalnızca kayıt adının önekinden** okuyordum ve o üç hedefin adı `Act0_HauntedOne_…` diye başlıyordu. Ama kayıtları `GLO_Backgrounds.txt`'in _global_ bölümündeydi ve tetikleyicileri `HauntedOne_RoundKillTracking` — bir savaş sayacı. `Act0` adda kalmış bir artıktı.
 
 İki sinyali karşılaştırınca tablo çıktı: 538 kaydın 526'sında ad ve dosya aynı şeyi söylüyor, 12'sinde ayrışıyorlar ve **ayrışma iki farklı türde** — üçünde dosya doğru, dokuzunda ad doğru (yama dosyaları). Kural üç adıma çıktı (karar 53).
 
@@ -597,11 +604,11 @@ Aynı ders bu fazda üçüncü kez çıktı: `SHORT` etiketi (karar 44), `Reward
 
 Sınıf, ırk ve geçmiş bölümlerine uygulanan denetim marifetlere de uygulandı. Üç eksik çıktı, üçü de veride hazır duruyordu:
 
-| Bulgu | Kapsam |
-| --- | --- |
-| `Requirements` alanı hiç okunmuyordu | 5 marifet — karar 35 çürüdü |
-| `Selectors` alanı hiç okunmuyordu | 19 marifet; "seçtiğin dört silah" yazıyordu ama hangi dört olduğu yoktu |
-| `nasılAlınır` 41 kaydın 41'inde boş ve hiç gösterilmiyordu | Alan kaldırıldı; kural liste sayfasına taşındı |
+| Bulgu                                                      | Kapsam                                                                  |
+| ---------------------------------------------------------- | ----------------------------------------------------------------------- |
+| `Requirements` alanı hiç okunmuyordu                       | 5 marifet — karar 35 çürüdü                                             |
+| `Selectors` alanı hiç okunmuyordu                          | 19 marifet; "seçtiğin dört silah" yazıyordu ama hangi dört olduğu yoktu |
+| `nasılAlınır` 41 kaydın 41'inde boş ve hiç gösterilmiyordu | Alan kaldırıldı; kural liste sayfasına taşındı                          |
 
 Ayrıca liste sayfası "sınıfların çoğu 4., 8. ve 12. seviyede" diyerek Dövüşçü'nün 6. ve Düzenbaz'ın 10. seviyesini gizliyordu; düzeltildi.
 
@@ -617,7 +624,7 @@ Ayrıca liste sayfası "sınıfların çoğu 4., 8. ve 12. seviyede" diyerek Dö
 
   Denetimde açık bırakılan üç madde kanıtla kapandı:
   - **Ejderdoğan boyutu:** bg3.wiki Dragonborn sayfası "Size: Medium" diyor; "orta" varsayımı doğruymuş.
-  - **Özelliksiz ırklar:** 4'ten 3'e indi (Altın Cüce düzeldi). Kalan üçü beklenen — bg3.wiki iki Drow alt ırkı için *"No additional mechanical features"* diyor, Ejderdoğan kökünün özellikleri renk alt ırklarında.
+  - **Özelliksiz ırklar:** 4'ten 3'e indi (Altın Cüce düzeldi). Kalan üçü beklenen — bg3.wiki iki Drow alt ırkı için _"No additional mechanical features"_ diyor, Ejderdoğan kökünün özellikleri renk alt ırklarında.
   - **Origin geçmişlerinin hedefleri:** konu düştü; o 10 geçmiş kesilmiş içerikti ve üretimden çıkarıldı (karar 43).
 
   **Faz 7'ye devredilen tek not:** Vampir (Astarion) kaydının tek özelliği miras aldığı bazbüyü seçimi; ısırık ve ölümsüz dirençleri görünmüyor. Hikâyeye özgü olduğu için yaratım koşulunun dışındadır.
@@ -639,7 +646,7 @@ Ayrıca liste sayfası "sınıfların çoğu 4., 8. ve 12. seviyede" diyerek Dö
 - Büyü kayıtlarının çıkarılması
 - Seviye, okul, hasar türü, konsantrasyon, ritüel filtreleri
 - Sınıf ilerleme tablolarından büyü sayfalarına bağlantı kurulması
-- **Faz 2'den devralınan:** İlerleme kayıtlarındaki `Selectors` çözümlemesi. 574 seviye kaydının 212'si boştur çünkü kazanımların bir kısmı pasif olarak değil `SelectSpells(<büyüListesiUUID>, adet, seviye)` biçiminde verilir; çözmek büyü listelerini gerektirir.
+- **Faz 2'den devralınan — kapandı.** İlerleme kayıtlarındaki `Selectors` çözümlemesi: 574 seviye kaydının 212'si boş görünüyordu çünkü kazanımların bir kısmı pasif olarak değil `SelectSpells(<büyüListesiUUID>, adet, seviye)` biçiminde verilir. Faz 3 sayıyı, Faz 4 adları çözdü; boş kayıt **53'e** indi. Faz 5'e kalan tek iş, çözülen adları büyü sayfalarına bağlamaktır — yukarıdaki üçüncü madde.
 - **Faz 4'te bulunan — `hasarTürü` miras zincirinden kirleniyor.** Üretici `DamageType` alanını `using` zinciriyle yukarı yürüyerek buluyor. Bir kayıt üst kaydından türetilip hasar türünü yalnızca kendi `DescriptionParams` alanında değiştiriyorsa, üretici üst kaydın türünü yazıyor. Gölge Bıçağı `using "Shout_FlameBlade"` yüzünden **psişik** yerine **ateş** gösteriyor. Ölçülen kapsam: üretilen 216 büyünün 3'ünde alan metinle çelişiyor (Gölge Bıçağı kesin hata; Buz Fırtınası hem soğuk hem ezici verdiği için şema sınırı; Böcek Sürüsü doğrulanmalı), 17'sinde alan boş olduğu hâlde metinde hasar türü geçiyor — bunların bir kısmı doğru boştur (direnç büyüleri), bir kısmı gerçek eksiktir. Çözüm yönü: kayıt kendi `DescriptionParams`/`TooltipDamageList` alanında bir tür adlandırıyorsa miras yerine o kullanılır. `hasarTürü` tek değer tuttuğu için çift hasarlı büyüler ayrıca ele alınmalıdır.
 - **Faz 3'ten devralınan:** BG3'te büyü parşömenlerini **her sınıf kullanabilir** — masaüstü kuralından ayrılan bir nokta. Rehber bunu hiçbir yerde söylemiyor ve büyü kayıtlarındaki `sınıflar` alanı "yalnızca bu sınıflar kullanabilir" izlenimi veriyor. Açıklama büyü sayfalarıyla birlikte yazılır.
 - **Faz 2'den devralınan:** `büyüOkulu` enum'unun gösterim metinleri oyunun resmî terimleriyle değiştirilir — sekiz okulun altısı tutmuyor (oyun "Oluşturma" derken şema `yıkım` diyor). Enum değerleri iç kimliktir, değişmez; değişen çeviri dosyalarıdır.
@@ -692,7 +699,10 @@ Ayrıca liste sayfası "sınıfların çoğu 4., 8. ve 12. seviyede" diyerek Dö
 
 **İşler:** Multiclass rehberi (sınıf kombinasyonları, seçim sırası, tuzaklar), hazır build önerileri (seviye seviye kurulum).
 
-**Faz 4'ten devralınan iş:** 92 kaydın `avantaj`/`dezavantaj` yorumları (40 ırk, 11 geçmiş, 41 marifet). Faz 4'te yazılmadı çünkü altındaki veri hâlâ oturuyordu; yanlış veriye dayanan yorum, yorumun kendisini de yanlış yapar. Marifet gereklilikleri bu listedeydi ama veriden çözüldü (karar 54).
+**Devralınan yorum işi — 150 kayıt.** İki fazdan geliyor:
+
+- **Faz 3'ten, 58 kayıt:** alt sınıfların `avantaj`/`dezavantaj` yorumları. 12 sınıfınki Faz 3'te yazıldı ve gözden geçirildi; alt sınıflar bu faza bırakıldı.
+- **Faz 4'ten, 92 kayıt:** 40 ırk, 11 geçmiş, 41 marifet. Faz 4'te yazılmadı çünkü altındaki veri hâlâ oturuyordu; yanlış veriye dayanan yorum, yorumun kendisini de yanlış yapar. Marifet gereklilikleri bu listedeydi ama veriden çözüldü (karar 54).
 
 **Faz 2'den devralınan borç:** Build önerisi fixture'ları Faz 1'de elle yazıldı ve atıfları üretilen kayıtların yeni kimliklerine güncellendi; içerikleri gerçek build önerileri değildir ve bu fazda yeniden yazılır.
 

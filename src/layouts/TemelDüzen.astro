@@ -23,10 +23,7 @@ interface Props {
 }
 
 const { başlık, dil, açıklama, ogGörsel, diğerDilAdresi } = Astro.props;
-const ogGörselUrl = new URL(
-  ogGörsel ?? "/assets/og-varsayılan.png",
-  Astro.site,
-).toString();
+const ogGörselUrl = new URL(ogGörsel ?? "/assets/og-varsayılan.png", Astro.site).toString();
 const sayfaUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const ogBaşlık =
   başlık === "Ana Sayfa" || başlık === "Home"
@@ -45,8 +42,7 @@ function dizinBiçimine(yol: string): string {
 }
 
 const diğerDil: Dil = dil === "tr" ? "en" : "tr";
-const diğerYol =
-  diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil));
+const diğerYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil));
 
 const türkçeYol = dizinBiçimine(dil === "tr" ? sayfaYolu : diğerYol);
 const ingilizceYol = dizinBiçimine(dil === "en" ? sayfaYolu : diğerYol);
@@ -81,19 +77,10 @@ const ingilizceYol = dizinBiçimine(dil === "en" ? sayfaYolu : diğerYol);
 
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     <link rel="canonical" href={sayfaUrl} />
-    <link
-      rel="alternate"
-      hreflang="tr"
-      href={new URL(türkçeYol, Astro.site).toString()}
-    />
-    <link
-      rel="alternate"
-      hreflang="en"
-      href={new URL(ingilizceYol, Astro.site).toString()}
-    />
+    <link rel="alternate" hreflang="tr" href={new URL(türkçeYol, Astro.site).toString()} />
+    <link rel="alternate" hreflang="en" href={new URL(ingilizceYol, Astro.site).toString()} />
 
     <TemaBaşlatıcı />
-
   </head>
   <body>
     <YükleniyorAnimasyon />

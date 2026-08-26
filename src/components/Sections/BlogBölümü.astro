@@ -26,10 +26,7 @@ const tarihDili = dil === "tr" ? "tr-TR" : "en-US";
   <div class="blog-listesi">
     {
       yazılar.map((yazı) => (
-        <a
-          href={kayıtYolu(dil, "blog", yazı.data.slug)}
-          class="blog-karti"
-        >
+        <a href={kayıtYolu(dil, "blog", yazı.data.slug)} class="blog-karti">
           <div class="blog-karti-tarih">
             {yazı.data.tarih.toLocaleDateString(tarihDili, {
               year: "numeric",

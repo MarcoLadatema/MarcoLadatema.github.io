@@ -74,9 +74,7 @@ function rolü(veri: (typeof sınıflar)[number]["data"], kabiliyet: string): st
         <thead>
           <tr>
             <th scope="col">{r.sınıflar.başlık}</th>
-            {KABİLİYET_SIRASI.map((kabiliyet) => (
-              <th scope="col">{r.kabiliyetler[kabiliyet]}</th>
-            ))}
+            {KABİLİYET_SIRASI.map((kabiliyet) => <th scope="col">{r.kabiliyetler[kabiliyet]}</th>)}
           </tr>
         </thead>
         <tbody>
@@ -99,9 +97,7 @@ function rolü(veri: (typeof sınıflar)[number]["data"], kabiliyet: string): st
                       <span class="ilerleme-boş">{r.ilerleme.boş}</span>
                     ) : (
                       <>
-                        <span class="kabiliyet-değer">
-                          {sınıf.data.önerilenDağıtım[kabiliyet]}
-                        </span>
+                        <span class="kabiliyet-değer">{sınıf.data.önerilenDağıtım[kabiliyet]}</span>
                         {rolü(sınıf.data, kabiliyet) !== "" && (
                           <span class="kabiliyet-rol">{rolü(sınıf.data, kabiliyet)}</span>
                         )}

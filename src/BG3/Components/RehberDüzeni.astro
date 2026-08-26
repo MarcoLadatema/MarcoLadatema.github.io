@@ -34,9 +34,5 @@ const diğerDil: Dil = dil === "tr" ? "en" : "tr";
   diğerDilAdresi={rehberKonumYolu(diğerDil, konum)}
 >
   <slot />
-  {
-    konum.tür !== "liste" && (
-      <LisansBildirimi dil={dil} konum={konum} slot="altBilgiEki" />
-    )
-  }
+  {konum.tür !== "liste" && <LisansBildirimi dil={dil} konum={konum} slot="altBilgiEki" />}
 </TemelDüzen>

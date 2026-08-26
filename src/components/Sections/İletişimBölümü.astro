@@ -40,11 +40,7 @@ const bağlamSeçenekleri = [
 const gruplar = [t.iletişim.projeler, t.iletişim.başarılar, t.iletişim.blog];
 ---
 
-<TemelDüzen
-  başlık={t.iletişim.başlık}
-  dil={dil}
-  açıklama={t.ogAçıklamalar.iletişim}
->
+<TemelDüzen başlık={t.iletişim.başlık} dil={dil} açıklama={t.ogAçıklamalar.iletişim}>
   <h1>{t.iletişim.başlık}</h1>
 
   <div class="iletisim-duzen">
@@ -57,11 +53,7 @@ const gruplar = [t.iletişim.projeler, t.iletişim.başarılar, t.iletişim.blog
       </div>
     </div>
 
-    <form
-      class="iletisim-form"
-      action="https://formspree.io/f/mqejlbwe"
-      method="POST"
-    >
+    <form class="iletisim-form" action="https://formspree.io/f/mqejlbwe" method="POST">
       <div class="form-iki-sutun">
         <div class="form-alan">
           <label class="form-etiket" for="ad">{t.iletişim.ad}</label>
@@ -69,25 +61,13 @@ const gruplar = [t.iletişim.projeler, t.iletişim.başarılar, t.iletişim.blog
         </div>
         <div class="form-alan">
           <label class="form-etiket" for="soyad">{t.iletişim.soyad}</label>
-          <input
-            class="form-girdi"
-            type="text"
-            id="soyad"
-            name="soyad"
-            required
-          />
+          <input class="form-girdi" type="text" id="soyad" name="soyad" required />
         </div>
       </div>
 
       <div class="form-alan">
         <label class="form-etiket" for="eposta">{t.iletişim.eposta}</label>
-        <input
-          class="form-girdi"
-          type="email"
-          id="eposta"
-          name="email"
-          required
-        />
+        <input class="form-girdi" type="email" id="eposta" name="email" required />
       </div>
 
       <div class="form-alan">
@@ -118,11 +98,7 @@ const gruplar = [t.iletişim.projeler, t.iletişim.başarılar, t.iletişim.blog
 
       <div class="form-alan">
         <label class="form-etiket" for="mesaj">{t.iletişim.mesaj}</label>
-        <textarea
-          class="form-girdi form-metin-alani"
-          id="mesaj"
-          name="mesaj"
-          required></textarea>
+        <textarea class="form-girdi form-metin-alani" id="mesaj" name="mesaj" required></textarea>
       </div>
 
       <button class="form-gonder-butonu" type="submit">
@@ -139,9 +115,7 @@ const gruplar = [t.iletişim.projeler, t.iletişim.başarılar, t.iletişim.blog
 
   <script>
     const form = document.querySelector(".iletisim-form") as HTMLFormElement;
-    const başarıMesajı = document.getElementById(
-      "basari-mesaji",
-    ) as HTMLElement;
+    const başarıMesajı = document.getElementById("basari-mesaji") as HTMLElement;
 
     form.addEventListener("submit", async (e) => {
       e.preventDefault();

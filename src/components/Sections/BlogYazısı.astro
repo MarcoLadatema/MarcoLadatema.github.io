@@ -37,11 +37,7 @@ const tarihDili = dil === "tr" ? "tr-TR" : "en-US";
       <h1>{veri.başlık}</h1>
       <p class="blog-yazı-açıklama">{veri.açıklama}</p>
       <div class="blog-karti-etiketler">
-        {
-          veri.etiketler.map((etiket) => (
-            <span class="blog-etiket">{etiket}</span>
-          ))
-        }
+        {veri.etiketler.map((etiket) => <span class="blog-etiket">{etiket}</span>)}
       </div>
     </div>
 

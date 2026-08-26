@@ -292,7 +292,9 @@ export function tooltipÇözücüsü(çeviri) {
        */
       const silahMiktarı = hasar[1].match(/^Main(Melee|Ranged)Weapon$/i);
       if (silahMiktarı) {
-        const ad = silahAdı(silahMiktarı[1][0].toUpperCase() + silahMiktarı[1].slice(1).toLowerCase());
+        const ad = silahAdı(
+          silahMiktarı[1][0].toUpperCase() + silahMiktarı[1].slice(1).toLowerCase(),
+        );
         if (ad) return { tr: `${ad.tr} hasarı`, en: `${ad.en} damage` };
       }
 

@@ -14,11 +14,11 @@ Node 22.12 veya üstü gerekir.
 
 ## Komutlar
 
-| Komut | İş |
-| --- | --- |
-| `npm run dev` | Geliştirme sunucusunu başlatır |
-| `npm run build` | Üretim derlemesini `dist/` içine üretir |
-| `npm run preview` | Derlenmiş çıktıyı yerelde önizler |
+| Komut             | İş                                      |
+| ----------------- | --------------------------------------- |
+| `npm run dev`     | Geliştirme sunucusunu başlatır          |
+| `npm run build`   | Üretim derlemesini `dist/` içine üretir |
+| `npm run preview` | Derlenmiş çıktıyı yerelde önizler       |
 
 Push öncesi `npm run build` çalıştırılması önerilir: site tek bir derlemeden çıktığı için içerik şemasına takılan bir kayıt tüm yayını durdurur.
 
@@ -43,11 +43,11 @@ Bölüm adresleri her dilde kendi dilindedir (`/tr/iletişim`, `/en/contact`) ve
 
 ## Belgeler
 
-| Belge | İçerik |
-| --- | --- |
-| `Documentation/Decisions/ProjeKararları.md` | Oyun rehberi projesinin kuruluş kararları ve gerekçeleri |
-| `Documentation/Decisions/LisansPolitikası.md` | Fan içerik lisans çerçevesi ve bağlayıcı kurallar |
-| `Documentation/Roadmap/YolHaritası.md` | Faz planı ve tamamlanma koşulları |
+| Belge                                         | İçerik                                                   |
+| --------------------------------------------- | -------------------------------------------------------- |
+| `Documentation/Decisions/ProjeKararları.md`   | Oyun rehberi projesinin kuruluş kararları ve gerekçeleri |
+| `Documentation/Decisions/LisansPolitikası.md` | Fan içerik lisans çerçevesi ve bağlayıcı kurallar        |
+| `Documentation/Roadmap/YolHaritası.md`        | Faz planı ve tamamlanma koşulları                        |
 
 Kod standardı `C:\MarcoLadatema\Standards\GeliştiriciStandardı.md` dosyasındadır ve tüm projelerde geçerlidir.
 

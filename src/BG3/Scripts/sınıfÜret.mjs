@@ -9,7 +9,13 @@ import {
   çeviriDeposu,
 } from "./oyunVerisi.mjs";
 import { tooltipÇözücüsü } from "./tooltipMetni.mjs";
-import { boşSayaç, boşYorumBlokları, kaydıBirleştir, özet } from "./birleştirici.mjs";
+import {
+  boşSayaç,
+  boşYorumBlokları,
+  kaydıBirleştir,
+  çeviriRaporuMetni,
+  özet,
+} from "./birleştirici.mjs";
 
 /**
  * Sınıf ailesini (sınıf, alt sınıf, seviye kaydı) oyun verisinden üretir.
@@ -209,9 +215,7 @@ function gerçekBüyüListesiMi(listeKimliği) {
   return büyüler.some((büyü) => {
     for (const okuyucu of büyüOkuyucuları) {
       if (!okuyucu.varMı(büyü)) continue;
-      return (
-        okuyucu.alan(büyü, "Level") !== null && okuyucu.alan(büyü, "SpellSchool") !== null
-      );
+      return okuyucu.alan(büyü, "Level") !== null && okuyucu.alan(büyü, "SpellSchool") !== null;
     }
     return false;
   });
@@ -362,9 +366,15 @@ function tablonunKayıtları(tabloKimliği) {
 
     sonuç.push({
       seviye,
-      boosts: özgün.map((kayıt) => kayıt.boosts).filter(Boolean).join(";"),
+      boosts: özgün
+        .map((kayıt) => kayıt.boosts)
+        .filter(Boolean)
+        .join(";"),
       pasifler: [...new Set(özgün.flatMap((kayıt) => kayıt.pasifler))],
-      seçimler: özgün.map((kayıt) => kayıt.seçimler).filter(Boolean).join(";"),
+      seçimler: özgün
+        .map((kayıt) => kayıt.seçimler)
+        .filter(Boolean)
+        .join(";"),
       altSınıfAçarMı: özgün.some((kayıt) => kayıt.altSınıfAçarMı),
       marifetVerirMi: özgün.some((kayıt) => kayıt.marifetVerirMi),
     });
@@ -416,9 +426,7 @@ function birikmişYuvalar(kayıtlar, seviye) {
     if (kayıt.seviye > seviye) break;
     for (const değişiklik of yuvaDeğişiklikleri(kayıt.boosts)) {
       const dizin = değişiklik.büyüSeviyesi - 1;
-      toplam[dizin] = değişiklik.atamaMı
-        ? değişiklik.adet
-        : (toplam[dizin] ?? 0) + değişiklik.adet;
+      toplam[dizin] = değişiklik.atamaMı ? değişiklik.adet : (toplam[dizin] ?? 0) + değişiklik.adet;
     }
   }
   if (toplam.length === 0) return null;
@@ -496,7 +504,6 @@ function birikmişKaynaklar(kayıtlar, seviye) {
     .map((kaynak) => ({ ad: { tr: kaynak.ad.tr, en: kaynak.ad.en }, toplam: kaynak.toplam }));
   return sonuç.length > 0 ? sonuç : null;
 }
-
 
 /**
  * Oyunun kendi seviye ekranında gizlediği pasifler.
@@ -656,12 +663,16 @@ for (const açıklama of ilerlemeAçıklamaları) {
  * girmez: yeterlilikler sınıf künyesinde, büyü yuvaları kendi sütununda,
  * kaynaklar `kaynaklar` alanında durur.
  */
-const BAŞKA_YERDE_GÖSTERİLEN_BOOSTLAR = /^(Proficiency|ProficiencyBonus|ActionResource|ActionResourceOverride|Tag)\(/;
+const BAŞKA_YERDE_GÖSTERİLEN_BOOSTLAR =
+  /^(Proficiency|ProficiencyBonus|ActionResource|ActionResourceOverride|Tag)\(/;
 
 /** Boost'tan ad kazanan seviye kazanımları — Savant, ek can bonusu gibi. */
 function boostKazanımları(kayıt) {
   const sonuç = [];
-  for (const boost of kayıt.boosts.split(";").map((b) => b.trim()).filter(Boolean)) {
+  for (const boost of kayıt.boosts
+    .split(";")
+    .map((b) => b.trim())
+    .filter(Boolean)) {
     if (BAŞKA_YERDE_GÖSTERİLEN_BOOSTLAR.test(boost)) continue;
 
     const anahtar = ifadeAnahtarı(boost);
@@ -697,14 +708,20 @@ function boostKazanımları(kayıt) {
 const pasifListeleri = new Map(
   birleşikLsxKayıtları("Lists/PassiveLists.lsx", "PassiveList", ({ gövde }) => ({
     kimlik: öznitelik(gövde, "UUID"),
-    pasifler: (öznitelik(gövde, "Passives") ?? "").split(",").map((p) => p.trim()).filter(Boolean),
+    pasifler: (öznitelik(gövde, "Passives") ?? "")
+      .split(",")
+      .map((p) => p.trim())
+      .filter(Boolean),
   })).map((liste) => [liste.kimlik, liste.pasifler]),
 );
 
 const yetenekListeleri = new Map(
   birleşikLsxKayıtları("Lists/SkillLists.lsx", "SkillList", ({ gövde }) => ({
     kimlik: öznitelik(gövde, "UUID"),
-    yetenekler: (öznitelik(gövde, "Skills") ?? "").split(",").map((y) => y.trim()).filter(Boolean),
+    yetenekler: (öznitelik(gövde, "Skills") ?? "")
+      .split(",")
+      .map((y) => y.trim())
+      .filter(Boolean),
   })).map((liste) => [liste.kimlik, liste.yetenekler]),
 );
 
@@ -955,10 +972,22 @@ anaSınıflar.forEach((tanım, sıra) => {
       ...boşYorumBlokları(),
     },
     alanSırası: [
-      "ad", "adresParçası", "özet", "ikon", "patchSürümü",
-      "hitZarı", "birincilKabiliyet", "kurtarmaYeterlilikleri", "zırhYeterlilikleri",
-      "silahYeterlilikleri", "büyüKabiliyeti", "altSınıfSeviyesi", "önerilenDağıtım", "sıra",
-      "avantaj", "dezavantaj",
+      "ad",
+      "adresParçası",
+      "özet",
+      "ikon",
+      "patchSürümü",
+      "hitZarı",
+      "birincilKabiliyet",
+      "kurtarmaYeterlilikleri",
+      "zırhYeterlilikleri",
+      "silahYeterlilikleri",
+      "büyüKabiliyeti",
+      "altSınıfSeviyesi",
+      "önerilenDağıtım",
+      "sıra",
+      "avantaj",
+      "dezavantaj",
     ],
   });
   sayaçlaraEkle(sayaçlar.sınıflar, durum);
@@ -1010,8 +1039,16 @@ for (const tanım of altSınıflar) {
       ...boşYorumBlokları(),
     },
     alanSırası: [
-      "ad", "adresParçası", "özet", "ikon", "patchSürümü",
-      "sınıf", "büyüKabiliyeti", "ilişkiler", "avantaj", "dezavantaj",
+      "ad",
+      "adresParçası",
+      "özet",
+      "ikon",
+      "patchSürümü",
+      "sınıf",
+      "büyüKabiliyeti",
+      "ilişkiler",
+      "avantaj",
+      "dezavantaj",
     ],
   });
   sayaçlaraEkle(sayaçlar.altSınıflar, durum);
@@ -1074,8 +1111,14 @@ function seviyeKayıtlarınıÜret(kayıtlar, sınıfKimliği, altSınıfKimliğ
       betiğinAlanları: Object.keys(üretilen),
       yeniKayıtEki: {},
       alanSırası: [
-        "ikon", "patchSürümü", "sınıf", "altSınıf", "seviye",
-        "kazanımlar", "büyüYuvaları", "kaynaklar",
+        "ikon",
+        "patchSürümü",
+        "sınıf",
+        "altSınıf",
+        "seviye",
+        "kazanımlar",
+        "büyüYuvaları",
+        "kaynaklar",
       ],
     });
     sayaçlaraEkle(sayaçlar.seviyeler, durum);
@@ -1090,20 +1133,16 @@ console.log(`Sınıflar     : ${özet(sayaçlar.sınıflar)}`);
 console.log(`Alt sınıflar : ${özet(sayaçlar.altSınıflar)}`);
 console.log(`Seviyeler    : ${özet(sayaçlar.seviyeler)}`);
 
-const çeviriRaporu = çeviri.rapor();
-if (çeviriRaporu.türkçesiEksik.length > 0) {
-  console.log(`\nTürkçe karşılığı olmayan tanıtıcı: ${çeviriRaporu.türkçesiEksik.length}`);
-  console.log(`  İngilizceye düşürüldü — bu kayıtlar elle gözden geçirilmeli.`);
-}
-if (çeviriRaporu.hiçBulunamayan.length > 0) {
-  console.log(`\nHiçbir dilde bulunamayan tanıtıcı: ${çeviriRaporu.hiçBulunamayan.length}`);
-}
+const çeviriRaporu = çeviriRaporuMetni(çeviri.rapor());
+if (çeviriRaporu) console.log(çeviriRaporu);
 if (tanınmayanSeçimler.size > 0) {
   console.log(`
 Tanınmayan seçim yönergesi: ${[...tanınmayanSeçimler].join(", ")}`);
 }
 if (çözülemeyenYeterlilikler.size > 0) {
-  console.log(`\nÇevirisi çözülemeyen silah yeterliliği: ${[...çözülemeyenYeterlilikler].join(", ")}`);
+  console.log(
+    `\nÇevirisi çözülemeyen silah yeterliliği: ${[...çözülemeyenYeterlilikler].join(", ")}`,
+  );
 }
 if (gizliOlduğuHâldeAlınanlar.size > 0) {
   console.log(`\nOyunun gizli işaretlediği ama alınan pasif: ${gizliOlduğuHâldeAlınanlar.size}`);
@@ -1111,7 +1150,9 @@ if (gizliOlduğuHâldeAlınanlar.size > 0) {
 }
 const tooltipRaporu = tooltip.rapor();
 if (tooltipRaporu.yerTutuculu.length > 0) {
-  console.log(`\nÇözülmemiş yer tutucu ([1], [2]) taşıyan pasif: ${tooltipRaporu.yerTutuculu.length}`);
+  console.log(
+    `\nÇözülmemiş yer tutucu ([1], [2]) taşıyan pasif: ${tooltipRaporu.yerTutuculu.length}`,
+  );
   console.log(`  ${tooltipRaporu.yerTutuculu.slice(0, 8).join(", ")}`);
 }
 

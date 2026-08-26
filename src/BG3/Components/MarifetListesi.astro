@@ -14,8 +14,10 @@ const { dil, kimlik } = Astro.props;
 const r = rehberÇevirisi(dil);
 
 const marifetler = await getCollection("marifetler");
-const adaGöre = (önceki: { data: { ad: Record<Dil, string> } }, sonraki: { data: { ad: Record<Dil, string> } }) =>
-  önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil);
+const adaGöre = (
+  önceki: { data: { ad: Record<Dil, string> } },
+  sonraki: { data: { ad: Record<Dil, string> } },
+) => önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil);
 
 /**
  * Aile bağlarından kümeler çıkarılır. Zırh zinciri ve altı Büyü Acemisi
