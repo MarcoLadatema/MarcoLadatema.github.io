@@ -53,7 +53,8 @@ function tersAdaylar(metin) {
   const küme = new Set();
   const değiştir = (girdi, eski, yeni) =>
     girdi
-      .split(eski).join(yeni)
+      .split(eski)
+      .join(yeni)
       .split(eski[0].toUpperCase() + eski.slice(1))
       .join(yeni[0].toUpperCase() + yeni.slice(1));
 
@@ -127,9 +128,7 @@ for (const dosya of kayıtDosyaları(İÇERİK_KÖKÜ)) {
 
 // #region Rapor
 
-console.log(
-  `Metin denetimi — ${taranan} metin tarandı, ${eşleşen}'i sözlükte birebir bulundu`,
-);
+console.log(`Metin denetimi — ${taranan} metin tarandı, ${eşleşen}'i sözlükte birebir bulundu`);
 console.log(`  ${bozuklar.length} bozuk, ${şüpheliler.length} şüpheli\n`);
 
 if (bozuklar.length > 0) {

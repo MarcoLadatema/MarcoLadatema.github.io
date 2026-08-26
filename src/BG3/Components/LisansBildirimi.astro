@@ -23,9 +23,5 @@ const bağlantıGösterilir = konum.tür !== "rehberLisansı";
 
 <p class="lisans-özeti">
   {r.lisans.özet}{" "}
-  {
-    bağlantıGösterilir && (
-      <a href={rehberLisansYolu(dil, konum.kimlik)}>{r.lisans.bağlantı}</a>
-    )
-  }
+  {bağlantıGösterilir && <a href={rehberLisansYolu(dil, konum.kimlik)}>{r.lisans.bağlantı}</a>}
 </p>

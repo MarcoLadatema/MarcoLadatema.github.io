@@ -132,7 +132,12 @@ export function yerTutucuVarMı(metin) {
  * İki dili aynı tanıtıcı üzerinden eşleştiren depo (karar 6).
  *
  * Türkçe karşılığı olmayan tanıtıcı **sessizce İngilizceye düşürülmez**;
- * `eksikler` listesine yazılır ve üretim sonunda raporlanır.
+ * dönen metin `türkçesiEksik` işaretini taşır ve kayıt dosyaya yazılırken
+ * `birleştirici.mjs` bu işareti toplayıp siler.
+ *
+ * Buradaki sayaç **aramaları** sayar, yazılan kayıtları değil: sonradan
+ * elenen bir kayıt için yapılan arama da listeye girer. Raporlanacak gerçek
+ * sayıyı `birleştirici.mjs`'in `çeviriRaporuMetni()` işlevi basar.
  */
 export function çeviriDeposu() {
   const en = locaOku("English", "english");
@@ -167,7 +172,7 @@ export function çeviriDeposu() {
       const türkçe = tr.get(kimlik);
       if (türkçe === undefined) {
         eksikler.add(kimlik);
-        return { tr: ingilizce, en: ingilizce, türkçesiEksik: true };
+        return { tr: ingilizce, en: ingilizce, türkçesiEksik: kimlik };
       }
       return { tr: türkçe, en: ingilizce };
     },
@@ -184,7 +189,7 @@ export function çeviriDeposu() {
 
     rapor() {
       return {
-        türkçesiEksik: [...eksikler],
+        türkçesiEksikArananlar: [...eksikler],
         hiçBulunamayan: [...bulunamayanlar],
       };
     },

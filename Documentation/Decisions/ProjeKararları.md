@@ -10,63 +10,63 @@ Bu belgenin amacı, ileride "bunu neden böyle seçmiştik" sorusunun cevapsız 
 
 ## Özet
 
-| #   | Konu                 | Karar                                                                                |
-| --- | -------------------- | ------------------------------------------------------------------------------------ |
-| 1   | Çıktı formatı        | Astro (statik site üreteci)                                                          |
-| 2   | Yerleşim             | Website projesine entegre, tek yönlü ayrılabilir                                     |
-| 3   | Adres                | `/tr/oyun-rehberleri/bg3` ve `/en/game-guides/bg3`                                   |
-| 4   | Depo                 | Ayrı depo açılmaz — Website deposu kullanılır                                        |
-| 5   | Diller               | Türkçe + İngilizce, varsayılan Türkçe                                                |
-| 6   | Terminoloji          | Oyunun resmî Türkçe yerelleştirmesi                                                  |
-| 7   | Adres kimliği        | Her dil kendi dilinde slug                                                           |
-| 8   | Adres karakterleri   | Türkçe karakterler korunur                                                           |
-| 9   | Veri kaynağı         | Oyun dosyaları + bg3.wiki Cargo API                                                  |
-| 10  | Eşya kapsamı         | Build'e etki eden her eşya                                                           |
-| 11  | Büyü kapsamı         | Tam veritabanı                                                                       |
-| 12  | Ek bölümler          | Irklar, Geçmişler, Multiclass, Build önerileri                                       |
-| 13  | Görseller            | İkonlar oyun dosyalarından çıkarılır                                                 |
-| 14  | Lisans               | Üç katmanlı fan içerik politikası, ücretsiz                                          |
-| 15  | Baz sürüm            | Patch 8 içeriği / Hotfix #36                                                         |
-| 16  | Standart             | Mevcut standarda web bölümleri eklendi                                               |
-| 17  | TypeScript fonksiyon | `camelCase`                                                                          |
-| 18  | Parantez stili       | Web tarafında K&R                                                                    |
-| 19  | Klasör adlandırma    | `PascalCase` + framework istisnası                                                   |
-| 20  | Rehber adresleri     | Kendi haritasında; düzen dışarıdan karşılık bilgisi kabul eder                       |
-| 21  | Rehber yönlendirmesi | Tek yakalayıcı rota dosyası                                                          |
-| 22  | Rehber üst adresi    | `/tr/oyun-rehberleri` liste sayfası gösterir                                          |
-| 23  | Rehber yerleşimi     | Kendi kök klasörü `src/BG3/`                                                         |
-| 24  | Ana siteden bağlantı | Gezinti menüsünde, tek kapı dosyası üzerinden                                        |
-| 25  | Lisans bildirimi     | Alt bilgide sayfanın dilinde özet, tam metin ayrı lisans sayfasında                  |
-| 26  | Çok dilli alan biçimi | Alan-öncelikli (`ad: { tr, en }`); ana site bu biçime taşınır                        |
-| 27  | Başarım bölümü       | 12. içerik türü olarak eklenir, platformdan bağımsız adlandırılır                    |
-| 28  | Çıkarma hattı        | Alan sahipliğiyle birleştiren Node betiği                                            |
-| 29  | Alt sınıf kimlikleri | Üst sınıfla öneklenir                                                                |
-| 30  | Çeviri çakışması     | Kimliğe büyü okulu eklenir                                                           |
-| 31  | Alt sınıf adresleri  | Sınıfın altına yuvalanır, ilerleme tablosu orada birleşir                            |
-| 32  | Mod katmanları       | `Gustav` ve `GustavDev` de okunur; `Honour` bilerek dışarıda                          |
-| 33  | Seçilemeyen kayıtlar | Silinmez, listede ayrı bölümde gösterilir (`hikâyeyeÖzgü`)                            |
-| 34  | Irk adresleri        | Kökten yaprağa zincir taşır; ikiden derin yuvalanabilir                              |
-| 35  | ~~Marifet gereklilikleri~~ | ~~Makineyle çevrilmez, insana bırakılır~~ — **karar 54 ile geçersiz**          |
-| 36  | Terim denetimi       | Arayüz etiketleri betikle oyunun sözlüğüne karşı sınanır                              |
-| 37  | Marifet aileleri     | Mekanik bağ `aile` alanında, editoryal bağ `ilişkiler`de                              |
-| 38  | Ana sayfa bölümleri  | Karakter Yaratımı / Seviye İlerlemesi diye gruplanır                                  |
-| 39  | `gereklilikler`      | `koşullar` alan adı altı koleksiyonda da oyunun terimine geçer                         |
-| 40  | Irk boyutu           | Soy zincirinden miras alınır; etiket yalnızca kök ırkta durur                          |
-| 41  | Irk seçimleri        | `SelectSpells` atlanmaz, "1 bazbüyü seç" özelliği olarak yazılır                       |
-| 42  | Gizlenme kaydı       | Astarion'un `UndeadHighElfHidden` kaydı üretimden çıkarılır                            |
-| 43  | Kesilmiş geçmişler   | İlham hedefi olmayan geçmiş oyuna girmemiştir; üretilmez                               |
-| 44  | Cüce boyutu          | `SHORT` etiketi kısalığı işaretler; Cüce soyu belgelenmiş istisnadır                    |
-| 45  | Açıklama kapsamları  | Kayıt, tablo ve genel kapsam birlikte okunur — 370 açıklama düşüyordu                   |
-| 46  | `AddSpells`          | Seçim değil kazanımdır; 177 seviyede 442 kazanım görünmüyordu                           |
-| 47  | Seçim listeleri      | "4 yetenek seç" yetmez; hangi dörtten seçildiği `seçenekler` alanında durur              |
-| 48  | Kaynak ilerlemesi    | Ki, Hiddet, İlham gibi kaynaklar seviye tablosunda birikerek gösterilir                  |
-| 49  | Kalan yönergeler     | `ReplacePassives` ve `SelectEquipment` işlenir; `ekipman` kazanım türü eklendi           |
-| 50  | Tooltip ifadeleri    | Seviye, kabiliyet, sınıf seviyesi ve silah bağımlı ifadeler çözülür                       |
-| 51  | Kaynak görünürlüğü   | Oyun panelde göstermiyorsa rehber de göstermez — 59 kaynak iç sayaçtır                    |
-| 52  | Irk özellik seviyesi | Özellikler kazanıldıkları seviyeyi taşır; Drow'un Karanlık'ı 5. seviyededir               |
-| 53  | İlham hedefleri      | `RewardLevel` seviye değil XP satırıdır; Act hikâye betiğindeki kayıt adından okunur      |
-| 54  | Marifet verisi       | Gereklilikler ve seçimler veriden çözülür; hep boş kalan `nasılAlınır` kaldırıldı         |
-| 55  | Yaratımın iki adımı  | Kabiliyet puanları ve tanrılar rehbere girer; ikisi de liste sayfası, detay yok           |
+| #   | Konu                       | Karar                                                                                |
+| --- | -------------------------- | ------------------------------------------------------------------------------------ |
+| 1   | Çıktı formatı              | Astro (statik site üreteci)                                                          |
+| 2   | Yerleşim                   | Website projesine entegre, tek yönlü ayrılabilir                                     |
+| 3   | Adres                      | `/tr/oyun-rehberleri/bg3` ve `/en/game-guides/bg3`                                   |
+| 4   | Depo                       | Ayrı depo açılmaz — Website deposu kullanılır                                        |
+| 5   | Diller                     | Türkçe + İngilizce, varsayılan Türkçe                                                |
+| 6   | Terminoloji                | Oyunun resmî Türkçe yerelleştirmesi                                                  |
+| 7   | Adres kimliği              | Her dil kendi dilinde slug                                                           |
+| 8   | Adres karakterleri         | Türkçe karakterler korunur                                                           |
+| 9   | Veri kaynağı               | Oyun dosyaları + bg3.wiki Cargo API                                                  |
+| 10  | Eşya kapsamı               | Build'e etki eden her eşya                                                           |
+| 11  | Büyü kapsamı               | Tam veritabanı                                                                       |
+| 12  | Ek bölümler                | Irklar, Geçmişler, Multiclass, Build önerileri                                       |
+| 13  | Görseller                  | İkonlar oyun dosyalarından çıkarılır                                                 |
+| 14  | Lisans                     | Üç katmanlı fan içerik politikası, ücretsiz                                          |
+| 15  | Baz sürüm                  | Patch 8 içeriği / Hotfix #36                                                         |
+| 16  | Standart                   | Mevcut standarda web bölümleri eklendi                                               |
+| 17  | TypeScript fonksiyon       | `camelCase`                                                                          |
+| 18  | Parantez stili             | Web tarafında K&R                                                                    |
+| 19  | Klasör adlandırma          | `PascalCase` + framework istisnası                                                   |
+| 20  | Rehber adresleri           | Kendi haritasında; düzen dışarıdan karşılık bilgisi kabul eder                       |
+| 21  | Rehber yönlendirmesi       | Tek yakalayıcı rota dosyası                                                          |
+| 22  | Rehber üst adresi          | `/tr/oyun-rehberleri` liste sayfası gösterir                                         |
+| 23  | Rehber yerleşimi           | Kendi kök klasörü `src/BG3/`                                                         |
+| 24  | Ana siteden bağlantı       | Gezinti menüsünde, tek kapı dosyası üzerinden                                        |
+| 25  | Lisans bildirimi           | Alt bilgide sayfanın dilinde özet, tam metin ayrı lisans sayfasında                  |
+| 26  | Çok dilli alan biçimi      | Alan-öncelikli (`ad: { tr, en }`); ana site bu biçime taşınır                        |
+| 27  | Başarım bölümü             | 12. içerik türü olarak eklenir, platformdan bağımsız adlandırılır                    |
+| 28  | Çıkarma hattı              | Alan sahipliğiyle birleştiren Node betiği                                            |
+| 29  | Alt sınıf kimlikleri       | Üst sınıfla öneklenir                                                                |
+| 30  | Çeviri çakışması           | Kimliğe büyü okulu eklenir                                                           |
+| 31  | Alt sınıf adresleri        | Sınıfın altına yuvalanır, ilerleme tablosu orada birleşir                            |
+| 32  | Mod katmanları             | `Gustav` ve `GustavDev` de okunur; `Honour` bilerek dışarıda                         |
+| 33  | Seçilemeyen kayıtlar       | Silinmez, listede ayrı bölümde gösterilir (`hikâyeyeÖzgü`)                           |
+| 34  | Irk adresleri              | Kökten yaprağa zincir taşır; ikiden derin yuvalanabilir                              |
+| 35  | ~~Marifet gereklilikleri~~ | ~~Makineyle çevrilmez, insana bırakılır~~ — **karar 54 ile geçersiz**                |
+| 36  | Terim denetimi             | Arayüz etiketleri betikle oyunun sözlüğüne karşı sınanır                             |
+| 37  | Marifet aileleri           | Mekanik bağ `aile` alanında, editoryal bağ `ilişkiler`de                             |
+| 38  | Ana sayfa bölümleri        | Karakter Yaratımı / Seviye İlerlemesi diye gruplanır                                 |
+| 39  | `gereklilikler`            | `koşullar` alan adı altı koleksiyonda da oyunun terimine geçer                       |
+| 40  | Irk boyutu                 | Soy zincirinden miras alınır; etiket yalnızca kök ırkta durur                        |
+| 41  | Irk seçimleri              | `SelectSpells` atlanmaz, "1 bazbüyü seç" özelliği olarak yazılır                     |
+| 42  | Gizlenme kaydı             | Astarion'un `UndeadHighElfHidden` kaydı üretimden çıkarılır                          |
+| 43  | Kesilmiş geçmişler         | İlham hedefi olmayan geçmiş oyuna girmemiştir; üretilmez                             |
+| 44  | Cüce boyutu                | `SHORT` etiketi kısalığı işaretler; Cüce soyu belgelenmiş istisnadır                 |
+| 45  | Açıklama kapsamları        | Kayıt, tablo ve genel kapsam birlikte okunur — 370 açıklama düşüyordu                |
+| 46  | `AddSpells`                | Seçim değil kazanımdır; 177 seviyede 442 kazanım görünmüyordu                        |
+| 47  | Seçim listeleri            | "4 yetenek seç" yetmez; hangi dörtten seçildiği `seçenekler` alanında durur          |
+| 48  | Kaynak ilerlemesi          | Ki, Hiddet, İlham gibi kaynaklar seviye tablosunda birikerek gösterilir              |
+| 49  | Kalan yönergeler           | `ReplacePassives` ve `SelectEquipment` işlenir; `ekipman` kazanım türü eklendi       |
+| 50  | Tooltip ifadeleri          | Seviye, kabiliyet, sınıf seviyesi ve silah bağımlı ifadeler çözülür                  |
+| 51  | Kaynak görünürlüğü         | Oyun panelde göstermiyorsa rehber de göstermez — 59 kaynak iç sayaçtır               |
+| 52  | Irk özellik seviyesi       | Özellikler kazanıldıkları seviyeyi taşır; Drow'un Karanlık'ı 5. seviyededir          |
+| 53  | İlham hedefleri            | `RewardLevel` seviye değil XP satırıdır; Act hikâye betiğindeki kayıt adından okunur |
+| 54  | Marifet verisi             | Gereklilikler ve seçimler veriden çözülür; hep boş kalan `nasılAlınır` kaldırıldı    |
+| 55  | Yaratımın iki adımı        | Kabiliyet puanları ve tanrılar rehbere girer; ikisi de liste sayfası, detay yok      |
 
 ---
 
@@ -302,7 +302,7 @@ Klasör yerleşiminin ayrıntısı ve gerekçesi karar 23'tedir; bu maddeler yal
 
 **Gerekçe:** Ana site rehberin varlığını hiç bilmemelidir (karar 2, ayrılabilirlik kuralı). Rehber ana haritaya girerse ayırma anında silinecek şey "tek bir `import` satırı" olmaktan çıkar ve ana harita rehbere özgü bir bölüm türü taşımaya başlar.
 
-Eklenen prop rehbere özgü değildir ve bu yüzden ana siteyi kirletmez: düzenin bugünkü gizli varsayımı olan *"her sayfa bir ana site bölümüdür"* zaten yanlıştı. Prop, o varsayımı kaldırır.
+Eklenen prop rehbere özgü değildir ve bu yüzden ana siteyi kirletmez: düzenin bugünkü gizli varsayımı olan _"her sayfa bir ana site bölümüdür"_ zaten yanlıştı. Prop, o varsayımı kaldırır.
 
 **Bedeli:** İki adres haritası bir arada yaşar; `TemelDüzen` ve `Gezinti` birer isteğe bağlı prop kazanır.
 
@@ -425,10 +425,10 @@ Belirleyici olan doğrulama işi: yol haritası fazlar 3–7'de ağırlığın v
 
 **a) Üretim biçimi — alan sahipliğiyle birleştirme.** Kayıt başına tek JSON dosyası kalır. Betik dosyayı önce okur, yalnızca **sahibi olduğu** alanları günceller, kalanına dokunmaz. Sahiplik alan bazında sabittir ve betiğin içinde yazılıdır:
 
-| Sahip | Alanlar |
-| --- | --- |
+| Sahip | Alanlar                                                                                                                                               |
+| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Betik | `ad`, `özet`, `ikon`, `adresParçası`, `patchSürümü` ve türe özgü mekanik alanlar (`hitZarı`, `nadirlik`, `okul`, `seviye`, `eşyaTürü`, `hasarTürü` …) |
-| İnsan | `avantaj`, `dezavantaj`, `ilişkiler`, `nerede`, `nasılAlınır`, `koşullar`, `kaçırılabilir`, `bulunduğuAct` |
+| İnsan | `avantaj`, `dezavantaj`, `ilişkiler`, `nerede`, `nasılAlınır`, `koşullar`, `kaçırılabilir`, `bulunduğuAct`                                            |
 
 **Gerekçe:** Şemamızdaki alanların yalnızca bir kısmı oyun dosyalarında var; rehberi veri dökümünden ayıran yorum alanları tamamen elle yazılıyor. Kaydın tek parça kalması Faz 1'in alan-öncelikli biçim gerekçesiyle aynı yere çıkar — 2000 kayıt elle doğrulanacak ve bir kaydı okumak için iki dosya arasında gezmek istemiyoruz.
 
@@ -579,15 +579,15 @@ Bu yüzden `koşullar` alanı insana aittir. Üretici hangi featlerin koşulu ol
 
 Karar 6 gösterim metninin oyunun resmî yerelleştirmesinden gelmesini şart koşuyordu ama **hiçbir şey bunu kontrol etmiyordu.** Sonuç: aynı hata üç kez tekrarlandı ve her seferinde yanlış terim yayına girdi.
 
-| Uydurulan | Oyunun terimi | Ne zaman yakalandı |
-| --- | --- | --- |
-| Yetenek (kabiliyet anlamında) | **Kabiliyet** | Faz 3, kullanıcı |
-| Featler | **Marifetler** | Faz 4, kullanıcı |
-| Beceri Yeterlilikleri | **Yetenek Yeterlilikleri** | Faz 4, kullanıcı |
-| Karanlıkta Görüş | **Karagörü** | Faz 4, betik |
-| Irk Özellikleri | **Özellikler** | Faz 4, betik |
-| Koşullar | **Gereklilikler** | Faz 4, betik |
-| Karakter Oluşturma | **Karakter Yaratımı** | Faz 4, betik |
+| Uydurulan                     | Oyunun terimi              | Ne zaman yakalandı |
+| ----------------------------- | -------------------------- | ------------------ |
+| Yetenek (kabiliyet anlamında) | **Kabiliyet**              | Faz 3, kullanıcı   |
+| Featler                       | **Marifetler**             | Faz 4, kullanıcı   |
+| Beceri Yeterlilikleri         | **Yetenek Yeterlilikleri** | Faz 4, kullanıcı   |
+| Karanlıkta Görüş              | **Karagörü**               | Faz 4, betik       |
+| Irk Özellikleri               | **Özellikler**             | Faz 4, betik       |
+| Koşullar                      | **Gereklilikler**          | Faz 4, betik       |
+| Karakter Oluşturma            | **Karakter Yaratımı**      | Faz 4, betik       |
 
 Son dördünü betik buldu; ilk üçünü bulan kullanıcıydı. Ölçü açık: niyet beyanı yetmiyor, otomatik kontrol gerekiyor.
 
@@ -718,11 +718,11 @@ Rehber "4 yetenek seç" diyordu ama **hangi dörtten** seçileceğini söylemiyo
 
 Seçim yönergelerinin ilk argümanı bir listenin kimliğidir ve o listeler ham veride hazır duruyordu — `SkillLists.lsx` çıkarılmış hâlde hiç açılmamıştı. Kazanımlara `seçenekler` alanı eklendi; sayfada katlanır bir liste olarak durur.
 
-| Yönerge | Liste kaynağı |
-| --- | --- |
-| `SelectSpells` | `SpellLists.lsx` |
-| `SelectPassives`, `ReplacePassives` | `PassiveLists.lsx` |
-| `SelectSkills`, `SelectSkillsExpertise` | `SkillLists.lsx` |
+| Yönerge                                 | Liste kaynağı      |
+| --------------------------------------- | ------------------ |
+| `SelectSpells`                          | `SpellLists.lsx`   |
+| `SelectPassives`, `ReplacePassives`     | `PassiveLists.lsx` |
+| `SelectSkills`, `SelectSkillsExpertise` | `SkillLists.lsx`   |
 
 Yetenek adları oyunun sözlüğünden İngilizce karşılık üzerinden çözülür (karar 6): `Intimidation` → **Gözdağı**, `Nature` → **Tabiat**, `Arcana` → **Mistik Kültür**.
 
@@ -761,12 +761,12 @@ Dosya seviyeye göre değişen değerleri tutar: Ölülerin Çağrısı 1. seviy
 
 Aynı turda üç ifade ailesi daha çözüldü:
 
-| İfade | Karşılık |
-| --- | --- |
-| `LevelMapValue(D8Cantrip)` | `1d8 (5. seviyeden 2d8, 10. seviyeden 3d8)` |
-| `1d8+SpellCastingAbilityModifier` | `1d8 + Büyü Kullanma Kabiliyet Etkeni` |
-| `DealDamage(MainRangedWeapon, MainRangedWeaponDamageType)` | `Menzilli Silah hasarı` |
-| `DealDamage(1d6, MainWeaponDamageType)` | `1d6 silah hasarı` |
+| İfade                                                      | Karşılık                                    |
+| ---------------------------------------------------------- | ------------------------------------------- |
+| `LevelMapValue(D8Cantrip)`                                 | `1d8 (5. seviyeden 2d8, 10. seviyeden 3d8)` |
+| `1d8+SpellCastingAbilityModifier`                          | `1d8 + Büyü Kullanma Kabiliyet Etkeni`      |
+| `DealDamage(MainRangedWeapon, MainRangedWeaponDamageType)` | `Menzilli Silah hasarı`                     |
+| `DealDamage(1d6, MainWeaponDamageType)`                    | `1d6 silah hasarı`                          |
 
 Terimler oyunun sözlüğünden alındı (karar 6): **Büyü Kullanma Kabiliyet Etkeni**, **Menzilli Silah**, **Yakın Dövüş Silahı**.
 
@@ -780,14 +780,14 @@ Aynı çözücüyü sınıf üreticisi de kullanıyor ve orada 12 pasifin açık
 
 Çözücü artık terimleri toplar, çarpar ve bölerken parantez derinliğine bakarak ayırır — `max(1, X)` bütün kalır. Terimler:
 
-| İfade | Karşılık | Kaynak |
-| --- | --- | --- |
-| `ProficiencyBonus` | Yeterlilik Bonusu | oyunun sözlüğü |
-| `WisdomModifier` | İrfan Etkeni | oyunun sözlüğü |
-| `ClassLevel(Warlock)` | Sehhar seviyen | sınıf adı sözlükten, tamlama bizden |
-| `ClassLevel(Sorcerer)/2` | Sihirbaz seviyenin yarısı | aynı |
-| `max(1, CharismaModifier)` | Karizma Etkeni (en az 1) | aynı |
-| `ClassLevel(Druid)*4` | Druid seviyen × 4 | aynı |
+| İfade                      | Karşılık                  | Kaynak                              |
+| -------------------------- | ------------------------- | ----------------------------------- |
+| `ProficiencyBonus`         | Yeterlilik Bonusu         | oyunun sözlüğü                      |
+| `WisdomModifier`           | İrfan Etkeni              | oyunun sözlüğü                      |
+| `ClassLevel(Warlock)`      | Sehhar seviyen            | sınıf adı sözlükten, tamlama bizden |
+| `ClassLevel(Sorcerer)/2`   | Sihirbaz seviyenin yarısı | aynı                                |
+| `max(1, CharismaModifier)` | Karizma Etkeni (en az 1)  | aynı                                |
+| `ClassLevel(Druid)*4`      | Druid seviyen × 4         | aynı                                |
 
 **Türkçe tamlama bir bayrakla taşınır.** "1d6 Yıldırım hasarı" doğrudur ama "Sihirbaz seviyen Yıldırım hasarı" değildir — isim tamlaması "kadar" ister. Miktar, sınıf seviyesi içerip içermediğini bildirir; ölçü sözcüğü yalnızca gerektiğinde eklenir.
 
@@ -825,9 +825,9 @@ Geçmiş sayfaları ilham hedeflerini "**11. seviye**" gibi başlıklar altında
 
 `BackgroundGoals.lsx`'teki `RewardLevel` alanı bir seviye şartı değil, **tecrübe tablosundaki satır numarasıdır.** Her hedef `ExperienceReward` alanıyla bir tabloya işaret eder; 542 hedefin 542'si de `BackgroundGoal` adlı tabloyu kullanır:
 
-| Satır | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **XP** | 15 | 20 | 25 | 30 | 50 | 60 | 75 | 95 | 135 | 170 | 220 | 275 |
+| Satır  | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   | 10  | 11  | 12  |
+| ------ | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **XP** | 15  | 20  | 25  | 30  | 50  | 60  | 75  | 95  | 135 | 170 | 220 | 275 |
 
 `RewardLevel` hangi hücrenin okunacağını söyler. Alan artık `tecrübePuanı` olarak, çözülmüş XP değeriyle tutulur. **İlham puanı her hedefte 1'dir** — 542'sinde de istisnasız.
 
@@ -845,26 +845,26 @@ Hat artık `Mods/*/Story/RawFiles/Goals/*.txt` dosyalarını da çıkarır (19 M
 
 **İki sinyal vardır ve hiçbiri tek başına yetmez:** kayıt adının öneki ve kaydın bulunduğu dosyanın adı. 538 kaydın **526'sında ikisi de aynı şeyi söyler**; ayrıştıkları 12 kayıt iki farklı türdedir:
 
-| Ayrışma | Hangisi geçerli | Neden |
-| --- | --- | --- |
+| Ayrışma                                                         | Hangisi geçerli              | Neden                                                                                                                                                              |
+| --------------------------------------------------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 3 kayıt: adı `Act0_HauntedOne_…`, dosyası `GLO_Backgrounds.txt` | **Dosya** → Act'tan bağımsız | Tetikleyicileri `HauntedOne_RoundKillTracking` — bir savaş sayacı, hikâye olayı değil. "Tek turda beş düşman öldür" her yerde yapılır; `Act0` adda kalmış artıktır |
-| 9 kayıt: adı `ActN_…`, dosyası `*_SavegamePatches.txt` | **Ad** → o Act | Yama dosyaları içerik taşımaz; eski kayıtlara hedefi geri verirler ve bulundukları yer hedefin nerede yapıldığını anlatmaz |
+| 9 kayıt: adı `ActN_…`, dosyası `*_SavegamePatches.txt`          | **Ad** → o Act               | Yama dosyaları içerik taşımaz; eski kayıtlara hedefi geri verirler ve bulundukları yer hedefin nerede yapıldığını anlatmaz                                         |
 
 Sıra bu yüzden üç adımlıdır: Act dosyasında kayıtlıysa o Act; `GLO_Backgrounds.txt`'te ise Act'tan bağımsız; yalnızca yama dosyasındaysa adın öneki.
 
-| Kapsam | Hedef |
-| --- | --- |
-| 1. Act | 147 |
-| 2. Act | 169 |
-| 3. Act | 205 |
-| Act'tan bağımsız | 17 |
-| Kaydı yok | 4 |
+| Kapsam           | Hedef |
+| ---------------- | ----- |
+| 1. Act           | 147   |
+| 2. Act           | 169   |
+| 3. Act           | 205   |
+| Act'tan bağımsız | 17    |
+| Kaydı yok        | 4     |
 
 ### Kaydı olmayan hedef oyunda tetiklenemez
 
 Zincirleme tetikleyiciler (`ChainAfterCharacterFlag`, `ChainAfterQuestUpdate`, `ChainAfterGlobalFlagInDialog` …) hedefe **adıyla** başvurur. Ad kaydı yoksa hiçbir tetikleyici ona bağlanamaz.
 
-542 hedefin 538'i kayıtlıdır. Kalan dördü — **Merciless, Start Them Young, Stalwart Heart, Lolth's Last Laugh** — tanımlıdır ama bağlanmamıştır. bg3.wiki üçünü doğrular: *"Rolan can be convinced to stay and protect the grove, but the inspiration event is not implemented anymore and therefore does not trigger."*
+542 hedefin 538'i kayıtlıdır. Kalan dördü — **Merciless, Start Them Young, Stalwart Heart, Lolth's Last Laugh** — tanımlıdır ama bağlanmamıştır. bg3.wiki üçünü doğrular: _"Rolan can be convinced to stay and protect the grove, but the inspiration event is not implemented anymore and therefore does not trigger."_
 
 Bunlar `uygulanmamış` işaretlenir ve sayfada kendi başlığı altında, ne olduklarını söyleyen bir notla durur. Oyuncu bu hedefleri karakter ekranındaki listede **görür** ama tamamlayamaz; rehberin bunu söylemesi listeden çıkarmasından iyidir.
 
@@ -878,10 +878,10 @@ Marifet sayfaları çok inceydi: ad, özet, bir rozet. Oysa `Feats.lsx` üç ala
 
 **`Requirements` — 5 marifet.** Karar 35 bunu insana bırakmıştı; gerekçesi karar 50 ile çürüdü. İki biçim vardır ve ikisi de terim + bağlaç ayrımına uyar:
 
-| Veri | Karşılık |
-| --- | --- |
-| `FeatRequirementAbilityGreaterEqual('Dexterity',13)` | Çeviklik 13 veya üzeri |
-| `FeatRequirementProficiency('MediumArmor')` | Orta Zırhlar Yeterliliği |
+| Veri                                                 | Karşılık                 |
+| ---------------------------------------------------- | ------------------------ |
+| `FeatRequirementAbilityGreaterEqual('Dexterity',13)` | Çeviklik 13 veya üzeri   |
+| `FeatRequirementProficiency('MediumArmor')`          | Orta Zırhlar Yeterliliği |
 
 Bulunma eki bilerek kullanılmaz — Türkçede ünsüz uyumu ister ("Ağır Zırhta" ama "Orta Zırhlarda") ve terim oyundan geldiği için hangi biçimin geleceği önceden bilinmez. Sınıf künyesindeki "Zırh Yeterliliği" kalıbı bu sorunu taşımaz.
 
@@ -897,7 +897,7 @@ Alan şemadan çıkarıldığında kayıtlarda öksüz kaldı — birleştirici 
 
 ## 55. Kabiliyet puanları ve tanrılar rehbere girer
 
-Faz 4'ün tamamlanma koşulu *"karakter oluşturma ekranında karşılaşılan her seçenek rehberde karşılığını buluyor"* diyordu. Kapanış denetimi koşulu bg3.wiki'nin yaratım adım listesine karşı sınadı ve **iki adımın karşılığı olmadığını** buldu.
+Faz 4'ün tamamlanma koşulu _"karakter oluşturma ekranında karşılaşılan her seçenek rehberde karşılığını buluyor"_ diyordu. Kapanış denetimi koşulu bg3.wiki'nin yaratım adım listesine karşı sınadı ve **iki adımın karşılığı olmadığını** buldu.
 
 ### Kabiliyet puanları
 
@@ -922,10 +922,10 @@ Tanrı seçimi mekanik bir üstünlük vermez — sayfa bunu açıkça söyler k
 
 Aşağıdakiler henüz karara bağlanmadı ve ilgili faz başlamadan önce çözülmesi gerekir:
 
-| Konu                                     | Ne zaman gerekli |
-| ---------------------------------------- | ---------------- |
-| Ekran görüntüsü ve harita politikası     | Görsel fazında   |
-| Başarım metinlerinin kaynağı (27)        | Faz 2'de         |
-| Multiclass ilerleme kayıtlarının yeri    | Faz 8'de         |
+| Konu                                  | Ne zaman gerekli |
+| ------------------------------------- | ---------------- |
+| Ekran görüntüsü ve harita politikası  | Görsel fazında   |
+| Başarım metinlerinin kaynağı (27)     | Faz 2'de         |
+| Multiclass ilerleme kayıtlarının yeri | Faz 8'de         |
 
 **Multiclass ilerleme kayıtları:** Oyun verisinde her sınıfın, o sınıfa multiclass ile girildiğinde uygulanan ayrı bir 1. seviye ilerlemesi var (13 kayıt, `IsMulticlass` işaretli). Şemadaki `seviyeKayıtları` bunları temsil edemiyor. Faz 8'in multiclass rehberi bu veriye ihtiyaç duyacak. Seçenek: mevcut türe bir bayrak eklemek ya da ayrı bir tür açmak. Karar Faz 8'e bırakıldı; veri o zamana kadar çıkarılmıyor. Ayrıntı `VeriŞeması.md`.

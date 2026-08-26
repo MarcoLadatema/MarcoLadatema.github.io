@@ -7,7 +7,13 @@ import {
   çeviriDeposu,
 } from "./oyunVerisi.mjs";
 import { tooltipÇözücüsü } from "./tooltipMetni.mjs";
-import { boşSayaç, boşYorumBlokları, kaydıBirleştir, özet } from "./birleştirici.mjs";
+import {
+  boşSayaç,
+  boşYorumBlokları,
+  kaydıBirleştir,
+  çeviriRaporuMetni,
+  özet,
+} from "./birleştirici.mjs";
 
 /**
  * Büyüleri oyun verisinden üretir.
@@ -164,11 +170,15 @@ const sınıfTanımları = birleşikLsxKayıtları(
   }),
 );
 
-const ilerlemeler = birleşikLsxKayıtları("Progressions/Progressions.lsx", "Progression", ({ gövde }) => ({
-  kimlik: öznitelik(gövde, "UUID"),
-  tabloKimliği: öznitelik(gövde, "TableUUID"),
-  atıflar: `${öznitelik(gövde, "Selectors") ?? ""};${öznitelik(gövde, "AddSpells") ?? ""}`,
-}));
+const ilerlemeler = birleşikLsxKayıtları(
+  "Progressions/Progressions.lsx",
+  "Progression",
+  ({ gövde }) => ({
+    kimlik: öznitelik(gövde, "UUID"),
+    tabloKimliği: öznitelik(gövde, "TableUUID"),
+    atıflar: `${öznitelik(gövde, "Selectors") ?? ""};${öznitelik(gövde, "AddSpells") ?? ""}`,
+  }),
+);
 
 // #endregion
 
@@ -200,7 +210,8 @@ const tablodanSınıfa = new Map();
 for (const tanım of sınıfTanımları) {
   const kök = tanım.üstKimlik ?? tanım.kimlik;
   const sınıfKimliği = sınıfKimlikleri.get(kök);
-  if (sınıfKimliği && tanım.ilerlemeTablosu) tablodanSınıfa.set(tanım.ilerlemeTablosu, sınıfKimliği);
+  if (sınıfKimliği && tanım.ilerlemeTablosu)
+    tablodanSınıfa.set(tanım.ilerlemeTablosu, sınıfKimliği);
 }
 
 const listedenSınıflara = new Map();
@@ -441,7 +452,9 @@ for (const { büyüAdı, varyantlar, ad, seviye, okul, kimlik } of geçerliler) 
     kurtarmaZarı: kurtarmaZarı(büyüAdı),
     üstSeviyeEtkisi: üstSeviye,
     // Varyantlar farklı listelerden gelir; sınıf kümesi hepsinin birleşimidir.
-    sınıflar: [...new Set(varyantlar.flatMap((ad) => [...(büyününSınıfları.get(ad) ?? [])]))].sort(),
+    sınıflar: [
+      ...new Set(varyantlar.flatMap((ad) => [...(büyününSınıfları.get(ad) ?? [])])),
+    ].sort(),
   };
 
   const durum = kaydıBirleştir({
@@ -456,10 +469,27 @@ for (const { büyüAdı, varyantlar, ad, seviye, okul, kimlik } of geçerliler) 
       ...boşYorumBlokları(),
     },
     alanSırası: [
-      "ad", "adresParçası", "özet", "ikon", "patchSürümü",
-      "seviye", "okul", "kullanımSüresi", "menzil", "konsantrasyon", "ritüel",
-      "bileşenler", "hasarTürü", "kurtarmaZarı", "üstSeviyeEtkisi", "sınıflar",
-      "nasılAlınır", "gereklilikler", "ilişkiler", "avantaj", "dezavantaj",
+      "ad",
+      "adresParçası",
+      "özet",
+      "ikon",
+      "patchSürümü",
+      "seviye",
+      "okul",
+      "kullanımSüresi",
+      "menzil",
+      "konsantrasyon",
+      "ritüel",
+      "bileşenler",
+      "hasarTürü",
+      "kurtarmaZarı",
+      "üstSeviyeEtkisi",
+      "sınıflar",
+      "nasılAlınır",
+      "gereklilikler",
+      "ilişkiler",
+      "avantaj",
+      "dezavantaj",
     ],
   });
   sayaç[durum] += 1;
@@ -499,10 +529,8 @@ if (çözülemeyenMenziller.size > 0) {
   console.log(`\nÇözülemeyen menzil değeri: ${[...çözülemeyenMenziller].slice(0, 8).join(", ")}`);
 }
 
-const çeviriRaporu = çeviri.rapor();
-if (çeviriRaporu.türkçesiEksik.length > 0) {
-  console.log(`\nTürkçe karşılığı olmayan tanıtıcı: ${çeviriRaporu.türkçesiEksik.length}`);
-}
+const çeviriRaporu = çeviriRaporuMetni(çeviri.rapor());
+if (çeviriRaporu) console.log(çeviriRaporu);
 const tooltipRaporu = tooltip.rapor();
 if (tooltipRaporu.yerTutuculu.length > 0) {
   console.log(`Çözülmemiş yer tutucu taşıyan büyü: ${tooltipRaporu.yerTutuculu.length}`);

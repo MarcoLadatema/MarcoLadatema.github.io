@@ -1,0 +1,19 @@
+# Üretilen içerik kayıtları — BİÇİMLENDİRİLMEZ.
+# Prettier kısa dizileri tek satıra toplar (`"büyüYuvaları": [2]`), üreticiler
+# ise `JSON.stringify(kayıt, null, 2)` ile yazar ve toplamaz. İkisi de bu
+# klasöre dokunursa her üretici çalıştırması 977 kaydı geri çevirir; birleştirici
+# hepsini "güncellendi" sayar ve "üretim ikinci çalıştırmada hiçbir dosyaya
+# dokunmuyor" güvencesi çöker.
+src/content/
+
+# Oyundan çıkarılan ham veri — sürüm kontrolü dışında ve gigabaytlarca dosya.
+src/BG3/RawData/
+
+# LSLib ikilileri.
+src/BG3/Tools/
+
+# Derleme çıktısı ve Astro'nun içerik önbelleği.
+dist/
+.astro/
+
+package-lock.json

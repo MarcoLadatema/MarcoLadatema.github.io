@@ -17,12 +17,7 @@ const projeler = defineCollection({
     ad: çokDilliMetin,
     açıklama: çokDilliMetin,
     kategori: z.enum(["oyun", "uygulama", "eklenti", "cihaz"]),
-    durum: z.enum([
-      "gelistiriliyor",
-      "tamamlandi",
-      "rafa-kaldirildi",
-      "prototip",
-    ]),
+    durum: z.enum(["gelistiriliyor", "tamamlandi", "rafa-kaldirildi", "prototip"]),
     ikon: z.string(),
     görseller: z
       .array(

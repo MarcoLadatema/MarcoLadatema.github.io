@@ -63,11 +63,11 @@ Oyunun paketlerinden gereken alt ağacı çıkarır ve `.loca` metinlerini XML'e
 
 **Beş mod katmanı, üç paket.**
 
-| Paket | Çıkarılan katmanlar | Ne taşır |
-| --- | --- | --- |
-| `Shared.pak` | `Shared`, `SharedDev` | Temel sınıf, ırk, geçmiş, marifet, büyü verisi, kaynak tanımları |
-| `GustavX.pak` | `GustavX` | Patch 8 içeriği — 12 yeni alt sınıf |
-| `Gustav.pak` (12 GB) | `Gustav`, `GustavDev` | İlham hedefleri, Origin geçmişleri, Origin karakterler |
+| Paket                | Çıkarılan katmanlar   | Ne taşır                                                         |
+| -------------------- | --------------------- | ---------------------------------------------------------------- |
+| `Shared.pak`         | `Shared`, `SharedDev` | Temel sınıf, ırk, geçmiş, marifet, büyü verisi, kaynak tanımları |
+| `GustavX.pak`        | `GustavX`             | Patch 8 içeriği — 12 yeni alt sınıf                              |
+| `Gustav.pak` (12 GB) | `Gustav`, `GustavDev` | İlham hedefleri, Origin geçmişleri, Origin karakterler           |
 
 **Kapsam yılda bir değil, her veri fazında sayılır.** Paket, mod katmanı, dosya ve yönerge dörtlüsünün nasıl sayılacağı `Decisions/VeriŞeması.md` içindeki "Kapsam denetimi" bölümündedir. Dördü de sayılmadan "veri tam" denmez.
 
@@ -112,21 +112,21 @@ npm run build > /tmp/derleme.txt 2>&1; echo "çıkış: $?"
 
 ## Betikler ne yapar
 
-| Betik | İşi |
-| --- | --- |
-| `oyunVerisiÇıkar.mjs` | Oyunu bulur, `Divine.exe` ile seçmeli çıkarım yapar, `.loca` → XML |
-| `oyunVerisi.mjs` | Ortak okuma katmanı — `.lsx`, `.loca`, `using` zincirini çözen stats okuyucusu |
-| `tooltipMetni.mjs` | Geliştirici artıklarını eler, `[1]` yer tutucularını oyunun ifadelerinden doldurur |
-| `birleştirici.mjs` | Alan sahipliğiyle birleştirme, kararlı alan sırası, çift yazma koruması |
-| `sınıfÜret.mjs` | Sınıf, alt sınıf ve seviye kayıtları |
-| `büyüÜret.mjs` | Büyü kayıtları |
-| `ırkÜret.mjs` | Irk ve alt ırk kayıtları |
-| `geçmişÜret.mjs` | Geçmiş kayıtları ve ilham hedefleri |
-| `marifetÜret.mjs` | Marifet kayıtları, gereklilikler ve seçimler |
-| `tanrıÜret.mjs` | Tanrı kayıtları (Ruhban 1. seviyede seçer) |
-| `ilişkiDenetimi.mjs` | Türler arası atıf denetimi |
-| `terimDenetimi.mjs` | Arayüz etiketlerini oyunun yerelleştirmesine karşı sınar |
-| `metinDenetimi.mjs` | İçerik kayıtlarındaki metinleri oyunun yerelleştirmesine karşı sınar |
+| Betik                 | İşi                                                                                |
+| --------------------- | ---------------------------------------------------------------------------------- |
+| `oyunVerisiÇıkar.mjs` | Oyunu bulur, `Divine.exe` ile seçmeli çıkarım yapar, `.loca` → XML                 |
+| `oyunVerisi.mjs`      | Ortak okuma katmanı — `.lsx`, `.loca`, `using` zincirini çözen stats okuyucusu     |
+| `tooltipMetni.mjs`    | Geliştirici artıklarını eler, `[1]` yer tutucularını oyunun ifadelerinden doldurur |
+| `birleştirici.mjs`    | Alan sahipliğiyle birleştirme, kararlı alan sırası, çift yazma koruması            |
+| `sınıfÜret.mjs`       | Sınıf, alt sınıf ve seviye kayıtları                                               |
+| `büyüÜret.mjs`        | Büyü kayıtları                                                                     |
+| `ırkÜret.mjs`         | Irk ve alt ırk kayıtları                                                           |
+| `geçmişÜret.mjs`      | Geçmiş kayıtları ve ilham hedefleri                                                |
+| `marifetÜret.mjs`     | Marifet kayıtları, gereklilikler ve seçimler                                       |
+| `tanrıÜret.mjs`       | Tanrı kayıtları (Ruhban 1. seviyede seçer)                                         |
+| `ilişkiDenetimi.mjs`  | Türler arası atıf denetimi                                                         |
+| `terimDenetimi.mjs`   | Arayüz etiketlerini oyunun yerelleştirmesine karşı sınar                           |
+| `metinDenetimi.mjs`   | İçerik kayıtlarındaki metinleri oyunun yerelleştirmesine karşı sınar               |
 
 `oyunVerisi.mjs`, `tooltipMetni.mjs` ve `birleştirici.mjs` doğrudan çalıştırılmaz; diğerleri onları kullanır.
 

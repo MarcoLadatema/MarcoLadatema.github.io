@@ -24,13 +24,10 @@ const kategorirenkler: Record<string, { kenar: string; metin: string }> = {
 
 const renk = kategorirenkler[veri.kategori];
 
-const detayGörseller =
-  veri.görseller?.filter((g) => g.detaydaGöster !== false) ?? [];
+const detayGörseller = veri.görseller?.filter((g) => g.detaydaGöster !== false) ?? [];
 
 const bağlıBaşarılar = veri.bağlıBaşarılar
-  ? await Promise.all(
-      veri.bağlıBaşarılar.map((id) => getEntry("başarılar", id)),
-    ).then((sonuçlar) =>
+  ? await Promise.all(veri.bağlıBaşarılar.map((id) => getEntry("başarılar", id))).then((sonuçlar) =>
       sonuçlar.filter((b) => b !== undefined && b.data.tür === "ödül"),
     )
   : [];
@@ -43,27 +40,18 @@ const bağlıBaşarılar = veri.bağlıBaşarılar
   ogGörsel={veri.görseller?.find((g) => g.kapak)?.yol}
 >
   <div class="proje-detay">
-    <a href={bölümYolu(dil, "projeler")} class="geri-bağlantı"
-      >{t.projeler.projelereDön}</a
-    >
+    <a href={bölümYolu(dil, "projeler")} class="geri-bağlantı">{t.projeler.projelereDön}</a>
 
     <div class="proje-detay-içerik">
       <h1 class="proje-detay-ad">{veri.ad[dil]}</h1>
       <p class="proje-detay-açıklama">{veri.açıklama[dil]}</p>
 
       <div class="proje-karti-etiketler">
-        <span
-          class="etiket"
-          style={`border-color: ${renk.kenar}; color: ${renk.metin};`}
-        >
+        <span class="etiket" style={`border-color: ${renk.kenar}; color: ${renk.metin};`}>
           {t.kategoriler[veri.kategori]}
         </span>
         <span class={`etiket etiket-${veri.durum}`}>
-          {
-            t.durumlar[
-              veri.durum === "rafa-kaldirildi" ? "rafaKaldirildi" : veri.durum
-            ]
-          }
+          {t.durumlar[veri.durum === "rafa-kaldirildi" ? "rafaKaldirildi" : veri.durum]}
         </span>
       </div>
 
@@ -86,19 +74,11 @@ const bağlıBaşarılar = veri.bağlıBaşarılar
             <hr class="proje-ayraç" />
             <div class="proje-galeri-sistem" id="galeri">
               <div class="proje-galeri-ana" id="galeri-ana">
-                <img
-                  src={detayGörseller[0].yol}
-                  alt={veri.ad[dil]}
-                  id="galeri-ana-gorsel"
-                />
+                <img src={detayGörseller[0].yol} alt={veri.ad[dil]} id="galeri-ana-gorsel" />
               </div>
               {detayGörseller.length > 1 && (
                 <div class="proje-galeri-şerit-kap">
-                  <button
-                    class="galeri-ok galeri-ok-sol"
-                    id="galeri-sol"
-                    aria-label="Önceki"
-                  >
+                  <button class="galeri-ok galeri-ok-sol" id="galeri-sol" aria-label="Önceki">
                     <i class="ti ti-chevron-left" aria-hidden="true" />
                   </button>
                   <div class="proje-galeri-şerit" id="galeri-şerit">
@@ -112,11 +92,7 @@ const bağlıBaşarılar = veri.bağlıBaşarılar
                       />
                     ))}
                   </div>
-                  <button
-                    class="galeri-ok galeri-ok-sag"
-                    id="galeri-sag"
-                    aria-label="Sonraki"
-                  >
+                  <button class="galeri-ok galeri-ok-sag" id="galeri-sag" aria-label="Sonraki">
                     <i class="ti ti-chevron-right" aria-hidden="true" />
                   </button>
                 </div>
@@ -146,21 +122,13 @@ const bağlıBaşarılar = veri.bağlıBaşarılar
       <i class="ti ti-x" aria-hidden="true"></i>
     </button>
     <div class="lightbox-içerik">
-      <button
-        class="lightbox-ok lightbox-ok-sol"
-        id="lightbox-sol"
-        aria-label="Önceki"
-      >
+      <button class="lightbox-ok lightbox-ok-sol" id="lightbox-sol" aria-label="Önceki">
         <i class="ti ti-chevron-left" aria-hidden="true"></i>
       </button>
       <div class="lightbox-görsel-alan" id="lightbox-alan">
         <img src="" alt="" id="lightbox-gorsel" />
       </div>
-      <button
-        class="lightbox-ok lightbox-ok-sag"
-        id="lightbox-sag"
-        aria-label="Sonraki"
-      >
+      <button class="lightbox-ok lightbox-ok-sag" id="lightbox-sag" aria-label="Sonraki">
         <i class="ti ti-chevron-right" aria-hidden="true"></i>
       </button>
     </div>
@@ -168,20 +136,14 @@ const bağlıBaşarılar = veri.bağlıBaşarılar
 </TemelDüzen>
 
 <script>
-  const anaGorsel = document.getElementById(
-    "galeri-ana-gorsel",
-  ) as HTMLImageElement;
+  const anaGorsel = document.getElementById("galeri-ana-gorsel") as HTMLImageElement;
   const anaGaleri = document.getElementById("galeri-ana") as HTMLElement;
   const şerit = document.getElementById("galeri-şerit");
   const solOk = document.getElementById("galeri-sol") as HTMLButtonElement;
   const sagOk = document.getElementById("galeri-sag") as HTMLButtonElement;
   const lightbox = document.getElementById("lightbox") as HTMLElement;
-  const lightboxGorsel = document.getElementById(
-    "lightbox-gorsel",
-  ) as HTMLImageElement;
-  const lightboxKapat = document.getElementById(
-    "lightbox-kapat",
-  ) as HTMLButtonElement;
+  const lightboxGorsel = document.getElementById("lightbox-gorsel") as HTMLImageElement;
+  const lightboxKapat = document.getElementById("lightbox-kapat") as HTMLButtonElement;
 
   let mevcutIndex = 0;
   const çokluGörsel = şerit !== null;
@@ -194,23 +156,14 @@ const bağlıBaşarılar = veri.bağlıBaşarılar
   function okGüncelle() {
     const toplam = görselleriAl().length;
     if (çokluGörsel) {
-      if (solOk)
-        solOk.style.visibility = mevcutIndex === 0 ? "hidden" : "visible";
-      if (sagOk)
-        sagOk.style.visibility =
-          mevcutIndex === toplam - 1 ? "hidden" : "visible";
+      if (solOk) solOk.style.visibility = mevcutIndex === 0 ? "hidden" : "visible";
+      if (sagOk) sagOk.style.visibility = mevcutIndex === toplam - 1 ? "hidden" : "visible";
     }
-    const lightboxSolEl = document.getElementById(
-      "lightbox-sol",
-    ) as HTMLButtonElement;
-    const lightboxSagEl = document.getElementById(
-      "lightbox-sag",
-    ) as HTMLButtonElement;
-    if (lightboxSolEl)
-      lightboxSolEl.style.visibility = mevcutIndex === 0 ? "hidden" : "visible";
+    const lightboxSolEl = document.getElementById("lightbox-sol") as HTMLButtonElement;
+    const lightboxSagEl = document.getElementById("lightbox-sag") as HTMLButtonElement;
+    if (lightboxSolEl) lightboxSolEl.style.visibility = mevcutIndex === 0 ? "hidden" : "visible";
     if (lightboxSagEl)
-      lightboxSagEl.style.visibility =
-        mevcutIndex === toplam - 1 ? "hidden" : "visible";
+      lightboxSagEl.style.visibility = mevcutIndex === toplam - 1 ? "hidden" : "visible";
   }
 
   function seçiliGüncelle(index: number) {
@@ -284,12 +237,8 @@ const bağlıBaşarılar = veri.bağlıBaşarılar
   });
 
   // Lightbox ok butonları
-  const lightboxSol = document.getElementById(
-    "lightbox-sol",
-  ) as HTMLButtonElement;
-  const lightboxSag = document.getElementById(
-    "lightbox-sag",
-  ) as HTMLButtonElement;
+  const lightboxSol = document.getElementById("lightbox-sol") as HTMLButtonElement;
+  const lightboxSag = document.getElementById("lightbox-sag") as HTMLButtonElement;
   lightboxSol?.addEventListener("click", (e) => {
     e.stopPropagation();
     lightboxGezin(-1);
@@ -325,14 +274,8 @@ const bağlıBaşarılar = veri.bağlıBaşarılar
   }
 
   function zoomUygula() {
-    const maxKaydırmaX = Math.max(
-      0,
-      (görselGenişlik * zoom - alanGenişlik) / 2,
-    );
-    const maxKaydırmaY = Math.max(
-      0,
-      (görselYükseklik * zoom - alanYükseklik) / 2,
-    );
+    const maxKaydırmaX = Math.max(0, (görselGenişlik * zoom - alanGenişlik) / 2);
+    const maxKaydırmaY = Math.max(0, (görselYükseklik * zoom - alanYükseklik) / 2);
     kaydırmaX = Math.max(-maxKaydırmaX, Math.min(maxKaydırmaX, kaydırmaX));
     kaydırmaY = Math.max(-maxKaydırmaY, Math.min(maxKaydırmaY, kaydırmaY));
     lightboxGorsel.style.transform = `translate(${kaydırmaX}px, ${kaydırmaY}px) scale(${zoom})`;

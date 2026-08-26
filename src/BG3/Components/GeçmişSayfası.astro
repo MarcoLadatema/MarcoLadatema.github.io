@@ -54,9 +54,7 @@ const gruplar = ACT_SIRASI.map((act) => ({
       <dl class="künye">
         <div class="künye-satır">
           <dt>{r.geçmişler.yetenekYeterlilikleri}</dt>
-          <dd>
-            {veri.yetenekYeterlilikleri.map((yetenek) => r.yetenekler[yetenek]).join(", ")}
-          </dd>
+          <dd>{veri.yetenekYeterlilikleri.map((yetenek) => r.yetenekler[yetenek]).join(", ")}</dd>
         </div>
       </dl>
     )

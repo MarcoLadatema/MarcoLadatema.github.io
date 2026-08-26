@@ -16,10 +16,7 @@ const r = rehberÇevirisi(dil);
 const ırklar = await getCollection("ırklar");
 
 const adresler = new Map<string, KayıtAdresi>(
-  ırklar.map((kayıt) => [
-    kayıt.id,
-    { kimlik: kayıt.id, adresParçası: kayıt.data.adresParçası },
-  ]),
+  ırklar.map((kayıt) => [kayıt.id, { kimlik: kayıt.id, adresParçası: kayıt.data.adresParçası }]),
 );
 
 /** Adres zinciri kökten yaprağa kurulur; her halka bir segmenttir. */
@@ -30,8 +27,7 @@ function zincir(kayıtKimliği: string): KayıtAdresi[] {
     const adres = adresler.get(aday);
     if (!adres) throw new Error(`Irk zincirinde eksik halka: ${aday}`);
     yol.unshift(adres);
-    const üst: string | null =
-      ırklar.find((kayıt) => kayıt.id === aday)?.data.üstIrk?.id ?? null;
+    const üst: string | null = ırklar.find((kayıt) => kayıt.id === aday)?.data.üstIrk?.id ?? null;
     aday = üst === aday ? null : üst;
   }
   return yol;
@@ -41,8 +37,10 @@ function altIrkSayısı(kayıtKimliği: string): number {
   return ırklar.filter((aday) => aday.data.üstIrk?.id === kayıtKimliği).length;
 }
 
-const adaGöre = (önceki: { data: { ad: Record<Dil, string> } }, sonraki: { data: { ad: Record<Dil, string> } }) =>
-  önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil);
+const adaGöre = (
+  önceki: { data: { ad: Record<Dil, string> } },
+  sonraki: { data: { ad: Record<Dil, string> } },
+) => önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil);
 
 const kökIrklar = ırklar
   .filter((kayıt) => kayıt.data.üstIrk === null && !kayıt.data.hikâyeyeÖzgü)

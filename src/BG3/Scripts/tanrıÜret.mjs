@@ -6,7 +6,7 @@ import {
   tanıtıcı,
   çeviriDeposu,
 } from "./oyunVerisi.mjs";
-import { boşSayaç, kaydıBirleştir, özet } from "./birleştirici.mjs";
+import { boşSayaç, kaydıBirleştir, çeviriRaporuMetni, özet } from "./birleştirici.mjs";
 
 /**
  * Tanrı kayıtlarını oyun verisinden üretir.
@@ -80,10 +80,15 @@ if (adsızlar.length > 0) {
 }
 
 const özetsizler = [...kayıtKimlikleri.keys()].filter((kimlik) => {
-  const tanrı = tanrılar.find((t) => kimliğeÇevir(çeviri.metin(t.adTanıtıcısı)?.tr ?? "") === kimlik);
+  const tanrı = tanrılar.find(
+    (t) => kimliğeÇevir(çeviri.metin(t.adTanıtıcısı)?.tr ?? "") === kimlik,
+  );
   return tanrı && !çeviri.metin(tanrı.açıklamaTanıtıcısı);
 });
 if (özetsizler.length > 0) {
   console.log(`\nAçıklaması olmayan tanrı: ${özetsizler.length}`);
   console.log(`  ${özetsizler.join(", ")}`);
 }
+
+const çeviriRaporu = çeviriRaporuMetni(çeviri.rapor());
+if (çeviriRaporu) console.log(çeviriRaporu);

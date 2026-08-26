@@ -55,9 +55,7 @@ const künye = [
 >
   <a
     class="rehber-üst-bağlantı"
-    href={üstZincir.length > 0
-      ? ırkYolu(dil, kimlik, üstZincir)
-      : ırkListesiYolu(dil, kimlik)}
+    href={üstZincir.length > 0 ? ırkYolu(dil, kimlik, üstZincir) : ırkListesiYolu(dil, kimlik)}
   >
     <i class="ti ti-arrow-left" aria-hidden="true"></i>
     {üstKayıt ? üstKayıt.data.ad[dil] : r.ırklar.başlık}

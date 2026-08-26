@@ -82,12 +82,17 @@ function divine(argümanlar) {
  */
 function paketiÇıkar(paketYolu, hedef, düzenliİfade) {
   divine([
-    "--game", "bg3",
-    "--action", "extract-package",
-    "--source", paketYolu,
-    "--destination", hedef,
+    "--game",
+    "bg3",
+    "--action",
+    "extract-package",
+    "--source",
+    paketYolu,
+    "--destination",
+    hedef,
     "--use-regex",
-    "--expression", düzenliİfade,
+    "--expression",
+    düzenliİfade,
   ]);
 }
 
@@ -169,7 +174,11 @@ for (const { dosya } of KAYNAK_PAKETLER) {
 
 const yerelleştirmeler = [
   { pak: join(veriKökü, "Localization", "English.pak"), dil: "English", dosya: "english" },
-  { pak: join(veriKökü, "Localization", "Turkish", "Turkish.pak"), dil: "Turkish", dosya: "turkish" },
+  {
+    pak: join(veriKökü, "Localization", "Turkish", "Turkish.pak"),
+    dil: "Turkish",
+    dosya: "turkish",
+  },
 ];
 
 for (const { pak, dil, dosya } of yerelleştirmeler) {

@@ -15,11 +15,7 @@ const platformlar = await getCollection("sosyalMedya");
 const sıralıPlatformlar = platformlar.sort((a, b) => a.data.sıra - b.data.sıra);
 ---
 
-<TemelDüzen
-  başlık={t.sosyalMedya.başlık}
-  dil={dil}
-  açıklama={t.ogAçıklamalar.sosyalMedya}
->
+<TemelDüzen başlık={t.sosyalMedya.başlık} dil={dil} açıklama={t.ogAçıklamalar.sosyalMedya}>
   <h1>{t.sosyalMedya.başlık}</h1>
 
   {
@@ -29,17 +25,11 @@ const sıralıPlatformlar = platformlar.sort((a, b) => a.data.sıra - b.data.sı
       <div class="sosyal-medya-sayfa">
         <a
           id="one-cikan-kart"
-          href={
-            sıralıPlatformlar[0].data.hazır === false
-              ? "#"
-              : sıralıPlatformlar[0].data.url
-          }
+          href={sıralıPlatformlar[0].data.hazır === false ? "#" : sıralıPlatformlar[0].data.url}
           target="_blank"
           rel="noopener noreferrer"
           class="one-cikan-platform"
-          data-hazır={
-            sıralıPlatformlar[0].data.hazır === false ? "false" : "true"
-          }
+          data-hazır={sıralıPlatformlar[0].data.hazır === false ? "false" : "true"}
         >
           <div
             class="one-cikan-ikon"
@@ -66,10 +56,7 @@ const sıralıPlatformlar = platformlar.sort((a, b) => a.data.sıra - b.data.sı
               </div>
             )}
           </div>
-          <i
-            class="ti ti-external-link one-cikan-link-ikonu"
-            aria-hidden="true"
-          />
+          <i class="ti ti-external-link one-cikan-link-ikonu" aria-hidden="true" />
         </a>
 
         <div class="platform-izgara">
@@ -98,22 +85,12 @@ const sıralıPlatformlar = platformlar.sort((a, b) => a.data.sıra - b.data.sı
   }
 
   <script>
-    const kartlar = document.querySelectorAll<HTMLButtonElement>(
-      ".mini-platform-kart",
-    );
-    const oneCikanKart = document.getElementById(
-      "one-cikan-kart",
-    ) as HTMLAnchorElement;
-    const oneCikanIkon = document.getElementById(
-      "one-cikan-ikon",
-    ) as HTMLElement;
+    const kartlar = document.querySelectorAll<HTMLButtonElement>(".mini-platform-kart");
+    const oneCikanKart = document.getElementById("one-cikan-kart") as HTMLAnchorElement;
+    const oneCikanIkon = document.getElementById("one-cikan-ikon") as HTMLElement;
     const oneCikanAd = document.getElementById("one-cikan-ad") as HTMLElement;
-    const oneCikanKullanici = document.getElementById(
-      "one-cikan-kullanici",
-    ) as HTMLElement;
-    const oneCikanAciklama = document.getElementById(
-      "one-cikan-aciklama",
-    ) as HTMLElement;
+    const oneCikanKullanici = document.getElementById("one-cikan-kullanici") as HTMLElement;
+    const oneCikanAciklama = document.getElementById("one-cikan-aciklama") as HTMLElement;
 
     kartlar[0]?.classList.add("aktif");
 
@@ -129,9 +106,7 @@ const sıralıPlatformlar = platformlar.sort((a, b) => a.data.sıra - b.data.sı
         const aciklama = kart.dataset.aciklama ?? "";
         const renk = kart.dataset.renk ?? "#7ec8e3";
         const hazır = kart.dataset.hazır !== "false";
-        const ikonKap = document.getElementById(
-          "one-cikan-ikon-kap",
-        ) as HTMLElement;
+        const ikonKap = document.getElementById("one-cikan-ikon-kap") as HTMLElement;
 
         oneCikanKart.href = hazır ? url : "#";
         oneCikanKart.dataset.hazır = hazır ? "true" : "false";

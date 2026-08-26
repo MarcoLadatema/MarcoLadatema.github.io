@@ -51,10 +51,7 @@ const künye = [
   },
   {
     etiket: r.sınıflar.altSınıfSeçimi,
-    değer: r.sınıflar.altSınıfSeçimiDeğer.replace(
-      "{seviye}",
-      String(veri.altSınıfSeviyesi),
-    ),
+    değer: r.sınıflar.altSınıfSeçimiDeğer.replace("{seviye}", String(veri.altSınıfSeviyesi)),
   },
 ].filter((satır) => satır.değer !== "");
 ---

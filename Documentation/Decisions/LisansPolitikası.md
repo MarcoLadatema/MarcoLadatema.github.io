@@ -12,11 +12,11 @@ Baldur's Gate 3 Rehberi'nin hukuki çerçevesi. Bu belge bağlayıcıdır — i�
 
 Rehberin içeriği üç ayrı hak sahibinin kapsamına giriyor ve **üçü aynı anda geçerli**.
 
-| Katman | Neyi kapsar                                              | Kaynak politika                    |
-| ------ | -------------------------------------------------------- | ---------------------------------- |
-| 1      | D&D içeriği: sınıflar, büyüler, ırklar, mekanikler        | Wizards of the Coast Fan Content Policy |
-| 2      | Oyun içeriği: eşyalar, ikonlar, metinler, ekran görüntüleri | Larian BG3 Fan Content Terms     |
-| 3      | bg3.wiki'den alınan metin                                 | CC BY-SA 4.0 / CC BY-NC-SA 4.0     |
+| Katman | Neyi kapsar                                                 | Kaynak politika                         |
+| ------ | ----------------------------------------------------------- | --------------------------------------- |
+| 1      | D&D içeriği: sınıflar, büyüler, ırklar, mekanikler          | Wizards of the Coast Fan Content Policy |
+| 2      | Oyun içeriği: eşyalar, ikonlar, metinler, ekran görüntüleri | Larian BG3 Fan Content Terms            |
+| 3      | bg3.wiki'den alınan metin                                   | CC BY-SA 4.0 / CC BY-NC-SA 4.0          |
 
 Larian'ın şartları WotC politikasını bütünüyle içine aldığı için katman 1 ve 2 birlikte uygulanır.
 
@@ -83,12 +83,12 @@ Politika bu kalıbı verirken yalnızca şunu söyler: _"Please include a note w
 
 **Sitedeki düzenleme:**
 
-| Yer | İçerik |
-| --- | --- |
-| Her rehber sayfasının alt bilgisi | Sayfanın dilinde **tek cümlelik özet** ve lisans sayfasına bağlantı |
-| Lisans sayfası (`/tr/oyun-rehberleri/bg3/lisans`) | Kalıbın tam metni, sayfanın dilinde |
-| Lisans sayfası, Türkçe | Özgün İngilizce kalıp ayrıca açılır bir blokta durur |
-| Rehber liste sayfası | Bildirim **yoktur** — orada WotC veya Larian materyali gösterilmez |
+| Yer                                               | İçerik                                                              |
+| ------------------------------------------------- | ------------------------------------------------------------------- |
+| Her rehber sayfasının alt bilgisi                 | Sayfanın dilinde **tek cümlelik özet** ve lisans sayfasına bağlantı |
+| Lisans sayfası (`/tr/oyun-rehberleri/bg3/lisans`) | Kalıbın tam metni, sayfanın dilinde                                 |
+| Lisans sayfası, Türkçe                            | Özgün İngilizce kalıp ayrıca açılır bir blokta durur                |
+| Rehber liste sayfası                              | Bildirim **yoktur** — orada WotC veya Larian materyali gösterilmez  |
 
 Türkçe karşılık:
 

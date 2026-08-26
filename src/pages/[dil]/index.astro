@@ -29,11 +29,7 @@ const öneCıkanProjeler = tümProjeler
   });
 ---
 
-<TemelDüzen
-  başlık={t.gezinti.anaSayfa}
-  dil={dil}
-  açıklama={t.ogAçıklamalar.anaSayfa}
->
+<TemelDüzen başlık={t.gezinti.anaSayfa} dil={dil} açıklama={t.ogAçıklamalar.anaSayfa}>
   <section class="karşılama">
     <h1 class="karşılama-başlık">
       {t.anaSayfa.slogan1}<br />
@@ -79,9 +75,7 @@ const öneCıkanProjeler = tümProjeler
                 <span class={`etiket etiket-${proje.data.durum}`}>
                   {
                     t.durumlar[
-                      proje.data.durum === "rafa-kaldirildi"
-                        ? "rafaKaldirildi"
-                        : proje.data.durum
+                      proje.data.durum === "rafa-kaldirildi" ? "rafaKaldirildi" : proje.data.durum
                     ]
                   }
                 </span>
@@ -99,8 +93,6 @@ const öneCıkanProjeler = tümProjeler
   <section class="ana-bölüm iletisime-gec-bolumu">
     <h2 class="bölüm-başlık">{t.anaSayfa.iletişimeGeç}</h2>
     <p>{t.anaSayfa.iletişimMetin}</p>
-    <a href={bölümYolu(dil, "iletişim")} class="karşılama-buton"
-      >{t.anaSayfa.iletişimButon}</a
-    >
+    <a href={bölümYolu(dil, "iletişim")} class="karşılama-buton">{t.anaSayfa.iletişimButon}</a>
   </section>
 </TemelDüzen>

@@ -47,8 +47,7 @@ const satırlar = Array.from({ length: EN_YÜKSEK_SEVİYE }, (_, sıra) => {
   const altSınıfKaydı = seviyedeki(altSınıfKayıtları, seviye);
 
   // Alt sınıf kendi yuvasını veriyorsa (Mistik Şövalye gibi) o geçerlidir.
-  const hamYuvalar =
-    altSınıfKaydı?.data.büyüYuvaları ?? sınıfKaydı?.data.büyüYuvaları ?? null;
+  const hamYuvalar = altSınıfKaydı?.data.büyüYuvaları ?? sınıfKaydı?.data.büyüYuvaları ?? null;
 
   return {
     seviye,
@@ -101,7 +100,9 @@ const kaynakSütunuVarMı = satırlar.some((satır) => satır.kaynaklar.length >
         {
           satırlar.map((satır) => (
             <tr>
-              <th scope="row" class="ilerleme-seviye">{satır.seviye}</th>
+              <th scope="row" class="ilerleme-seviye">
+                {satır.seviye}
+              </th>
               <td>
                 {satır.seviye === altSınıfSeviyesi && (
                   <div class="kazanım kazanım-dönüm">
@@ -116,7 +117,10 @@ const kaynakSütunuVarMı = satırlar.some((satır) => satır.kaynaklar.length >
                     {/* Marifet kazanımı belirli bir marifeti göstermez; oyuncu
                         listeden seçer. Bu yüzden bağ liste sayfasına gider. */}
                     {kazanım.tür === "marifet" ? (
-                      <a class="kazanım-ad kazanım-bağlantı" href={marifetListesiYolu(dil, rehberKimliği)}>
+                      <a
+                        class="kazanım-ad kazanım-bağlantı"
+                        href={marifetListesiYolu(dil, rehberKimliği)}
+                      >
                         {kazanım.ad[dil]}
                       </a>
                     ) : (
@@ -151,9 +155,14 @@ const kaynakSütunuVarMı = satırlar.some((satır) => satır.kaynaklar.length >
                       {kazanım.seçenekler.length > 0 && (
                         <details class="kazanım-seçenekler">
                           <summary>
-                            {r.ilerleme.seçenek.replace("{sayı}", String(kazanım.seçenekler.length))}
+                            {r.ilerleme.seçenek.replace(
+                              "{sayı}",
+                              String(kazanım.seçenekler.length),
+                            )}
                           </summary>
-                          <span>{kazanım.seçenekler.map((seçenek) => seçenek[dil]).join(", ")}</span>
+                          <span>
+                            {kazanım.seçenekler.map((seçenek) => seçenek[dil]).join(", ")}
+                          </span>
                         </details>
                       )}
                     </div>

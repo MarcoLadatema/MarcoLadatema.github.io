@@ -62,6 +62,67 @@ function alanlarıSırala(nesne, sıra) {
  */
 const buÇalıştırmadaYazılanlar = new Set();
 
+/**
+ * Dosyaya yazılan kayıtlara giren, Türkçe karşılığı olmayan tanıtıcılar.
+ *
+ * Çeviri deposu her **aramayı** sayar ve aramaların çoğu sonradan elenen
+ * kayıtlar içindir; Faz 3'te üretici 27 raporlarken gerçek sayı 4'tü. Gerçek
+ * sayı ancak kaydın yazıldığı yerde bilinir, bu yüzden burada toplanır.
+ */
+const yazılanEksikler = new Set();
+
+/**
+ * Metin nesnelerindeki `türkçesiEksik` işaretini toplar ve nesneden siler.
+ * İşaret üretim içi bir sinyaldir; içerik kaydına sızarsa şemada karşılığı
+ * olmayan bir alan olarak dosyada kalır.
+ */
+function eksikleriTopla(değer) {
+  if (Array.isArray(değer)) {
+    for (const öğe of değer) eksikleriTopla(öğe);
+    return;
+  }
+  if (değer === null || typeof değer !== "object") return;
+
+  if (typeof değer.türkçesiEksik === "string") {
+    yazılanEksikler.add(değer.türkçesiEksik);
+    delete değer.türkçesiEksik;
+  }
+  for (const öğe of Object.values(değer)) eksikleriTopla(öğe);
+}
+
+/**
+ * Çeviri durumunu **üç ayrı sayıyla** özetler; `özet()` gibi metni döndürür,
+ * basmak üreticinin işidir.
+ *
+ * Yazılan kayda giren tanıtıcı ile yalnızca aranan tanıtıcı aynı şey değildir.
+ * Faz 3'te ikisi tek satırda birleşti ve 27 sayısı gerçek sanıldı; oysa yazılan
+ * kayda giren yoktu. Ayrı basılmalarının sebebi budur.
+ *
+ * @returns basılacak metin; söylenecek bir şey yoksa boş dizge
+ */
+export function çeviriRaporuMetni(çeviriRaporu) {
+  const satırlar = [];
+
+  if (yazılanEksikler.size > 0) {
+    satırlar.push(`Yazılan kayıtlara giren, Türkçesi olmayan tanıtıcı: ${yazılanEksikler.size}`);
+    satırlar.push(`  İngilizceye düşürüldü — bu kayıtlar elle gözden geçirilmeli.`);
+  }
+
+  const arananlar = çeviriRaporu.türkçesiEksikArananlar;
+  if (arananlar.length > 0) {
+    satırlar.push(
+      `Aranan ama Türkçesi olmayan tanıtıcı: ${arananlar.length}` +
+        ` — arama sayısıdır, çoğu elenen kayıtlar içindir.`,
+    );
+  }
+
+  if (çeviriRaporu.hiçBulunamayan.length > 0) {
+    satırlar.push(`Hiçbir dilde bulunamayan tanıtıcı: ${çeviriRaporu.hiçBulunamayan.length}`);
+  }
+
+  return satırlar.length > 0 ? `\n${satırlar.join("\n")}` : "";
+}
+
 export function kaydıBirleştir({ yol, üretilen, betiğinAlanları, yeniKayıtEki, alanSırası }) {
   if (buÇalıştırmadaYazılanlar.has(yol)) {
     throw new Error(`Aynı dosyaya ikinci kez yazılıyor: ${yol} — iki kayıt aynı kimliğe düşüyor.`);
@@ -82,6 +143,8 @@ export function kaydıBirleştir({ yol, üretilen, betiğinAlanları, yeniKayıt
     }
     durum = "güncellendi";
   }
+
+  eksikleriTopla(sonuç);
 
   const sıralı = alanlarıSırala(sonuç, alanSırası);
   const metin = `${JSON.stringify(sıralı, null, 2)}\n`;

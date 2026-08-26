@@ -9,7 +9,13 @@ import {
   çeviriDeposu,
 } from "./oyunVerisi.mjs";
 import { tooltipÇözücüsü } from "./tooltipMetni.mjs";
-import { boşSayaç, boşYorumBlokları, kaydıBirleştir, özet } from "./birleştirici.mjs";
+import {
+  boşSayaç,
+  boşYorumBlokları,
+  kaydıBirleştir,
+  çeviriRaporuMetni,
+  özet,
+} from "./birleştirici.mjs";
 
 /**
  * Irk ve alt ırk kayıtlarını oyun verisinden üretir.
@@ -91,9 +97,9 @@ function büyüAlanı(büyüAdı, alanAdı) {
 function kendiEtiketleri(gövde) {
   const sonraki = gövde.indexOf('<node id="Race">');
   const bölüm = sonraki === -1 ? gövde : gövde.slice(0, sonraki);
-  return [
-    ...bölüm.matchAll(/<node id="Tags">\s*<attribute id="Object"[^>]*value="([^"]+)"/g),
-  ].map((eş) => eş[1]);
+  return [...bölüm.matchAll(/<node id="Tags">\s*<attribute id="Object"[^>]*value="([^"]+)"/g)].map(
+    (eş) => eş[1],
+  );
 }
 
 const tümIrklar = birleşikLsxKayıtları("Races/Races.lsx", "Race", ({ gövde, kendiGövdesi }) => ({
@@ -115,9 +121,7 @@ const tümIrklar = birleşikLsxKayıtları("Races/Races.lsx", "Race", ({ gövde,
  */
 const GİZLENME_KAYDI = "UndeadHighElfHidden";
 
-const ırklar = tümIrklar.filter(
-  (ırk) => ırk.ilerlemeTablosu && ırk.oyunAdı !== GİZLENME_KAYDI,
-);
+const ırklar = tümIrklar.filter((ırk) => ırk.ilerlemeTablosu && ırk.oyunAdı !== GİZLENME_KAYDI);
 const kimliğeGöre = new Map(ırklar.map((ırk) => [ırk.kimlik, ırk]));
 
 const ilerlemeler = birleşikLsxKayıtları(
@@ -302,7 +306,10 @@ function soyunPasifleri(ırk) {
   const adlar = [];
   for (const ata of soyZinciri(ırk))
     for (const kayıt of tablonunKayıtları.get(ata.ilerlemeTablosu) ?? [])
-      for (const ad of kayıt.pasifler.split(";").map((p) => p.trim()).filter(Boolean))
+      for (const ad of kayıt.pasifler
+        .split(";")
+        .map((p) => p.trim())
+        .filter(Boolean))
         if (!adlar.includes(ad)) adlar.push(ad);
   return adlar;
 }
@@ -413,7 +420,10 @@ function özellikler(ırk) {
   };
 
   for (const kayıt of tablonunKayıtları.get(ırk.ilerlemeTablosu) ?? []) {
-    for (const ad of kayıt.pasifler.split(";").map((p) => p.trim()).filter(Boolean))
+    for (const ad of kayıt.pasifler
+      .split(";")
+      .map((p) => p.trim())
+      .filter(Boolean))
       ekle(özellikMetni(ad), kayıt.seviye);
 
     for (const eş of kayıt.seçimler.matchAll(/AddSpells\(([0-9a-f-]{36})/g))
@@ -522,7 +532,10 @@ function açıklamaÖzellikleri(ırk) {
   const toplamHız = hız(ırk);
 
   for (const kayıt of tablonunKayıtları.get(ırk.ilerlemeTablosu) ?? []) {
-    for (const boost of kayıt.boosts.split(";").map((b) => b.trim()).filter(Boolean)) {
+    for (const boost of kayıt.boosts
+      .split(";")
+      .map((b) => b.trim())
+      .filter(Boolean)) {
       if (alanOlarakGörünüyorMu(boost, toplamHız)) continue;
 
       const açıklama = açıklamaBul(kayıt, boost);
@@ -533,8 +546,7 @@ function açıklamaÖzellikleri(ırk) {
 
       const ham = çeviri.metin(açıklama.açıklamaTanıtıcısı);
       const gövde = ham ? yerTutucularıDoldur(ham, boost) : null;
-      const kullanılır =
-        gövde !== null && !yerTutucuVarMı(gövde.tr) && !yerTutucuVarMı(gövde.en);
+      const kullanılır = gövde !== null && !yerTutucuVarMı(gövde.tr) && !yerTutucuVarMı(gövde.en);
       if (ham && !kullanılır) yerTutuculuAçıklamalar.add(`${ırk.oyunAdı}: ${ad.tr}`);
 
       sonuç.push({
@@ -559,9 +571,7 @@ const kayıtKimlikleri = new Map();
 function kimliğiKaydet(oyunKimliği, dosyaKimliği, oyunAdı) {
   for (const [varOlan, kimlik] of kayıtKimlikleri) {
     if (kimlik === dosyaKimliği && varOlan !== oyunKimliği) {
-      throw new Error(
-        `Kimlik çakışması: "${dosyaKimliği}" iki kayda birden düşüyor (${oyunAdı}).`,
-      );
+      throw new Error(`Kimlik çakışması: "${dosyaKimliği}" iki kayda birden düşüyor (${oyunAdı}).`);
     }
   }
   kayıtKimlikleri.set(oyunKimliği, dosyaKimliği);
@@ -620,9 +630,20 @@ for (const ırk of sıralı) {
       ...boşYorumBlokları(),
     },
     alanSırası: [
-      "ad", "adresParçası", "özet", "ikon", "patchSürümü",
-      "üstIrk", "hız", "boyut", "karanlıkGörüş", "özellikler",
-      "hikâyeyeÖzgü", "gereklilikler", "avantaj", "dezavantaj",
+      "ad",
+      "adresParçası",
+      "özet",
+      "ikon",
+      "patchSürümü",
+      "üstIrk",
+      "hız",
+      "boyut",
+      "karanlıkGörüş",
+      "özellikler",
+      "hikâyeyeÖzgü",
+      "gereklilikler",
+      "avantaj",
+      "dezavantaj",
     ],
   });
   sayaç[durum] += 1;
@@ -659,7 +680,9 @@ const özelliksiz = ırklar
 if (özelliksiz.length > 0) {
   console.log(`\nKendi özelliği olmayan ırk: ${özelliksiz.length}`);
   console.log(`  ${özelliksiz.join(", ")}`);
-  console.log(`  Yalnızca boost veren alt ırklar beklenir; sayfa gözden geçirmesinde doğrulanmalı.`);
+  console.log(
+    `  Yalnızca boost veren alt ırklar beklenir; sayfa gözden geçirmesinde doğrulanmalı.`,
+  );
 }
 
 if (yerTutuculuAçıklamalar.size > 0) {
@@ -671,5 +694,8 @@ if (çözülemeyenSeçiciler.size > 0) {
   console.log(`\nÇözülemeyen seçici: ${çözülemeyenSeçiciler.size}`);
   console.log(`  ${[...çözülemeyenSeçiciler].join(", ")}`);
 }
+
+const çeviriRaporu = çeviriRaporuMetni(çeviri.rapor());
+if (çeviriRaporu) console.log(çeviriRaporu);
 
 // #endregion
