@@ -25,12 +25,16 @@
   "bileşenler": [
     "sözel"
   ],
-  "hasarTürü": null,
+  "hasarTürleri": [
+    "gök-gürültüsü",
+    "ışıma"
+  ],
   "kurtarmaZarı": "dayanıklılık",
   "üstSeviyeEtkisi": {
     "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
     "en": "Casting this spell at a higher level doesn't grant any additional benefits."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "ruhban"
   ],

@@ -23,9 +23,10 @@
   "konsantrasyon": false,
   "ritüel": false,
   "bileşenler": [],
-  "hasarTürü": null,
+  "hasarTürleri": [],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "ozan",

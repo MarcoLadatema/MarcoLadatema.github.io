@@ -25,12 +25,13 @@
   "bileşenler": [
     "sözel"
   ],
-  "hasarTürü": null,
+  "hasarTürleri": [],
   "kurtarmaZarı": "çeviklik",
   "üstSeviyeEtkisi": {
     "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
     "en": "Casting this spell at a higher level doesn't grant any additional benefits."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "druid",
     "kolcu",

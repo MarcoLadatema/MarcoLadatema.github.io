@@ -26,14 +26,16 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "soğuk",
+  "hasarTürleri": [
+    "soğuk"
+  ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "dövüşçü",
     "düzenbaz",
-    "keşiş",
     "ozan",
     "sihirbaz"
   ],

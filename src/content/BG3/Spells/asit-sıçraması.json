@@ -26,9 +26,12 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "asit",
+  "hasarTürleri": [
+    "asit"
+  ],
   "kurtarmaZarı": "çeviklik",
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "dövüşçü",

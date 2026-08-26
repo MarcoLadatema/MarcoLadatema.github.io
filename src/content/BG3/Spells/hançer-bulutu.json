@@ -26,12 +26,15 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "kesici",
+  "hasarTürleri": [
+    "kesici"
+  ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 2d4 Kesme hasarı verir.",
     "en": "Deals an additional 2d4 Slashing damage per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "dövüşçü",

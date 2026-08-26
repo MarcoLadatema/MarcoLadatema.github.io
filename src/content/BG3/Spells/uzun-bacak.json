@@ -26,12 +26,13 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": null,
+  "hasarTürleri": [],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan bir hedefi etkiler.",
     "en": "Affect an additional target per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "druid",

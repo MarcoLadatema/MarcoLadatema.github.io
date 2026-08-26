@@ -26,9 +26,13 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": null,
+  "hasarTürleri": [
+    "ışıma",
+    "nekrotik"
+  ],
   "kurtarmaZarı": "bilgelik",
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "ozan",
     "paladin",

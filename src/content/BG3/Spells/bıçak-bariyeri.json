@@ -26,9 +26,12 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": null,
+  "hasarTürleri": [
+    "kesici"
+  ],
   "kurtarmaZarı": "çeviklik",
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "ruhban"
   ],

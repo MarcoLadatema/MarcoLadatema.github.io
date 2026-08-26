@@ -1,0 +1,55 @@
+{
+  "ad": {
+    "tr": "Avernus'un Mirası: Damgalayan Çarpma",
+    "en": "Legacy of Avernus: Branding Smite"
+  },
+  "adresParçası": {
+    "tr": "avernusun-mirası-damgalayan-çarpma",
+    "en": "legacy-of-avernus-branding-smite"
+  },
+  "özet": {
+    "tr": "İhtimale bağlı olarak hedefini ışıkla damgalar, Görünmez olmasını engeller.",
+    "en": "Possibly marks your target with light, preventing it from turning Invisible."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/avernusun-mirası-damgalayan-çarpma.png",
+  "patchSürümü": "patch-8",
+  "seviye": 2,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Yakın dövüş silahı menzili",
+    "en": "Melee weapon range"
+  },
+  "konsantrasyon": true,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürleri": [
+    "ışıma"
+  ],
+  "kurtarmaZarı": "dayanıklılık",
+  "üstSeviyeEtkisi": {
+    "tr": "Her seviyede fazladan 1d6 Işıltı hasarı verir.",
+    "en": "Deals an additional 1d6 Radiant damage per level."
+  },
+  "anaBüyü": "damgalayan-çarpma",
+  "sınıflar": [],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

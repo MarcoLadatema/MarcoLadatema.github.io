@@ -26,12 +26,15 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "nekrotik",
+  "hasarTürleri": [
+    "nekrotik"
+  ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": {
     "tr": "Daha yüksek seviyelerde daha fazla ve daha güçlü Hortlaklar yarat.",
     "en": "Create more and stronger undead at higher levels."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "druid",

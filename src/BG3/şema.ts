@@ -324,9 +324,29 @@ const büyüler = koleksiyon(
     konsantrasyon: z.boolean(),
     ritüel: z.boolean(),
     bileşenler: z.array(bileşen),
-    hasarTürü: hasarTürü.nullable(),
+    /**
+     * Büyünün verdiği hasar türleri; hasar vermeyen büyülerde boş dizi.
+     *
+     * Tek değer yetmiyordu: Hadar'ın Açlığı soğuk ve asit, Ruh Muhafızlar
+     * ışıltı ve çürüme, Yıkıcı Dalga ses ve ışıltı verir. Karar 59'un hasar
+     * türü filtresi de diziyle doğal çalışır — çift hasarlı büyü iki filtreye
+     * birden düşer.
+     */
+    hasarTürleri: z.array(hasarTürü),
     kurtarmaZarı: kabiliyet.nullable(),
     üstSeviyeEtkisi: çokDilliMetin.nullable(),
+    /**
+     * Doğuştan gelen biçimin türetildiği büyü (karar 60).
+     *
+     * Drow'un Peri Ateşi, githyanki'nin Büyücü Eli, tieflingin Alevli Kılıcı:
+     * oyun bunları ana büyüden `using` ile türetir ama **kendi adlarını**
+     * verir. Ayrı kayıtlardır; bu alan aralarındaki bağı taşır ki sayfa
+     * "şu büyünün doğuştan biçimi" diyebilsin.
+     *
+     * Ana büyülerde ve adı ana kayıtla aynı olan varyantlarda `null`'dır —
+     * ikinciler zaten tek kayda birleşir.
+     */
+    anaBüyü: reference("büyüler").nullable(),
     sınıflar: z.array(reference("sınıflar")),
     nasılAlınır: çokDilliMetin,
     gereklilikler: çokDilliMetin,

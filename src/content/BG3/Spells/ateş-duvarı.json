@@ -26,12 +26,15 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": null,
+  "hasarTürleri": [
+    "ateş"
+  ],
   "kurtarmaZarı": "çeviklik",
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 1d8 verir.",
     "en": "Deals an additional 1d8 per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "druid",

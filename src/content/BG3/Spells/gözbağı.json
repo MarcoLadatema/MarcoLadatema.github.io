@@ -1,0 +1,53 @@
+{
+  "ad": {
+    "tr": "Gözbağı",
+    "en": "Thaumaturgy"
+  },
+  "adresParçası": {
+    "tr": "gözbağı",
+    "en": "thaumaturgy"
+  },
+  "özet": {
+    "tr": "Gözdağı ve Performans Denemelerine Avantaj kazanırsın.",
+    "en": "Gain Advantage on Intimidation and Performance Checks."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/gözbağı.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "dönüşüm",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Kendine",
+    "en": "Self"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel"
+  ],
+  "hasarTürleri": [],
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
+  "sınıflar": [
+    "barbar",
+    "ruhban"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

@@ -26,17 +26,19 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "ateş",
+  "hasarTürleri": [
+    "ateş"
+  ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": {
     "tr": "Seviye başına ekstra bir ışın ateşlersin.",
     "en": "Hurl an additional ray per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "dövüşçü",
     "düzenbaz",
-    "keşiş",
     "ozan",
     "ruhban",
     "sehhar",

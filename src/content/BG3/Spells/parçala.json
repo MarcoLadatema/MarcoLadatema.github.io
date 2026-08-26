@@ -26,17 +26,19 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "gök-gürültüsü",
+  "hasarTürleri": [
+    "gök-gürültüsü"
+  ],
   "kurtarmaZarı": "dayanıklılık",
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 1d8 Ses hasarı verir.",
     "en": "Deals an additional 1d8 Thunder damage per level."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "dövüşçü",
     "düzenbaz",
-    "keşiş",
     "ozan",
     "ruhban",
     "sehhar",

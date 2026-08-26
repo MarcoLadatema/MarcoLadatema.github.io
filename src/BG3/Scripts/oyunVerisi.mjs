@@ -250,14 +250,22 @@ export function statKayıtları(dosyaAdı) {
     }
   }
 
-  /** Alanı kaydın kendisinde bulamazsa miras zincirinde yukarı yürür. */
+  /**
+   * Alanı kaydın kendisinde bulamazsa miras zincirinde yukarı yürür.
+   *
+   * **Boş değer bir yokluk değil, bir iptaldir.** `data "DamageType" ""`
+   * yazan kayıt atasının değerini siliyordur; zincirde yukarı yürümek onu
+   * geri getirir. Gölge Bıçağı tam olarak böyle `using "Shout_FlameBlade"`
+   * üzerinden **ateş** hasarı gösteriyordu — oysa psişik hasar verir ve
+   * hasar türünü bu satırla iptal ediyordu (Faz 5a).
+   */
   function alan(kayıtAdı, alanAdı, görülen = new Set()) {
     if (görülen.has(kayıtAdı)) return null; // Döngüsel `using` koruması.
     görülen.add(kayıtAdı);
     const kayıt = ham.get(kayıtAdı);
     if (!kayıt) return null;
     const değer = kayıt.veriler.get(alanAdı);
-    if (değer !== undefined && değer !== "") return değer;
+    if (değer !== undefined) return değer === "" ? null : değer;
     return kayıt.üst ? alan(kayıt.üst, alanAdı, görülen) : null;
   }
 

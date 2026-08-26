@@ -918,6 +918,115 @@ Tanrı seçimi mekanik bir üstünlük vermez — sayfa bunu açıkça söyler k
 
 ---
 
+## 56. Büyü enum'ları oyunun terimlerine çevrilir
+
+Karar 36 `yetenek`/`kabiliyet` karışıklığını enum düzeyinde çözmüştü. Aynı sapma büyü şemasının üç enum'unda duruyordu ve Faz 5'in açılış denetiminde ortaya çıktı: sekiz büyü okulunun **altısı** oyunun terimini tutmuyor.
+
+Burada gösterim metnini düzeltip enum'u bırakmak yetmez, çünkü **kod tabanı aynı sekiz okulu iki ayrı adla anıyordu.** Alt sınıf kimlikleri Faz 3'te oyunun terimlerinden üretilmişti — `büyücü-oluşturma`, `büyücü-sakınma`, `büyücü-efsun`, `büyücü-illüzyon`, `büyücü-ölüm-büyüsü`, `büyücü-dönüştürme` — ama büyü şeması aynı okullara `yıkım`, `koruma`, `büyüleme`, `yanılsama`, `ölü-büyüsü`, `dönüşüm` diyordu. Aynı kavramın iki adı bırakılırsa karar her yeni dosyada yeniden tartışılır.
+
+### `okul`
+
+| Eski         | Yeni          | Oyunun terimi |
+| ------------ | ------------- | ------------- |
+| `koruma`     | `sakınma`     | Sakınma       |
+| `büyüleme`   | `efsun`       | Efsun         |
+| `yıkım`      | `oluşturma`   | Oluşturma     |
+| `yanılsama`  | `illüzyon`    | İllüzyon      |
+| `ölü-büyüsü` | `ölüm-büyüsü` | Ölüm Büyüsü   |
+| `dönüşüm`    | `dönüştürme`  | Dönüştürme    |
+
+`çağırma` ve `kehanet` zaten tutuyordu.
+
+### `kullanımSüresi`
+
+| Eski            | Yeni            | Oyunun terimi |
+| --------------- | --------------- | ------------- |
+| `eylem`         | `aksiyon`       | Aksiyon       |
+| `bonus-eylem`   | `bonus-aksiyon` | Bonus Aksiyon |
+| `tepki`         | `reaksiyon`     | Reaksiyon     |
+| `uzun-hazırlık` | **silinir**     | —             |
+
+`uzun-hazırlık` hiçbir kayıtta üretilmiyor ve üreticide karşılığı yok; kullanılmayan enum değeri tutulmaz.
+
+### `hasarTürü`
+
+| Eski            | Yeni     | Oyunun terimi |
+| --------------- | -------- | ------------- |
+| `kesici`        | `kesme`  | Kesme         |
+| `delici`        | `delme`  | Delme         |
+| `ezici`         | `ezme`   | Ezme          |
+| `ışıma`         | `ışıltı` | Işıltı        |
+| `nekrotik`      | `çürüme` | Çürüme        |
+| `gök-gürültüsü` | `ses`    | Ses           |
+
+Kalan yedisi (`ateş`, `soğuk`, `yıldırım`, `asit`, `zehir`, `güç`, `psişik`) tutuyordu. Çürüme seçimi tek başına belirsizdi — sözlükte hem "Çürüme" hem "Nekrotik" geçiyor — `Necrotic damage` → `Çürüme hasarı` eşleşmesi belirleyici oldu.
+
+### Kapsam
+
+Üçü de yalnızca büyü şemasında kullanılıyor; etkilenen kayıt kümesi 216 büyüdür. Bileşen enum'u (`sözel`, `hareket`, `malzeme`) **kapsam dışıdır ve bu bir istisnadır:** oyun büyü bileşenlerini metin olarak yerelleştirmiyor, tooltip'te simge gösteriyor. Sözlükte ne "Sözel" ne "Somatik" geçiyor. Terimler bize aittir ve `terimDenetimi`nin istisna listesine yazılır.
+
+### Kapsam dışında bırakılan, açık kalan nokta
+
+`kabiliyet` enum'unun **değerleri** hâlâ oyunun terimlerini tutmuyor: oyun Kuvvet / Zekâ / İrfan derken şema `güç` / `zeka` / `bilgelik` diyor. Faz 3 bunu bilerek bırakmıştı, karar 36 adı düzeltti ama değerlere dokunmadı. Bu karar da dokunmuyor — kapsamı büyü kayıtları değil sınıf, ırk, geçmiş ve marifet kayıtlarının tamamı olur. Ayrı bir karar olarak açık kalıyor.
+
+---
+
+## 57. Büyü bağları üretim anında çözülür
+
+Seviye kayıtlarındaki seçim kazanımları (karar 47) seçenek adlarını iki dilli düz metin olarak taşıyordu. Faz 5'in tamamlanma koşulu bu adların tıklanabilir olmasını istiyor.
+
+**Bağ üretici tarafından, UUID üzerinden kurulur.** `seçenekler` alanı hedef alanı kazanır; üretici `SelectSpells(<büyüListesiUUID>, …)` yönergesindeki listeden büyü kaydına çözer ve dosyaya yazar. Bağ `ilişkiDenetimi.mjs`'in kapsamına girer.
+
+**Bileşenin ada bakarak eşleştirmesi reddedildi.** Şema değişikliği ve yeniden üretim gerektirmediği için ucuzdu, ama iki kusuru var. Birincisi belirsizlik: "Yıldırım Oku" hem Lightning Bolt hem Lightning Arrow için resmî çeviridir (karar 30) ve ada bakan yöntem birine keyfî olarak gider. İkincisi sessizlik: bir ad değişirse bağ kopar, sayfa düz metne döner ve hiçbir denetim bunu görmez.
+
+**Çözülemeyen seçenek bağsız kalır ve raporlanır.** Ada düşen yedek yol yoktur — yedek yol, eksik bir büyü kaydını "bağlanmış" gösterip kapsam hatasını gizlerdi. Nitekim açılış denetimi tam da böyle bir eksik buldu.
+
+---
+
+## 58. Sınıf yetenekleri kendi koleksiyonunda toplanır
+
+Oyunun büyü listelerinde büyü olmayan kayıtlar da geçer: Vahşi Suret formları, Savaş Ustası manevraları, Channel Divinity, Kurnaz Aksiyon, Gizli Saldırı, Kolcunun Yoldaşı. Faz 2 bunları "seviyesiz 111 yetenek" diye ayırıp Faz 5'e bırakmıştı; açılış denetimi sayıyı 177'ye getirdi.
+
+**Ayraç `IsSpell` bayrağıdır.** Seviyesiz 181 adayın 177'si bu bayrağı taşımıyor ve hiçbiri büyü değil; taşıyan dördünden ikisi gerçek bazbüyü (Gözbağı, Gürültülü Kılıç), ikisi var olan büyülerin duergar varyantı. Bayrak oyunun kendi beyanıdır ve alan varlığına bakan ölçütlerden daha güvenilirdir.
+
+**Büyü şemasına sokulmazlar.** Büyü türü `seviye` (0–6) ve `okul` alanlarını zorunlu tutar; bu kayıtların çoğunda ikisi de yoktur. Alanları nullable yapmak şemanın büyü tanımını çözer ve "seviyesi olmayan büyü" gibi anlamsız bir kayıt sınıfı doğururdu.
+
+---
+
+## 59. Büyü listesi istemci JS'i ile filtrelenir
+
+Rehber bugüne kadar istemci JavaScript'i kullanmadı; alt sınıf seçicisi tam da bu yüzden reddedilmişti (Faz 3). Büyü listesi bu kuralın istisnasıdır.
+
+Gerekçe ölçek ve eksen sayısıdır: 216+ kayıt, beş bağımsız süzme ekseni (seviye, okul, hasar türü, konsantrasyon, ritüel). Statik gruplama tek eksen seçmeye zorlar; her ekseni ayrı sayfaya açmak kombinasyon patlamasıdır.
+
+Faz 3'ün ret gerekçesindeki iki kusur karşılanır: **filtre durumu adres satırına yazılır**, böylece filtrelenmiş görünümün paylaşılabilir bir adresi olur; ve **liste JS olmadan tam hâliyle görünür** — JS yalnızca var olan bir listeyi süzer, listeyi kendisi kurmaz.
+
+---
+
+## 60. Doğuştan biçim ayrı kayıttır ve ana büyüsüne bağlanır
+
+Varyant birleştirmesinin ölçütü Faz 5a'da ikiye çıktı: **aynı `using` kökü ve aynı gösterim adı.** Zincir tek başına, oyunun kendi adını verdiği yetenekleri ana büyünün içinde eritiyordu — `Projectile_RayOfFrost_Monk`'un adı "Dağ Soğuğu"dur ve rehberde hiçbir yerde geçmiyordu.
+
+Kural uygulanınca 8 doğuştan biçim ayrı kayıt oldu: Drow Büyüsü: Peri Ateşi, Karanlığın Gözleri: Karanlık, Githyanki Psionikleri: Büyücü Eli ve Sıçrama, Cania'nın Mirası: Alevli Kılıç, Avernus'un Mirası: Damgalayan Çarpma, Yıldız Haritası: İlahi Sille, Hınzırlık: Acımasız Alay. Duergar'ın Büyüt ve Görünmezlik varyantları ana kayıtla **aynı adı** taşıdığı için birleşmeye devam ediyor — kuralın ayırt ettiği tam olarak budur.
+
+Ayrı kayıt aralarındaki bağı koparıyordu; şema `anaBüyü` alanını kazandı.
+
+**Bağın ikinci koşulu oyunun adlandırma desenidir.** `using` zinciri tek başına yetmez, çünkü oyun şablonu yeniden kullanmak için de kullanır: Gölge Bıçağı `using "Shout_FlameBlade"` ile tanımlıdır ama Alev Kılıcı'nın doğuştan biçimi değildir, Quasit Çağır da Evcil Çağır'ın biçimi değildir. Verilen yetenek **"&lt;kaynak&gt;: &lt;yetenek&gt;"** diye adlanır ve önek yeteneği veren şeyi söyler. Koleksiyondaki iki nokta taşıyan 12 adın tamamı bu türdendir; şablonu yeniden kullanan iki büyünün ikisinde de önek yoktur.
+
+---
+
+## 61. Büyü listesi ölçütü okula bakar, seviyeye değil
+
+Faz 5a'da okuyucunun bir kusuru düzeltildi: Larian'ın stats formatında **`data "X" ""` bir yokluk değil, bir iptaldir** — türetilmiş kayıt atasının değerini siliyordur. Okuyucu boş değeri "burada yok" sayıp zincirde yukarı yürüyordu ve iptal edilen değeri geri getiriyordu. Gölge Bıçağı hasar türünü böyle iptal ediyor ve sayfada **ateş** görünüyordu; doğrusu psişiktir.
+
+Düzeltme, Faz 3'ün bir ölçütünü yanlış tarafa düşürdü. `gerçekBüyüListesiMi` bir listede "gerçek büyü" aramak için `Level` **ve** `SpellSchool` alanlarının dolu olmasını istiyordu. Dört Element Ekolü disiplinleri `data "Level" ""` yazar — Ki puanı harcarlar, büyü hanesi değil — ve düzeltmeden sonra ölçütü geçmez oldular; alt sınıfın büyü kabiliyeti `İrfan`'dan `null`'a düştü.
+
+**Ölçütten seviye şartı kaldırıldı; okul şartı kaldı.** Bir büyü okulu, kabiliyetin değil büyünün özelliğidir: Keşiş'in Sabırlı Savunma ve Rüzgâr Adımı kabiliyetleri büyü listesinde durur ama okulları yoktur, disiplinlerin ise vardır. Oyun ayrıca Dört Element Ekolü'nün büyü kabiliyetini açıkça İrfan olarak beyan eder ve disiplinlerin kurtarma zorluğu İrfan'a bağlıdır — bu, Barbar'ın taşıdığı temizlenmemiş `SpellCastingAbility` değerinden farklı olarak gerçektir.
+
+Disiplinlerin kendileri büyü koleksiyonuna girmez; `IsSpell` bayrağı taşımadıkları için karar 58 uyarınca sınıf yetenekleridir.
+
+---
+
 ## Açık kalan kararlar
 
 Aşağıdakiler henüz karara bağlanmadı ve ilgili faz başlamadan önce çözülmesi gerekir:

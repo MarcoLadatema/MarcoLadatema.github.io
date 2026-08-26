@@ -15,6 +15,7 @@ import {
   boşSayaç,
   boşYorumBlokları,
   kaydıBirleştir,
+  budamaRaporuMetni,
   çeviriRaporuMetni,
   özet,
 } from "./birleştirici.mjs";
@@ -441,6 +442,9 @@ if (kesilmişler.length > 0) {
   console.log(`\nOyuna girmediği için atlanan geçmiş: ${kesilmişler.length}`);
   console.log(`  ${kesilmişler.join(", ")}`);
 }
+
+const budamaRaporu = budamaRaporuMetni();
+if (budamaRaporu) console.log(budamaRaporu);
 
 const çeviriRaporu = çeviriRaporuMetni(çeviri.rapor());
 if (çeviriRaporu) console.log(çeviriRaporu);

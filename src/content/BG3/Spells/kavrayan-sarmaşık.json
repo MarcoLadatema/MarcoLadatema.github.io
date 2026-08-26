@@ -26,9 +26,12 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": "asit",
+  "hasarTürleri": [
+    "asit"
+  ],
   "kurtarmaZarı": "güç",
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "druid",
     "ruhban"

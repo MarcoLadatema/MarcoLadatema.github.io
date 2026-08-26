@@ -1,0 +1,51 @@
+{
+  "ad": {
+    "tr": "Githyanki Psionikleri: Büyücü Eli",
+    "en": "Githyanki Psionics: Mage Hand"
+  },
+  "adresParçası": {
+    "tr": "githyanki-psionikleri-büyücü-eli",
+    "en": "githyanki-psionics-mage-hand"
+  },
+  "özet": {
+    "tr": "Nesneleri manipüle edebilen ve nesnelerle etkileşime girebilen görünmez bir el oluşturursun.",
+    "en": "Create an invisible spectral hand that can manipulate and interact with objects."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/githyanki-psionikleri-büyücü-eli.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "çağırma",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "18 m",
+    "en": "18 m"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [
+    "sözel",
+    "hareket"
+  ],
+  "hasarTürleri": [],
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "anaBüyü": "büyücü-eli",
+  "sınıflar": [],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

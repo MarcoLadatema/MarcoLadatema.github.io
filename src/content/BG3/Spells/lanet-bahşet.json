@@ -26,12 +26,13 @@
     "sözel",
     "hareket"
   ],
-  "hasarTürü": null,
+  "hasarTürleri": [],
   "kurtarmaZarı": "bilgelik",
   "üstSeviyeEtkisi": {
     "tr": "Yaratıkları daha uzun bir süre etkiler.",
     "en": "Affects creatures for a longer duration."
   },
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü",
     "ozan",

@@ -23,9 +23,12 @@
   "konsantrasyon": false,
   "ritüel": false,
   "bileşenler": [],
-  "hasarTürü": null,
+  "hasarTürleri": [
+    "soğuk"
+  ],
   "kurtarmaZarı": "dayanıklılık",
   "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
   "sınıflar": [
     "büyücü"
   ],

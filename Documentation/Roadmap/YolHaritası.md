@@ -635,21 +635,69 @@ Ayrıca liste sayfası "sınıfların çoğu 4., 8. ve 12. seviyede" diyerek Dö
 
 **Amaç:** Büyü ve cantrip kayıtlarının doğrulanması, sayfalanması ve yorumlanması.
 
-**İlk adım:** büyü sayfalarını açmak. Kayıtlar ve şema hazır (216 kayıt, Faz 2), adres haritası deseni yerleşik; eksik olan yalnızca liste ve detay bileşenleri ile rota bağlantısı. Hiçbir şeye bağımlı değil — Faz 3 ve 4 kapandı.
+**İlk adım:** kapsam denetimi. Fazın açılışında yapılan denetim **sayfa açılmadan** üç veri hatası buldu (aşağıda); kayıtlar tamamlanmadan sayfa açmak, eksik büyüleri bağlanamaz durumda ekrana koymak olurdu.
 
 **Faz 4'ten devralınan iş:** büyü sayfaları açıldığında **kapsam denetimi büyülere de uygulanmalı** (`Decisions/VeriŞeması.md` → "Kapsam denetimi"). Dört faz üst üste aynı desen çıktı: kayıt sayısı doğru göründü, okunmayan bir alan ya da dosya vardı. Büyülerde `Interrupt.txt`, `Status_*.txt` ve `TooltipExtraTexts.lsx` hâlâ okunmuyor.
 
-**Kayıtlar Faz 2'de üretildi: 216 büyü.** Bu belge önceden "600+" diyordu; o tahmin, oyunun stats dosyalarındaki büyü biçimli tüm kayıtları sayıyordu. Şemanın büyü türünü karşılayan — yani bir büyü listesinde geçen ve `seviye` ile `okul` taşıyan — gerçek sayı 215'ti; Faz 4'te `Gustav` katmanı eklenince Gölge Bıçağı da ölçütü karşılayıp 216'ya çıktı.
+**Kayıtlar Faz 2'de üretildi: 216 büyü.** Bu belge önceden "600+" diyordu; o tahmin, oyunun stats dosyalarındaki büyü biçimli tüm kayıtları sayıyordu. Şemanın büyü türünü karşılayan — yani bir büyü listesinde geçen ve `seviye` ile `okul` taşıyan — gerçek sayı 215'ti; Faz 4'te `Gustav` katmanı eklenince Gölge Bıçağı da ölçütü karşılayıp 216'ya çıktı. **216 da eksiktir** — açılış denetimi bunu gösterdi.
 
-**İşler:**
+### Açılış denetimi — 26 Ağustos 2026
 
-- Büyü kayıtlarının çıkarılması
-- Seviye, okul, hasar türü, konsantrasyon, ritüel filtreleri
-- Sınıf ilerleme tablolarından büyü sayfalarına bağlantı kurulması
-- **Faz 2'den devralınan — kapandı.** İlerleme kayıtlarındaki `Selectors` çözümlemesi: 574 seviye kaydının 212'si boş görünüyordu çünkü kazanımların bir kısmı pasif olarak değil `SelectSpells(<büyüListesiUUID>, adet, seviye)` biçiminde verilir. Faz 3 sayıyı, Faz 4 adları çözdü; boş kayıt **53'e** indi. Faz 5'e kalan tek iş, çözülen adları büyü sayfalarına bağlamaktır — yukarıdaki üçüncü madde.
-- **Faz 4'te bulunan — `hasarTürü` miras zincirinden kirleniyor.** Üretici `DamageType` alanını `using` zinciriyle yukarı yürüyerek buluyor. Bir kayıt üst kaydından türetilip hasar türünü yalnızca kendi `DescriptionParams` alanında değiştiriyorsa, üretici üst kaydın türünü yazıyor. Gölge Bıçağı `using "Shout_FlameBlade"` yüzünden **psişik** yerine **ateş** gösteriyor. Ölçülen kapsam: üretilen 216 büyünün 3'ünde alan metinle çelişiyor (Gölge Bıçağı kesin hata; Buz Fırtınası hem soğuk hem ezici verdiği için şema sınırı; Böcek Sürüsü doğrulanmalı), 17'sinde alan boş olduğu hâlde metinde hasar türü geçiyor — bunların bir kısmı doğru boştur (direnç büyüleri), bir kısmı gerçek eksiktir. Çözüm yönü: kayıt kendi `DescriptionParams`/`TooltipDamageList` alanında bir tür adlandırıyorsa miras yerine o kullanılır. `hasarTürü` tek değer tuttuğu için çift hasarlı büyüler ayrıca ele alınmalıdır.
-- **Faz 3'ten devralınan:** BG3'te büyü parşömenlerini **her sınıf kullanabilir** — masaüstü kuralından ayrılan bir nokta. Rehber bunu hiçbir yerde söylemiyor ve büyü kayıtlarındaki `sınıflar` alanı "yalnızca bu sınıflar kullanabilir" izlenimi veriyor. Açıklama büyü sayfalarıyla birlikte yazılır.
-- **Faz 2'den devralınan:** `büyüOkulu` enum'unun gösterim metinleri oyunun resmî terimleriyle değiştirilir — sekiz okulun altısı tutmuyor (oyun "Oluşturma" derken şema `yıkım` diyor). Enum değerleri iç kimliktir, değişmez; değişen çeviri dosyalarıdır.
+Seviye kayıtlarındaki büyü seçenekleri (202 benzersiz ad) büyü kayıtlarıyla eşleştirildi; **19'u hiçbir kayda karşılık gelmiyordu.** Sebepleri ayrı ayrı çıkarıldı:
+
+| Sebep                                                                  | Kaç ad | Örnek                                                                                  |
+| ---------------------------------------------------------------------- | ------ | -------------------------------------------------------------------------------------- |
+| `Level` alanı yok ama `IsSpell` bayrağı ve okul var — bazbüyü eleniyor | 2      | Gözbağı (Thaumaturgy), Gürültülü Kılıç (Booming Blade)                                 |
+| **Varyant birleştirmesi kendi adı olan kaydı yutuyor**                 | 13     | `Projectile_RayOfFrost_Monk` = "Dağ Soğuğu", ana kayda birleşip Buz Işını'na dönüşüyor |
+| Gerçekten büyü değil — seviye yok, okul yok, `IsSpell` yok             | 4      | Su Kırbacı, Ateş Yılanın Dişleri                                                       |
+
+**Varyant birleştirmesinin ölçütü fazla geniş.** Karanlık'ın drow varyantı ile ana kaydı **aynı adı** taşır; birleşmeleri doğrudur. Dört Element disiplinleri ise ana büyüden `using` ile türetilmiştir ama oyunda **kendi adları** vardır. Ölçüt "aynı `using` kökü" değil, "aynı `using` kökü **ve** aynı gösterim adı" olmalıdır.
+
+**`IsSpell` bayrağı temiz bir ayraçtır.** Seviyesiz 181 adayın 177'si bu bayrağı taşımıyor ve hepsi sınıf yeteneği: Vahşi Suret, Savaş Ustası manevraları, Kurnaz Aksiyon, Channel Divinity, Gizli Saldırı. Faz 2'nin "seviyesiz 111 yetenek" maddesi bu kümedir; ayrı koleksiyonun sınırı bu bayraktır.
+
+**Yayında bir terim hatası bulundu.** Sınıf tablosu "Büyü yuvaları" diyor; oyun **Büyü Haneleri** diyor. 140 sayfayı etkiliyor. `terimDenetimi.mjs` bunu KESİN değil ŞÜPHELİ saymış: bizim İngilizce etiketimiz `"Spell slots"`, sözlükte `"Spell Slots"` — eşleşme büyük harf farkında kaçmış. Betiğin karşılaştırması harf duyarsız yapılacak.
+
+### Fazda alınan kararlar
+
+- **Karar 56 — okul, kullanım süresi ve hasar türü enum'ları oyunun terimlerine çevrilir.** Yalnızca gösterim metni değil enum değerleri de değişir. Gerekçe karar 36'nın aynısıdır ve burada ek bir dayanak var: alt sınıf kimlikleri (`büyücü-oluşturma`, `büyücü-sakınma`, `büyücü-efsun`, `büyücü-illüzyon`, `büyücü-ölüm-büyüsü`, `büyücü-dönüştürme`) **zaten oyunun terimlerini kullanıyor**, büyü şeması ise aynı sekiz okula başka adlar veriyordu. Tek kod tabanında iki adlandırma bırakmak, her yeni dosyada aynı kararı yeniden tartıştırır.
+- **Karar 57 — büyü bağları üretim anında çözülür.** İlerleme kayıtlarındaki `seçenekler` hedef alanı kazanır; üretici büyü listesi UUID'sinden kayda çözer ve dosyaya yazar. Bileşenin ada bakarak eşleştirmesi reddedildi: "Yıldırım Oku" iki ayrı büyünün resmî çevirisidir ve ada bakan yöntem yanlış sayfaya gider; ayrıca bir ad değişirse bağ sessizce kopar ve hiçbir denetim yakalamaz. Çözülemeyen seçenek bağsız düz metin kalır ve üretici raporlar — ada düşen yedek yol yoktur.
+- **Karar 58 — sınıf yetenekleri kendi koleksiyonunda toplanır.** Vahşi Suret, manevralar, Channel Divinity, Kurnaz Aksiyon ve Dört Element disiplinlerinin büyü olmayanları büyü şemasına sokulmaz. Büyü şeması `seviye` (0–6) ve `okul` alanlarını zorunlu tutar; bu kayıtların ikisi de yoktur ve alanları nullable yapmak şemanın büyü tanımını çözerdi.
+- **Karar 59 — büyü listesi istemci JS'i ile canlı filtrelenir.** 216+ kayıtta seviye, okul, hasar türü, konsantrasyon ve ritüel eksenleri statik gruplamayla karşılanamaz. Rehberin ilk istemci JS'idir; filtre durumu adres satırına yazılır, böylece filtrelenmiş görünüm paylaşılabilir kalır ve JS kapalıyken liste tam hâliyle görünür.
+
+### Alt fazlar
+
+| Alt faz | İş                                                                                                                          |
+| ------- | --------------------------------------------------------------------------------------------------------------------------- |
+| **5a**  | ✅ **kapandı** — kapsam denetimi ve veri boşlukları                                                                         |
+| **5b**  | Terminoloji: enum değerleri oyunun terimlerine (karar 56), "Büyü yuvaları" → "Büyü Haneleri", `terimDenetimi` harf duyarsız |
+| **5c**  | Büyü liste ve detay sayfaları, canlı filtre (karar 59), parşömen kuralının yazılması                                        |
+| **5d**  | Sınıf yetenekleri koleksiyonu (karar 58): şema, üretici, sayfalar                                                           |
+| **5e**  | Bağlama (karar 57): `seçenekler` hedef alanı, üreticinin çözümü, `ilişkiDenetimi` kapsaması                                 |
+| **5f**  | Sayfalara bakarak gözden geçirme — Faz 3'ün dersi gereği zorunlu adım                                                       |
+
+Sıra gerekçesi: veri tamamlanmadan bağlama yapılırsa Gürültülü Kılıç neredeyse her büyücü sayfasında bağsız kalır; terminoloji sayfalardan önce oturmazsa 432 sayfa yanlış terimle doğar.
+
+### 5a — kapandı (26 Ağustos 2026)
+
+**Büyü sayısı 216 → 224.** Gelen 10 kaydın ikisi denetimin bulduğu eksik bazbüyü (Gözbağı, Gürültülü Kılıç), sekizi oyunda kendi adı olan doğuştan biçim (karar 60). Düşen 2 kayıt `IsSpell` taşımadığı için sınıf yeteneği sayıldı ve dosyaları silindi; 5d'de kendi koleksiyonlarında üretilecekler (karar 58). Büyü koleksiyonunda insan yazımı alan yoktu, silmede kayıp olmadı.
+
+**Okuyucunun iptal kusuru düzeltildi (karar 61).** `data "X" ""` bir yokluk değil iptaldir. Etkisi dardı ve tamamı düzeltmeydi: Gölge Bıçağı'nın hasar türü ateşten psişiğe döndü, doğuştan Kavurucu Çarpma'dan üst seviye etkisi kalktı (doğuştan büyü üst seviyeye çıkarılamaz), ve **12 büyüden keşiş sınıfı düştü** — keşiş Ateş Topu öğrenemez, karşılığı olan disiplini alır.
+
+**`hasarTürü` → `hasarTürleri` dizisi (karar 56'nın kapsamı dışında, ayrı gerekçe).** Alan tek değer tutuyordu ve 8 büyü iki tür veriyor. Türler artık üç kaynaktan birleşiyor: `DamageType` alanı, `TooltipDamageList` ve `DescriptionParams`. Yol haritasının "doğrulanmalı" dediği Böcek Sürüsü çözüldü — zehir ve delme verir.
+
+**`Interrupt.txt` okunmaya başlandı.** Reaksiyon bedeli büyüde yazmıyor: Şeytani Sitem'in `UseCosts` alanı yalnızca büyü hanesi der. Bedeli ayrı bir `InterruptData` kaydı taşır ve büyü ona `InterruptPrototype` ile işaret eder. Tepki büyüsü 2'den 4'e çıktı; Şeytani Sitem "Aksiyon" görünecekti.
+
+**`Status_*.txt` ve `TooltipExtraTexts.lsx` okundu, gerek çıkmadı.** İlki durum tanımlarıdır; şemanın hiçbir alanı onlara bakmıyor. İkincisi hasar ifadelerine ve `TooltipOnSave` alanına iliştirilen niteleyici metinlerdir ("kurtarırsa yarı hasar"). Şemada karşılığı yok; **`kurtarmaZarı` alanının yanına bir "kurtarırsa ne olur" alanı 5c'de değerlendirilecek** — sayfa kurtarma zarını söyleyip sonucunu söylememeli.
+
+**Birleştirici artık şema dışı alanları buduyor.** `alanSırası` kaydın tam alan listesidir; dışında kalan anahtar artık üretilmeyen eski bir alandır. Budama olmadan bir şema alanını yeniden adlandırmak imkânsızdı — eski ad dosyada kalıyordu ve ancak içerik klasörü silinerek temizleniyordu. Budanan her ad altı üreticinin de raporunda görünür; sessiz olsaydı `alanSırası`'na yazılmayı unutulan bir alan her kayıttan silinirdi.
+
+**Doğrulama:** altı üretici ikinci çalıştırmada 924 kaydın hiçbirine dokunmuyor; `ilişkiDenetimi`, `terimDenetimi`, `metinDenetimi` çıkış kodu 0; `npm run build` 372 sayfa.
+
+**Devralınan iki madde alt fazlara yerleşti:**
+
+- **Faz 2'den — `Selectors` çözümlemesi: kapandı.** 574 seviye kaydının 212'si boş görünüyordu çünkü kazanımların bir kısmı pasif olarak değil `SelectSpells(<büyüListesiUUID>, adet, seviye)` biçiminde verilir. Faz 3 sayıyı, Faz 4 adları çözdü; boş kayıt **53'e** indi. Kalan tek iş adları büyü sayfalarına bağlamaktır — **5e**.
+- **Faz 4'ten — `hasarTürü` miras zincirinden kirleniyor.** Üretici `DamageType` alanını `using` zinciriyle yukarı yürüyerek buluyor. Bir kayıt üst kaydından türetilip hasar türünü yalnızca kendi `DescriptionParams` alanında değiştiriyorsa, üretici üst kaydın türünü yazıyor. Gölge Bıçağı `using "Shout_FlameBlade"` yüzünden **psişik** yerine **ateş** gösteriyor. Ölçülen kapsam: 216 büyünün 3'ünde alan metinle çelişiyor (Gölge Bıçağı kesin hata; Buz Fırtınası hem soğuk hem ezici verdiği için şema sınırı; Böcek Sürüsü doğrulanmalı), 17'sinde alan boş olduğu hâlde metinde hasar türü geçiyor — bir kısmı doğru boştur (direnç büyüleri), bir kısmı gerçek eksiktir. Çözüm yönü: kayıt kendi `DescriptionParams`/`TooltipDamageList` alanında bir tür adlandırıyorsa miras yerine o kullanılır. `hasarTürü` tek değer tuttuğu için çift hasarlı büyüler ayrıca ele alınmalıdır — **5a**.
+- **Faz 3'ten — parşömen kuralı.** BG3'te büyü parşömenlerini **her sınıf kullanabilir**; masaüstü kuralından ayrılan bir noktadır. Rehber bunu hiçbir yerde söylemiyor ve büyü kayıtlarındaki `sınıflar` alanı "yalnızca bu sınıflar kullanabilir" izlenimi veriyor — **5c**.
 
 **Tamamlanma koşulu:** Sınıf sayfasında "bu seviyede şu büyüleri seçebilirsin" satırındaki her büyü tıklanabilir ve kendi sayfasına gidiyor.
 

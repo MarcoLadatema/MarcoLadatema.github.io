@@ -1,0 +1,54 @@
+{
+  "ad": {
+    "tr": "Gürültülü Kılıç",
+    "en": "Booming Blade"
+  },
+  "adresParçası": {
+    "tr": "gürültülü-kılıç",
+    "en": "booming-blade"
+  },
+  "özet": {
+    "tr": "Silahınla saldırırsın, düşmanın hareket ettiğinde 1d8 Ses hasarı (5. seviyeden 2d8, 11. seviyeden 3d8) süreyle canını yakan bir rezonansla onu etkilersin.",
+    "en": "Strike with your weapon, afflicting your foe with a resonance that hurts them for 1d8 Thunder damage (2d8 from level 5, 3d8 from level 11) when they move."
+  },
+  "ikon": "/bg3/ikonlar/büyüler/gürültülü-kılıç.png",
+  "patchSürümü": "patch-8",
+  "seviye": 0,
+  "okul": "yıkım",
+  "kullanımSüresi": "eylem",
+  "menzil": {
+    "tr": "Yakın dövüş silahı menzili",
+    "en": "Melee weapon range"
+  },
+  "konsantrasyon": false,
+  "ritüel": false,
+  "bileşenler": [],
+  "hasarTürleri": [],
+  "kurtarmaZarı": null,
+  "üstSeviyeEtkisi": null,
+  "anaBüyü": null,
+  "sınıflar": [
+    "büyücü",
+    "dövüşçü",
+    "düzenbaz",
+    "sehhar",
+    "sihirbaz"
+  ],
+  "nasılAlınır": {
+    "tr": "",
+    "en": ""
+  },
+  "gereklilikler": {
+    "tr": "",
+    "en": ""
+  },
+  "ilişkiler": [],
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}
