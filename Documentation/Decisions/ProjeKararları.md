@@ -1041,6 +1041,21 @@ Disiplinlerin kendileri büyü koleksiyonuna girmez; `IsSpell` bayrağı taşım
 
 ---
 
+## 62. Kurtarma sonucu ve ek kural şemaya girer
+
+Büyü sayfası "Kurtarma Atışı: Çeviklik" deyip orada duruyordu. Yarım bilgidir: başarılı kurtarma bazen etkiyi tamamen engeller, bazen hasarı yarıya indirir ve okuyucu hangisi olduğunu göremez.
+
+İki kaynak `TooltipExtraTexts.lsx` üzerinden çözülür — Faz 5a'nın "okundu, gerek çıkmadı" dediği dosya, sayfalar yazılırken gerekli oldu:
+
+- **`kurtarmaBaşarısı`** — `TooltipOnSave` alanı bu tablonun `UUID`'sini taşır. Kurtarma atışı olan 95 büyünün 27'sinde dolu; beş metin aralarında paylaşılır. Kalan 68'de başarı etkiyi tamamen engeller ve alan `null` kalır.
+- **`ekKural`** — `ExtraDescription`, oyunun tooltip'inde ana açıklamanın altında duran not: "Bu büyüyü Susturulmuşken de yapabilirsin", "Bu etki Zırhsız Savunma ile istiflenmez". 43 büyüde dolu ve yer tutucu taşıyabildiği için tooltip çözücüsünden geçer.
+
+Aynı geçişte iki terim düzeltildi: `kurtarmaZarı` alanı **`kurtarmaAtışı`** oldu (oyunun terimi Kurtarma Atışı'dır, karar 56), ve `menzil`in boş değeri "Kendine" yerine oyunun dediği **"Kendin"** oldu.
+
+`bileşen` enum'undan `malzeme` silindi: BG3 malzeme bileşenini kaldırmıştır ve değer hiçbir kayıtta üretilmiyordu — `uzun-hazırlık` ile aynı gerekçe.
+
+---
+
 ## Açık kalan kararlar
 
 Aşağıdakiler henüz karara bağlanmadı ve ilgili faz başlamadan önce çözülmesi gerekir:

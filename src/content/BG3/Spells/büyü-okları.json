@@ -29,11 +29,13 @@
   "hasarTürleri": [
     "güç"
   ],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan bir dart yaratırsın.",
     "en": "Create an additional dart per level."
   },
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

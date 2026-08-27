@@ -32,6 +32,7 @@ const geçmişlerSlugu: Record<Dil, string> = { tr: "geçmişler", en: "backgrou
 const marifetlerSlugu: Record<Dil, string> = { tr: "marifetler", en: "feats" };
 const tanrılarSlugu: Record<Dil, string> = { tr: "tanrılar", en: "deities" };
 const kabiliyetlerSlugu: Record<Dil, string> = { tr: "kabiliyetler", en: "abilities" };
+const büyülerSlugu: Record<Dil, string> = { tr: "büyüler", en: "spells" };
 
 const diller: Dil[] = ["tr", "en"];
 
@@ -80,7 +81,9 @@ export type RehberKonumu =
    * bir kayıt kümesi değil tek bir yaratım adımıdır (karar 55).
    */
   | { tür: "tanrıListesi"; kimlik: string }
-  | { tür: "kabiliyetler"; kimlik: string };
+  | { tür: "kabiliyetler"; kimlik: string }
+  | { tür: "büyüListesi"; kimlik: string }
+  | { tür: "büyü"; kimlik: string; büyü: KayıtAdresi };
 
 export function rehberlerSlugu(dil: Dil): string {
   return rehberlerSegmenti[dil];
@@ -149,6 +152,14 @@ export function kabiliyetlerYolu(dil: Dil, kimlik: string): string {
   return `${rehberAnaYolu(dil, kimlik)}/${kabiliyetlerSlugu[dil]}`;
 }
 
+export function büyüListesiYolu(dil: Dil, kimlik: string): string {
+  return `${rehberAnaYolu(dil, kimlik)}/${büyülerSlugu[dil]}`;
+}
+
+export function büyüYolu(dil: Dil, kimlik: string, büyü: KayıtAdresi): string {
+  return `${büyüListesiYolu(dil, kimlik)}/${büyü.adresParçası[dil]}`;
+}
+
 export function marifetListesiYolu(dil: Dil, kimlik: string): string {
   return `${rehberAnaYolu(dil, kimlik)}/${marifetlerSlugu[dil]}`;
 }
@@ -186,6 +197,10 @@ export function rehberKonumYolu(dil: Dil, konum: RehberKonumu): string {
       return marifetListesiYolu(dil, konum.kimlik);
     case "marifet":
       return marifetYolu(dil, konum.kimlik, konum.marifet);
+    case "büyüListesi":
+      return büyüListesiYolu(dil, konum.kimlik);
+    case "büyü":
+      return büyüYolu(dil, konum.kimlik, konum.büyü);
     default:
       return rehberAnaYolu(dil, konum.kimlik);
   }
@@ -306,6 +321,15 @@ export async function rehberYolları(): Promise<RehberYolu[]> {
       tür: "marifet",
       kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ,
       marifet: { kimlik: kayıt.id, adresParçası: kayıt.data.adresParçası },
+    });
+  }
+
+  konumlar.push({ tür: "büyüListesi", kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ });
+  for (const kayıt of await getCollection("büyüler")) {
+    konumlar.push({
+      tür: "büyü",
+      kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ,
+      büyü: { kimlik: kayıt.id, adresParçası: kayıt.data.adresParçası },
     });
   }
 

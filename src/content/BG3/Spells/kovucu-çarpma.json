@@ -28,8 +28,10 @@
   "hasarTürleri": [
     "güç"
   ],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "ozan",

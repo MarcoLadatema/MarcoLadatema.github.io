@@ -17,7 +17,7 @@
   "okul": "ölüm-büyüsü",
   "kullanımSüresi": "aksiyon",
   "menzil": {
-    "tr": "Kendine",
+    "tr": "Kendin",
     "en": "Self"
   },
   "konsantrasyon": false,
@@ -27,11 +27,13 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 5 geçici can puanı kazanırsın.",
     "en": "Gain an additional 5 temporary hit points per level."
   },
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

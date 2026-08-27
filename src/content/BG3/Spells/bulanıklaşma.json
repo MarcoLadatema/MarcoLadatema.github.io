@@ -17,7 +17,7 @@
   "okul": "illüzyon",
   "kullanımSüresi": "aksiyon",
   "menzil": {
-    "tr": "Kendine",
+    "tr": "Kendin",
     "en": "Self"
   },
   "konsantrasyon": true,
@@ -26,10 +26,15 @@
     "sözel"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
     "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "ekKural": {
+    "tr": "Görmeye ihtiyacı olmayan ya da illüzyonların arkasındakini görebilen yaratıkları etkilemez.",
+    "en": "Doesn't affect creatures that don't rely on sight or that can see through illusions."
   },
   "anaBüyü": null,
   "sınıflar": [

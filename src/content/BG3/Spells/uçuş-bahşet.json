@@ -27,11 +27,13 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan bir hedefi etkiler.",
     "en": "Affect an additional target per level."
   },
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

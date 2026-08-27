@@ -17,7 +17,7 @@
   "okul": "çağırma",
   "kullanımSüresi": "aksiyon",
   "menzil": {
-    "tr": "Kendine",
+    "tr": "Kendin",
     "en": "Self"
   },
   "konsantrasyon": false,
@@ -27,8 +27,10 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "druid",

@@ -27,10 +27,15 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
     "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "ekKural": {
+    "tr": "Hedef bu yaratıklar tarafından Cezbedilemez, Korkutulamaz veya Sahiplenilemez ve bu yaratıkların saldırıları Dezavantajlı olur.",
+    "en": "The target can't be Charmed, Frightened, or possessed by them, and when these creatures attack it, they have Disadvantage."
   },
   "anaBüyü": null,
   "sınıflar": [

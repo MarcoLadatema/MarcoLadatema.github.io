@@ -17,7 +17,7 @@
   "okul": "dönüştürme",
   "kullanımSüresi": "aksiyon",
   "menzil": {
-    "tr": "Kendine",
+    "tr": "Kendin",
     "en": "Self"
   },
   "konsantrasyon": false,
@@ -27,8 +27,13 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "Büyülü olmayan hasara Direnç kazanırsın, Kuvvet, Çeviklik ve Dayanıklılık Kurtarma Atışlarına Avantajlı olursun ve boyutun küçülür.",
+    "en": "You become Resistant to non-magical damage, gain Advantage on Constitution, Dexterity and Strength Saving Throws, and become tiny in size."
+  },
   "anaBüyü": null,
   "sınıflar": [
     "druid"

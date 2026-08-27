@@ -29,8 +29,13 @@
   "hasarTürleri": [
     "delme"
   ],
-  "kurtarmaZarı": "çeviklik",
+  "kurtarmaAtışı": "çeviklik",
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "Yaratıklar duvarın içerisinden geçebilirler ancak her tur 7d8 Delme hasarı alırlar ve hareket hızları dörtte bire düşer.",
+    "en": "Creatures can move through the wall, but they take 7d8 Piercing damage per turn, and their movement speed is quartered."
+  },
   "anaBüyü": null,
   "sınıflar": [
     "druid"

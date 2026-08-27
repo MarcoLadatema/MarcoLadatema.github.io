@@ -27,8 +27,13 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": "bilgelik",
+  "kurtarmaAtışı": "bilgelik",
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "Konsantre olurken bir büyü hanesi harcamadan Göz Isırığı büyüsünü yapabilirsin.",
+    "en": "While Concentrating, you may cast Eyebite without expending a spell slot."
+  },
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

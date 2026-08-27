@@ -29,11 +29,16 @@
   "hasarTürleri": [
     "ses"
   ],
-  "kurtarmaZarı": "dayanıklılık",
+  "kurtarmaAtışı": "dayanıklılık",
+  "kurtarmaBaşarısı": {
+    "tr": "Hedefler yine de hasarın yarısını alırlar.",
+    "en": "Targets still take half damage."
+  },
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 1d8 Ses hasarı verir.",
     "en": "Deals an additional 1d8 Thunder damage per level."
   },
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

@@ -24,8 +24,13 @@
   "ritüel": false,
   "bileşenler": [],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "Karşı Büyü için kullandığın büyü hanesinden daha yüksek seviyedeyse bunu önlemek için büyü kullanma kabiliyetini kullanarak bir deneme yapman gerekir. Denemenin zorluk derecesi 10 artı karşı koymaya çalıştığın büyünün seviyesine eşittir.",
+    "en": "If it is higher level than the spell slot you used to Counterspell, you must make a check using your spellcasting ability to prevent it. The check's difficulty is equal to 10 plus the level of the spell you are trying to counter."
+  },
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

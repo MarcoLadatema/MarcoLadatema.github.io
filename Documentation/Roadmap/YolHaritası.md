@@ -670,7 +670,7 @@ Seviye kayıtlarındaki büyü seçenekleri (202 benzersiz ad) büyü kayıtlar�
 | ------- | ------------------------------------------------------------------------------------------- |
 | **5a**  | ✅ **kapandı** — kapsam denetimi ve veri boşlukları                                         |
 | **5b**  | ✅ **kapandı** — terminoloji                                                                |
-| **5c**  | Büyü liste ve detay sayfaları, canlı filtre (karar 59), parşömen kuralının yazılması        |
+| **5c**  | ✅ **kapandı** — büyü sayfaları ve süzgeç                                                   |
 | **5d**  | Sınıf yetenekleri koleksiyonu (karar 58): şema, üretici, sayfalar                           |
 | **5e**  | Bağlama (karar 57): `seçenekler` hedef alanı, üreticinin çözümü, `ilişkiDenetimi` kapsaması |
 | **5f**  | Sayfalara bakarak gözden geçirme — Faz 3'ün dersi gereği zorunlu adım                       |
@@ -702,6 +702,23 @@ Sıra gerekçesi: veri tamamlanmadan bağlama yapılırsa Gürültülü Kılıç
 **Denetimin kendi kusuru düzeltildi.** `terimDenetimi` bu hatayı KESİN değil ŞÜPHELİ saymıştı — İngilizce eşleşme harfe duyarlıydı ve `"Spell slots"` ile `"Spell Slots"` tutmuyordu. Ters dizin artık birebir bulamazsa harfe duyarsız arıyor. Düzeltme ilk çalıştırmada **ikinci bir gerçek hata** buldu: kabiliyet tablosunun "büyü" rozeti; oyun "spellcasting" için "Büyü Yapmak" diyor. Rozet "büyü kullanma" oldu ve istisna listesinin sözleşmesi netleşti — liste artık doğrulanmış terimlerin kısaltmalarını da kapsıyor, ama yalnızca tam terim rehberde bir yerde geçiyorsa.
 
 **Doğrulama:** üreticiler ikinci çalıştırmada 949 kaydın hiçbirine dokunmuyor; üç denetim çıkış kodu 0; `npm run build` 372 sayfa; derlenmiş çıktıda sihirbaz sayfası "Büyü Haneleri" ve 42 hane hücresi basıyor, eski `yuva` sınıfı hiçbir sayfada kalmadı.
+
+### 5c — kapandı (26 Ağustos 2026)
+
+**Sayfa sayısı 372 → 822.** Dil başına 1 liste + 224 büyü sayfası. Adres haritası `büyüListesi` ve `büyü` konumlarını, rota dosyası iki satır kazandı; rehber ana sayfasına Büyüler bölümü eklendi.
+
+**Süzgeç istemci JS'i ile çalışıyor (karar 59) ama liste sunucuda tam basılıyor.** Form `hidden` doğar ve betik onu açar: JavaScript çalışmazsa süzgeç hiç görünmez, 224 büyü olduğu gibi okunur. Beş eksen — seviye, okul, hasar türü, konsantrasyon, ritüel — eksen içinde VEYA, eksenler arasında VE ile birleşir. Süzgeç durumu adres satırına yazılır, böylece `?seviye=0&hasar=ateş` paylaşılabilir bir görünümdür.
+
+**İki alan eklendi (karar 62).** `kurtarmaBaşarısı` ve `ekKural`; kaynakları Faz 5a'nın "gerek çıkmadı" dediği `TooltipExtraTexts.lsx` ile `ExtraDescription`. Aynı geçişte `kurtarmaZarı` → `kurtarmaAtışı`, menzilin "Kendine" değeri → "Kendin", ve kullanılmayan `malzeme` bileşeni silindi.
+
+**Parşömen kuralı yazıldı** — Faz 3'ten devralınan madde. Sınıf listesinin altında duruyor, çünkü asıl yanlış izlenimi o liste veriyor.
+
+**Sayfa yazarken çıkan iki hata:**
+
+- `define:vars` Türkçe değişken adını istemci betiğine taşımıyor; `süz()` her çağrıda `ReferenceError` veriyordu. Metin `data-` özniteliğine taşındı. Hata sessiz değildi ama yalnızca tarayıcı konsolunda görünüyordu — derleme temiz geçti.
+- Süzgeci temizleme düğmesi kutuları boşaltıyor ama listeyi güncellemiyordu: `reset` olayı kutular temizlenmeden önce tetikleniyor ve sonrasına ertelemek için kullanılan `requestAnimationFrame` **arka plan sekmesinde hiç çalışmıyor.** Sıfırlama artık elle yapılıyor; zamanlamaya bağlı değil.
+
+**Doğrulama:** üreticiler ikinci çalıştırmada hiçbir kayda dokunmuyor; üç denetim çıkış kodu 0; `npm run build` 822 sayfa. Süzgeç tarayıcıda sınandı: adres satırından kurulum, beş eksenin birlikte süzmesi, boş sonuç durumu ve temizleme düğmesi çalışıyor; iki dilde de etiketler doğru.
 
 **Devralınan iki madde alt fazlara yerleşti:**
 

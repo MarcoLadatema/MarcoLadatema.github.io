@@ -17,7 +17,7 @@
   "okul": "oluşturma",
   "kullanımSüresi": "aksiyon",
   "menzil": {
-    "tr": "Kendine",
+    "tr": "Kendin",
     "en": "Self"
   },
   "konsantrasyon": false,
@@ -29,11 +29,16 @@
     "ses",
     "ışıltı"
   ],
-  "kurtarmaZarı": "dayanıklılık",
+  "kurtarmaAtışı": "dayanıklılık",
+  "kurtarmaBaşarısı": {
+    "tr": "Hedefler yine de hasarın yarısını alırlar.",
+    "en": "Targets still take half damage."
+  },
   "üstSeviyeEtkisi": {
     "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
     "en": "Casting this spell at a higher level doesn't grant any additional benefits."
   },
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "ruhban"

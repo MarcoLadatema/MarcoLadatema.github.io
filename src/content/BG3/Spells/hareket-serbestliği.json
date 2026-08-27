@@ -27,10 +27,15 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
     "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "ekKural": {
+    "tr": "Hedef büyülü olmayan bir yolla Zapt Edildiyse 1.5 m hareket harcayarak kendisini kurtarabilir.",
+    "en": "If the target is Restrained by non-magical means, it can spend 1.5 m of movement to free itself."
   },
   "anaBüyü": null,
   "sınıflar": [

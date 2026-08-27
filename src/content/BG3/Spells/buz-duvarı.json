@@ -29,8 +29,13 @@
   "hasarTürleri": [
     "soğuk"
   ],
-  "kurtarmaZarı": "çeviklik",
+  "kurtarmaAtışı": "çeviklik",
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "Buz kırıldığında, arkasında her turda içerideki yaratıklara 10d6 Soğuk hasarı veren soğuk bir hava bulutu bırakır.",
+    "en": "When the ice is broken, it leaves behind a cloud of frigid air that deals 10d6 Cold damage per turn to creatures within."
+  },
   "anaBüyü": null,
   "sınıflar": [
     "büyücü"

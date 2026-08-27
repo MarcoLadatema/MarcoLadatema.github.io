@@ -29,8 +29,13 @@
   "hasarTürleri": [
     "yıldırım"
   ],
-  "kurtarmaZarı": "çeviklik",
+  "kurtarmaAtışı": "çeviklik",
+  "kurtarmaBaşarısı": {
+    "tr": "Hedefler yine de hasarın yarısını alırlar.",
+    "en": "Targets still take half damage."
+  },
   "üstSeviyeEtkisi": null,
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

@@ -27,8 +27,13 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": "çeviklik",
+  "kurtarmaAtışı": "çeviklik",
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "Küre, hedefin hareket hızını yarı yarıya düşürür ve büyü yapmasını ya da hasar vermesini engeller.",
+    "en": "The sphere reduces the target's movement speed by half, and also prevents it from casting spells or dealing damage."
+  },
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

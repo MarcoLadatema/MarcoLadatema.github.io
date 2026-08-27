@@ -17,7 +17,7 @@
   "okul": "oluşturma",
   "kullanımSüresi": "bonus-aksiyon",
   "menzil": {
-    "tr": "Kendine",
+    "tr": "Kendin",
     "en": "Self"
   },
   "konsantrasyon": false,
@@ -29,10 +29,15 @@
   "hasarTürleri": [
     "ateş"
   ],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Her 2 seviyede fazladan 1d6 Ateş hasarı verir.",
     "en": "Deals an additional 1d6 Fire damage per 2 levels."
+  },
+  "ekKural": {
+    "tr": "Silah çıkarılıp yeniden kuşanılabilir ancak büyü kullanıcısının üzerinde kalmalıdır.",
+    "en": "The blade can be unequipped and equipped again, but has to stay on the spellcaster's person."
   },
   "anaBüyü": null,
   "sınıflar": [

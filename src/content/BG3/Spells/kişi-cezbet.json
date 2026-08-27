@@ -27,10 +27,15 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": "bilgelik",
+  "kurtarmaAtışı": "bilgelik",
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan bir hedefi etkiler.",
     "en": "Affect an additional target per level."
+  },
+  "ekKural": {
+    "tr": "Düşmanlar Cezbedilmeye karşı attıkları Kurtarma Atışlarında Avantaj sahibidirler.",
+    "en": "Enemies have Advantage on Saving Throws against being Charmed."
   },
   "anaBüyü": null,
   "sınıflar": [

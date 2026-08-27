@@ -17,7 +17,7 @@
   "okul": "illüzyon",
   "kullanımSüresi": "aksiyon",
   "menzil": {
-    "tr": "Kendine",
+    "tr": "Kendin",
     "en": "Self"
   },
   "konsantrasyon": true,
@@ -27,10 +27,15 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": "bilgelik",
+  "kurtarmaAtışı": "bilgelik",
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
     "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "ekKural": {
+    "tr": "Hedef, turunu bitirirken seni göremiyorsa korkusunu üstünden atmak için başka bir Kurtarma Atışı yapabilir.",
+    "en": "If the target ends their turn where they can't see you, they can make another Saving Throw to shake off their fear."
   },
   "anaBüyü": null,
   "sınıflar": [

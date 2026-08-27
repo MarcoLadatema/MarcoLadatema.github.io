@@ -17,7 +17,7 @@
   "okul": "oluşturma",
   "kullanımSüresi": "aksiyon",
   "menzil": {
-    "tr": "Kendine",
+    "tr": "Kendin",
     "en": "Self"
   },
   "konsantrasyon": true,
@@ -29,8 +29,16 @@
   "hasarTürleri": [
     "ışıltı"
   ],
-  "kurtarmaZarı": "dayanıklılık",
+  "kurtarmaAtışı": "dayanıklılık",
+  "kurtarmaBaşarısı": {
+    "tr": "Hedefler yine de hasarın yarısını alırlar.",
+    "en": "Targets still take half damage."
+  },
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "Büyü sona erene kadar Güneş Işınını büyü hanesi harcamaksızın yeniden kullanabilirsin.",
+    "en": "Until the spell ends, you can recast Sunbeam without expending a spell slot."
+  },
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

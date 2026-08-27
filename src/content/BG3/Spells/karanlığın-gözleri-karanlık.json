@@ -26,10 +26,15 @@
     "sözel"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
     "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "ekKural": {
+    "tr": "Kullanan kişi hem büyülü hem de büyülü olmayan karanlıkta 25 m'ye kadar normal görür.",
+    "en": "The caster can see normally in darkness, both magical and non-magical, to a distance of 25 m."
   },
   "anaBüyü": "karanlık",
   "sınıflar": [

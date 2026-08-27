@@ -29,11 +29,13 @@
   "hasarTürleri": [
     "ateş"
   ],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Seviye başına ekstra bir ışın ateşlersin.",
     "en": "Hurl an additional ray per level."
   },
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",
