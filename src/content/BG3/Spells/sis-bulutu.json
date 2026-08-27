@@ -27,11 +27,13 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Yüksek seviyelerde daha büyük bir alanı etkiler.",
     "en": "Affects a larger area at higher levels."
   },
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

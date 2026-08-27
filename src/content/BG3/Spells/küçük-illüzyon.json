@@ -26,8 +26,13 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "Bu büyüyü yaparken gizlenmeye devam edebilirsin. Bu büyüyü Susturulmuşken de yapılabilirsin.",
+    "en": "You can remain hidden while casting this spell. This spell can be cast while you are Silenced."
+  },
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

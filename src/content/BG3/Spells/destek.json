@@ -17,7 +17,7 @@
   "okul": "sakınma",
   "kullanımSüresi": "aksiyon",
   "menzil": {
-    "tr": "Kendine",
+    "tr": "Kendin",
     "en": "Self"
   },
   "konsantrasyon": false,
@@ -27,11 +27,13 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 5 can puanı kazanırsın.",
     "en": "Gain an additional 5 hit points per level."
   },
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "paladin",

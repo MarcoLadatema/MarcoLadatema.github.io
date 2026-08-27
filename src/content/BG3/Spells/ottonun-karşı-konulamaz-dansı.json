@@ -26,8 +26,13 @@
     "sözel"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": "bilgelik",
+  "kurtarmaAtışı": "bilgelik",
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "Dans eden yaratık Saldırı Zarlarına ve Çeviklik Kurtarma Atışlarına Dezavantaj alır.",
+    "en": "The dancer has Disadvantage on Attack Rolls and Dexterity Saving Throws."
+  },
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

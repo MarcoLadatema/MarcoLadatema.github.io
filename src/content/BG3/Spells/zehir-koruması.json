@@ -27,10 +27,15 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
     "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "ekKural": {
+    "tr": "Zehirlenmeye karşı attığı Kurtarma Atışlarına Avantaj verirsin ve Zehir hasarına karşı Direnç kazandırırsın.",
+    "en": "Grants Advantage on Saving Throws against being Poisoned, and Resistance to Poison damage."
   },
   "anaBüyü": null,
   "sınıflar": [

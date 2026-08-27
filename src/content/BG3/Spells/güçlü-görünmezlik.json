@@ -27,10 +27,15 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
     "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "ekKural": {
+    "tr": "Saldırı, büyü yapma ya da eşyalarla etkileşime geçme sırasında atılan ve her seferinde zorlaşan Gizlilik Denemelerinde başarısız olduğunda Görünmezlik bozulur.",
+    "en": "Invisibility breaks when you fail increasingly harder Stealth Checks on attacking, casting spells or interacting with items."
   },
   "anaBüyü": null,
   "sınıflar": [

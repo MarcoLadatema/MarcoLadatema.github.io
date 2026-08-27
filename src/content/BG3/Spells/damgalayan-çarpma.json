@@ -28,11 +28,13 @@
   "hasarTürleri": [
     "ışıltı"
   ],
-  "kurtarmaZarı": "dayanıklılık",
+  "kurtarmaAtışı": "dayanıklılık",
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 1d6 Işıltı hasarı verir.",
     "en": "Deals an additional 1d6 Radiant damage per level."
   },
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "paladin",

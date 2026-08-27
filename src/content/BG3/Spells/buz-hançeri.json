@@ -29,10 +29,15 @@
     "soğuk",
     "delme"
   ],
-  "kurtarmaZarı": "çeviklik",
+  "kurtarmaAtışı": "çeviklik",
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Patlama her seviyede fazladan 1d6 Soğuk hasarı verir.",
     "en": "The explosion deals an additional 1d6 Cold damage per level."
+  },
+  "ekKural": {
+    "tr": "Bu büyüyü Susturulmuşken de yapabilirsin.",
+    "en": "This spell can be cast while you are Silenced."
   },
   "anaBüyü": null,
   "sınıflar": [

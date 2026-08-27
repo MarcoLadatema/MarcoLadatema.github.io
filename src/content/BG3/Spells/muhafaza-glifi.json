@@ -27,8 +27,10 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": "çeviklik",
+  "kurtarmaAtışı": "çeviklik",
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

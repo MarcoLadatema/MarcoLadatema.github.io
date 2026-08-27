@@ -17,7 +17,7 @@
   "okul": "çağırma",
   "kullanımSüresi": "aksiyon",
   "menzil": {
-    "tr": "Kendine",
+    "tr": "Kendin",
     "en": "Self"
   },
   "konsantrasyon": false,
@@ -29,8 +29,13 @@
   "hasarTürleri": [
     "ateş"
   ],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "Çağırdıktan hemen sonra alevi fırlatmak aksiyon harcamaz. Alevi sonraki turlarda söndürmek ya fırlatmak aksiyon harcar.",
+    "en": "Throwing the flame immediately after you conjure it does not cost an action. Extinguishing or throwing it on subsequent turns costs an action."
+  },
   "anaBüyü": null,
   "sınıflar": [
     "druid",

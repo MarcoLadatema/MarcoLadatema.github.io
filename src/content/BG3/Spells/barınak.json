@@ -27,8 +27,13 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "Etkilenen varlık başka bir yaratığa saldırana ya da zarar verene kadar düşman saldırıları tarafından hedef alınamaz. Ancak alan büyülerinden hasar almaya devam eder.",
+    "en": "Until the affected entity attacks or harms another creature, it cannot be targeted by enemy attacks. However, it can still take damage from spells that influence a larger area."
+  },
   "anaBüyü": null,
   "sınıflar": [
     "ozan",

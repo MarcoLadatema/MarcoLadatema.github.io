@@ -30,11 +30,16 @@
     "soğuk",
     "ezme"
   ],
-  "kurtarmaZarı": "çeviklik",
+  "kurtarmaAtışı": "çeviklik",
+  "kurtarmaBaşarısı": {
+    "tr": "Hedefler yine de hasarın yarısını alırlar.",
+    "en": "Targets still take half damage."
+  },
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 1d8 Ezme hasarı verir.",
     "en": "Deals an additional 1d8 Bludgeoning damage per level."
   },
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

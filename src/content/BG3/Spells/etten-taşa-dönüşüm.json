@@ -27,8 +27,13 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": "dayanıklılık",
+  "kurtarmaAtışı": "dayanıklılık",
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "Hedef, 3 tur içinde Kurtarma Atışlarında başarılı olamazsa Taşlaşır.",
+    "en": "The target will Petrify if it does not succeed its Saving Throw within 3 turns."
+  },
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

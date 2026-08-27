@@ -29,8 +29,10 @@
   "hasarTürleri": [
     "asit"
   ],
-  "kurtarmaZarı": "güç",
+  "kurtarmaAtışı": "güç",
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "druid",

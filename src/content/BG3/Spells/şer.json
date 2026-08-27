@@ -29,8 +29,13 @@
   "hasarTürleri": [
     "çürüme"
   ],
-  "kurtarmaZarı": "dayanıklılık",
+  "kurtarmaAtışı": "dayanıklılık",
+  "kurtarmaBaşarısı": {
+    "tr": "Hedef yarı hasar alsa da maksimum Sağlık Puanı azalmaz.",
+    "en": "Target still takes half damage, but its maximum hit points are not reduced."
+  },
   "üstSeviyeEtkisi": null,
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "ruhban"

@@ -27,10 +27,15 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Bu büyüyü yüksek seviyelerde kullanmak ek fayda sağlamaz.",
     "en": "Casting this spell at a higher level doesn't grant any additional benefits."
+  },
+  "ekKural": {
+    "tr": "Eşyalar yalnızca 20 tur boyunca Gün Işığı ile efsunlanabilir.",
+    "en": "Items can only be enchanted with Daylight for 20 turns."
   },
   "anaBüyü": null,
   "sınıflar": [

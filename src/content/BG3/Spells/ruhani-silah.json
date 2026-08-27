@@ -29,11 +29,13 @@
   "hasarTürleri": [
     "güç"
   ],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Orijinal büyü seviyesinden yüksek her 2 büyü seviyesi için bu silah 8 can puanı kazanır ve ekstra 1d8 Güç hasarı verir.",
     "en": "For every 2 spell levels higher than the original, the weapon gains 8 hit points and deals an additional 1d8 Force damage."
   },
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "ozan",

@@ -29,11 +29,13 @@
   "hasarTürleri": [
     "çürüme"
   ],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Daha yüksek seviyelerde daha fazla ve daha güçlü Hortlaklar yarat.",
     "en": "Create more and stronger undead at higher levels."
   },
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

@@ -29,11 +29,13 @@
   "hasarTürleri": [
     "kesme"
   ],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 2d4 Kesme hasarı verir.",
     "en": "Deals an additional 2d4 Slashing damage per level."
   },
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

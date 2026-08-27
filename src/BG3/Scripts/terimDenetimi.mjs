@@ -65,6 +65,20 @@ const BEKLENEN_İSTİSNALAR = new Set([
    */
   "ana",
   "büyü kullanma",
+
+  /*
+   * Büyü bileşenleri (karar 56'nın istisnası): oyun bunları metin olarak
+   * yerelleştirmiyor, tooltip'te simge gösteriyor. "Hareket" sözlükte geçiyor
+   * ama "Movement" karşılığı olarak; ikisi de bizim terimimizdir.
+   */
+  "Sözel",
+
+  /*
+   * Oyunda "Casting Time" diye bir etiket yok — aksiyon bedeli simgeyle
+   * gösteriliyor. Değerler ("Aksiyon", "Bonus Aksiyon", "Reaksiyon") oyunun
+   * terimidir, satır başlığı bizimdir.
+   */
+  "Kullanım Süresi",
 ]);
 
 const çeviri = çeviriDeposu();

@@ -515,3 +515,142 @@
 .kazanım-dönüm .kazanım-ad {
   color: var(--renk-vurgu);
 }
+
+/* #region Büyü listesi ve süzgeci */
+
+/*
+ * Süzgeç sunucuda `hidden` doğar ve istemci betiği onu açar (karar 59).
+ * JavaScript çalışmazsa görünmez ve liste tam hâliyle okunur.
+ */
+.büyü-süzgeci {
+  display: grid;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border: 1px solid var(--renk-kenar);
+  border-radius: 0.6rem;
+  background: var(--renk-yüzey);
+}
+
+.büyü-süzgeci fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.büyü-süzgeci legend {
+  margin-bottom: 0.4rem;
+  padding: 0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--renk-metin-ikincil);
+}
+
+.süzgeç-düğmeleri {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+/* Onay kutusu görsel olarak gizlenir ama odaklanabilir kalır. */
+.süzgeç-etiketi input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.süzgeç-etiketi span {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--renk-kenar);
+  border-radius: 1rem;
+  font-size: 0.8rem;
+  color: var(--renk-metin-ikincil);
+  cursor: pointer;
+  user-select: none;
+}
+
+.süzgeç-etiketi input:checked + span {
+  border-color: var(--renk-vurgu);
+  color: var(--renk-vurgu);
+}
+
+.süzgeç-etiketi input:focus-visible + span {
+  outline: 2px solid var(--renk-vurgu);
+  outline-offset: 2px;
+}
+
+.süzgeç-alt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--renk-kenar);
+  font-size: 0.85rem;
+  color: var(--renk-metin-ikincil);
+}
+
+.süzgeç-temizle {
+  padding: 0.25rem 0.7rem;
+  border: 1px solid var(--renk-kenar);
+  border-radius: 1rem;
+  background: none;
+  font: inherit;
+  font-size: 0.8rem;
+  color: var(--renk-metin-ikincil);
+  cursor: pointer;
+}
+
+.süzgeç-temizle:hover {
+  border-color: var(--renk-vurgu);
+  color: var(--renk-vurgu);
+}
+
+/* #endregion */
+
+/* #region Büyü sayfası */
+
+/* Doğuştan biçim, türetildiği ana büyüyü künyeden önce bildirir (karar 60). */
+.büyü-ana-bağ {
+  margin: 0 0 1rem;
+  font-size: 0.9rem;
+  color: var(--renk-metin-ikincil);
+}
+
+.büyü-ek-kural {
+  margin: 1rem 0;
+  padding: 0.6rem 0.8rem;
+  border-left: 3px solid var(--renk-vurgu);
+  background: var(--renk-yüzey);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/*
+ * Parşömen kuralı sınıf listesinin altında durur: liste "yalnızca bunlar"
+ * izlenimi veriyor ve BG3'te parşömen her sınıfa açık (Faz 3'ten devralındı).
+ */
+.parşömen-notu {
+  margin-top: 1rem;
+  padding: 0.75rem 0.9rem;
+  border: 1px dashed var(--renk-kenar);
+  border-radius: 0.6rem;
+}
+
+.parşömen-notu h3 {
+  margin: 0 0 0.35rem;
+  font-size: 0.9rem;
+}
+
+.parşömen-notu p {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--renk-metin-ikincil);
+}
+
+/* #endregion */

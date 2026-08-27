@@ -17,7 +17,7 @@
   "okul": "illüzyon",
   "kullanımSüresi": "bonus-aksiyon",
   "menzil": {
-    "tr": "Kendine",
+    "tr": "Kendin",
     "en": "Self"
   },
   "konsantrasyon": false,
@@ -29,10 +29,15 @@
   "hasarTürleri": [
     "psişik"
   ],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Bu büyüyü 3. ya da 4. seviye büyü hanesi kullanarak yapmak bonusunu 1d8 Psişik hasarı, 5. ya da 6. seviye büyü hanesi kullanarak yapmak 2d8 Psişik hasarı artırır.",
     "en": "Casting this spell using a Level 3 or 4 spell slot will increase the bonus by 1d8 Psychic damage, and casting using a Level 5 or 6 spell slot will increase it by 2d8 Psychic damage."
+  },
+  "ekKural": {
+    "tr": "Kılıcı loş ışıkta veya karanlıkta olan bir hedefe saldırmak için kullandığında, Saldırı Zarı ile Avantaj sağlarsın. Gölge kılıç çıkarılabilir ve tekrar kuşanılabilir ancak büyücünün üzerinde kalmalıdır.",
+    "en": "When you use the sword to attack a target that is in dim light or darkness, you make the Attack Roll with Advantage. The shadow blade can be unequipped and equipped again, but must remain on the spellcaster's person."
   },
   "anaBüyü": null,
   "sınıflar": [

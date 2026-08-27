@@ -28,11 +28,16 @@
   "hasarTürleri": [
     "delme"
   ],
-  "kurtarmaZarı": "çeviklik",
+  "kurtarmaAtışı": "çeviklik",
+  "kurtarmaBaşarısı": {
+    "tr": "Hedefler yine de patlama hasarının yarısını alırlar.",
+    "en": "Targets still take half damage from the explosion."
+  },
   "üstSeviyeEtkisi": {
     "tr": "Patlama her seviyede fazladan 1d10 Delme hasarı verir.",
     "en": "The explosion deals an additional 1d10 Piercing damage per level."
   },
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "kolcu"

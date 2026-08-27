@@ -28,8 +28,13 @@
   "hasarTürleri": [
     "psişik"
   ],
-  "kurtarmaZarı": "bilgelik",
+  "kurtarmaAtışı": "bilgelik",
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "Sonraki saldırına Avantaj kazanırsın.",
+    "en": "Gain Advantage on your next attack."
+  },
   "anaBüyü": "acımasız-alay",
   "sınıflar": [
     "düzenbaz"

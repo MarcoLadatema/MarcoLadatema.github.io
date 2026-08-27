@@ -30,8 +30,13 @@
     "soğuk",
     "asit"
   ],
-  "kurtarmaZarı": "çeviklik",
+  "kurtarmaAtışı": "çeviklik",
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "Turuna bu alanda başlayan yaratıklar 2d6 Soğuk hasarı alırlar. Turunu bu alanda bitiren yaratıklar ihtimale bağlı olarak 2d6 Asit hasarı alırlar. Alan Zorlu Arazidir.",
+    "en": "Creatures starting their turn in the area take 2d6 Cold damage. Creatures ending their turn in the area possibly take 2d6 Acid damage. The area is Difficult Terrain."
+  },
   "anaBüyü": null,
   "sınıflar": [
     "ozan",

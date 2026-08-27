@@ -28,8 +28,10 @@
   "hasarTürleri": [
     "ateş"
   ],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": null,
   "anaBüyü": "kavurucu-çarpma",
   "sınıflar": [],
   "nasılAlınır": {

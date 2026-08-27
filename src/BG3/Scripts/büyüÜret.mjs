@@ -173,6 +173,20 @@ function tepkiMi(büyüAdı) {
   return (kesintiler.alan(kesinti, "Cost") ?? "").includes("ReactionActionPoint");
 }
 
+/**
+ * Tooltip'in niteleyici metinleri: UUID → çeviri tanıtıcısı.
+ *
+ * `TooltipOnSave` alanı bu tablonun `UUID`'sini taşır, doğrudan tanıtıcı
+ * değil — `TooltipUpcastDescriptions` ile aynı düzen. Beş metin 27 büyü
+ * arasında paylaşılır ("Hedef yine de hasarın yarısını alır").
+ */
+const ekMetinler = new Map(
+  birleşikLsxKayıtları("TooltipExtras/TooltipExtraTexts.lsx", "TooltipExtraTexts", ({ gövde }) => ({
+    kimlik: öznitelik(gövde, "UUID"),
+    metinTanıtıcısı: gövde.match(/id="Text"[^>]*handle="([^"]*)"/)?.[1] ?? null,
+  })).map((kayıt) => [kayıt.kimlik, kayıt.metinTanıtıcısı]),
+);
+
 const büyüListeleri = birleşikLsxKayıtları("Lists/SpellLists.lsx", "SpellList", ({ gövde }) => ({
   kimlik: öznitelik(gövde, "UUID"),
   ad: öznitelik(gövde, "Name") ?? "",
@@ -306,13 +320,13 @@ const çözülemeyenMenziller = new Set();
 function menzil(büyüAdı) {
   const ham = (büyüAlanı(büyüAdı, "TargetRadius") ?? "").trim();
   if (SİMGESEL_MENZİLLER[ham]) return SİMGESEL_MENZİLLER[ham];
-  if (ham === "") return { tr: "Kendine", en: "Self" };
+  if (ham === "") return { tr: "Kendin", en: "Self" };
   if (/^[\d.]+$/.test(ham)) return { tr: `${ham} m`, en: `${ham} m` };
   çözülemeyenMenziller.add(ham);
   return { tr: ham, en: ham };
 }
 
-function kurtarmaZarı(büyüAdı) {
+function kurtarmaAtışı(büyüAdı) {
   const ham = büyüAlanı(büyüAdı, "TooltipAttackSave") ?? "";
   for (const parça of ham.split(";")) {
     const karşılık = YETENEKLER[parça.trim()];
@@ -563,6 +577,17 @@ for (const { büyüAdı, varyantlar, ad, seviye, okul, kimlik } of geçerliler) 
       )
     : null;
 
+  const kurtarmaKimliği = büyüAlanı(büyüAdı, "TooltipOnSave");
+  const kurtarmaBaşarısı = kurtarmaKimliği
+    ? metin(ekMetinler.get(kurtarmaKimliği.trim()), büyüAdı)
+    : null;
+
+  const ekKural = metin(
+    büyüAlanı(büyüAdı, "ExtraDescription"),
+    büyüAdı,
+    büyüAlanı(büyüAdı, "ExtraDescriptionParams"),
+  );
+
   const üretilen = {
     ad,
     adresParçası: { tr: kimlik, en: ingilizceAdresParçası(ad.en) },
@@ -576,8 +601,10 @@ for (const { büyüAdı, varyantlar, ad, seviye, okul, kimlik } of geçerliler) 
     ritüel: Boolean(büyüAlanı(büyüAdı, "RitualCosts")),
     bileşenler: bileşenler(büyüAdı),
     hasarTürleri: hasarTürleri(büyüAdı),
-    kurtarmaZarı: kurtarmaZarı(büyüAdı),
+    kurtarmaAtışı: kurtarmaAtışı(büyüAdı),
+    kurtarmaBaşarısı,
     üstSeviyeEtkisi: üstSeviye,
+    ekKural,
     anaBüyü: anaBüyününKimliği(büyüAdı, ad),
     // Varyantlar farklı listelerden gelir; sınıf kümesi hepsinin birleşimidir.
     sınıflar: [
@@ -610,8 +637,10 @@ for (const { büyüAdı, varyantlar, ad, seviye, okul, kimlik } of geçerliler) 
       "ritüel",
       "bileşenler",
       "hasarTürleri",
-      "kurtarmaZarı",
+      "kurtarmaAtışı",
+      "kurtarmaBaşarısı",
       "üstSeviyeEtkisi",
+      "ekKural",
       "anaBüyü",
       "sınıflar",
       "nasılAlınır",

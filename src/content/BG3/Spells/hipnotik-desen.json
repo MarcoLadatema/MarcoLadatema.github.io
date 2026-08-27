@@ -26,8 +26,13 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": "bilgelik",
+  "kurtarmaAtışı": "bilgelik",
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "Bu büyüyü Susturulmuşken de yapılabilirsin.",
+    "en": "This spell can be cast while you are Silenced."
+  },
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

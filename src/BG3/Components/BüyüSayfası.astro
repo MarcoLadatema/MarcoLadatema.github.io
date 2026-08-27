@@ -1,0 +1,179 @@
+---
+import { getCollection, getEntry } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { büyüListesiYolu, büyüYolu, sınıfYolu, type KayıtAdresi } from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+import YorumBloğu from "./YorumBloğu.astro";
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+  büyü: KayıtAdresi;
+}
+
+const { dil, kimlik, büyü } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const kayıt = await getEntry("büyüler", büyü.kimlik);
+if (!kayıt) throw new Error(`Büyü kaydı bulunamadı: ${büyü.kimlik}`);
+const veri = kayıt.data;
+
+const sınıflar = await getCollection("sınıflar");
+const sınıfBağları = veri.sınıflar
+  .map((atıf) => sınıflar.find((sınıf) => sınıf.id === atıf.id))
+  .filter((sınıf) => sınıf !== undefined)
+  .sort((önceki, sonraki) => önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil));
+
+/**
+ * Doğuştan biçimin türetildiği ana büyü (karar 60). Kayıt kendi sayfasını
+ * taşır ama ana büyüsünü tanımadan okunursa tekrar gibi görünür.
+ */
+const anaBüyü = veri.anaBüyü ? await getEntry("büyüler", veri.anaBüyü.id) : null;
+
+/**
+ * Künye satırları. Boolean alanlar yalnızca DOĞRU olduklarında satır açar —
+ * "Konsantrasyon: Hayır" bilgi taşımaz ve 224 büyünün çoğunda öyle olurdu.
+ * Kurtarma atışı ise değerliyse satırını sonucuyla birlikte açar.
+ */
+const özellikler = [
+  veri.konsantrasyon ? r.büyüler.konsantrasyon : null,
+  veri.ritüel ? r.büyüler.ritüel : null,
+].filter((öğe) => öğe !== null);
+
+const kurtarmaMetni = veri.kurtarmaAtışı
+  ? [r.kabiliyetler[veri.kurtarmaAtışı], veri.kurtarmaBaşarısı?.[dil]].filter(Boolean).join(" — ")
+  : null;
+---
+
+<RehberDüzeni
+  başlık={`${veri.ad[dil]} — ${r.bg3.başlık}`}
+  dil={dil}
+  konum={{ tür: "büyü", kimlik, büyü }}
+  açıklama={veri.özet[dil]}
+>
+  <a class="rehber-üst-bağlantı" href={büyüListesiYolu(dil, kimlik)}>
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {r.büyüler.başlık}
+  </a>
+
+  <h1>{veri.ad[dil]}</h1>
+  <p class="rehber-giriş">{veri.özet[dil]}</p>
+
+  {
+    anaBüyü && (
+      <p class="büyü-ana-bağ">
+        {r.büyüler.doğuştanBiçim.split("{ad}")[0]}
+        <a
+          href={büyüYolu(dil, kimlik, {
+            kimlik: anaBüyü.id,
+            adresParçası: anaBüyü.data.adresParçası,
+          })}
+        >
+          {anaBüyü.data.ad[dil]}
+        </a>
+        {r.büyüler.doğuştanBiçim.split("{ad}")[1]}
+      </p>
+    )
+  }
+
+  <dl class="künye">
+    <div class="künye-satır">
+      <dt>{r.büyüler.seviye}</dt>
+      <dd>{veri.seviye === 0 ? r.büyüler.bazbüyü : String(veri.seviye)}</dd>
+    </div>
+    <div class="künye-satır">
+      <dt>{r.büyüler.okul}</dt>
+      <dd>{r.büyüOkulları[veri.okul]}</dd>
+    </div>
+    <div class="künye-satır">
+      <dt>{r.büyüler.kullanımSüresi}</dt>
+      <dd>{r.kullanımSüreleri[veri.kullanımSüresi]}</dd>
+    </div>
+    <div class="künye-satır">
+      <dt>{r.büyüler.menzil}</dt>
+      <dd>{veri.menzil[dil]}</dd>
+    </div>
+    {
+      veri.bileşenler.length > 0 && (
+        <div class="künye-satır">
+          <dt>{r.büyüler.bileşenler}</dt>
+          <dd>{veri.bileşenler.map((bileşen) => r.bileşenler[bileşen]).join(" · ")}</dd>
+        </div>
+      )
+    }
+    {
+      veri.hasarTürleri.length > 0 && (
+        <div class="künye-satır">
+          <dt>{r.büyüler.hasarTürü}</dt>
+          <dd>{veri.hasarTürleri.map((tür) => r.hasarTürleri[tür]).join(" · ")}</dd>
+        </div>
+      )
+    }
+    {
+      kurtarmaMetni && (
+        <div class="künye-satır">
+          <dt>{r.büyüler.kurtarmaAtışı}</dt>
+          <dd>{kurtarmaMetni}</dd>
+        </div>
+      )
+    }
+    {
+      özellikler.length > 0 && (
+        <div class="künye-satır">
+          <dt>{r.büyüler.filtreÖzellik}</dt>
+          <dd>{özellikler.join(" · ")}</dd>
+        </div>
+      )
+    }
+  </dl>
+
+  {
+    veri.ekKural && (
+      <p class="büyü-ek-kural">
+        <strong>{r.büyüler.ekKural}:</strong> {veri.ekKural[dil]}
+      </p>
+    )
+  }
+
+  {
+    veri.üstSeviyeEtkisi && (
+      <section class="alt-kayıt-bölümü">
+        <h2>{r.büyüler.üstSeviyeEtkisi}</h2>
+        <p class="rehber-giriş">{veri.üstSeviyeEtkisi[dil]}</p>
+      </section>
+    )
+  }
+
+  <section class="alt-kayıt-bölümü">
+    <h2>{r.büyüler.sınıflar}</h2>
+    {
+      sınıfBağları.length === 0 ? (
+        <p class="rehber-giriş">{r.büyüler.sınıfYok}</p>
+      ) : (
+        <ul class="kart-kılavuzu">
+          {sınıfBağları.map((sınıf) => (
+            <li>
+              <a
+                class="içerik-kartı"
+                href={sınıfYolu(dil, kimlik, {
+                  kimlik: sınıf.id,
+                  adresParçası: sınıf.data.adresParçası,
+                })}
+              >
+                <span class="içerik-kartı-ad">{sınıf.data.ad[dil]}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+
+    <aside class="parşömen-notu">
+      <h3>{r.büyüler.parşömenBaşlığı}</h3>
+      <p set:html={r.büyüler.parşömenNotu.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")} />
+    </aside>
+  </section>
+
+  <YorumBloğu dil={dil} avantaj={veri.avantaj} dezavantaj={veri.dezavantaj} />
+</RehberDüzeni>

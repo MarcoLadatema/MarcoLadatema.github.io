@@ -27,10 +27,15 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan bir hedefi etkiler.",
     "en": "Affect an additional target per level."
+  },
+  "ekKural": {
+    "tr": "Görünmez varlık saldırır, başka bir büyü yapar, eşyalarla etkileşime geçer, aksiyon ya da bonus aksiyon alır veya hasar alırsa Görünmezlik bozulur.",
+    "en": "Invisibility ends early if the invisible entity attacks, casts another spell, interacts with an object, takes an action or bonus action, or is damaged."
   },
   "anaBüyü": null,
   "sınıflar": [

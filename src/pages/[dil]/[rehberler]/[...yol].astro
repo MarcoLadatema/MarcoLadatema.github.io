@@ -13,6 +13,8 @@ import GeçmişListesi from "../../../BG3/Components/GeçmişListesi.astro";
 import GeçmişSayfası from "../../../BG3/Components/GeçmişSayfası.astro";
 import MarifetListesi from "../../../BG3/Components/MarifetListesi.astro";
 import MarifetSayfası from "../../../BG3/Components/MarifetSayfası.astro";
+import BüyüListesi from "../../../BG3/Components/BüyüListesi.astro";
+import BüyüSayfası from "../../../BG3/Components/BüyüSayfası.astro";
 import TanrıListesi from "../../../BG3/Components/TanrıListesi.astro";
 import KabiliyetSayfası from "../../../BG3/Components/KabiliyetSayfası.astro";
 
@@ -53,6 +55,8 @@ const { dil, konum } = Astro.props;
 {konum.tür === "ırk" && <IrkSayfası dil={dil} kimlik={konum.kimlik} zincir={konum.zincir} />}
 {konum.tür === "geçmişListesi" && <GeçmişListesi dil={dil} kimlik={konum.kimlik} />}
 {konum.tür === "geçmiş" && <GeçmişSayfası dil={dil} kimlik={konum.kimlik} geçmiş={konum.geçmiş} />}
+{konum.tür === "büyüListesi" && <BüyüListesi dil={dil} kimlik={konum.kimlik} />}
+{konum.tür === "büyü" && <BüyüSayfası dil={dil} kimlik={konum.kimlik} büyü={konum.büyü} />}
 {konum.tür === "tanrıListesi" && <TanrıListesi dil={dil} kimlik={konum.kimlik} />}
 {konum.tür === "kabiliyetler" && <KabiliyetSayfası dil={dil} kimlik={konum.kimlik} />}
 {konum.tür === "marifetListesi" && <MarifetListesi dil={dil} kimlik={konum.kimlik} />}

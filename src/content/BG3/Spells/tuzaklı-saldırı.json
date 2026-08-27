@@ -17,7 +17,7 @@
   "okul": "çağırma",
   "kullanımSüresi": "aksiyon",
   "menzil": {
-    "tr": "Kendine",
+    "tr": "Kendin",
     "en": "Self"
   },
   "konsantrasyon": true,
@@ -26,11 +26,13 @@
     "sözel"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": "güç",
+  "kurtarmaAtışı": "güç",
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": {
     "tr": "Tuzağa Düşürülmüş durumu her seviyede fazladan 1d6 Delme hasarı verir.",
     "en": "Ensnared condition deals an additional 1d6 Piercing damage per level."
   },
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "kolcu",

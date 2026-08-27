@@ -17,7 +17,7 @@
   "okul": "çağırma",
   "kullanımSüresi": "aksiyon",
   "menzil": {
-    "tr": "Kendine",
+    "tr": "Kendin",
     "en": "Self"
   },
   "konsantrasyon": true,
@@ -30,8 +30,13 @@
     "ışıltı",
     "çürüme"
   ],
-  "kurtarmaZarı": "bilgelik",
+  "kurtarmaAtışı": "bilgelik",
+  "kurtarmaBaşarısı": {
+    "tr": "Hedefler yine de hasarın yarısını alırlar.",
+    "en": "Targets still take half damage."
+  },
   "üstSeviyeEtkisi": null,
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "ozan",

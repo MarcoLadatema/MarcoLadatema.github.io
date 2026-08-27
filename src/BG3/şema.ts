@@ -90,9 +90,12 @@ const kullanımSüresi = z.enum(["aksiyon", "bonus-aksiyon", "reaksiyon"]);
 /**
  * Büyü bileşenleri. Karar 56'nın **istisnasıdır:** oyun bileşenleri metin
  * olarak yerelleştirmez, tooltip'te simge gösterir. Sözlükte ne "Sözel" ne
- * "Somatik" geçer; bu üç terim bize aittir.
+ * "Somatik" geçer; iki terim de bize aittir.
+ *
+ * Malzeme bileşeni yoktur — BG3 masaüstü kuralının o kısmını kaldırmıştır ve
+ * veride yalnızca sözel ile hareket bulunur.
  */
-const bileşen = z.enum(["sözel", "hareket", "malzeme"]);
+const bileşen = z.enum(["sözel", "hareket"]);
 
 const eşyaTürü = z.enum([
   "silah",
@@ -340,8 +343,24 @@ const büyüler = koleksiyon(
      * birden düşer.
      */
     hasarTürleri: z.array(hasarTürü),
-    kurtarmaZarı: kabiliyet.nullable(),
+    /** Oyunun terimi **Kurtarma Atışı**'dır; "kurtarma zarı" bizim uydurmamızdı. */
+    kurtarmaAtışı: kabiliyet.nullable(),
+    /**
+     * Kurtarma atışı başarılı olursa ne olur.
+     *
+     * Kurtarma atışını söyleyip sonucunu söylememek yarım bilgidir. Kurtarma
+     * atışı olan 95 büyünün 27'sinde başarı etkiyi tamamen engellemez —
+     * "hedef yine de hasarın yarısını alır". Kalan 68'de engeller ve alan
+     * `null` kalır (karar 62).
+     */
+    kurtarmaBaşarısı: çokDilliMetin.nullable(),
     üstSeviyeEtkisi: çokDilliMetin.nullable(),
+    /**
+     * Oyunun tooltip'inde ana açıklamanın altında duran ek kural notu:
+     * "Bu büyüyü Susturulmuşken de yapabilirsin", "Bu etki Zırhsız Savunma
+     * ile istiflenmez". 43 büyüde dolu (karar 62).
+     */
+    ekKural: çokDilliMetin.nullable(),
     /**
      * Doğuştan gelen biçimin türetildiği büyü (karar 60).
      *

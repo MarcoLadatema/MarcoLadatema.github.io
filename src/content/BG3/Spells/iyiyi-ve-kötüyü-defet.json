@@ -17,7 +17,7 @@
   "okul": "sakınma",
   "kullanımSüresi": "aksiyon",
   "menzil": {
-    "tr": "Kendine",
+    "tr": "Kendin",
     "en": "Self"
   },
   "konsantrasyon": true,
@@ -27,8 +27,13 @@
     "hareket"
   ],
   "hasarTürleri": [],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "Ayrıca müttefiklerini Cezbeden, Korkutan ya da El Geçiren Efsunları Kırabilirsin.",
+    "en": "You can also Break Enchantments that Charm, Frighten, or Possess allies."
+  },
   "anaBüyü": null,
   "sınıflar": [
     "ruhban"

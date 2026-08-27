@@ -17,7 +17,7 @@
   "okul": "çağırma",
   "kullanımSüresi": "aksiyon",
   "menzil": {
-    "tr": "Kendine",
+    "tr": "Kendin",
     "en": "Self"
   },
   "konsantrasyon": false,
@@ -29,11 +29,16 @@
   "hasarTürleri": [
     "çürüme"
   ],
-  "kurtarmaZarı": "güç",
+  "kurtarmaAtışı": "güç",
+  "kurtarmaBaşarısı": {
+    "tr": "Hedefler hâlâ yarı hasar alırlar ama reaksiyon kullanabilirler.",
+    "en": "Targets still take half damage but are able to use reactions."
+  },
   "üstSeviyeEtkisi": {
     "tr": "Her seviyede fazladan 1d6 Çürüme hasarı verir.",
     "en": "Deals an additional 1d6 Necrotic damage per level."
   },
+  "ekKural": null,
   "anaBüyü": null,
   "sınıflar": [
     "sehhar"

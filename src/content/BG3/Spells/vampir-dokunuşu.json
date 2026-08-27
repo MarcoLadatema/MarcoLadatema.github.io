@@ -29,8 +29,13 @@
   "hasarTürleri": [
     "çürüme"
   ],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": {
+    "tr": "10 tur boyunca ekstra bir büyü hanesi harcamadan Vampir Dokunuşu kullanabilirsin.",
+    "en": "For 10 turns, you can use Vampiric Touch again without expending an additional spell slot."
+  },
   "anaBüyü": null,
   "sınıflar": [
     "büyücü",

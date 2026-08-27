@@ -29,8 +29,10 @@
   "hasarTürleri": [
     "ışıltı"
   ],
-  "kurtarmaZarı": null,
+  "kurtarmaAtışı": null,
+  "kurtarmaBaşarısı": null,
   "üstSeviyeEtkisi": null,
+  "ekKural": null,
   "anaBüyü": "ilahi-sille",
   "sınıflar": [
     "druid"
