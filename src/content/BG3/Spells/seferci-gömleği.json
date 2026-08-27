@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/seferci-gömleği.png",
   "patchSürümü": "patch-8",
   "seviye": 3,
-  "okul": "yıkım",
-  "kullanımSüresi": "eylem",
+  "okul": "oluşturma",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "Kendine",
     "en": "Self"
@@ -26,7 +26,7 @@
     "sözel"
   ],
   "hasarTürleri": [
-    "ışıma"
+    "ışıltı"
   ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": null,

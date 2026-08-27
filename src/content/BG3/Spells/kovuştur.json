@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/kovuştur.png",
   "patchSürümü": "patch-8",
   "seviye": 4,
-  "okul": "koruma",
-  "kullanımSüresi": "eylem",
+  "okul": "sakınma",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "18 m",
     "en": "18 m"

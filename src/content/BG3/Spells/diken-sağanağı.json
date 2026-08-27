@@ -15,7 +15,7 @@
   "patchSürümü": "patch-8",
   "seviye": 1,
   "okul": "çağırma",
-  "kullanımSüresi": "bonus-eylem",
+  "kullanımSüresi": "bonus-aksiyon",
   "menzil": {
     "tr": "18 m",
     "en": "18 m"
@@ -26,7 +26,7 @@
     "sözel"
   ],
   "hasarTürleri": [
-    "delici"
+    "delme"
   ],
   "kurtarmaZarı": "çeviklik",
   "üstSeviyeEtkisi": {

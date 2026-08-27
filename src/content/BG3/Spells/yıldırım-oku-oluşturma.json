@@ -4,18 +4,18 @@
     "en": "Lightning Bolt"
   },
   "adresParçası": {
-    "tr": "yıldırım-oku-yıkım",
+    "tr": "yıldırım-oku-oluşturma",
     "en": "lightning-bolt"
   },
   "özet": {
     "tr": "Patlama hizasındaki tüm yaratıklara hasar veren bir yıldırım patlaması çağırırsın.",
     "en": "Call forth a blast of lightning that hits all creatures in the line of the eruption."
   },
-  "ikon": "/bg3/ikonlar/büyüler/yıldırım-oku-yıkım.png",
+  "ikon": "/bg3/ikonlar/büyüler/yıldırım-oku-oluşturma.png",
   "patchSürümü": "patch-8",
   "seviye": 3,
-  "okul": "yıkım",
-  "kullanımSüresi": "eylem",
+  "okul": "oluşturma",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "Kendine",
     "en": "Self"

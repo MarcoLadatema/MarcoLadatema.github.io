@@ -73,19 +73,25 @@ const zorluk = z.enum(["gezgin", "dengeli", "taktik", "onur"]);
 
 const nadirlik = z.enum(["sıradan", "nadir-olmayan", "nadir", "çok-nadir", "efsanevi", "hikâye"]);
 
+/** Sekiz büyü okulu; adlar oyunun resmî çevirisinden gelir (karar 56). */
 const büyüOkulu = z.enum([
-  "koruma",
+  "sakınma",
   "çağırma",
   "kehanet",
-  "büyüleme",
-  "yıkım",
-  "yanılsama",
-  "ölü-büyüsü",
-  "dönüşüm",
+  "efsun",
+  "oluşturma",
+  "illüzyon",
+  "ölüm-büyüsü",
+  "dönüştürme",
 ]);
 
-const kullanımSüresi = z.enum(["eylem", "bonus-eylem", "tepki", "uzun-hazırlık"]);
+const kullanımSüresi = z.enum(["aksiyon", "bonus-aksiyon", "reaksiyon"]);
 
+/**
+ * Büyü bileşenleri. Karar 56'nın **istisnasıdır:** oyun bileşenleri metin
+ * olarak yerelleştirmez, tooltip'te simge gösterir. Sözlükte ne "Sözel" ne
+ * "Somatik" geçer; bu üç terim bize aittir.
+ */
 const bileşen = z.enum(["sözel", "hareket", "malzeme"]);
 
 const eşyaTürü = z.enum([
@@ -101,19 +107,20 @@ const eşyaTürü = z.enum([
   "tüketilebilir",
 ]);
 
+/** Hasar türleri; adlar oyunun resmî çevirisinden gelir (karar 56). */
 const hasarTürü = z.enum([
-  "kesici",
-  "delici",
-  "ezici",
+  "kesme",
+  "delme",
+  "ezme",
   "ateş",
   "soğuk",
   "yıldırım",
   "asit",
   "zehir",
-  "ışıma",
-  "nekrotik",
+  "ışıltı",
+  "çürüme",
   "güç",
-  "gök-gürültüsü",
+  "ses",
   "psişik",
 ]);
 
@@ -262,7 +269,7 @@ const seviyeKayıtları = koleksiyon(
         seçenekler: z.array(çokDilliMetin).default([]),
       }),
     ),
-    büyüYuvaları: z.array(z.number()).nullable(),
+    büyüHaneleri: z.array(z.number()).nullable(),
     kaynaklar: z.array(z.object({ ad: çokDilliMetin, toplam: z.number() })).nullable(),
   }),
 );

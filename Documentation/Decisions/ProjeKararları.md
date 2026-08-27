@@ -963,7 +963,21 @@ Kalan yedisi (`ateş`, `soğuk`, `yıldırım`, `asit`, `zehir`, `güç`, `psiş
 
 ### Kapsam
 
-Üçü de yalnızca büyü şemasında kullanılıyor; etkilenen kayıt kümesi 216 büyüdür. Bileşen enum'u (`sözel`, `hareket`, `malzeme`) **kapsam dışıdır ve bu bir istisnadır:** oyun büyü bileşenlerini metin olarak yerelleştirmiyor, tooltip'te simge gösteriyor. Sözlükte ne "Sözel" ne "Somatik" geçiyor. Terimler bize aittir ve `terimDenetimi`nin istisna listesine yazılır.
+Üçü de yalnızca büyü şemasında kullanılıyor; etkilenen kayıt kümesi 224 büyüdür. Bileşen enum'u (`sözel`, `hareket`, `malzeme`) **kapsam dışıdır ve bu bir istisnadır:** oyun büyü bileşenlerini metin olarak yerelleştirmiyor, tooltip'te simge gösteriyor. Sözlükte ne "Sözel" ne "Somatik" geçiyor. Terimler bize aittir ve `terimDenetimi`nin istisna listesine yazılır.
+
+`kullanımSüresi`'nden `uzun-hazırlık` silindi: hiçbir kayıtta üretilmiyordu ve üreticide karşılığı yoktu.
+
+### `büyüYuvaları` → `büyüHaneleri`
+
+Aynı gerekçe alan adına da uygulandı. Oyun **Büyü Hanesi / Büyü Haneleri** der; kod ve ekran "yuva" diyordu. Değişen yalnızca etiket değil, kavramın kod içindeki bütün adları: şema alanı, `haneDeğişiklikleri` ve `birikmişHaneler` işlevleri, `haneKazanıyorMu` değişkenleri, `HANE_KAYNAĞI` deseni, bileşenin CSS sınıfları ve 12 yorum satırı. 574 seviye kaydı yeniden üretildi.
+
+Bu, Faz 3'ün "yetenek/kabiliyet" tuzağının aynısıydı: ekranda bir terim, kodda başka bir terim. Etiket yayında 140 sayfada yanlış duruyordu.
+
+### Denetimin kendi kusuru
+
+`terimDenetimi` bu hatayı **KESİN değil ŞÜPHELİ** saymıştı: bizim İngilizce etiketimiz `"Spell slots"`, oyunun sözlüğü `"Spell Slots"`. Tek harflik fark yüzünden ters dizin eşleşmeyi bulamadı ve gerçek bir hata, elle gözden geçirilecek 35 maddelik bir listenin içinde kaldı. `ingilizceMetinden` artık birebir eşleşme bulamazsa harfe duyarsız arıyor — ve bu düzeltme, ilk çalıştırmada ikinci bir gerçek hatayı yakaladı (kabiliyet tablosunun "büyü" rozeti).
+
+İstisna listesinin sözleşmesi de netleşti: liste artık iki kategori taşır — oyunda karşılığı olmayan rehbere özgü ifadeler, ve **doğrulanmış bir terimin kısaltmaları**. Kısaltma yalnızca tam terim rehberde bir yerde geçiyorsa kullanılır; rozet "büyü kullanma" derken sınıf künyesi "Büyü Kullanma Kabiliyeti" der.
 
 ### Kapsam dışında bırakılan, açık kalan nokta
 

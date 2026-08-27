@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/kemik-ürpert.png",
   "patchSürümü": "patch-8",
   "seviye": 0,
-  "okul": "ölü-büyüsü",
-  "kullanımSüresi": "eylem",
+  "okul": "ölüm-büyüsü",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "18 m",
     "en": "18 m"
@@ -27,7 +27,7 @@
     "hareket"
   ],
   "hasarTürleri": [
-    "nekrotik"
+    "çürüme"
   ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": null,

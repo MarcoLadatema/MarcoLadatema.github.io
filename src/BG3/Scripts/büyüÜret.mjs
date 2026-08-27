@@ -48,30 +48,31 @@ const BÜYÜ_DOSYALARI = [
   "Spell_Wall.txt",
 ];
 
+/** Karşılıklar oyunun resmî çevirisinden doğrulanmıştır (karar 56). */
 const OKULLAR = {
-  Abjuration: "koruma",
+  Abjuration: "sakınma",
   Conjuration: "çağırma",
   Divination: "kehanet",
-  Enchantment: "büyüleme",
-  Evocation: "yıkım",
-  Illusion: "yanılsama",
-  Necromancy: "ölü-büyüsü",
-  Transmutation: "dönüşüm",
+  Enchantment: "efsun",
+  Evocation: "oluşturma",
+  Illusion: "illüzyon",
+  Necromancy: "ölüm-büyüsü",
+  Transmutation: "dönüştürme",
 };
 
 const HASAR_TÜRLERİ = {
-  Slashing: "kesici",
-  Piercing: "delici",
-  Bludgeoning: "ezici",
+  Slashing: "kesme",
+  Piercing: "delme",
+  Bludgeoning: "ezme",
   Fire: "ateş",
   Cold: "soğuk",
   Lightning: "yıldırım",
   Acid: "asit",
   Poison: "zehir",
-  Radiant: "ışıma",
-  Necrotic: "nekrotik",
+  Radiant: "ışıltı",
+  Necrotic: "çürüme",
   Force: "güç",
-  Thunder: "gök-gürültüsü",
+  Thunder: "ses",
   Psychic: "psişik",
 };
 
@@ -85,13 +86,14 @@ const YETENEKLER = {
 };
 
 /**
- * `UseCosts` içindeki eylem kaynağı kullanım süresini belirler. Sıra
- * anlamlıdır: bir büyü hem eylem hem yuva harcayabilir, bakılan eylem türüdür.
+ * `UseCosts` içindeki aksiyon kaynağı kullanım süresini belirler. Sıra
+ * anlamlıdır: bir büyü hem aksiyon hem büyü hanesi harcayabilir, bakılan
+ * aksiyon türüdür.
  */
 const KULLANIM_SÜRELERİ = [
-  ["ReactionActionPoint", "tepki"],
-  ["BonusActionPoint", "bonus-eylem"],
-  ["ActionPoint", "eylem"],
+  ["ReactionActionPoint", "reaksiyon"],
+  ["BonusActionPoint", "bonus-aksiyon"],
+  ["ActionPoint", "aksiyon"],
 ];
 
 /**
@@ -158,7 +160,7 @@ const üstSeviyeŞablonları = new Map(
  * Kesinti (reaksiyon) kayıtları.
  *
  * Reaksiyon bedeli büyünün kendisinde **yazmaz**: Şeytani Sitem'in `UseCosts`
- * alanı yalnızca `SpellSlotsGroup` der ve eylem türü hiç geçmez. Bedeli ayrı
+ * alanı yalnızca `SpellSlotsGroup` der ve aksiyon türü hiç geçmez. Bedeli ayrı
  * bir `InterruptData` kaydı taşır ve büyü ona `InterruptPrototype` alanıyla
  * işaret eder. `Interrupt.txt` hiç okunmadığı için Şeytani Sitem sayfada
  * "Aksiyon" görünecekti (Faz 5a kapsam denetimi).
@@ -272,14 +274,14 @@ for (const liste of büyüListeleri) {
 // #region Alan çözümleme
 
 function kullanımSüresi(büyüAdı, varyantlar) {
-  /* Kesinti kaydı büyünün kendi bedelini geçersiz kılar; tepki oradan gelir. */
-  if (varyantlar.some(tepkiMi)) return "tepki";
+  /* Kesinti kaydı büyünün kendi bedelini geçersiz kılar; reaksiyon oradan gelir. */
+  if (varyantlar.some(tepkiMi)) return "reaksiyon";
 
   const maliyet = büyüAlanı(büyüAdı, "UseCosts") ?? "";
   for (const [anahtar, karşılık] of KULLANIM_SÜRELERİ) {
     if (maliyet.includes(anahtar)) return karşılık;
   }
-  return "eylem";
+  return "aksiyon";
 }
 
 function bayraklar(büyüAdı) {
@@ -390,7 +392,7 @@ function aynıAd(soldaki, sağdaki) {
  *
  * Ölçüt iki koşulludur: **aynı `using` kökü ve aynı gösterim adı.**
  *
- * Zincir tek başına yetmiyordu. Duergar'ın yuva harcamadan kullandığı Büyüt,
+ * Zincir tek başına yetmiyordu. Duergar'ın hane harcamadan kullandığı Büyüt,
  * `using` ile ana kayıttan türer ve oyunda da "Büyüt" adıyla görünür — tek
  * sayfa olmaları doğrudur. Dört Element Ekolü disiplinleri ise aynı biçimde
  * türetilmiştir ama oyun onlara **kendi adlarını** verir:

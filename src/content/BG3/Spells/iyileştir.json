@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/iyileştir.png",
   "patchSürümü": "patch-8",
   "seviye": 6,
-  "okul": "yıkım",
-  "kullanımSüresi": "eylem",
+  "okul": "oluşturma",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "18 m",
     "en": "18 m"

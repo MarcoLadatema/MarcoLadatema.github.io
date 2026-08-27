@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/etten-taşa-dönüşüm.png",
   "patchSürümü": "patch-8",
   "seviye": 6,
-  "okul": "dönüşüm",
-  "kullanımSüresi": "eylem",
+  "okul": "dönüştürme",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "18 m",
     "en": "18 m"

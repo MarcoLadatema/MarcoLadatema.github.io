@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/barınak.png",
   "patchSürümü": "patch-8",
   "seviye": 1,
-  "okul": "koruma",
-  "kullanımSüresi": "bonus-eylem",
+  "okul": "sakınma",
+  "kullanımSüresi": "bonus-aksiyon",
   "menzil": {
     "tr": "18 m",
     "en": "18 m"

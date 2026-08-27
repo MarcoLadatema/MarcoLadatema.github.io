@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/nazar.png",
   "patchSürümü": "patch-8",
   "seviye": 1,
-  "okul": "büyüleme",
-  "kullanımSüresi": "bonus-eylem",
+  "okul": "efsun",
+  "kullanımSüresi": "bonus-aksiyon",
   "menzil": {
     "tr": "18 m",
     "en": "18 m"
@@ -27,7 +27,7 @@
     "hareket"
   ],
   "hasarTürleri": [
-    "nekrotik"
+    "çürüme"
   ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": {

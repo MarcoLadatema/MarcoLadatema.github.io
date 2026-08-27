@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/korku.png",
   "patchSürümü": "patch-8",
   "seviye": 3,
-  "okul": "yanılsama",
-  "kullanımSüresi": "eylem",
+  "okul": "illüzyon",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "Kendine",
     "en": "Self"

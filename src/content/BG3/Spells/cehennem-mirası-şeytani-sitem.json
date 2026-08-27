@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/cehennem-mirası-şeytani-sitem.png",
   "patchSürümü": "patch-8",
   "seviye": 2,
-  "okul": "yıkım",
-  "kullanımSüresi": "tepki",
+  "okul": "oluşturma",
+  "kullanımSüresi": "reaksiyon",
   "menzil": {
     "tr": "Kendine",
     "en": "Self"

@@ -4,18 +4,18 @@
     "en": "Lightning Arrow"
   },
   "adresParçası": {
-    "tr": "yıldırım-oku-dönüşüm",
+    "tr": "yıldırım-oku-dönüştürme",
     "en": "lightning-arrow"
   },
   "özet": {
     "tr": "Ok vurduktan sonra hedeften daha küçük oklar çıkarak yakındaki yaratıklara doğru ilerler.",
     "en": "After the arrow hits, smaller bolts snake out from the target toward nearby creatures."
   },
-  "ikon": "/bg3/ikonlar/büyüler/yıldırım-oku-dönüşüm.png",
+  "ikon": "/bg3/ikonlar/büyüler/yıldırım-oku-dönüştürme.png",
   "patchSürümü": "patch-8",
   "seviye": 3,
-  "okul": "dönüşüm",
-  "kullanımSüresi": "eylem",
+  "okul": "dönüştürme",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "Menzilli silah menzili",
     "en": "Ranged weapon range"

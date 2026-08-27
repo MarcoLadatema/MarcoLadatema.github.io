@@ -16,7 +16,7 @@ Astro tabanlı kişisel site ve oyun rehberleri. GitHub Pages üzerinden `marcol
 | `npm run format`       | Prettier ile biçimlendir |
 | `npm run format:check` | Biçim denetimi, yazmadan |
 
-**Biçimlendirme Prettier'a bırakılmıştır** — `printWidth: 100`, yapılandırma `.prettierrc.json`. Kod, stil ve markdown kapsanır. **`src/content/` kapsam dışıdır ve bu kasıtlıdır:** Prettier kısa dizileri tek satıra toplar (`"büyüYuvaları": [2]`), üreticiler ise `JSON.stringify` ile yazar ve toplamaz — ikisi de dokunursa 977 kayıt her üretici çalıştırmasında ileri geri değişir ve "üretim ikinci çalıştırmada hiçbir dosyaya dokunmuyor" güvencesi çöker. Tam liste `.prettierignore` içindedir.
+**Biçimlendirme Prettier'a bırakılmıştır** — `printWidth: 100`, yapılandırma `.prettierrc.json`. Kod, stil ve markdown kapsanır. **`src/content/` kapsam dışıdır ve bu kasıtlıdır:** Prettier kısa dizileri tek satıra toplar (`"büyüHaneleri": [2]`), üreticiler ise `JSON.stringify` ile yazar ve toplamaz — ikisi de dokunursa 977 kayıt her üretici çalıştırmasında ileri geri değişir ve "üretim ikinci çalıştırmada hiçbir dosyaya dokunmuyor" güvencesi çöker. Tam liste `.prettierignore` içindedir.
 
 Denetim CI'a bağlı **değildir**; bozuk biçim yayını durdurmaz.
 
@@ -57,18 +57,22 @@ Rehberler bu projeye entegre edilir ama ileride temiz ayrılabilmelidir. Tek yö
 
 Oyun rehberlerinde ekranda görünen **hiçbir terim uydurulmaz.** Oyunun resmî yerelleştirmesi elimizdedir; bir terimin Türkçesi yazılmadan önce oradan doğrulanır.
 
-Bu kural üç kez çiğnendi ve üçünde de yanlış terim yayına girdi:
+Kural defalarca çiğnendi ve her seferinde yanlış terim yayına girdi:
 
-| Uydurulan                     | Oyunun terimi              |
-| ----------------------------- | -------------------------- |
-| Yetenek (kabiliyet anlamında) | **Kabiliyet**              |
-| Featler                       | **Marifetler**             |
-| Beceri Yeterlilikleri         | **Yetenek Yeterlilikleri** |
-| Karanlıkta Görüş              | **Karagörü**               |
-| Koşullar                      | **Gereklilikler**          |
-| Karakter Oluşturma            | **Karakter Yaratımı**      |
+| Uydurulan                     | Oyunun terimi                  |
+| ----------------------------- | ------------------------------ |
+| Yetenek (kabiliyet anlamında) | **Kabiliyet**                  |
+| Featler                       | **Marifetler**                 |
+| Beceri Yeterlilikleri         | **Yetenek Yeterlilikleri**     |
+| Karanlıkta Görüş              | **Karagörü**                   |
+| Koşullar                      | **Gereklilikler**              |
+| Karakter Oluşturma            | **Karakter Yaratımı**          |
+| Büyü Yuvaları                 | **Büyü Haneleri**              |
+| Yıkım, Koruma, Büyüleme…      | **Oluşturma, Sakınma, Efsun…** |
 
 Hepsinin oyunda karşılığı vardı; hiçbiri aranmamıştı.
+
+**Son ikisi denetim varken kaçtı.** `terimDenetimi` "Büyü Yuvaları"nı KESİN değil ŞÜPHELİ saydı, çünkü İngilizce eşleşmesi harfe duyarlıydı: bizim etiketimiz `"Spell slots"`, oyunun sözlüğü `"Spell Slots"`. Enum değerleri ise denetimin kapsamı dışındaydı. İkisi de düzeltildi — ama ders şudur: **denetimin geçmesi terimin doğru olduğunu kanıtlamaz;** kapsamı dışında kalan her yeni metin türü için kapsam yeniden sorgulanır.
 
 **Uygulama:**
 
@@ -78,7 +82,9 @@ node src/BG3/Scripts/terimDenetimi.mjs
 
 Betik `tr.json` ve `en.json`'daki her kısa etiketi oyunun `.loca` sözlüğüne karşı sınar. **KESİN** bulgu varsa çıkış kodu 1'dir — düzeltilmeden ilerlenmez. **ŞÜPHELİ** bulgular rehbere özgü ifadelerdir ve elle gözden geçirilir; doğrulananlar betikteki istisna listesine eklenir.
 
-Yeni arayüz metni eklendiğinde bu betik çalıştırılır. Enum değerleri iç kimliktir ve denetim dışıdır — ama onlar da oyunun terimini izlemelidir, çünkü kodu okuyan kişi aynı karışıklığa düşer.
+Yeni arayüz metni eklendiğinde bu betik çalıştırılır.
+
+**Enum değerleri ve alan adları da oyunun terimini izler** (karar 36, 56). Betiğin kapsamı dışındalar — denetim yalnızca `tr.json`/`en.json`'a bakar — ama kural onlar için de geçerlidir: kodu oyunla yan yana okuyan kişi aynı karışıklığa düşer. `büyüOkulu`, `kullanımSüresi`, `hasarTürü` ve `büyüHaneleri` bu yüzden yeniden adlandırıldı.
 
 **İkinci denetim — içerik kayıtları:**
 

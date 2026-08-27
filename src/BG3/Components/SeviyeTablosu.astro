@@ -46,8 +46,8 @@ const satırlar = Array.from({ length: EN_YÜKSEK_SEVİYE }, (_, sıra) => {
   const sınıfKaydı = seviyedeki(sınıfKayıtları, seviye);
   const altSınıfKaydı = seviyedeki(altSınıfKayıtları, seviye);
 
-  // Alt sınıf kendi yuvasını veriyorsa (Mistik Şövalye gibi) o geçerlidir.
-  const hamYuvalar = altSınıfKaydı?.data.büyüYuvaları ?? sınıfKaydı?.data.büyüYuvaları ?? null;
+  // Alt sınıf kendi hanesini veriyorsa (Mistik Şövalye gibi) o geçerlidir.
+  const hamHaneler = altSınıfKaydı?.data.büyüHaneleri ?? sınıfKaydı?.data.büyüHaneleri ?? null;
 
   return {
     seviye,
@@ -55,14 +55,14 @@ const satırlar = Array.from({ length: EN_YÜKSEK_SEVİYE }, (_, sıra) => {
     altSınıfKazanımları: altSınıfKaydı?.data.kazanımlar ?? [],
     /*
      * Dizideki konum büyü seviyesidir, bu yüzden sıfırlar veride anlamlıdır:
-     * Warlock 9. seviyede yalnızca 5. seviye yuvaya sahiptir ve altındakiler
+     * Warlock 9. seviyede yalnızca 5. seviye haneye sahiptir ve altındakiler
      * sıfırlanmıştır. Sıfırları göstermek tabloyu okunmaz kılar.
      */
-    yuvalar: (hamYuvalar ?? [])
+    haneler: (hamHaneler ?? [])
       .map((adet, sıra) => ({ büyüSeviyesi: sıra + 1, adet }))
-      .filter((yuva) => yuva.adet > 0),
+      .filter((hane) => hane.adet > 0),
     /*
-     * Kaynaklar da yuvalar gibi birikir ve alt sınıf kendi kaynağını
+     * Kaynaklar da haneler gibi birikir ve alt sınıf kendi kaynağını
      * veriyorsa (Yıldız Kümesi'nin harita puanı) o geçerlidir. İki liste
      * ada göre birleştirilir; alt sınıfınki üstünde durur.
      */
@@ -77,7 +77,7 @@ const satırlar = Array.from({ length: EN_YÜKSEK_SEVİYE }, (_, sıra) => {
 });
 
 const altSınıfSütunuVarMı = altSınıfKimliği !== undefined;
-const yuvaSütunuVarMı = satırlar.some((satır) => satır.yuvalar.length > 0);
+const haneSütunuVarMı = satırlar.some((satır) => satır.haneler.length > 0);
 const kaynakSütunuVarMı = satırlar.some((satır) => satır.kaynaklar.length > 0);
 ---
 
@@ -93,7 +93,7 @@ const kaynakSütunuVarMı = satırlar.some((satır) => satır.kaynaklar.length >
           <th scope="col">{r.ilerleme.kazanımlar}</th>
           {altSınıfSütunuVarMı && <th scope="col">{r.ilerleme.altSınıfKazanımları}</th>}
           {kaynakSütunuVarMı && <th scope="col">{r.ilerleme.kaynaklar}</th>}
-          {yuvaSütunuVarMı && <th scope="col">{r.ilerleme.büyüYuvaları}</th>}
+          {haneSütunuVarMı && <th scope="col">{r.ilerleme.büyüHaneleri}</th>}
         </tr>
       </thead>
       <tbody>
@@ -183,15 +183,15 @@ const kaynakSütunuVarMı = satırlar.some((satır) => satır.kaynaklar.length >
                   )}
                 </td>
               )}
-              {yuvaSütunuVarMı && (
-                <td class="ilerleme-yuvalar">
-                  {satır.yuvalar.length === 0 ? (
+              {haneSütunuVarMı && (
+                <td class="ilerleme-haneler">
+                  {satır.haneler.length === 0 ? (
                     <span class="ilerleme-boş">{r.ilerleme.boş}</span>
                   ) : (
-                    satır.yuvalar.map((yuva) => (
-                      <span class="yuva">
-                        <span class="yuva-seviye">{yuva.büyüSeviyesi}</span>
-                        <span class="yuva-adet">{yuva.adet}</span>
+                    satır.haneler.map((hane) => (
+                      <span class="hane">
+                        <span class="hane-seviye">{hane.büyüSeviyesi}</span>
+                        <span class="hane-adet">{hane.adet}</span>
                       </span>
                     ))
                   )}

@@ -389,11 +389,11 @@
   color: var(--renk-metin-ikincil);
 }
 
-.ilerleme-yuvalar {
+.ilerleme-haneler {
   white-space: nowrap;
 }
 
-.yuva {
+.hane {
   display: inline-flex;
   align-items: baseline;
   gap: 0.2rem;
@@ -401,12 +401,12 @@
   font-variant-numeric: tabular-nums;
 }
 
-.yuva-seviye {
+.hane-seviye {
   font-size: 0.7rem;
   color: var(--renk-metin-ikincil);
 }
 
-.yuva-adet {
+.hane-adet {
   font-weight: 600;
 }
 
@@ -487,7 +487,7 @@
   line-height: 1.4;
 }
 
-/* Kaynaklar ad taşıdığı için yuvalar gibi tek satırda tutulmaz; alt alta dizilir. */
+/* Kaynaklar ad taşıdığı için haneler gibi tek satırda tutulmaz; alt alta dizilir. */
 .ilerleme-kaynaklar {
   min-width: 9rem;
 }

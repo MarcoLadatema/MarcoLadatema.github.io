@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/dikenli-kamçı.png",
   "patchSürümü": "patch-8",
   "seviye": 0,
-  "okul": "dönüşüm",
-  "kullanımSüresi": "eylem",
+  "okul": "dönüştürme",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "9 m",
     "en": "9 m"
@@ -27,7 +27,7 @@
     "hareket"
   ],
   "hasarTürleri": [
-    "delici"
+    "delme"
   ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": null,

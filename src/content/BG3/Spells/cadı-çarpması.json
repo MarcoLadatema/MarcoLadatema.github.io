@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/cadı-çarpması.png",
   "patchSürümü": "patch-8",
   "seviye": 1,
-  "okul": "yıkım",
-  "kullanımSüresi": "eylem",
+  "okul": "oluşturma",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "18 m",
     "en": "18 m"

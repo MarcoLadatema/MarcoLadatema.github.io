@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/göz-ısırığı.png",
   "patchSürümü": "patch-8",
   "seviye": 6,
-  "okul": "ölü-büyüsü",
-  "kullanımSüresi": "eylem",
+  "okul": "ölüm-büyüsü",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "18 m",
     "en": "18 m"

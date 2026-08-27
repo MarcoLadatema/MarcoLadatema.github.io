@@ -25,8 +25,16 @@ import { çeviriDeposu } from "./oyunVerisi.mjs";
 const EN_FAZLA_KELİME = 4;
 
 /**
- * Rehbere özgü, oyunda karşılığı olması beklenmeyen etiketler. Listeye
- * ekleme yapmadan önce terimin oyunda GERÇEKTEN olmadığı doğrulanmalıdır.
+ * Denetim dışı bırakılan etiketler. İki kategori vardır ve ikisi de listeye
+ * girmeden önce doğrulanır:
+ *
+ *   1. Oyunda karşılığı **olmayan**, rehbere özgü ifadeler ("Alt sınıflar").
+ *   2. Doğrulanmış bir terimin **kısaltması**. Rozet ve tablo hücresi gibi
+ *      dar alanlarda tam terim sığmaz; kısaltmanın hangi terimi karşıladığı
+ *      yorumda yazılır ve terim sayfanın kendisinde tam hâliyle geçer.
+ *
+ * Kısaltma istisnası, uydurma terime kapı değildir: tam terim rehberde bir
+ * yerde geçmiyorsa kısaltma da kullanılmaz.
  */
 const BEKLENEN_İSTİSNALAR = new Set([
   "Oyun Rehberleri",
@@ -49,6 +57,14 @@ const BEKLENEN_İSTİSNALAR = new Set([
   "Hayır",
   "Sınıf",
   "Irk",
+
+  /*
+   * Kabiliyet tablosundaki rozetler. Altı sütunlu hücreye tam terim sığmıyor;
+   * "ana" → Ana Kabiliyet, "büyü kullanma" → Büyü Kullanma Kabiliyeti.
+   * İkisi de sınıf sayfasının künyesinde tam hâliyle geçer.
+   */
+  "ana",
+  "büyü kullanma",
 ]);
 
 const çeviri = çeviriDeposu();

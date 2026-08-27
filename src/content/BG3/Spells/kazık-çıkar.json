@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/kazık-çıkar.png",
   "patchSürümü": "patch-8",
   "seviye": 2,
-  "okul": "dönüşüm",
-  "kullanımSüresi": "eylem",
+  "okul": "dönüştürme",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "18 m",
     "en": "18 m"
@@ -27,7 +27,7 @@
     "hareket"
   ],
   "hasarTürleri": [
-    "delici"
+    "delme"
   ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": {
