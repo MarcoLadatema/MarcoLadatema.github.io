@@ -152,10 +152,13 @@ export function çeviriDeposu() {
    */
   function kurTersDizin(sözlük) {
     const dizin = new Map();
+    const harfDuyarsız = new Map();
     for (const [kimlik, değer] of sözlük) {
       if (!dizin.has(değer)) dizin.set(değer, kimlik);
+      const küçük = değer.toLowerCase();
+      if (!harfDuyarsız.has(küçük)) harfDuyarsız.set(küçük, kimlik);
     }
-    return dizin;
+    return { dizin, harfDuyarsız };
   }
 
   return {
@@ -181,10 +184,17 @@ export function çeviriDeposu() {
      * İngilizce metinden tanıtıcı arar; yeterlilik adları gibi yapısal
      * karşılığı olmayan terimler için kullanılır. Ters dizin ilk çağrıda
      * kurulur — 230 binden fazla giriş her seferinde taranmamalı.
+     *
+     * Birebir eşleşme bulunamazsa **harfe duyarsız** aranır. Etiketlerimiz
+     * cümle düzeninde yazılıyor ("Spell slots"), oyunun sözlüğü ise başlık
+     * düzeninde ("Spell Slots"); tek harflik fark yüzünden terim denetimi
+     * gerçek bir hatayı KESİN yerine ŞÜPHELİ sayıp yayına bıraktı (Faz 5b).
      */
     ingilizceMetinden(aranan) {
       tersDizin ??= kurTersDizin(en);
-      return tersDizin.get(aranan) ?? null;
+      return (
+        tersDizin.dizin.get(aranan) ?? tersDizin.harfDuyarsız.get(aranan.toLowerCase()) ?? null
+      );
     },
 
     rapor() {

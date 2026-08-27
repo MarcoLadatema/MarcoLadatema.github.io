@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/viran.png",
   "patchSürümü": "patch-8",
   "seviye": 4,
-  "okul": "ölü-büyüsü",
-  "kullanımSüresi": "eylem",
+  "okul": "ölüm-büyüsü",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "9 m",
     "en": "9 m"
@@ -27,7 +27,7 @@
     "hareket"
   ],
   "hasarTürleri": [
-    "nekrotik"
+    "çürüme"
   ],
   "kurtarmaZarı": "dayanıklılık",
   "üstSeviyeEtkisi": {

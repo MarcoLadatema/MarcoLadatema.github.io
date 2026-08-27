@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/dokunulmazlık-küresi.png",
   "patchSürümü": "patch-8",
   "seviye": 6,
-  "okul": "koruma",
-  "kullanımSüresi": "eylem",
+  "okul": "sakınma",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "3 m",
     "en": "3 m"

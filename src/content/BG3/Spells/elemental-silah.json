@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/elemental-silah.png",
   "patchSürümü": "patch-8",
   "seviye": 3,
-  "okul": "dönüşüm",
-  "kullanımSüresi": "eylem",
+  "okul": "dönüştürme",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "1.5 m",
     "en": "1.5 m"

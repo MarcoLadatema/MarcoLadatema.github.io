@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/yıkıcı-dalga.png",
   "patchSürümü": "patch-8",
   "seviye": 5,
-  "okul": "yıkım",
-  "kullanımSüresi": "eylem",
+  "okul": "oluşturma",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "Kendine",
     "en": "Self"
@@ -26,8 +26,8 @@
     "sözel"
   ],
   "hasarTürleri": [
-    "gök-gürültüsü",
-    "ışıma"
+    "ses",
+    "ışıltı"
   ],
   "kurtarmaZarı": "dayanıklılık",
   "üstSeviyeEtkisi": {

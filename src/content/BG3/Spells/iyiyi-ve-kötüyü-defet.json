@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/iyiyi-ve-kötüyü-defet.png",
   "patchSürümü": "patch-8",
   "seviye": 5,
-  "okul": "koruma",
-  "kullanımSüresi": "eylem",
+  "okul": "sakınma",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "Kendine",
     "en": "Self"

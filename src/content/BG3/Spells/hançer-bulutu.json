@@ -15,7 +15,7 @@
   "patchSürümü": "patch-8",
   "seviye": 2,
   "okul": "çağırma",
-  "kullanımSüresi": "eylem",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "18 m",
     "en": "18 m"
@@ -27,7 +27,7 @@
     "hareket"
   ],
   "hasarTürleri": [
-    "kesici"
+    "kesme"
   ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": {

@@ -201,8 +201,8 @@ const büyüListeleri = new Map(
 /**
  * Listede gerçek bir büyü var mı?
  *
- * Büyü yuvası olmadan büyü yapan sınıflar var — Dört Element Ekolü İrfan ile
- * büyü yapar ama Ki puanı harcar. Yuvaya bakan bir ölçüt onu büyü yapmayan
+ * Büyü hanesi olmadan büyü yapan sınıflar var — Dört Element Ekolü İrfan ile
+ * büyü yapar ama Ki puanı harcar. Haneye bakan bir ölçüt onu büyü yapmayan
  * bir alt sınıf sanar.
  *
  * Öte yandan sınıf kabiliyetleri de motorda büyü olarak tanımlıdır: Keşiş'in
@@ -212,7 +212,7 @@ const büyüListeleri = new Map(
  *
  * Ölçüt önce `Level` alanını da arıyordu ve okuyucunun iptal düzeltmesiyle
  * yanlış tarafa düştü: disiplinler `data "Level" ""` yazarak seviyeyi iptal
- * eder (Ki harcarlar, yuva değil) ama okullarını korurlar. Seviye şartı Dört
+ * eder (Ki harcarlar, hane değil) ama okullarını korurlar. Seviye şartı Dört
  * Element Ekolü'nü büyü yapmayan bir alt sınıf sayıyordu; oysa oyun o alt
  * sınıfın büyü kabiliyetini İrfan olarak beyan eder ve disiplinlerin kurtarma
  * zorluğu İrfan'a bağlıdır (karar 61).
@@ -233,7 +233,7 @@ function gerçekBüyüListesiMi(listeKimliği) {
 /**
  * Sınıf ya da alt sınıf büyü yapıyor mu?
  *
- * İki yoldan biri yeter: büyü yuvası kazanmak, ya da gerçek büyü içeren bir
+ * İki yoldan biri yeter: büyü hanesi kazanmak, ya da gerçek büyü içeren bir
  * listeden **seçim yaptırmak**. `SpellCastingAbility` alanı tek başına
  * güvenilmezdir — Keşiş ve Barbar temizlenmemiş değer taşır.
  *
@@ -244,7 +244,7 @@ function gerçekBüyüListesiMi(listeKimliği) {
  * yalnızca ikincisi büyü yapan bir alt sınıftır.
  */
 function büyüKazandırıyorMu(kayıtlar) {
-  if (kayıtlar.some((kayıt) => yuvaDeğişiklikleri(kayıt.boosts).length > 0)) return true;
+  if (kayıtlar.some((kayıt) => haneDeğişiklikleri(kayıt.boosts).length > 0)) return true;
 
   return kayıtlar.some((kayıt) =>
     [...kayıt.seçimler.matchAll(/SelectSpells\(([0-9a-f-]{36})/g)].some((eş) =>
@@ -352,7 +352,7 @@ const ilerlemeKayıtları = birleşikLsxKayıtları(
  * ikinci durumda veri sessizce kaybolur.
  *
  * Doğru davranış ikisini de hesaba katmaktır: birebir kopyalar tekilleştirilir
- * (aksi hâlde büyü yuvaları ikiye katlanır), kalanlar birleştirilir.
+ * (aksi hâlde büyü haneleri ikiye katlanır), kalanlar birleştirilir.
  */
 function tablonunKayıtları(tabloKimliği) {
   const seviyeler = new Map();
@@ -405,18 +405,18 @@ function kurtarmaAtışları(boosts) {
 }
 
 /**
- * Büyü yuvası değişikliklerini okur.
+ * Büyü hanesi değişikliklerini okur.
  *
  * Kaynak adı sınıfa göre değişir: çoğu sınıf `SpellSlot` kullanır, Warlock
- * kendi pakt yuvaları için `WarlockSpellSlot` kullanır. Yalnızca `SpellSlot`
+ * kendi pakt haneleri için `WarlockSpellSlot` kullanır. Yalnızca `SpellSlot`
  * arayan bir desen Warlock'u büyü yapmayan bir sınıf sanır.
  *
  * `ActionResourceOverride` değeri artırmaz, **atar**. Warlock'un pakt
- * yuvaları birikmez; yeni seviye açıldığında alt seviye sıfırlanır ve
- * yuvalar hep en yüksek seviyede toplanır. Bu davranışı yalnızca Warlock
+ * haneleri birikmez; yeni seviye açıldığında alt seviye sıfırlanır ve
+ * haneler hep en yüksek seviyede toplanır. Bu davranışı yalnızca Warlock
  * kullanır ama modellenmezse onun tablosu tamamen yanlış çıkar.
  */
-function yuvaDeğişiklikleri(boosts) {
+function haneDeğişiklikleri(boosts) {
   const desen = /ActionResource(Override)?\(\w*SpellSlot,(\d+),(\d+)\)/g;
   return [...boosts.matchAll(desen)].map((eş) => ({
     atamaMı: eş[1] !== undefined,
@@ -426,14 +426,14 @@ function yuvaDeğişiklikleri(boosts) {
 }
 
 /**
- * Verilen seviyeye kadar biriken büyü yuvalarını döndürür. Oyun yuvaları
+ * Verilen seviyeye kadar biriken büyü hanelerini döndürür. Oyun haneleri
  * artış olarak yazar; rehberde gösterilen sayı toplamdır.
  */
-function birikmişYuvalar(kayıtlar, seviye) {
+function birikmişHaneler(kayıtlar, seviye) {
   const toplam = [];
   for (const kayıt of kayıtlar) {
     if (kayıt.seviye > seviye) break;
-    for (const değişiklik of yuvaDeğişiklikleri(kayıt.boosts)) {
+    for (const değişiklik of haneDeğişiklikleri(kayıt.boosts)) {
       const dizin = değişiklik.büyüSeviyesi - 1;
       toplam[dizin] = değişiklik.atamaMı ? değişiklik.adet : (toplam[dizin] ?? 0) + değişiklik.adet;
     }
@@ -477,11 +477,11 @@ const kaynakAdları = new Map(
     .filter(([, ad]) => ad !== null && !ad.en.includes("%%%") && !ad.tr.includes("%%%")),
 );
 
-/** Büyü yuvaları kendi sütununda gösterilir; kaynak listesine girmezler. */
-const YUVA_KAYNAĞI = /SpellSlot$/;
+/** Büyü haneleri kendi sütununda gösterilir; kaynak listesine girmezler. */
+const HANE_KAYNAĞI = /SpellSlot$/;
 
 /**
- * Verilen seviyeye kadar biriken kaynakları döndürür. Yuvalarda olduğu gibi
+ * Verilen seviyeye kadar biriken kaynakları döndürür. Hanelerde olduğu gibi
  * oyun artış yazar, rehber toplamı gösterir; `ActionResourceOverride` ise
  * değeri artırmaz **atar**.
  */
@@ -494,7 +494,7 @@ function birikmişKaynaklar(kayıtlar, seviye) {
     const desen = /ActionResource(Override)?\((\w+),([\d.]+)/g;
     for (const eş of kayıt.boosts.matchAll(desen)) {
       const oyunAdı = eş[2];
-      if (YUVA_KAYNAĞI.test(oyunAdı) || oyunAdı === "Movement") continue;
+      if (HANE_KAYNAĞI.test(oyunAdı) || oyunAdı === "Movement") continue;
 
       // Panelde görünmeyen kaynaklar sessizce atlanır; hata değildir.
       const ad = kaynakAdları.get(oyunAdı);
@@ -544,11 +544,11 @@ const gizliPasifler = new Set(
 const tooltip = tooltipÇözücüsü(çeviri);
 
 /**
- * Büyü yuvası kilidini açan iç işaretleyiciler. Oyuncuya gösterilmezler ve
+ * Büyü hanesi kilidini açan iç işaretleyiciler. Oyuncuya gösterilmezler ve
  * `DisplayName` alanları bir arayüz uyarısının ortasına bağlıdır; kazanım
  * listesine girerlerse cümle kırıntısı olarak görünürler.
  *
- * Ortadaki serbest parça sınıfa göre değişir — Warlock kendi pakt yuvaları
+ * Ortadaki serbest parça sınıfa göre değişir — Warlock kendi pakt haneleri
  * için `UnlockedWarlockSpellSlotLevel1` adını kullanır.
  */
 const İÇ_İŞARETLEYİCİ_DESENİ = /^Unlocked\w*SpellSlotLevel\d+$/;
@@ -669,7 +669,7 @@ for (const açıklama of ilerlemeAçıklamaları) {
 
 /**
  * Sayfanın başka bir yerinde zaten gösterilen boost'lar kazanım listesine
- * girmez: yeterlilikler sınıf künyesinde, büyü yuvaları kendi sütununda,
+ * girmez: yeterlilikler sınıf künyesinde, büyü haneleri kendi sütununda,
  * kaynaklar `kaynaklar` alanında durur.
  */
 const BAŞKA_YERDE_GÖSTERİLEN_BOOSTLAR =
@@ -953,8 +953,8 @@ anaSınıflar.forEach((tanım, sıra) => {
   const tümYeterlilikler = yeterlilikler(birinciSeviye?.boosts ?? "");
 
   // `SpellCastingAbility` temizlenmemiş veri taşıyor: Barbarian karizma
-  // yazıyor ama büyü yapmıyor. Doğru değer yuva kazanımına bakılarak bulunur.
-  const yuvaKazanıyorMu = büyüKazandırıyorMu(kayıtlar);
+  // yazıyor ama büyü yapmıyor. Doğru değer hane kazanımına bakılarak bulunur.
+  const haneKazanıyorMu = büyüKazandırıyorMu(kayıtlar);
 
   const üretilen = {
     ad: { tr: ad.tr, en: ad.en },
@@ -966,7 +966,7 @@ anaSınıflar.forEach((tanım, sıra) => {
     kurtarmaYeterlilikleri: kurtarmaAtışları(birinciSeviye?.boosts ?? ""),
     zırhYeterlilikleri: tümYeterlilikler.map((ad) => ZIRH_YETERLİLİKLERİ[ad]).filter(Boolean),
     silahYeterlilikleri: silahMetni(tümYeterlilikler.filter((ad) => !(ad in ZIRH_YETERLİLİKLERİ))),
-    büyüKabiliyeti: yuvaKazanıyorMu ? KABİLİYET_SIRASI[tanım.büyüKabiliyeti] : null,
+    büyüKabiliyeti: haneKazanıyorMu ? KABİLİYET_SIRASI[tanım.büyüKabiliyeti] : null,
     altSınıfSeviyesi: kayıtlar.find((kayıt) => kayıt.altSınıfAçarMı)?.seviye ?? 1,
     önerilenDağıtım: önerilenDağıtımlar.get(tanım.kimlik) ?? null,
   };
@@ -1018,7 +1018,7 @@ for (const tanım of altSınıflar) {
    * Alt sınıf kendi büyü yeteneğini getirebilir — Mistik Şövalye ve Mistik
    * Düzenbaz, büyü yapmayan sınıflara Zekâ ile büyü kazandırır. `SpellCasting-
    * Ability` alanı sınıflarda olduğu gibi burada da temizlenmemiş veri
-   * taşıyabilir, bu yüzden yuva kazanımıyla çapraz doğrulanır.
+   * taşıyabilir, bu yüzden hane kazanımıyla çapraz doğrulanır.
    */
   const kendiKayıtları = tablonunKayıtları(tanım.ilerlemeTablosu);
   /*
@@ -1027,7 +1027,7 @@ for (const tanım of altSınıflar) {
    * zaten söylediğini bir daha söylemekten başka bir şey yapmaz.
    */
   const üstSınıfBüyüYapıyorMu = büyüKazandırıyorMu(tablonunKayıtları(üstTanım.ilerlemeTablosu));
-  const yuvaKazandırıyorMu = !üstSınıfBüyüYapıyorMu && büyüKazandırıyorMu(kendiKayıtları);
+  const haneKazandırıyorMu = !üstSınıfBüyüYapıyorMu && büyüKazandırıyorMu(kendiKayıtları);
 
   const üretilen = {
     ad: { tr: ad.tr, en: ad.en },
@@ -1035,7 +1035,7 @@ for (const tanım of altSınıflar) {
     ikon: `/bg3/ikonlar/alt-sınıflar/${kimlik}.png`,
     patchSürümü: PATCH_SÜRÜMÜ,
     sınıf: üstKimlik,
-    büyüKabiliyeti: yuvaKazandırıyorMu ? KABİLİYET_SIRASI[tanım.büyüKabiliyeti] : null,
+    büyüKabiliyeti: haneKazandırıyorMu ? KABİLİYET_SIRASI[tanım.büyüKabiliyeti] : null,
   };
 
   const durum = kaydıBirleştir({
@@ -1110,7 +1110,7 @@ function seviyeKayıtlarınıÜret(kayıtlar, sınıfKimliği, altSınıfKimliğ
       altSınıf: altSınıfKimliği,
       seviye: kayıt.seviye,
       kazanımlar: tekilKazanımlar,
-      büyüYuvaları: birikmişYuvalar(kayıtlar, kayıt.seviye),
+      büyüHaneleri: birikmişHaneler(kayıtlar, kayıt.seviye),
       kaynaklar: birikmişKaynaklar(kayıtlar, kayıt.seviye),
     };
 
@@ -1126,7 +1126,7 @@ function seviyeKayıtlarınıÜret(kayıtlar, sınıfKimliği, altSınıfKimliğ
         "altSınıf",
         "seviye",
         "kazanımlar",
-        "büyüYuvaları",
+        "büyüHaneleri",
         "kaynaklar",
       ],
     });
@@ -1158,7 +1158,7 @@ if (çözülemeyenYeterlilikler.size > 0) {
 }
 if (gizliOlduğuHâldeAlınanlar.size > 0) {
   console.log(`\nOyunun gizli işaretlediği ama alınan pasif: ${gizliOlduğuHâldeAlınanlar.size}`);
-  console.log(`  Faz 3'te sınıf sayfaları yazılırken gözden geçirilecek.`);
+  console.log(`  Bayrak süzme ölçütü değildir; sayı bilgi amaçlıdır, hata değildir.`);
 }
 const tooltipRaporu = tooltip.rapor();
 if (tooltipRaporu.yerTutuculu.length > 0) {

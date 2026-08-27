@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/gazap-dolu-çarpma.png",
   "patchSürümü": "patch-8",
   "seviye": 1,
-  "okul": "yıkım",
-  "kullanımSüresi": "eylem",
+  "okul": "oluşturma",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "Yakın dövüş silahı menzili",
     "en": "Melee weapon range"

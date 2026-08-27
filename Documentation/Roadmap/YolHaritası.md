@@ -666,14 +666,14 @@ Seviye kayıtlarındaki büyü seçenekleri (202 benzersiz ad) büyü kayıtlar�
 
 ### Alt fazlar
 
-| Alt faz | İş                                                                                                                          |
-| ------- | --------------------------------------------------------------------------------------------------------------------------- |
-| **5a**  | ✅ **kapandı** — kapsam denetimi ve veri boşlukları                                                                         |
-| **5b**  | Terminoloji: enum değerleri oyunun terimlerine (karar 56), "Büyü yuvaları" → "Büyü Haneleri", `terimDenetimi` harf duyarsız |
-| **5c**  | Büyü liste ve detay sayfaları, canlı filtre (karar 59), parşömen kuralının yazılması                                        |
-| **5d**  | Sınıf yetenekleri koleksiyonu (karar 58): şema, üretici, sayfalar                                                           |
-| **5e**  | Bağlama (karar 57): `seçenekler` hedef alanı, üreticinin çözümü, `ilişkiDenetimi` kapsaması                                 |
-| **5f**  | Sayfalara bakarak gözden geçirme — Faz 3'ün dersi gereği zorunlu adım                                                       |
+| Alt faz | İş                                                                                          |
+| ------- | ------------------------------------------------------------------------------------------- |
+| **5a**  | ✅ **kapandı** — kapsam denetimi ve veri boşlukları                                         |
+| **5b**  | ✅ **kapandı** — terminoloji                                                                |
+| **5c**  | Büyü liste ve detay sayfaları, canlı filtre (karar 59), parşömen kuralının yazılması        |
+| **5d**  | Sınıf yetenekleri koleksiyonu (karar 58): şema, üretici, sayfalar                           |
+| **5e**  | Bağlama (karar 57): `seçenekler` hedef alanı, üreticinin çözümü, `ilişkiDenetimi` kapsaması |
+| **5f**  | Sayfalara bakarak gözden geçirme — Faz 3'ün dersi gereği zorunlu adım                       |
 
 Sıra gerekçesi: veri tamamlanmadan bağlama yapılırsa Gürültülü Kılıç neredeyse her büyücü sayfasında bağsız kalır; terminoloji sayfalardan önce oturmazsa 432 sayfa yanlış terimle doğar.
 
@@ -692,6 +692,16 @@ Sıra gerekçesi: veri tamamlanmadan bağlama yapılırsa Gürültülü Kılıç
 **Birleştirici artık şema dışı alanları buduyor.** `alanSırası` kaydın tam alan listesidir; dışında kalan anahtar artık üretilmeyen eski bir alandır. Budama olmadan bir şema alanını yeniden adlandırmak imkânsızdı — eski ad dosyada kalıyordu ve ancak içerik klasörü silinerek temizleniyordu. Budanan her ad altı üreticinin de raporunda görünür; sessiz olsaydı `alanSırası`'na yazılmayı unutulan bir alan her kayıttan silinirdi.
 
 **Doğrulama:** altı üretici ikinci çalıştırmada 924 kaydın hiçbirine dokunmuyor; `ilişkiDenetimi`, `terimDenetimi`, `metinDenetimi` çıkış kodu 0; `npm run build` 372 sayfa.
+
+### 5b — kapandı (26 Ağustos 2026)
+
+**Üç enum oyunun terimlerine çevrildi (karar 56).** Sekiz okulun altısı, üç kullanım süresinin üçü ve on üç hasar türünün altısı tutmuyordu. Kimlikler okul eki taşıdığı için iki kayıt yeniden adlandı: `yıldırım-oku-yıkım` → `yıldırım-oku-oluşturma`, `yıldırım-oku-dönüşüm` → `yıldırım-oku-dönüştürme`. Kullanılmayan `uzun-hazırlık` değeri silindi.
+
+**`büyüYuvaları` → `büyüHaneleri`.** Oyun "Hane" der; kod ve ekran "yuva" diyordu ve etiket **140 yayındaki sayfada** yanlış duruyordu. Değişen yalnızca etiket değil, kavramın kod içindeki bütün adları — şema alanı, iki işlev, iki değişken, bir desen sabiti, CSS sınıfları ve 12 yorum. Birleştiricinin yeni budaması sayesinde eski anahtar 574 kayıttan kendiliğinden düştü ve bunu raporladı.
+
+**Denetimin kendi kusuru düzeltildi.** `terimDenetimi` bu hatayı KESİN değil ŞÜPHELİ saymıştı — İngilizce eşleşme harfe duyarlıydı ve `"Spell slots"` ile `"Spell Slots"` tutmuyordu. Ters dizin artık birebir bulamazsa harfe duyarsız arıyor. Düzeltme ilk çalıştırmada **ikinci bir gerçek hata** buldu: kabiliyet tablosunun "büyü" rozeti; oyun "spellcasting" için "Büyü Yapmak" diyor. Rozet "büyü kullanma" oldu ve istisna listesinin sözleşmesi netleşti — liste artık doğrulanmış terimlerin kısaltmalarını da kapsıyor, ama yalnızca tam terim rehberde bir yerde geçiyorsa.
+
+**Doğrulama:** üreticiler ikinci çalıştırmada 949 kaydın hiçbirine dokunmuyor; üç denetim çıkış kodu 0; `npm run build` 372 sayfa; derlenmiş çıktıda sihirbaz sayfası "Büyü Haneleri" ve 42 hane hücresi basıyor, eski `yuva` sınıfı hiçbir sayfada kalmadı.
 
 **Devralınan iki madde alt fazlara yerleşti:**
 

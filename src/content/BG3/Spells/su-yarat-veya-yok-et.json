@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/su-yarat-veya-yok-et.png",
   "patchSürümü": "patch-8",
   "seviye": 1,
-  "okul": "dönüşüm",
-  "kullanımSüresi": "eylem",
+  "okul": "dönüştürme",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "9 m",
     "en": "9 m"

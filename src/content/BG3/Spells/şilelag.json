@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/şilelag.png",
   "patchSürümü": "patch-8",
   "seviye": 0,
-  "okul": "dönüşüm",
-  "kullanımSüresi": "bonus-eylem",
+  "okul": "dönüştürme",
+  "kullanımSüresi": "bonus-aksiyon",
   "menzil": {
     "tr": "Kendine",
     "en": "Self"
@@ -27,7 +27,7 @@
     "hareket"
   ],
   "hasarTürleri": [
-    "ezici"
+    "ezme"
   ],
   "kurtarmaZarı": null,
   "üstSeviyeEtkisi": null,

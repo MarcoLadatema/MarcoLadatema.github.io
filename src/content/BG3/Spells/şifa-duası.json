@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/şifa-duası.png",
   "patchSürümü": "patch-8",
   "seviye": 2,
-  "okul": "yıkım",
-  "kullanımSüresi": "eylem",
+  "okul": "oluşturma",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "Kendine",
     "en": "Self"

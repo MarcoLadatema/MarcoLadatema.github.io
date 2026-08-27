@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/karşı-büyü.png",
   "patchSürümü": "patch-8",
   "seviye": 3,
-  "okul": "koruma",
-  "kullanımSüresi": "tepki",
+  "okul": "sakınma",
+  "kullanımSüresi": "reaksiyon",
   "menzil": {
     "tr": "18 m",
     "en": "18 m"

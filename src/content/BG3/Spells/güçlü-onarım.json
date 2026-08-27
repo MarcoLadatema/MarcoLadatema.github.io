@@ -14,8 +14,8 @@
   "ikon": "/bg3/ikonlar/büyüler/güçlü-onarım.png",
   "patchSürümü": "patch-8",
   "seviye": 5,
-  "okul": "koruma",
-  "kullanımSüresi": "eylem",
+  "okul": "sakınma",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "1.5 m",
     "en": "1.5 m"

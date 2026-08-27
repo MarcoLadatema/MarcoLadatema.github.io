@@ -15,7 +15,7 @@
   "patchSürümü": "patch-8",
   "seviye": 1,
   "okul": "çağırma",
-  "kullanımSüresi": "eylem",
+  "kullanımSüresi": "aksiyon",
   "menzil": {
     "tr": "Kendine",
     "en": "Self"
@@ -27,7 +27,7 @@
     "hareket"
   ],
   "hasarTürleri": [
-    "nekrotik"
+    "çürüme"
   ],
   "kurtarmaZarı": "güç",
   "üstSeviyeEtkisi": {

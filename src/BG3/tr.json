@@ -40,7 +40,7 @@
     "seviye": "Seviye",
     "kazanımlar": "Kazanımlar",
     "altSınıfKazanımları": "Alt Sınıf",
-    "büyüYuvaları": "Büyü yuvaları",
+    "büyüHaneleri": "Büyü Haneleri",
     "kaynaklar": "Kaynaklar",
     "seçenek": "{sayı} seçenek",
     "boş": "—",
@@ -159,7 +159,7 @@
     "önerilenDağıtım": "Sınıfa göre önerilen dağıtım",
     "dağıtımNotu": "Oyunun kendi önerisi: bir sınıf seçtiğinde puanlar bu değerlerle dolar. Artışlar dâhil değildir.",
     "ana": "ana",
-    "büyü": "büyü"
+    "büyü": "büyü kullanma"
   },
   "lisans": {
     "özet": "Resmî olmayan hayran içeriği. Baldur's Gate 3 Larian Studios'a, D&D içeriği Wizards of the Coast'a aittir.",
