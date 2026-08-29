@@ -17,216 +17,428 @@
       "tür": "büyü",
       "seçenekler": [
         {
-          "tr": "Pırpır",
-          "en": "Blink"
+          "metin": {
+            "tr": "Pırpır",
+            "en": "Blink"
+          },
+          "hedefBüyü": "pırpır",
+          "hedefHareket": null
         },
         {
-          "tr": "Karşı Büyü",
-          "en": "Counterspell"
+          "metin": {
+            "tr": "Karşı Büyü",
+            "en": "Counterspell"
+          },
+          "hedefBüyü": "karşı-büyü",
+          "hedefHareket": null
         },
         {
-          "tr": "Gün Işığı",
-          "en": "Daylight"
+          "metin": {
+            "tr": "Gün Işığı",
+            "en": "Daylight"
+          },
+          "hedefBüyü": "gün-ışığı",
+          "hedefHareket": null
         },
         {
-          "tr": "Korku",
-          "en": "Fear"
+          "metin": {
+            "tr": "Korku",
+            "en": "Fear"
+          },
+          "hedefBüyü": "korku",
+          "hedefHareket": null
         },
         {
-          "tr": "Ateş Topu",
-          "en": "Fireball"
+          "metin": {
+            "tr": "Ateş Topu",
+            "en": "Fireball"
+          },
+          "hedefBüyü": "ateş-topu",
+          "hedefHareket": null
         },
         {
-          "tr": "Uçuş Bahşet",
-          "en": "Grant Flight"
+          "metin": {
+            "tr": "Uçuş Bahşet",
+            "en": "Grant Flight"
+          },
+          "hedefBüyü": "uçuş-bahşet",
+          "hedefHareket": null
         },
         {
-          "tr": "Gaz Formu",
-          "en": "Gaseous Form"
+          "metin": {
+            "tr": "Gaz Formu",
+            "en": "Gaseous Form"
+          },
+          "hedefBüyü": "gaz-formu",
+          "hedefHareket": null
         },
         {
-          "tr": "İvmelen",
-          "en": "Haste"
+          "metin": {
+            "tr": "İvmelen",
+            "en": "Haste"
+          },
+          "hedefBüyü": "ivmelen",
+          "hedefHareket": null
         },
         {
-          "tr": "Hipnotik Desen",
-          "en": "Hypnotic Pattern"
+          "metin": {
+            "tr": "Hipnotik Desen",
+            "en": "Hypnotic Pattern"
+          },
+          "hedefBüyü": "hipnotik-desen",
+          "hedefHareket": null
         },
         {
-          "tr": "Yıldırım Oku",
-          "en": "Lightning Bolt"
+          "metin": {
+            "tr": "Yıldırım Oku",
+            "en": "Lightning Bolt"
+          },
+          "hedefBüyü": "yıldırım-oku-oluşturma",
+          "hedefHareket": null
         },
         {
-          "tr": "Enerjiden Korun",
-          "en": "Protection from Energy"
+          "metin": {
+            "tr": "Enerjiden Korun",
+            "en": "Protection from Energy"
+          },
+          "hedefBüyü": "enerjiden-korun",
+          "hedefHareket": null
         },
         {
-          "tr": "Sulusepken Fırtınası",
-          "en": "Sleet Storm"
+          "metin": {
+            "tr": "Sulusepken Fırtınası",
+            "en": "Sleet Storm"
+          },
+          "hedefBüyü": "sulusepken-fırtınası",
+          "hedefHareket": null
         },
         {
-          "tr": "Yavaşlat",
-          "en": "Slow"
+          "metin": {
+            "tr": "Yavaşlat",
+            "en": "Slow"
+          },
+          "hedefBüyü": "yavaşlat",
+          "hedefHareket": null
         },
         {
-          "tr": "Kokuşmuş Bulut",
-          "en": "Stinking Cloud"
+          "metin": {
+            "tr": "Kokuşmuş Bulut",
+            "en": "Stinking Cloud"
+          },
+          "hedefBüyü": "kokuşmuş-bulut",
+          "hedefHareket": null
         },
         {
-          "tr": "Körlük",
-          "en": "Blindness"
+          "metin": {
+            "tr": "Körlük",
+            "en": "Blindness"
+          },
+          "hedefBüyü": "körlük",
+          "hedefHareket": null
         },
         {
-          "tr": "Bulanıklaşma",
-          "en": "Blur"
+          "metin": {
+            "tr": "Bulanıklaşma",
+            "en": "Blur"
+          },
+          "hedefBüyü": "bulanıklaşma",
+          "hedefHareket": null
         },
         {
-          "tr": "Hançer Bulutu",
-          "en": "Cloud of Daggers"
+          "metin": {
+            "tr": "Hançer Bulutu",
+            "en": "Cloud of Daggers"
+          },
+          "hedefBüyü": "hançer-bulutu",
+          "hedefHareket": null
         },
         {
-          "tr": "Delilik Tacı",
-          "en": "Crown of Madness"
+          "metin": {
+            "tr": "Delilik Tacı",
+            "en": "Crown of Madness"
+          },
+          "hedefBüyü": "delilik-tacı",
+          "hedefHareket": null
         },
         {
-          "tr": "Karanlık",
-          "en": "Darkness"
+          "metin": {
+            "tr": "Karanlık",
+            "en": "Darkness"
+          },
+          "hedefBüyü": "karanlık",
+          "hedefHareket": null
         },
         {
-          "tr": "Karagörü",
-          "en": "Darkvision"
+          "metin": {
+            "tr": "Karagörü",
+            "en": "Darkvision"
+          },
+          "hedefBüyü": "karagörü",
+          "hedefHareket": null
         },
         {
-          "tr": "Düşünce Sez",
-          "en": "Detect Thoughts"
+          "metin": {
+            "tr": "Düşünce Sez",
+            "en": "Detect Thoughts"
+          },
+          "hedefBüyü": "düşünce-sez",
+          "hedefHareket": null
         },
         {
-          "tr": "Kabiliyet Geliştir",
-          "en": "Enhance Ability"
+          "metin": {
+            "tr": "Kabiliyet Geliştir",
+            "en": "Enhance Ability"
+          },
+          "hedefBüyü": "kabiliyet-geliştir",
+          "hedefHareket": null
         },
         {
-          "tr": "Büyüt/Küçült",
-          "en": "Enlarge/Reduce"
+          "metin": {
+            "tr": "Büyüt/Küçült",
+            "en": "Enlarge/Reduce"
+          },
+          "hedefBüyü": "büyüt-küçült",
+          "hedefHareket": null
         },
         {
-          "tr": "Ani Rüzgâr",
-          "en": "Gust of Wind"
+          "metin": {
+            "tr": "Ani Rüzgâr",
+            "en": "Gust of Wind"
+          },
+          "hedefBüyü": "ani-rüzgâr",
+          "hedefHareket": null
         },
         {
-          "tr": "Kişi Sabitle",
-          "en": "Hold Person"
+          "metin": {
+            "tr": "Kişi Sabitle",
+            "en": "Hold Person"
+          },
+          "hedefBüyü": "kişi-sabitle",
+          "hedefHareket": null
         },
         {
-          "tr": "Görünmezlik",
-          "en": "Invisibility"
+          "metin": {
+            "tr": "Görünmezlik",
+            "en": "Invisibility"
+          },
+          "hedefBüyü": "görünmezlik",
+          "hedefHareket": null
         },
         {
-          "tr": "Tıklat",
-          "en": "Knock"
+          "metin": {
+            "tr": "Tıklat",
+            "en": "Knock"
+          },
+          "hedefBüyü": "tıklat",
+          "hedefHareket": null
         },
         {
-          "tr": "Ayna Suret",
-          "en": "Mirror Image"
+          "metin": {
+            "tr": "Ayna Suret",
+            "en": "Mirror Image"
+          },
+          "hedefBüyü": "ayna-suret",
+          "hedefHareket": null
         },
         {
-          "tr": "Sis Sıçraması",
-          "en": "Misty Step"
+          "metin": {
+            "tr": "Sis Sıçraması",
+            "en": "Misty Step"
+          },
+          "hedefBüyü": "sis-sıçraması",
+          "hedefHareket": null
         },
         {
-          "tr": "Heyula Kuvveti",
-          "en": "Phantasmal Force"
+          "metin": {
+            "tr": "Heyula Kuvveti",
+            "en": "Phantasmal Force"
+          },
+          "hedefBüyü": "heyula-kuvveti",
+          "hedefHareket": null
         },
         {
-          "tr": "Kavurucu Işın",
-          "en": "Scorching Ray"
+          "metin": {
+            "tr": "Kavurucu Işın",
+            "en": "Scorching Ray"
+          },
+          "hedefBüyü": "kavurucu-ışın",
+          "hedefHareket": null
         },
         {
-          "tr": "Görünmezi Gör",
-          "en": "See Invisibility"
+          "metin": {
+            "tr": "Görünmezi Gör",
+            "en": "See Invisibility"
+          },
+          "hedefBüyü": "görünmezi-gör",
+          "hedefHareket": null
         },
         {
-          "tr": "Gölge Bıçağı",
-          "en": "Shadow Blade"
+          "metin": {
+            "tr": "Gölge Bıçağı",
+            "en": "Shadow Blade"
+          },
+          "hedefBüyü": "gölge-bıçağı",
+          "hedefHareket": null
         },
         {
-          "tr": "Parçala",
-          "en": "Shatter"
+          "metin": {
+            "tr": "Parçala",
+            "en": "Shatter"
+          },
+          "hedefBüyü": "parçala",
+          "hedefHareket": null
         },
         {
-          "tr": "Ağ",
-          "en": "Web"
+          "metin": {
+            "tr": "Ağ",
+            "en": "Web"
+          },
+          "hedefBüyü": "ağ",
+          "hedefHareket": null
         },
         {
-          "tr": "Yakan Eller",
-          "en": "Burning Hands"
+          "metin": {
+            "tr": "Yakan Eller",
+            "en": "Burning Hands"
+          },
+          "hedefBüyü": "yakan-eller",
+          "hedefHareket": null
         },
         {
-          "tr": "Kişi Cezbet",
-          "en": "Charm Person"
+          "metin": {
+            "tr": "Kişi Cezbet",
+            "en": "Charm Person"
+          },
+          "hedefBüyü": "kişi-cezbet",
+          "hedefHareket": null
         },
         {
-          "tr": "Kromatik Küre",
-          "en": "Chromatic Orb"
+          "metin": {
+            "tr": "Kromatik Küre",
+            "en": "Chromatic Orb"
+          },
+          "hedefBüyü": "kromatik-küre",
+          "hedefHareket": null
         },
         {
-          "tr": "Renk Serpintisi",
-          "en": "Colour Spray"
+          "metin": {
+            "tr": "Renk Serpintisi",
+            "en": "Colour Spray"
+          },
+          "hedefBüyü": "renk-serpintisi",
+          "hedefHareket": null
         },
         {
-          "tr": "Kılık Değiştir",
-          "en": "Disguise Self"
+          "metin": {
+            "tr": "Kılık Değiştir",
+            "en": "Disguise Self"
+          },
+          "hedefBüyü": "kılık-değiştir",
+          "hedefHareket": null
         },
         {
-          "tr": "Hızlı Geri Çekilme",
-          "en": "Expeditious Retreat"
+          "metin": {
+            "tr": "Hızlı Geri Çekilme",
+            "en": "Expeditious Retreat"
+          },
+          "hedefBüyü": "hızlı-geri-çekilme",
+          "hedefHareket": null
         },
         {
-          "tr": "Suni Yaşam",
-          "en": "False Life"
+          "metin": {
+            "tr": "Suni Yaşam",
+            "en": "False Life"
+          },
+          "hedefBüyü": "suni-yaşam",
+          "hedefHareket": null
         },
         {
-          "tr": "Tüy Düşüşü",
-          "en": "Feather Fall"
+          "metin": {
+            "tr": "Tüy Düşüşü",
+            "en": "Feather Fall"
+          },
+          "hedefBüyü": "tüy-düşüşü",
+          "hedefHareket": null
         },
         {
-          "tr": "Sis Bulutu",
-          "en": "Fog Cloud"
+          "metin": {
+            "tr": "Sis Bulutu",
+            "en": "Fog Cloud"
+          },
+          "hedefBüyü": "sis-bulutu",
+          "hedefHareket": null
         },
         {
-          "tr": "Buz Hançeri",
-          "en": "Ice Knife"
+          "metin": {
+            "tr": "Buz Hançeri",
+            "en": "Ice Knife"
+          },
+          "hedefBüyü": "buz-hançeri",
+          "hedefHareket": null
         },
         {
-          "tr": "Büyük Sıçrama",
-          "en": "Enhance Leap"
+          "metin": {
+            "tr": "Büyük Sıçrama",
+            "en": "Enhance Leap"
+          },
+          "hedefBüyü": "büyük-sıçrama",
+          "hedefHareket": null
         },
         {
-          "tr": "Büyücü Zırhı",
-          "en": "Mage Armour"
+          "metin": {
+            "tr": "Büyücü Zırhı",
+            "en": "Mage Armour"
+          },
+          "hedefBüyü": "büyücü-zırhı",
+          "hedefHareket": null
         },
         {
-          "tr": "Büyü Okları",
-          "en": "Magic Missile"
+          "metin": {
+            "tr": "Büyü Okları",
+            "en": "Magic Missile"
+          },
+          "hedefBüyü": "büyü-okları",
+          "hedefHareket": null
         },
         {
-          "tr": "Hastalık Işını",
-          "en": "Ray of Sickness"
+          "metin": {
+            "tr": "Hastalık Işını",
+            "en": "Ray of Sickness"
+          },
+          "hedefBüyü": "hastalık-ışını",
+          "hedefHareket": null
         },
         {
-          "tr": "Kalkan",
-          "en": "Shield"
+          "metin": {
+            "tr": "Kalkan",
+            "en": "Shield"
+          },
+          "hedefBüyü": "kalkan",
+          "hedefHareket": null
         },
         {
-          "tr": "Uyku",
-          "en": "Sleep"
+          "metin": {
+            "tr": "Uyku",
+            "en": "Sleep"
+          },
+          "hedefBüyü": "uyku",
+          "hedefHareket": null
         },
         {
-          "tr": "Gök Gürültüsü Patlaması",
-          "en": "Thunderwave"
+          "metin": {
+            "tr": "Gök Gürültüsü Patlaması",
+            "en": "Thunderwave"
+          },
+          "hedefBüyü": "gök-gürültüsü-patlaması",
+          "hedefHareket": null
         },
         {
-          "tr": "Cadı Çarpması",
-          "en": "Witch Bolt"
+          "metin": {
+            "tr": "Cadı Çarpması",
+            "en": "Witch Bolt"
+          },
+          "hedefBüyü": "cadı-çarpması",
+          "hedefHareket": null
         }
       ]
     }

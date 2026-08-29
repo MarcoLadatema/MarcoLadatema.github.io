@@ -17,60 +17,116 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Komutan Darbesi",
-          "en": "Commander's Strike"
+          "metin": {
+            "tr": "Komutan Darbesi",
+            "en": "Commander's Strike"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Silahsızlandırma Saldırısı",
-          "en": "Disarming Attack"
+          "metin": {
+            "tr": "Silahsızlandırma Saldırısı",
+            "en": "Disarming Attack"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Dikkat Dağıtan Darbe",
-          "en": "Distracting Strike"
+          "metin": {
+            "tr": "Dikkat Dağıtan Darbe",
+            "en": "Distracting Strike"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Kaçınma Ayak Hareketleri",
-          "en": "Evasive Footwork"
+          "metin": {
+            "tr": "Kaçınma Ayak Hareketleri",
+            "en": "Evasive Footwork"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Yanıltıcı Saldırı",
-          "en": "Feinting Attack"
+          "metin": {
+            "tr": "Yanıltıcı Saldırı",
+            "en": "Feinting Attack"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Kışkırtıcı Saldırı",
-          "en": "Goading Attack"
+          "metin": {
+            "tr": "Kışkırtıcı Saldırı",
+            "en": "Goading Attack"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Manevra Saldırısı",
-          "en": "Manoeuvring Attack"
+          "metin": {
+            "tr": "Manevra Saldırısı",
+            "en": "Manoeuvring Attack"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Tehditkâr Saldırı",
-          "en": "Menacing Attack"
+          "metin": {
+            "tr": "Tehditkâr Saldırı",
+            "en": "Menacing Attack"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Hassas Saldırı",
-          "en": "Precision Attack"
+          "metin": {
+            "tr": "Hassas Saldırı",
+            "en": "Precision Attack"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "İtici Saldırı",
-          "en": "Pushing Attack"
+          "metin": {
+            "tr": "İtici Saldırı",
+            "en": "Pushing Attack"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Toparlanma",
-          "en": "Rally"
+          "metin": {
+            "tr": "Toparlanma",
+            "en": "Rally"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Hazırcevap",
-          "en": "Riposte"
+          "metin": {
+            "tr": "Hazırcevap",
+            "en": "Riposte"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Süpürücü Saldırı",
-          "en": "Sweeping Attack"
+          "metin": {
+            "tr": "Süpürücü Saldırı",
+            "en": "Sweeping Attack"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Sendeleten Saldırı",
-          "en": "Trip Attack"
+          "metin": {
+            "tr": "Sendeleten Saldırı",
+            "en": "Trip Attack"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

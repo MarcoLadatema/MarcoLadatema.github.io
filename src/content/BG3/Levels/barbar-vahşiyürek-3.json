@@ -29,24 +29,44 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Ayı Kalbi",
-          "en": "Bear Heart"
+          "metin": {
+            "tr": "Ayı Kalbi",
+            "en": "Bear Heart"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Kartal Kalbi",
-          "en": "Eagle Heart"
+          "metin": {
+            "tr": "Kartal Kalbi",
+            "en": "Eagle Heart"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Geyik Kalbi",
-          "en": "Elk Heart"
+          "metin": {
+            "tr": "Geyik Kalbi",
+            "en": "Elk Heart"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Kaplan Kalbi",
-          "en": "Tiger Heart"
+          "metin": {
+            "tr": "Kaplan Kalbi",
+            "en": "Tiger Heart"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Kurt Kalbi",
-          "en": "Wolf Heart"
+          "metin": {
+            "tr": "Kurt Kalbi",
+            "en": "Wolf Heart"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

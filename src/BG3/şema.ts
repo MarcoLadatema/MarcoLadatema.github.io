@@ -268,8 +268,22 @@ const seviyeKayıtları = koleksiyon(
          * Seçim kazanımlarında oyuncunun önüne çıkan liste. "4 yetenek seç"
          * demek yetmiyordu; hangi dörtten seçileceği burada durur. Seçim
          * olmayan kazanımlarda boştur.
+         *
+         * Seçenek bir büyüye ya da sınıf hareketine karşılık geliyorsa bağı
+         * **üretici çözer** (karar 57); bileşen ada bakarak eşleştirme yapmaz.
+         * İki ayrı alan tutulur çünkü Astro'nun `reference()` yardımcısı tek
+         * koleksiyon hedefler; ikisi de `null` ise seçenek düz metindir —
+         * yetenek, marifet ve Büyüötesi seçenekleri böyledir.
          */
-        seçenekler: z.array(çokDilliMetin).default([]),
+        seçenekler: z
+          .array(
+            z.object({
+              metin: çokDilliMetin,
+              hedefBüyü: reference("büyüler").nullable(),
+              hedefHareket: reference("sınıfHareketleri").nullable(),
+            }),
+          )
+          .default([]),
       }),
     ),
     büyüHaneleri: z.array(z.number()).nullable(),

@@ -17,16 +17,28 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Zincir Paktı",
-          "en": "Pact of the Chain"
+          "metin": {
+            "tr": "Zincir Paktı",
+            "en": "Pact of the Chain"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Kılıç Paktı",
-          "en": "Pact of the Blade"
+          "metin": {
+            "tr": "Kılıç Paktı",
+            "en": "Pact of the Blade"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Kadim Cilt Paktı",
-          "en": "Pact of the Tome"
+          "metin": {
+            "tr": "Kadim Cilt Paktı",
+            "en": "Pact of the Tome"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

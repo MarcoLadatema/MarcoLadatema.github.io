@@ -1,7 +1,6 @@
 import {
   birleşikLsxKayıtları,
   ingilizceAdresParçası,
-  kimliğeÇevir,
   öznitelik,
   çeviriDeposu,
 } from "./oyunVerisi.mjs";
@@ -33,20 +32,8 @@ import {
 
 const İÇERİK_KÖKÜ = "src/content/BG3";
 const PATCH_SÜRÜMÜ = "patch-8";
-const EN_YÜKSEK_BÜYÜ_SEVİYESİ = 6;
 
 /** Karşılıklar oyunun resmî çevirisinden doğrulanmıştır (karar 56). */
-const OKULLAR = {
-  Abjuration: "sakınma",
-  Conjuration: "çağırma",
-  Divination: "kehanet",
-  Enchantment: "efsun",
-  Evocation: "oluşturma",
-  Illusion: "illüzyon",
-  Necromancy: "ölüm-büyüsü",
-  Transmutation: "dönüştürme",
-};
-
 const HASAR_TÜRLERİ = {
   Slashing: "kesme",
   Piercing: "delme",
@@ -97,11 +84,12 @@ const {
   büyüAlanı,
   büyününÜstü,
   bayraklar,
-  gösterimAdı,
   kullanımSüresi,
   kökler,
   sahiplerini,
   eşleşmeyenListeler,
+  büyüKayıtları,
+  sınıflandırmaRaporu,
 } = büyüVerisi(çeviri, metin);
 
 /**
@@ -213,82 +201,14 @@ function hasarTürleri(büyüAdı) {
 // #region Üretim
 
 const sayaç = boşSayaç();
-const atlananlar = { büyüDeğil: [], okulsuz: [], adsız: [], seviyesiYüksek: [] };
 const kimlikler = new Map();
 
 /**
- * Şemanın ilk geçişi: hangi kayıtların büyü sayıldığını belirler.
- *
- * Ayraç oyunun kendi beyanıdır: **`SpellFlags` içindeki `IsSpell`.** Oyunun
- * büyü listelerinde büyü olmayan kayıtlar da geçer — Vahşi Suret formları,
- * Savaş Ustası manevraları, Channel Divinity, Kurnaz Aksiyon, Gizli Saldırı.
- * Bunlar motor açısından büyüdür, rehber açısından sınıf yeteneğidir ve kendi
- * koleksiyonlarına aittir (karar 58).
- *
- * Bayrak, alan varlığına bakan ölçütlerden güvenilir çıktı: seviyesiz 181
- * adayın 177'si bayrağı taşımıyor ve hiçbiri büyü değil.
+ * Hangi kaydın büyü sayıldığı ve kimliğinin ne olduğu `büyüVerisi.mjs`'te
+ * belirlenir — ölçüt de kimlik kuralı da `sınıfHareketiÜret.mjs` ve
+ * `sınıfÜret.mjs` ile ortaktır (karar 63).
  */
-const geçerliler = [];
-const bazbüyüSayılanlar = [];
-
-for (const [büyüAdı, varyantlar] of kökler) {
-  const ad = gösterimAdı(büyüAdı);
-  if (!ad) {
-    atlananlar.adsız.push(büyüAdı);
-    continue;
-  }
-
-  if (!bayraklar(büyüAdı).includes("IsSpell")) {
-    atlananlar.büyüDeğil.push(büyüAdı);
-    continue;
-  }
-
-  const okul = OKULLAR[(büyüAlanı(büyüAdı, "SpellSchool") ?? "").trim()];
-  if (!okul) {
-    atlananlar.okulsuz.push(büyüAdı);
-    continue;
-  }
-
-  /*
-   * `Level` alanı olmayan büyü bazbüyüdür. Bazbüyülerin çoğu `Level "0"`
-   * yazar ama hepsi yazmaz: Gözbağı ve Gürültülü Kılıç alanı hiç taşımıyor
-   * ve seviyesizliği eleme ölçütü sayan eski kural ikisini de düşürüyordu.
-   * Gürültülü Kılıç neredeyse her büyücü sınıfının listesindedir.
-   */
-  const hamSeviye = büyüAlanı(büyüAdı, "Level");
-  if (hamSeviye === null) bazbüyüSayılanlar.push(büyüAdı);
-  const seviye = hamSeviye === null ? 0 : Number(hamSeviye);
-  if (seviye > EN_YÜKSEK_BÜYÜ_SEVİYESİ) {
-    atlananlar.seviyesiYüksek.push(`${büyüAdı} (${seviye})`);
-    continue;
-  }
-
-  geçerliler.push({ büyüAdı, varyantlar, ad, seviye, okul });
-}
-
-/**
- * İkinci geçiş: kimlikleri atar.
- *
- * Kimlik ancak bütün adlar hesaplandıktan sonra verilebilir, çünkü çakışma
- * tek bir kayda bakarak görülemez. Resmî çeviri iki ayrı büyüye aynı adı
- * verdiğinde ("Yıldırım Oku" hem Lightning Bolt hem Lightning Arrow için)
- * kimliğe okul eklenir. Ayrım sıraya değil içeriğe dayandığı için yeni bir
- * büyü eklendiğinde var olan kimlikler kaymaz.
- */
-const adaGöre = new Map();
-for (const kayıt of geçerliler) {
-  const temelKimlik = kimliğeÇevir(kayıt.ad.tr);
-  if (!adaGöre.has(temelKimlik)) adaGöre.set(temelKimlik, []);
-  adaGöre.get(temelKimlik).push(kayıt);
-}
-
-const okulEklenenler = [];
-for (const [temelKimlik, kayıtlar] of adaGöre) {
-  for (const kayıt of kayıtlar) {
-    kayıt.kimlik = kayıtlar.length === 1 ? temelKimlik : `${temelKimlik}-${kayıt.okul}`;
-    if (kayıtlar.length > 1) okulEklenenler.push(`${kayıt.kimlik} (${kayıt.ad.en})`);
-  }
-}
+const geçerliler = büyüKayıtları;
 
 /**
  * Doğuştan biçimin türetildiği ana büyü (karar 60).
@@ -306,7 +226,7 @@ for (const [temelKimlik, kayıtlar] of adaGöre) {
  * Haritası, Cania'nın Mirası. Şablonu yeniden kullanan büyülerin böyle bir
  * öneki yoktur.
  */
-const üretilenKimlikler = new Map(geçerliler.map((kayıt) => [kayıt.büyüAdı, kayıt.kimlik]));
+const üretilenKimlikler = new Map(geçerliler.map((kayıt) => [kayıt.statAdı, kayıt.kimlik]));
 
 function verilmişYetenekAdı(ad) {
   return ad.tr.includes(": ") && ad.en.includes(": ");
@@ -326,7 +246,7 @@ function anaBüyününKimliği(büyüAdı, ad) {
   return null;
 }
 
-for (const { büyüAdı, varyantlar, ad, seviye, okul, kimlik } of geçerliler) {
+for (const { statAdı: büyüAdı, varyantlar, ad, seviye, okul, kimlik } of geçerliler) {
   if (kimlikler.has(kimlik)) {
     throw new Error(
       `Kimlik çakışması: "${kimlik}" hem ${kimlikler.get(kimlik)} hem ${büyüAdı} için üretiliyor. ` +
@@ -432,6 +352,8 @@ for (const { büyüAdı, varyantlar, ad, seviye, okul, kimlik } of geçerliler) 
 
 // #region Rapor
 
+const { atlananlar, bazbüyüSayılanlar, okulEklenenler, büyüDeğil } = sınıflandırmaRaporu;
+
 console.log(`Büyüler: ${özet(sayaç)}`);
 console.log(`  varyant birleştirmesinden sonra kök sayısı: ${kökler.size}`);
 if (okulEklenenler.length > 0) {
@@ -442,8 +364,8 @@ if (bazbüyüSayılanlar.length > 0) {
   console.log(`  Level alanı olmadığı için bazbüyü sayılan: ${bazbüyüSayılanlar.join(", ")}`);
 }
 
+console.log(`  atlandı — IsSpell bayrağı yok (sınıf hareketi): ${büyüDeğil}`);
 for (const [başlık, liste] of [
-  ["IsSpell bayrağı yok (sınıf yeteneği)", atlananlar.büyüDeğil],
   ["okulu olmayan", atlananlar.okulsuz],
   ["adı çözülemeyen", atlananlar.adsız],
   ["seviyesi 6'dan yüksek", atlananlar.seviyesiYüksek],

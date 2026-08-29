@@ -17,36 +17,68 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Arktik",
-          "en": "Arctic"
+          "metin": {
+            "tr": "Arktik",
+            "en": "Arctic"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Sahil",
-          "en": "Coast"
+          "metin": {
+            "tr": "Sahil",
+            "en": "Coast"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Çöl",
-          "en": "Desert"
+          "metin": {
+            "tr": "Çöl",
+            "en": "Desert"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Orman",
-          "en": "Forest"
+          "metin": {
+            "tr": "Orman",
+            "en": "Forest"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Çayır",
-          "en": "Grassland"
+          "metin": {
+            "tr": "Çayır",
+            "en": "Grassland"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Dağ",
-          "en": "Mountain"
+          "metin": {
+            "tr": "Dağ",
+            "en": "Mountain"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Bataklık",
-          "en": "Swamp"
+          "metin": {
+            "tr": "Bataklık",
+            "en": "Swamp"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Karanlıkaltı",
-          "en": "Underdark"
+          "metin": {
+            "tr": "Karanlıkaltı",
+            "en": "Underdark"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

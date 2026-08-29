@@ -17,96 +17,188 @@
       "tür": "büyü",
       "seçenekler": [
         {
-          "tr": "Sakin Duygular",
-          "en": "Calm Emotions"
+          "metin": {
+            "tr": "Sakin Duygular",
+            "en": "Calm Emotions"
+          },
+          "hedefBüyü": "sakin-duygular",
+          "hedefHareket": null
         },
         {
-          "tr": "Hançer Bulutu",
-          "en": "Cloud of Daggers"
+          "metin": {
+            "tr": "Hançer Bulutu",
+            "en": "Cloud of Daggers"
+          },
+          "hedefBüyü": "hançer-bulutu",
+          "hedefHareket": null
         },
         {
-          "tr": "Delilik Tacı",
-          "en": "Crown of Madness"
+          "metin": {
+            "tr": "Delilik Tacı",
+            "en": "Crown of Madness"
+          },
+          "hedefBüyü": "delilik-tacı",
+          "hedefHareket": null
         },
         {
-          "tr": "Karanlık",
-          "en": "Darkness"
+          "metin": {
+            "tr": "Karanlık",
+            "en": "Darkness"
+          },
+          "hedefBüyü": "karanlık",
+          "hedefHareket": null
         },
         {
-          "tr": "Köleleştir",
-          "en": "Enthrall"
+          "metin": {
+            "tr": "Köleleştir",
+            "en": "Enthrall"
+          },
+          "hedefBüyü": "köleleştir",
+          "hedefHareket": null
         },
         {
-          "tr": "Kişi Sabitle",
-          "en": "Hold Person"
+          "metin": {
+            "tr": "Kişi Sabitle",
+            "en": "Hold Person"
+          },
+          "hedefBüyü": "kişi-sabitle",
+          "hedefHareket": null
         },
         {
-          "tr": "Görünmezlik",
-          "en": "Invisibility"
+          "metin": {
+            "tr": "Görünmezlik",
+            "en": "Invisibility"
+          },
+          "hedefBüyü": "görünmezlik",
+          "hedefHareket": null
         },
         {
-          "tr": "Ayna Suret",
-          "en": "Mirror Image"
+          "metin": {
+            "tr": "Ayna Suret",
+            "en": "Mirror Image"
+          },
+          "hedefBüyü": "ayna-suret",
+          "hedefHareket": null
         },
         {
-          "tr": "Sis Sıçraması",
-          "en": "Misty Step"
+          "metin": {
+            "tr": "Sis Sıçraması",
+            "en": "Misty Step"
+          },
+          "hedefBüyü": "sis-sıçraması",
+          "hedefHareket": null
         },
         {
-          "tr": "Heyula Kuvveti",
-          "en": "Phantasmal Force"
+          "metin": {
+            "tr": "Heyula Kuvveti",
+            "en": "Phantasmal Force"
+          },
+          "hedefBüyü": "heyula-kuvveti",
+          "hedefHareket": null
         },
         {
-          "tr": "Zayıflatma Işını",
-          "en": "Ray of Enfeeblement"
+          "metin": {
+            "tr": "Zayıflatma Işını",
+            "en": "Ray of Enfeeblement"
+          },
+          "hedefBüyü": "zayıflatma-ışını",
+          "hedefHareket": null
         },
         {
-          "tr": "Gölge Bıçağı",
-          "en": "Shadow Blade"
+          "metin": {
+            "tr": "Gölge Bıçağı",
+            "en": "Shadow Blade"
+          },
+          "hedefBüyü": "gölge-bıçağı",
+          "hedefHareket": null
         },
         {
-          "tr": "Parçala",
-          "en": "Shatter"
+          "metin": {
+            "tr": "Parçala",
+            "en": "Shatter"
+          },
+          "hedefBüyü": "parçala",
+          "hedefHareket": null
         },
         {
-          "tr": "Agathys Zırhı",
-          "en": "Armour of Agathys"
+          "metin": {
+            "tr": "Agathys Zırhı",
+            "en": "Armour of Agathys"
+          },
+          "hedefBüyü": "agathys-zırhı",
+          "hedefHareket": null
         },
         {
-          "tr": "Hadar'ın Kolları",
-          "en": "Arms of Hadar"
+          "metin": {
+            "tr": "Hadar'ın Kolları",
+            "en": "Arms of Hadar"
+          },
+          "hedefBüyü": "hadarın-kolları",
+          "hedefHareket": null
         },
         {
-          "tr": "Kişi Cezbet",
-          "en": "Charm Person"
+          "metin": {
+            "tr": "Kişi Cezbet",
+            "en": "Charm Person"
+          },
+          "hedefBüyü": "kişi-cezbet",
+          "hedefHareket": null
         },
         {
-          "tr": "Hızlı Geri Çekilme",
-          "en": "Expeditious Retreat"
+          "metin": {
+            "tr": "Hızlı Geri Çekilme",
+            "en": "Expeditious Retreat"
+          },
+          "hedefBüyü": "hızlı-geri-çekilme",
+          "hedefHareket": null
         },
         {
-          "tr": "Peri Ateşi",
-          "en": "Faerie Fire"
+          "metin": {
+            "tr": "Peri Ateşi",
+            "en": "Faerie Fire"
+          },
+          "hedefBüyü": "peri-ateşi",
+          "hedefHareket": null
         },
         {
-          "tr": "Şeytani Sitem",
-          "en": "Hellish Rebuke"
+          "metin": {
+            "tr": "Şeytani Sitem",
+            "en": "Hellish Rebuke"
+          },
+          "hedefBüyü": "şeytani-sitem",
+          "hedefHareket": null
         },
         {
-          "tr": "Nazar",
-          "en": "Hex"
+          "metin": {
+            "tr": "Nazar",
+            "en": "Hex"
+          },
+          "hedefBüyü": "nazar",
+          "hedefHareket": null
         },
         {
-          "tr": "İyiden ve Kötüden Koruma",
-          "en": "Protection from Evil and Good"
+          "metin": {
+            "tr": "İyiden ve Kötüden Koruma",
+            "en": "Protection from Evil and Good"
+          },
+          "hedefBüyü": "iyiden-ve-kötüden-koruma",
+          "hedefHareket": null
         },
         {
-          "tr": "Uyku",
-          "en": "Sleep"
+          "metin": {
+            "tr": "Uyku",
+            "en": "Sleep"
+          },
+          "hedefBüyü": "uyku",
+          "hedefHareket": null
         },
         {
-          "tr": "Cadı Çarpması",
-          "en": "Witch Bolt"
+          "metin": {
+            "tr": "Cadı Çarpması",
+            "en": "Witch Bolt"
+          },
+          "hedefBüyü": "cadı-çarpması",
+          "hedefHareket": null
         }
       ]
     }

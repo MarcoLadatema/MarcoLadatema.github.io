@@ -29,28 +29,52 @@
       "tür": "büyü",
       "seçenekler": [
         {
-          "tr": "Rehberlik",
-          "en": "Guidance"
+          "metin": {
+            "tr": "Rehberlik",
+            "en": "Guidance"
+          },
+          "hedefBüyü": "rehberlik",
+          "hedefHareket": null
         },
         {
-          "tr": "Asit Püskürt",
-          "en": "Poison Spray"
+          "metin": {
+            "tr": "Asit Püskürt",
+            "en": "Poison Spray"
+          },
+          "hedefBüyü": "asit-püskürt",
+          "hedefHareket": null
         },
         {
-          "tr": "Alev Yarat",
-          "en": "Produce Flame"
+          "metin": {
+            "tr": "Alev Yarat",
+            "en": "Produce Flame"
+          },
+          "hedefBüyü": "alev-yarat",
+          "hedefHareket": null
         },
         {
-          "tr": "Direnç",
-          "en": "Resistance"
+          "metin": {
+            "tr": "Direnç",
+            "en": "Resistance"
+          },
+          "hedefBüyü": "direnç",
+          "hedefHareket": null
         },
         {
-          "tr": "Şilelag",
-          "en": "Shillelagh"
+          "metin": {
+            "tr": "Şilelag",
+            "en": "Shillelagh"
+          },
+          "hedefBüyü": "şilelag",
+          "hedefHareket": null
         },
         {
-          "tr": "Dikenli Kamçı",
-          "en": "Thorn Whip"
+          "metin": {
+            "tr": "Dikenli Kamçı",
+            "en": "Thorn Whip"
+          },
+          "hedefBüyü": "dikenli-kamçı",
+          "hedefHareket": null
         }
       ]
     }

@@ -995,6 +995,14 @@ Seviye kayıtlarındaki seçim kazanımları (karar 47) seçenek adlarını iki 
 
 **Çözülemeyen seçenek bağsız kalır ve raporlanır.** Ada düşen yedek yol yoktur — yedek yol, eksik bir büyü kaydını "bağlanmış" gösterip kapsam hatasını gizlerdi. Nitekim açılış denetimi tam da böyle bir eksik buldu.
 
+### Uygulama (Faz 5e)
+
+`seçenekler` her öğede `metin`, `hedefBüyü` ve `hedefHareket` taşır. İki hedef alanı ayrıdır çünkü Astro'nun `reference()` yardımcısı tek koleksiyon hedefler; ikisi de `null` ise seçenek düz metindir.
+
+**Kimlik ataması `büyüVerisi.mjs`'e taşındı.** Bağ kurmak kayıt kimliğini bilmeyi gerektiriyor ve kimliği iki üretici ayrı hesaplıyordu; `sınıfÜret` de hesaplasaydı üç kopya olurdu ve üç kopya zamanla ayrışırdı. Ortak katman artık "hangi kayıt var, hangi koleksiyona ait, kimliği ne" sorusunun tek otoritesidir — üreticiler kimliği hesaplamaz, okur. Bu, katmanın "büyüye özgü alan yorumlamam" kuralının bilinçli istisnasıdır: `seviye` ve `okul` yalnızca kaydın **var olup olmadığını** belirlediği için orada okunur; hasar, menzil ve kaynak hâlâ üreticilerindir.
+
+Sonuç: 10.882 büyü seçeneğinin 10.826'sı büyü sayfasına, 56'sı sınıf hareketleri listesindeki çapaya bağlandı; bağsız seçenek kalmadı.
+
 ---
 
 ## 58. Sınıf yetenekleri kendi koleksiyonunda toplanır

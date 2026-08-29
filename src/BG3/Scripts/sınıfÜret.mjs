@@ -8,6 +8,7 @@ import {
   yerTutucuVarMı,
   çeviriDeposu,
 } from "./oyunVerisi.mjs";
+import { büyüVerisi } from "./büyüVerisi.mjs";
 import { tooltipÇözücüsü } from "./tooltipMetni.mjs";
 import {
   boşSayaç,
@@ -90,9 +91,9 @@ const MARİFET_METNİ = "Feat";
 
 /**
  * Seviye kazanımlarının bir kısmı pasif olarak değil "seç" yönergesi olarak
- * verilir: `SelectSpells(<liste>,2,0)` iki büyü seçtirir. Liste açılmadan
- * hangi büyüler olduğu bilinemez — o Faz 5'in işi — ama **kaç tane** olduğu
- * buradan okunabilir ve seviyenin boş görünmesini engeller.
+ * verilir: `SelectSpells(<liste>,2,0)` iki büyü seçtirir. Buradaki kalıplar
+ * kazanımın **başlığını** kurar; listenin kendisi `seçenekler()` ile açılır ve
+ * her seçenek kaydına bağlanır (karar 57).
  *
  * Metinler oyunun çevirisinden gelmez, bizimdir. Üretilen içerikte oyuna ait
  * olmayan tek metin budur; sayı yerine `{adet}` yazılır.
@@ -177,25 +178,18 @@ const ÖZEL_SEÇİM_ETİKETLERİ = {
 const çeviri = çeviriDeposu();
 const pasifTanımları = statKayıtları("Passive.txt");
 
-/** Büyü verisi etki türüne göre dokuz dosyaya bölünmüş. */
-const BÜYÜ_DOSYALARI = [
-  "Spell_Target.txt",
-  "Spell_Projectile.txt",
-  "Spell_ProjectileStrike.txt",
-  "Spell_Shout.txt",
-  "Spell_Zone.txt",
-  "Spell_Throw.txt",
-  "Spell_Teleportation.txt",
-  "Spell_Rush.txt",
-  "Spell_Wall.txt",
-];
-const büyüOkuyucuları = BÜYÜ_DOSYALARI.map((dosya) => statKayıtları(dosya));
+/** Tooltip metinleri üreticiler arasında paylaşılır; bkz. tooltipMetni.mjs */
+const tooltip = tooltipÇözücüsü(çeviri);
 
-const büyüListeleri = new Map(
-  birleşikLsxKayıtları("Lists/SpellLists.lsx", "SpellList", ({ gövde }) => ({
-    kimlik: öznitelik(gövde, "UUID"),
-    büyüler: (öznitelik(gövde, "Spells") ?? "").split(";").filter(Boolean),
-  })).map((kayıt) => [kayıt.kimlik, kayıt.büyüler]),
+/*
+ * Büyü verisinin okunması ve kayıt kimlikleri `büyüVerisi.mjs`'te durur.
+ * Bu üretici de oraya bağlanır: seviye tablosundaki seçenekleri kayıtlara
+ * bağlamak kimliği bilmeyi gerektiriyor (karar 57) ve kuralı burada yeniden
+ * yazmak dördüncü bir kopya olurdu.
+ */
+const { büyüAlanı, büyüListeleri, kimlikBul } = büyüVerisi(
+  çeviri,
+  (tanıtıcıAdı, kaynak, parametreler) => tooltip.metin(tanıtıcıAdı, kaynak, parametreler),
 );
 
 /**
@@ -221,13 +215,7 @@ function gerçekBüyüListesiMi(listeKimliği) {
   const büyüler = büyüListeleri.get(listeKimliği);
   if (!büyüler) return false;
 
-  return büyüler.some((büyü) => {
-    for (const okuyucu of büyüOkuyucuları) {
-      if (!okuyucu.varMı(büyü)) continue;
-      return okuyucu.alan(büyü, "SpellSchool") !== null;
-    }
-    return false;
-  });
+  return büyüler.some((büyü) => büyüAlanı(büyü, "SpellSchool") !== null);
 }
 
 /**
@@ -266,13 +254,10 @@ function bazbüyüListesiMi(listeKimliği) {
 
   let bilinen = 0;
   for (const büyü of büyüler) {
-    for (const okuyucu of büyüOkuyucuları) {
-      if (!okuyucu.varMı(büyü)) continue;
-      const seviye = okuyucu.alan(büyü, "Level");
-      if (seviye === null) break;
+    const seviye = büyüAlanı(büyü, "Level");
+    if (seviye !== null) {
       if (Number(seviye) !== 0) return false;
       bilinen += 1;
-      break;
     }
   }
   return bilinen > 0;
@@ -539,10 +524,6 @@ const gizliPasifler = new Set(
     .map((kayıt) => kayıt.pasif),
 );
 
-/** Yer tutucu taşıyan metinler raporlanır; sayı büyükse şema gözden geçirilir. */
-/** Tooltip metinleri iki üretici arasında paylaşılır; bkz. tooltipMetni.mjs */
-const tooltip = tooltipÇözücüsü(çeviri);
-
 /**
  * Büyü hanesi kilidini açan iç işaretleyiciler. Oyuncuya gösterilmezler ve
  * `DisplayName` alanları bir arayüz uyarısının ortasına bağlıdır; kazanım
@@ -576,16 +557,6 @@ function pasifMetni(pasifAdı) {
     tür: "özellik",
     seçenekler: [],
   };
-}
-
-/** Büyü adı dokuz dosyanın herhangi birinde olabilir; hepsine sırayla sorulur. */
-function büyüAlanı(büyüAdı, alanAdı) {
-  for (const okuyucu of büyüOkuyucuları) {
-    if (!okuyucu.varMı(büyüAdı)) continue;
-    const değer = okuyucu.alan(büyüAdı, alanAdı);
-    if (değer !== null) return değer;
-  }
-  return null;
 }
 
 /** Büyü adından iki dilli `{ ad, açıklama }`; gösterilemiyorsa `null`. */
@@ -769,29 +740,55 @@ function yetenekAdı(kimlik) {
   return ad ? { tr: ad.tr, en: ad.en } : null;
 }
 
-/** Seçim yönergesinin listesindeki seçenekleri iki dilli adlara çevirir. */
+/** Hedefsiz seçenek; yetenek, marifet ve Büyüötesi adları böyledir. */
+function düzSeçenek(metin) {
+  return { metin, hedefBüyü: null, hedefHareket: null };
+}
+
+const bağlanamayanSeçenekler = new Set();
+
+/**
+ * Seçim yönergesinin listesindeki seçenekleri çözer.
+ *
+ * `SelectSpells` seçenekleri kayda bağlanır (karar 57): liste stats adlarını
+ * taşır, `kimlikBul` onu ya büyü ya sınıf hareketi kaydına çevirir. Bağ ada
+ * bakarak değil kimlikle kurulur — "Yıldırım Oku" iki ayrı büyünün resmî
+ * çevirisidir ve ada bakan yöntem birine keyfî olarak giderdi.
+ *
+ * Çözülemeyen seçenek düz metin kalır ve raporlanır; ada düşen yedek yol
+ * yoktur, çünkü yedek yol eksik bir kaydı "bağlanmış" gösterip kapsam
+ * hatasını gizlerdi.
+ */
 function seçenekler(yönergeAdı, listeKimliği) {
-  const adlar = [];
+  const sonuç = [];
 
   if (yönergeAdı === "SelectSpells") {
     for (const büyü of büyüListeleri.get(listeKimliği) ?? []) {
       const metin = büyüMetni(büyü);
-      if (metin) adlar.push(metin.ad);
+      if (!metin) continue;
+
+      const hedef = kimlikBul(büyü);
+      if (!hedef) bağlanamayanSeçenekler.add(`${metin.ad.tr} (${büyü})`);
+      sonuç.push({
+        metin: metin.ad,
+        hedefBüyü: hedef?.koleksiyon === "büyüler" ? hedef.kimlik : null,
+        hedefHareket: hedef?.koleksiyon === "sınıfHareketleri" ? hedef.kimlik : null,
+      });
     }
   } else if (yönergeAdı === "SelectPassives" || yönergeAdı === "ReplacePassives") {
     for (const pasif of pasifListeleri.get(listeKimliği) ?? []) {
       const metin = pasifMetni(pasif);
-      if (metin) adlar.push(metin.ad);
+      if (metin) sonuç.push(düzSeçenek(metin.ad));
     }
   } else if (yönergeAdı === "SelectSkills" || yönergeAdı === "SelectSkillsExpertise") {
     for (const yetenek of yetenekListeleri.get(listeKimliği) ?? []) {
       const ad = yetenekAdı(yetenek);
-      if (ad) adlar.push(ad);
+      if (ad) sonuç.push(düzSeçenek(ad));
       else çözülemeyenSeçenekler.add(yetenek);
     }
   }
 
-  return adlar;
+  return sonuç;
 }
 
 // #endregion
@@ -1150,6 +1147,11 @@ if (çeviriRaporu) console.log(çeviriRaporu);
 if (tanınmayanSeçimler.size > 0) {
   console.log(`
 Tanınmayan seçim yönergesi: ${[...tanınmayanSeçimler].join(", ")}`);
+}
+if (bağlanamayanSeçenekler.size > 0) {
+  console.log(`\nKayda bağlanamayan büyü seçeneği: ${bağlanamayanSeçenekler.size}`);
+  console.log(`  ${[...bağlanamayanSeçenekler].slice(0, 8).join(" | ")}`);
+  console.log(`  Seçenek düz metin kalır; ada düşen yedek yol yoktur (karar 57).`);
 }
 if (çözülemeyenYeterlilikler.size > 0) {
   console.log(

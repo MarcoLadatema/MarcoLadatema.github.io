@@ -185,20 +185,36 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Savunma",
-          "en": "Defence"
+          "metin": {
+            "tr": "Savunma",
+            "en": "Defence"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Düello",
-          "en": "Duelling"
+          "metin": {
+            "tr": "Düello",
+            "en": "Duelling"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Büyük Silahlı Dövüş",
-          "en": "Great Weapon Fighting"
+          "metin": {
+            "tr": "Büyük Silahlı Dövüş",
+            "en": "Great Weapon Fighting"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Koruma",
-          "en": "Protection"
+          "metin": {
+            "tr": "Koruma",
+            "en": "Protection"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

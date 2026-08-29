@@ -17,24 +17,44 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Kelle Avcısı",
-          "en": "Bounty Hunter"
+          "metin": {
+            "tr": "Kelle Avcısı",
+            "en": "Bounty Hunter"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Perdenin Koruyucusu",
-          "en": "Keeper of the Veil"
+          "metin": {
+            "tr": "Perdenin Koruyucusu",
+            "en": "Keeper of the Veil"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Büyü Kıran",
-          "en": "Mage Breaker"
+          "metin": {
+            "tr": "Büyü Kıran",
+            "en": "Mage Breaker"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Kolcu Şövalye",
-          "en": "Ranger Knight"
+          "metin": {
+            "tr": "Kolcu Şövalye",
+            "en": "Ranger Knight"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Kutsal Avcı",
-          "en": "Sanctified Stalker"
+          "metin": {
+            "tr": "Kutsal Avcı",
+            "en": "Sanctified Stalker"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

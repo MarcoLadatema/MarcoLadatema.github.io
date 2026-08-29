@@ -29,44 +29,84 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Ejder Atası: Kırmızı (Ateş)",
-          "en": "Draconic Ancestry: Red (Fire)"
+          "metin": {
+            "tr": "Ejder Atası: Kırmızı (Ateş)",
+            "en": "Draconic Ancestry: Red (Fire)"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Ejder Atası: Siyah (Asit)",
-          "en": "Draconic Ancestry: Black (Acid)"
+          "metin": {
+            "tr": "Ejder Atası: Siyah (Asit)",
+            "en": "Draconic Ancestry: Black (Acid)"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Ejder Atası: Mavi (Yıldırım)",
-          "en": "Draconic Ancestry: Blue (Lightning)"
+          "metin": {
+            "tr": "Ejder Atası: Mavi (Yıldırım)",
+            "en": "Draconic Ancestry: Blue (Lightning)"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Ejder Atası: Beyaz (Soğuk)",
-          "en": "Draconic Ancestry: White (Cold)"
+          "metin": {
+            "tr": "Ejder Atası: Beyaz (Soğuk)",
+            "en": "Draconic Ancestry: White (Cold)"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Ejder Atası: Yeşil (Zehir)",
-          "en": "Draconic Ancestry: Green (Poison)"
+          "metin": {
+            "tr": "Ejder Atası: Yeşil (Zehir)",
+            "en": "Draconic Ancestry: Green (Poison)"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Ejder Atası: Altın (Ateş)",
-          "en": "Draconic Ancestry: Gold (Fire)"
+          "metin": {
+            "tr": "Ejder Atası: Altın (Ateş)",
+            "en": "Draconic Ancestry: Gold (Fire)"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Ejder Atası: Gümüş (Soğuk)",
-          "en": "Draconic Ancestry: Silver (Cold)"
+          "metin": {
+            "tr": "Ejder Atası: Gümüş (Soğuk)",
+            "en": "Draconic Ancestry: Silver (Cold)"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Ejder Atası: Bronz (Yıldırım)",
-          "en": "Draconic Ancestry: Bronze (Lightning)"
+          "metin": {
+            "tr": "Ejder Atası: Bronz (Yıldırım)",
+            "en": "Draconic Ancestry: Bronze (Lightning)"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Ejder Atası: Bakır (Asit)",
-          "en": "Draconic Ancestry: Copper (Acid)"
+          "metin": {
+            "tr": "Ejder Atası: Bakır (Asit)",
+            "en": "Draconic Ancestry: Copper (Acid)"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Ejder Atası: Pirinç (Ateş)",
-          "en": "Draconic Ancestry: Brass (Fire)"
+          "metin": {
+            "tr": "Ejder Atası: Pirinç (Ateş)",
+            "en": "Draconic Ancestry: Brass (Fire)"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

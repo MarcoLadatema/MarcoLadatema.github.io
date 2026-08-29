@@ -17,36 +17,68 @@
       "tür": "yeterlilik",
       "seçenekler": [
         {
-          "tr": "Hayvan İdaresi",
-          "en": "Animal Handling"
+          "metin": {
+            "tr": "Hayvan İdaresi",
+            "en": "Animal Handling"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Atletizm",
-          "en": "Athletics"
+          "metin": {
+            "tr": "Atletizm",
+            "en": "Athletics"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Sezgi",
-          "en": "Insight"
+          "metin": {
+            "tr": "Sezgi",
+            "en": "Insight"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "İnceleme",
-          "en": "Investigation"
+          "metin": {
+            "tr": "İnceleme",
+            "en": "Investigation"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Tabiat",
-          "en": "Nature"
+          "metin": {
+            "tr": "Tabiat",
+            "en": "Nature"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Tespit",
-          "en": "Perception"
+          "metin": {
+            "tr": "Tespit",
+            "en": "Perception"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Gizlilik",
-          "en": "Stealth"
+          "metin": {
+            "tr": "Gizlilik",
+            "en": "Stealth"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Yaban İrfanı",
-          "en": "Survival"
+          "metin": {
+            "tr": "Yaban İrfanı",
+            "en": "Survival"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     },
@@ -62,24 +94,44 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Kelle Avcısı",
-          "en": "Bounty Hunter"
+          "metin": {
+            "tr": "Kelle Avcısı",
+            "en": "Bounty Hunter"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Perdenin Koruyucusu",
-          "en": "Keeper of the Veil"
+          "metin": {
+            "tr": "Perdenin Koruyucusu",
+            "en": "Keeper of the Veil"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Büyü Kıran",
-          "en": "Mage Breaker"
+          "metin": {
+            "tr": "Büyü Kıran",
+            "en": "Mage Breaker"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Kolcu Şövalye",
-          "en": "Ranger Knight"
+          "metin": {
+            "tr": "Kolcu Şövalye",
+            "en": "Ranger Knight"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Kutsal Avcı",
-          "en": "Sanctified Stalker"
+          "metin": {
+            "tr": "Kutsal Avcı",
+            "en": "Sanctified Stalker"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

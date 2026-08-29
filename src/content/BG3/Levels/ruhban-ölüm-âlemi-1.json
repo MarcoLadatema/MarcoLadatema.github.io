@@ -53,16 +53,28 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Patlayan Sinirler",
-          "en": "Bursting Sinew"
+          "metin": {
+            "tr": "Patlayan Sinirler",
+            "en": "Bursting Sinew"
+          },
+          "hedefBüyü": "patlayan-sinirler",
+          "hedefHareket": null
         },
         {
-          "tr": "Kemik Ürpert",
-          "en": "Bone Chill"
+          "metin": {
+            "tr": "Kemik Ürpert",
+            "en": "Bone Chill"
+          },
+          "hedefBüyü": "kemik-ürpert",
+          "hedefHareket": null
         },
         {
-          "tr": "Ölülerin Çağrısı",
-          "en": "Toll the Dead"
+          "metin": {
+            "tr": "Ölülerin Çağrısı",
+            "en": "Toll the Dead"
+          },
+          "hedefBüyü": "ölülerin-çağrısı",
+          "hedefHareket": null
         }
       ]
     }

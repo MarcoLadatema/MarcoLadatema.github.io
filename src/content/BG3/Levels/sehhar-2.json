@@ -17,44 +17,84 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Izdıraplı Patlama",
-          "en": "Agonising Blast"
+          "metin": {
+            "tr": "Izdıraplı Patlama",
+            "en": "Agonising Blast"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Gölge Zırhı",
-          "en": "Armour of Shadows"
+          "metin": {
+            "tr": "Gölge Zırhı",
+            "en": "Armour of Shadows"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Hayvan Lisanı",
-          "en": "Beast Speech"
+          "metin": {
+            "tr": "Hayvan Lisanı",
+            "en": "Beast Speech"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Ayartıcı Etki",
-          "en": "Beguiling Influence"
+          "metin": {
+            "tr": "Ayartıcı Etki",
+            "en": "Beguiling Influence"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Şeytan Görü",
-          "en": "Devil's Sight"
+          "metin": {
+            "tr": "Şeytan Görü",
+            "en": "Devil's Sight"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Şeytani Güç",
-          "en": "Fiendish Vigour"
+          "metin": {
+            "tr": "Şeytani Güç",
+            "en": "Fiendish Vigour"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Binbir Surat Maskesi",
-          "en": "Mask of Many Faces"
+          "metin": {
+            "tr": "Binbir Surat Maskesi",
+            "en": "Mask of Many Faces"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Gölgelerle Bütünleşik",
-          "en": "One with Shadows"
+          "metin": {
+            "tr": "Gölgelerle Bütünleşik",
+            "en": "One with Shadows"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Püskürtücü Patlama",
-          "en": "Repelling Blast"
+          "metin": {
+            "tr": "Püskürtücü Patlama",
+            "en": "Repelling Blast"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Beş Kaderin Hırsızı",
-          "en": "Thief of Five Fates"
+          "metin": {
+            "tr": "Beş Kaderin Hırsızı",
+            "en": "Thief of Five Fates"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

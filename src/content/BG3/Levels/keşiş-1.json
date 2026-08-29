@@ -77,28 +77,52 @@
       "tür": "yeterlilik",
       "seçenekler": [
         {
-          "tr": "Akrobasi",
-          "en": "Acrobatics"
+          "metin": {
+            "tr": "Akrobasi",
+            "en": "Acrobatics"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Atletizm",
-          "en": "Athletics"
+          "metin": {
+            "tr": "Atletizm",
+            "en": "Athletics"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Tarih Bilgisi",
-          "en": "History"
+          "metin": {
+            "tr": "Tarih Bilgisi",
+            "en": "History"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Sezgi",
-          "en": "Insight"
+          "metin": {
+            "tr": "Sezgi",
+            "en": "Insight"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Din Kültürü",
-          "en": "Religion"
+          "metin": {
+            "tr": "Din Kültürü",
+            "en": "Religion"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Gizlilik",
-          "en": "Stealth"
+          "metin": {
+            "tr": "Gizlilik",
+            "en": "Stealth"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

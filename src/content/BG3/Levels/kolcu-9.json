@@ -17,92 +17,180 @@
       "tür": "büyü",
       "seçenekler": [
         {
-          "tr": "Yaylım Çağır",
-          "en": "Conjure Barrage"
+          "metin": {
+            "tr": "Yaylım Çağır",
+            "en": "Conjure Barrage"
+          },
+          "hedefBüyü": "yaylım-çağır",
+          "hedefHareket": null
         },
         {
-          "tr": "Gün Işığı",
-          "en": "Daylight"
+          "metin": {
+            "tr": "Gün Işığı",
+            "en": "Daylight"
+          },
+          "hedefBüyü": "gün-ışığı",
+          "hedefHareket": null
         },
         {
-          "tr": "Yıldırım Oku",
-          "en": "Lightning Arrow"
+          "metin": {
+            "tr": "Yıldırım Oku",
+            "en": "Lightning Arrow"
+          },
+          "hedefBüyü": "yıldırım-oku-dönüştürme",
+          "hedefHareket": null
         },
         {
-          "tr": "Bitki Büyüt",
-          "en": "Plant Growth"
+          "metin": {
+            "tr": "Bitki Büyüt",
+            "en": "Plant Growth"
+          },
+          "hedefBüyü": "bitki-büyüt",
+          "hedefHareket": null
         },
         {
-          "tr": "Enerjiden Korun",
-          "en": "Protection from Energy"
+          "metin": {
+            "tr": "Enerjiden Korun",
+            "en": "Protection from Energy"
+          },
+          "hedefBüyü": "enerjiden-korun",
+          "hedefHareket": null
         },
         {
-          "tr": "Kabukpost",
-          "en": "Barkskin"
+          "metin": {
+            "tr": "Kabukpost",
+            "en": "Barkskin"
+          },
+          "hedefBüyü": "kabukpost",
+          "hedefHareket": null
         },
         {
-          "tr": "Karagörü",
-          "en": "Darkvision"
+          "metin": {
+            "tr": "Karagörü",
+            "en": "Darkvision"
+          },
+          "hedefBüyü": "karagörü",
+          "hedefHareket": null
         },
         {
-          "tr": "Zayıf Onarım",
-          "en": "Lesser Restoration"
+          "metin": {
+            "tr": "Zayıf Onarım",
+            "en": "Lesser Restoration"
+          },
+          "hedefBüyü": "zayıf-onarım",
+          "hedefHareket": null
         },
         {
-          "tr": "İz Bırakmadan Geç",
-          "en": "Pass Without Trace"
+          "metin": {
+            "tr": "İz Bırakmadan Geç",
+            "en": "Pass Without Trace"
+          },
+          "hedefBüyü": "iz-bırakmadan-geç",
+          "hedefHareket": null
         },
         {
-          "tr": "Zehir Koruması",
-          "en": "Protection from Poison"
+          "metin": {
+            "tr": "Zehir Koruması",
+            "en": "Protection from Poison"
+          },
+          "hedefBüyü": "zehir-koruması",
+          "hedefHareket": null
         },
         {
-          "tr": "Sessizlik",
-          "en": "Silence"
+          "metin": {
+            "tr": "Sessizlik",
+            "en": "Silence"
+          },
+          "hedefBüyü": "sessizlik",
+          "hedefHareket": null
         },
         {
-          "tr": "Kazık Çıkar",
-          "en": "Spike Growth"
+          "metin": {
+            "tr": "Kazık Çıkar",
+            "en": "Spike Growth"
+          },
+          "hedefBüyü": "kazık-çıkar",
+          "hedefHareket": null
         },
         {
-          "tr": "Hayvan Dostluğu",
-          "en": "Animal Friendship"
+          "metin": {
+            "tr": "Hayvan Dostluğu",
+            "en": "Animal Friendship"
+          },
+          "hedefBüyü": "hayvan-dostluğu",
+          "hedefHareket": null
         },
         {
-          "tr": "Yaraları İyileştir",
-          "en": "Cure Wounds"
+          "metin": {
+            "tr": "Yaraları İyileştir",
+            "en": "Cure Wounds"
+          },
+          "hedefBüyü": "yaraları-iyileştir",
+          "hedefHareket": null
         },
         {
-          "tr": "Tuzaklı Saldırı",
-          "en": "Ensnaring Strike"
+          "metin": {
+            "tr": "Tuzaklı Saldırı",
+            "en": "Ensnaring Strike"
+          },
+          "hedefBüyü": "tuzaklı-saldırı",
+          "hedefHareket": null
         },
         {
-          "tr": "Sis Bulutu",
-          "en": "Fog Cloud"
+          "metin": {
+            "tr": "Sis Bulutu",
+            "en": "Fog Cloud"
+          },
+          "hedefBüyü": "sis-bulutu",
+          "hedefHareket": null
         },
         {
-          "tr": "Şifalı Yemiş",
-          "en": "Goodberry"
+          "metin": {
+            "tr": "Şifalı Yemiş",
+            "en": "Goodberry"
+          },
+          "hedefBüyü": "şifalı-yemiş",
+          "hedefHareket": null
         },
         {
-          "tr": "Diken Sağanağı",
-          "en": "Hail of Thorns"
+          "metin": {
+            "tr": "Diken Sağanağı",
+            "en": "Hail of Thorns"
+          },
+          "hedefBüyü": "diken-sağanağı",
+          "hedefHareket": null
         },
         {
-          "tr": "Avcının Damgası",
-          "en": "Hunter's Mark"
+          "metin": {
+            "tr": "Avcının Damgası",
+            "en": "Hunter's Mark"
+          },
+          "hedefBüyü": "avcının-damgası",
+          "hedefHareket": null
         },
         {
-          "tr": "Büyük Sıçrama",
-          "en": "Enhance Leap"
+          "metin": {
+            "tr": "Büyük Sıçrama",
+            "en": "Enhance Leap"
+          },
+          "hedefBüyü": "büyük-sıçrama",
+          "hedefHareket": null
         },
         {
-          "tr": "Uzun Bacak",
-          "en": "Longstrider"
+          "metin": {
+            "tr": "Uzun Bacak",
+            "en": "Longstrider"
+          },
+          "hedefBüyü": "uzun-bacak",
+          "hedefHareket": null
         },
         {
-          "tr": "Hayvanlarla Konuş",
-          "en": "Speak with Animals"
+          "metin": {
+            "tr": "Hayvanlarla Konuş",
+            "en": "Speak with Animals"
+          },
+          "hedefBüyü": "hayvanlarla-konuş",
+          "hedefHareket": null
         }
       ]
     }

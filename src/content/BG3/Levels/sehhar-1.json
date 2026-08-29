@@ -17,32 +17,60 @@
       "tür": "yeterlilik",
       "seçenekler": [
         {
-          "tr": "Mistik Kültür",
-          "en": "Arcana"
+          "metin": {
+            "tr": "Mistik Kültür",
+            "en": "Arcana"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Aldatma",
-          "en": "Deception"
+          "metin": {
+            "tr": "Aldatma",
+            "en": "Deception"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Tarih Bilgisi",
-          "en": "History"
+          "metin": {
+            "tr": "Tarih Bilgisi",
+            "en": "History"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Gözdağı",
-          "en": "Intimidation"
+          "metin": {
+            "tr": "Gözdağı",
+            "en": "Intimidation"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "İnceleme",
-          "en": "Investigation"
+          "metin": {
+            "tr": "İnceleme",
+            "en": "Investigation"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Tabiat",
-          "en": "Nature"
+          "metin": {
+            "tr": "Tabiat",
+            "en": "Nature"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Din Kültürü",
-          "en": "Religion"
+          "metin": {
+            "tr": "Din Kültürü",
+            "en": "Religion"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     },
@@ -58,44 +86,84 @@
       "tür": "büyü",
       "seçenekler": [
         {
-          "tr": "Silah Muhafazası",
-          "en": "Blade Ward"
+          "metin": {
+            "tr": "Silah Muhafazası",
+            "en": "Blade Ward"
+          },
+          "hedefBüyü": "silah-muhafazası",
+          "hedefHareket": null
         },
         {
-          "tr": "Gürültülü Kılıç",
-          "en": "Booming Blade"
+          "metin": {
+            "tr": "Gürültülü Kılıç",
+            "en": "Booming Blade"
+          },
+          "hedefBüyü": "gürültülü-kılıç",
+          "hedefHareket": null
         },
         {
-          "tr": "Kemik Ürpert",
-          "en": "Bone Chill"
+          "metin": {
+            "tr": "Kemik Ürpert",
+            "en": "Bone Chill"
+          },
+          "hedefBüyü": "kemik-ürpert",
+          "hedefHareket": null
         },
         {
-          "tr": "Mistik Patlama",
-          "en": "Eldritch Blast"
+          "metin": {
+            "tr": "Mistik Patlama",
+            "en": "Eldritch Blast"
+          },
+          "hedefBüyü": "mistik-patlama",
+          "hedefHareket": null
         },
         {
-          "tr": "Arkadaşlık",
-          "en": "Friends"
+          "metin": {
+            "tr": "Arkadaşlık",
+            "en": "Friends"
+          },
+          "hedefBüyü": "arkadaşlık",
+          "hedefHareket": null
         },
         {
-          "tr": "Büyücü Eli",
-          "en": "Mage Hand"
+          "metin": {
+            "tr": "Büyücü Eli",
+            "en": "Mage Hand"
+          },
+          "hedefBüyü": "büyücü-eli",
+          "hedefHareket": null
         },
         {
-          "tr": "Küçük İllüzyon",
-          "en": "Minor Illusion"
+          "metin": {
+            "tr": "Küçük İllüzyon",
+            "en": "Minor Illusion"
+          },
+          "hedefBüyü": "küçük-illüzyon",
+          "hedefHareket": null
         },
         {
-          "tr": "Asit Püskürt",
-          "en": "Poison Spray"
+          "metin": {
+            "tr": "Asit Püskürt",
+            "en": "Poison Spray"
+          },
+          "hedefBüyü": "asit-püskürt",
+          "hedefHareket": null
         },
         {
-          "tr": "Ölülerin Çağrısı",
-          "en": "Toll the Dead"
+          "metin": {
+            "tr": "Ölülerin Çağrısı",
+            "en": "Toll the Dead"
+          },
+          "hedefBüyü": "ölülerin-çağrısı",
+          "hedefHareket": null
         },
         {
-          "tr": "İsabetli Vuruş",
-          "en": "True Strike"
+          "metin": {
+            "tr": "İsabetli Vuruş",
+            "en": "True Strike"
+          },
+          "hedefBüyü": "isabetli-vuruş",
+          "hedefHareket": null
         }
       ]
     }

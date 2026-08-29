@@ -1,7 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import type { Dil } from "../../i18n/çeviriAraçları";
-import { marifetListesiYolu } from "../adresHaritası";
+import { büyüYolu, marifetListesiYolu, sınıfHareketleriYolu } from "../adresHaritası";
 import { rehberÇevirisi } from "../çeviri";
 
 /**
@@ -41,6 +41,44 @@ function seviyedeki<T extends { data: { seviye: number } }>(kayıtlar: T[], sevi
   return kayıtlar.find((kayıt) => kayıt.data.seviye === seviye);
 }
 
+/**
+ * Seçenek bağları üretim anında çözülmüştür (karar 57); burada yapılan iş
+ * yalnızca kimliği adrese çevirmektir. Adres tabloları **bir kez** kurulur —
+ * 12 satır × 2 sütun × onlarca seçenek için her hücrede yeniden kurmak
+ * koleksiyonu defalarca taramak olurdu.
+ */
+const büyüAdresleri = new Map(
+  (await getCollection("büyüler")).map((kayıt) => [
+    kayıt.id,
+    büyüYolu(dil, rehberKimliği, { kimlik: kayıt.id, adresParçası: kayıt.data.adresParçası }),
+  ]),
+);
+
+/* Sınıf hareketinin kendi sayfası yoktur; liste sayfasındaki çapasına gidilir (karar 63). */
+const hareketAdresleri = new Map(
+  (await getCollection("sınıfHareketleri")).map((kayıt) => [
+    kayıt.id,
+    `${sınıfHareketleriYolu(dil, rehberKimliği)}#hareket-${kayıt.id}`,
+  ]),
+);
+
+type Seçenek = {
+  metin: Record<Dil, string>;
+  hedefBüyü: { id: string } | null;
+  hedefHareket: { id: string } | null;
+};
+
+function seçenekleriÇöz(seçenekler: Seçenek[]) {
+  return seçenekler.map((seçenek) => ({
+    metin: seçenek.metin[dil],
+    yol: seçenek.hedefBüyü
+      ? (büyüAdresleri.get(seçenek.hedefBüyü.id) ?? null)
+      : seçenek.hedefHareket
+        ? (hareketAdresleri.get(seçenek.hedefHareket.id) ?? null)
+        : null,
+  }));
+}
+
 const satırlar = Array.from({ length: EN_YÜKSEK_SEVİYE }, (_, sıra) => {
   const seviye = sıra + 1;
   const sınıfKaydı = seviyedeki(sınıfKayıtları, seviye);
@@ -51,8 +89,14 @@ const satırlar = Array.from({ length: EN_YÜKSEK_SEVİYE }, (_, sıra) => {
 
   return {
     seviye,
-    kazanımlar: sınıfKaydı?.data.kazanımlar ?? [],
-    altSınıfKazanımları: altSınıfKaydı?.data.kazanımlar ?? [],
+    kazanımlar: (sınıfKaydı?.data.kazanımlar ?? []).map((kazanım) => ({
+      ...kazanım,
+      seçilebilirler: seçenekleriÇöz(kazanım.seçenekler),
+    })),
+    altSınıfKazanımları: (altSınıfKaydı?.data.kazanımlar ?? []).map((kazanım) => ({
+      ...kazanım,
+      seçilebilirler: seçenekleriÇöz(kazanım.seçenekler),
+    })),
     /*
      * Dizideki konum büyü seviyesidir, bu yüzden sıfırlar veride anlamlıdır:
      * Warlock 9. seviyede yalnızca 5. seviye haneye sahiptir ve altındakiler
@@ -130,12 +174,26 @@ const kaynakSütunuVarMı = satırlar.some((satır) => satır.kaynaklar.length >
                       <span class="kazanım-açıklama">{kazanım.açıklama[dil]}</span>
                     )}
                     {/* Seçim kazanımlarında liste uzun olabilir; katlanır durur. */}
-                    {kazanım.seçenekler.length > 0 && (
+                    {kazanım.seçilebilirler.length > 0 && (
                       <details class="kazanım-seçenekler">
                         <summary>
-                          {r.ilerleme.seçenek.replace("{sayı}", String(kazanım.seçenekler.length))}
+                          {r.ilerleme.seçenek.replace(
+                            "{sayı}",
+                            String(kazanım.seçilebilirler.length),
+                          )}
                         </summary>
-                        <span>{kazanım.seçenekler.map((seçenek) => seçenek[dil]).join(", ")}</span>
+                        <span>
+                          {kazanım.seçilebilirler.map((seçenek, sıra) => (
+                            <>
+                              {sıra > 0 && ", "}
+                              {seçenek.yol ? (
+                                <a href={seçenek.yol}>{seçenek.metin}</a>
+                              ) : (
+                                seçenek.metin
+                              )}
+                            </>
+                          ))}
+                        </span>
                       </details>
                     )}
                   </div>
@@ -152,16 +210,25 @@ const kaynakSütunuVarMı = satırlar.some((satır) => satır.kaynaklar.length >
                       {kazanım.açıklama[dil] !== "" && (
                         <span class="kazanım-açıklama">{kazanım.açıklama[dil]}</span>
                       )}
-                      {kazanım.seçenekler.length > 0 && (
+                      {kazanım.seçilebilirler.length > 0 && (
                         <details class="kazanım-seçenekler">
                           <summary>
                             {r.ilerleme.seçenek.replace(
                               "{sayı}",
-                              String(kazanım.seçenekler.length),
+                              String(kazanım.seçilebilirler.length),
                             )}
                           </summary>
                           <span>
-                            {kazanım.seçenekler.map((seçenek) => seçenek[dil]).join(", ")}
+                            {kazanım.seçilebilirler.map((seçenek, sıra) => (
+                              <>
+                                {sıra > 0 && ", "}
+                                {seçenek.yol ? (
+                                  <a href={seçenek.yol}>{seçenek.metin}</a>
+                                ) : (
+                                  seçenek.metin
+                                )}
+                              </>
+                            ))}
                           </span>
                         </details>
                       )}

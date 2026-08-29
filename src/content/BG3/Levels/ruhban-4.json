@@ -17,40 +17,76 @@
       "tür": "büyü",
       "seçenekler": [
         {
-          "tr": "Silah Muhafazası",
-          "en": "Blade Ward"
+          "metin": {
+            "tr": "Silah Muhafazası",
+            "en": "Blade Ward"
+          },
+          "hedefBüyü": "silah-muhafazası",
+          "hedefHareket": null
         },
         {
-          "tr": "Patlayan Sinirler",
-          "en": "Bursting Sinew"
+          "metin": {
+            "tr": "Patlayan Sinirler",
+            "en": "Bursting Sinew"
+          },
+          "hedefBüyü": "patlayan-sinirler",
+          "hedefHareket": null
         },
         {
-          "tr": "Rehberlik",
-          "en": "Guidance"
+          "metin": {
+            "tr": "Rehberlik",
+            "en": "Guidance"
+          },
+          "hedefBüyü": "rehberlik",
+          "hedefHareket": null
         },
         {
-          "tr": "Işık",
-          "en": "Light"
+          "metin": {
+            "tr": "Işık",
+            "en": "Light"
+          },
+          "hedefBüyü": "ışık",
+          "hedefHareket": null
         },
         {
-          "tr": "Alev Yarat",
-          "en": "Produce Flame"
+          "metin": {
+            "tr": "Alev Yarat",
+            "en": "Produce Flame"
+          },
+          "hedefBüyü": "alev-yarat",
+          "hedefHareket": null
         },
         {
-          "tr": "Direnç",
-          "en": "Resistance"
+          "metin": {
+            "tr": "Direnç",
+            "en": "Resistance"
+          },
+          "hedefBüyü": "direnç",
+          "hedefHareket": null
         },
         {
-          "tr": "Kutsal Alev",
-          "en": "Sacred Flame"
+          "metin": {
+            "tr": "Kutsal Alev",
+            "en": "Sacred Flame"
+          },
+          "hedefBüyü": "kutsal-alev",
+          "hedefHareket": null
         },
         {
-          "tr": "Gözbağı",
-          "en": "Thaumaturgy"
+          "metin": {
+            "tr": "Gözbağı",
+            "en": "Thaumaturgy"
+          },
+          "hedefBüyü": "gözbağı",
+          "hedefHareket": null
         },
         {
-          "tr": "Ölülerin Çağrısı",
-          "en": "Toll the Dead"
+          "metin": {
+            "tr": "Ölülerin Çağrısı",
+            "en": "Toll the Dead"
+          },
+          "hedefBüyü": "ölülerin-çağrısı",
+          "hedefHareket": null
         }
       ]
     },

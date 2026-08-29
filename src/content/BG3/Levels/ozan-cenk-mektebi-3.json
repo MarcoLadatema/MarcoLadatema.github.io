@@ -89,12 +89,20 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Düello",
-          "en": "Duelling"
+          "metin": {
+            "tr": "Düello",
+            "en": "Duelling"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Çifte Silahlı Dövüş",
-          "en": "Two-Weapon Fighting"
+          "metin": {
+            "tr": "Çifte Silahlı Dövüş",
+            "en": "Two-Weapon Fighting"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }
