@@ -1,7 +1,6 @@
 import {
   birleşikLsxKayıtları,
   ingilizceAdresParçası,
-  kimliğeÇevir,
   tanıtıcı,
   öznitelik,
   çeviriDeposu,
@@ -39,7 +38,7 @@ const metin = (tanıtıcıAdı, kaynak, parametreler) =>
   tooltip.metin(tanıtıcıAdı, kaynak, parametreler);
 
 /* Okuma katmanı `büyüÜret.mjs` ile ortaktır; bkz. büyüVerisi.mjs */
-const { büyüAlanı, bayraklar, gösterimAdı, kullanımSüresi, kökler, sahiplerini } = büyüVerisi(
+const { büyüAlanı, kullanımSüresi, hareketKayıtları, sınıflandırmaRaporu } = büyüVerisi(
   çeviri,
   metin,
 );
@@ -91,64 +90,19 @@ function kaynak(hareketAdı) {
 // #region Üretim
 
 const sayaç = boşSayaç();
-const atlananlar = { adsız: [], büyü: 0, sahipsiz: [] };
 const kimlikler = new Map();
 
 /**
- * İlk geçiş: hangi kayıtların sınıf hareketi sayıldığını belirler.
+ * Hangi kaydın sınıf hareketi sayıldığı ve kimliğinin ne olduğu
+ * `büyüVerisi.mjs`'te belirlenir; ölçüt de kimlik kuralı da büyü üreticisiyle
+ * ortaktır (karar 63).
  *
- * **Sahibi çözülemeyen kayıt alınmaz.** Kapsam kararı sınıf kaynaklı
- * hareketlerdir; ejderdoğanın nefes silahı ırktan, Hücum'un iki hareketi
- * marifetten gelir ve bu koleksiyona ait değildir. Sahiplik üç yoldan
- * aranır (bkz. `büyüVerisi.mjs`) — ilerleme, ada bakan liste eşleşmesi ve
- * pasif zinciri. Üçüncüsü olmadan Savaş Ustası manevraları da düşüyordu.
+ * **Sahibi çözülemeyen kayıt alınmaz.** Kapsam sınıf kaynaklı hareketlerdir;
+ * ejderdoğanın nefes silahı ırktan, Hücum'un iki hareketi marifetten gelir.
+ * Sahiplik üç yoldan aranır — ilerleme, ada bakan liste eşleşmesi ve pasif
+ * zinciri. Üçüncüsü olmadan Savaş Ustası manevraları da düşüyordu.
  */
-const geçerliler = [];
-for (const [hareketAdı, varyantlar] of kökler) {
-  if (bayraklar(hareketAdı).includes("IsSpell")) {
-    atlananlar.büyü += 1;
-    continue;
-  }
-
-  const ad = gösterimAdı(hareketAdı);
-  if (!ad) {
-    atlananlar.adsız.push(hareketAdı);
-    continue;
-  }
-
-  const sahipler = sahiplerini(varyantlar);
-  if (sahipler.sınıflar.length === 0) {
-    atlananlar.sahipsiz.push(`${ad.tr} (${hareketAdı})`);
-    continue;
-  }
-
-  geçerliler.push({ hareketAdı, varyantlar, ad, sahipler });
-}
-
-/**
- * İkinci geçiş: kimlikleri atar.
- *
- * Ad çakışması burada da olur ve büyülerdeki gibi ancak bütün adlar
- * hesaplandıktan sonra görülebilir (karar 30). Ayırt edici olarak okul değil
- * **sahip sınıf** kullanılır — sınıf hareketinin okulu yoktur.
- */
-const adaGöre = new Map();
-for (const kayıt of geçerliler) {
-  const temelKimlik = kimliğeÇevir(kayıt.ad.tr);
-  if (!adaGöre.has(temelKimlik)) adaGöre.set(temelKimlik, []);
-  adaGöre.get(temelKimlik).push(kayıt);
-}
-
-const sınıfEklenenler = [];
-for (const [temelKimlik, kayıtlar] of adaGöre) {
-  for (const kayıt of kayıtlar) {
-    kayıt.kimlik =
-      kayıtlar.length === 1 ? temelKimlik : `${temelKimlik}-${kayıt.sahipler.sınıflar[0]}`;
-    if (kayıtlar.length > 1) sınıfEklenenler.push(`${kayıt.kimlik} (${kayıt.ad.en})`);
-  }
-}
-
-for (const { hareketAdı, varyantlar, ad, sahipler, kimlik } of geçerliler) {
+for (const { statAdı: hareketAdı, varyantlar, ad, sahipler, kimlik } of hareketKayıtları) {
   if (kimlikler.has(kimlik)) {
     throw new Error(
       `Kimlik çakışması: "${kimlik}" hem ${kimlikler.get(kimlik)} hem ${hareketAdı} için ` +
@@ -197,6 +151,8 @@ for (const { hareketAdı, varyantlar, ad, sahipler, kimlik } of geçerliler) {
 // #endregion
 
 // #region Rapor
+
+const { atlananlar, sınıfEklenenler } = sınıflandırmaRaporu;
 
 console.log(`Sınıf hareketleri: ${özet(sayaç)}`);
 console.log(`  ${kimlikler.size} kayıt`);

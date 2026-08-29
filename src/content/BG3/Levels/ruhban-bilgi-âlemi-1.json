@@ -41,20 +41,36 @@
       "tür": "yeterlilik",
       "seçenekler": [
         {
-          "tr": "Mistik Kültür",
-          "en": "Arcana"
+          "metin": {
+            "tr": "Mistik Kültür",
+            "en": "Arcana"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Tarih Bilgisi",
-          "en": "History"
+          "metin": {
+            "tr": "Tarih Bilgisi",
+            "en": "History"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Tabiat",
-          "en": "Nature"
+          "metin": {
+            "tr": "Tabiat",
+            "en": "Nature"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Din Kültürü",
-          "en": "Religion"
+          "metin": {
+            "tr": "Din Kültürü",
+            "en": "Religion"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

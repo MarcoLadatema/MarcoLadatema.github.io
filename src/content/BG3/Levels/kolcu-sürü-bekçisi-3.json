@@ -53,16 +53,28 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Arı Lejyonu",
-          "en": "Legion of Bees"
+          "metin": {
+            "tr": "Arı Lejyonu",
+            "en": "Legion of Bees"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Denizanası Sürüsü",
-          "en": "Cloud of Jellyfish"
+          "metin": {
+            "tr": "Denizanası Sürüsü",
+            "en": "Cloud of Jellyfish"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Güve Sürüsü",
-          "en": "Flurry of Moths"
+          "metin": {
+            "tr": "Güve Sürüsü",
+            "en": "Flurry of Moths"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

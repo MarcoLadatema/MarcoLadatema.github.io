@@ -666,14 +666,14 @@ Seviye kayıtlarındaki büyü seçenekleri (202 benzersiz ad) büyü kayıtlar�
 
 ### Alt fazlar
 
-| Alt faz | İş                                                                                          |
-| ------- | ------------------------------------------------------------------------------------------- |
-| **5a**  | ✅ **kapandı** — kapsam denetimi ve veri boşlukları                                         |
-| **5b**  | ✅ **kapandı** — terminoloji                                                                |
-| **5c**  | ✅ **kapandı** — büyü sayfaları ve süzgeç                                                   |
-| **5d**  | ✅ **kapandı** — sınıf hareketleri koleksiyonu                                              |
-| **5e**  | Bağlama (karar 57): `seçenekler` hedef alanı, üreticinin çözümü, `ilişkiDenetimi` kapsaması |
-| **5f**  | Sayfalara bakarak gözden geçirme — Faz 3'ün dersi gereği zorunlu adım                       |
+| Alt faz | İş                                                                    |
+| ------- | --------------------------------------------------------------------- |
+| **5a**  | ✅ **kapandı** — kapsam denetimi ve veri boşlukları                   |
+| **5b**  | ✅ **kapandı** — terminoloji                                          |
+| **5c**  | ✅ **kapandı** — büyü sayfaları ve süzgeç                             |
+| **5d**  | ✅ **kapandı** — sınıf hareketleri koleksiyonu                        |
+| **5e**  | ✅ **kapandı** — seçeneklerin kayıtlara bağlanması                    |
+| **5f**  | Sayfalara bakarak gözden geçirme — Faz 3'ün dersi gereği zorunlu adım |
 
 Sıra gerekçesi: veri tamamlanmadan bağlama yapılırsa Gürültülü Kılıç neredeyse her büyücü sayfasında bağsız kalır; terminoloji sayfalardan önce oturmazsa 432 sayfa yanlış terimle doğar.
 
@@ -733,6 +733,18 @@ Sıra gerekçesi: veri tamamlanmadan bağlama yapılırsa Gürültülü Kılıç
 **Sayfa yazarken çıkan hata:** bir hareket birden fazla sahibin altında görünüyor (182 kayıt, 209 görünüm) ve her görünüş aynı `id` çapasını basıyordu. Geçersiz HTML ve 5e'nin bağlayacağı çapayı belirsiz kılan bir kusur; çapa artık yalnızca ilk görünüşe veriliyor. Derleme bunu da yakalamıyordu.
 
 **Doğrulama:** yedi üretici ikinci çalıştırmada **1131 kaydın hiçbirine dokunmuyor**; üç denetim çıkış kodu 0; `npm run build` 824 sayfa; derlenmiş çıktıda 12 sınıf bölümü, 54 alt sınıf başlığı, 209 hareket kaydı ve 182 benzersiz çapa var.
+
+### 5e — kapandı (27 Ağustos 2026)
+
+**Seviye tablosundaki 10.882 büyü seçeneğinin tamamı bağlandı** — 10.826'sı büyü sayfasına, 56'sı sınıf hareketleri listesindeki çapasına. Bağsız kalan seçenek yok; Faz 5'in tamamlanma koşulu karşılandı.
+
+**Bağ üretim anında çözülüyor (karar 57).** `seçenekler` artık düz metin dizisi değil; her seçenek `metin` ile birlikte `hedefBüyü` ve `hedefHareket` alanlarını taşıyor. İkisi ayrı çünkü Astro'nun `reference()` yardımcısı tek koleksiyon hedefler; ikisi de `null` ise seçenek düz metindir — yetenek, marifet ve Büyüötesi seçenekleri böyledir. Çözülemeyen büyü seçeneği raporlanır ve **ada düşen yedek yol yoktur**; yedek yol eksik bir kaydı "bağlanmış" gösterip kapsam hatasını gizlerdi.
+
+**Kimlik ataması ortak katmana taşındı.** Bağ kurmak kayıt kimliğini bilmeyi gerektiriyor ve kimliği iki üretici ayrı ayrı hesaplıyordu; `sınıfÜret` de hesaplasaydı üç kopya olurdu. Artık `büyüVerisi.mjs` "hangi kayıt var, hangi koleksiyona ait ve kimliği ne" sorusunun tek otoritesi — üreticiler kimliği hesaplamaz, okur. Katmanın "büyüye özgü alan yorumlamam" kuralının bilinçli istisnasıdır: `seviye` ve `okul` yalnızca kaydın **var olup olmadığını** belirlediği için orada okunur.
+
+**Dördüncü okuyucu kopyası da kalktı.** `sınıfÜret` dokuz stats dosyasını ve büyü listelerini kendi başına okuyordu; o da ortak katmana bağlandı.
+
+**Doğrulama:** yedi üretici ikinci çalıştırmada 1131 kaydın hiçbirine dokunmuyor — kimlik ataması taşındıktan sonra büyü ve hareket çıktısı **bit düzeyinde aynı**. Üç denetim çıkış kodu 0; `npm run build` 824 sayfa. Derlenmiş çıktıda sihirbaz sayfası 689 büyü bağı, Dört Element Ekolü sayfası 56 hareket çapası basıyor ve **çapaların tamamı hedef sayfada mevcut**.
 
 **Devralınan iki madde alt fazlara yerleşti:**
 

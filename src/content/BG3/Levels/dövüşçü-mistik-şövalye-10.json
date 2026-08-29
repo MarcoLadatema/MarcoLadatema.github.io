@@ -29,68 +29,132 @@
       "tür": "büyü",
       "seçenekler": [
         {
-          "tr": "Asit Sıçraması",
-          "en": "Acid Splash"
+          "metin": {
+            "tr": "Asit Sıçraması",
+            "en": "Acid Splash"
+          },
+          "hedefBüyü": "asit-sıçraması",
+          "hedefHareket": null
         },
         {
-          "tr": "Gürültülü Kılıç",
-          "en": "Booming Blade"
+          "metin": {
+            "tr": "Gürültülü Kılıç",
+            "en": "Booming Blade"
+          },
+          "hedefBüyü": "gürültülü-kılıç",
+          "hedefHareket": null
         },
         {
-          "tr": "Patlayan Sinirler",
-          "en": "Bursting Sinew"
+          "metin": {
+            "tr": "Patlayan Sinirler",
+            "en": "Bursting Sinew"
+          },
+          "hedefBüyü": "patlayan-sinirler",
+          "hedefHareket": null
         },
         {
-          "tr": "Kemik Ürpert",
-          "en": "Bone Chill"
+          "metin": {
+            "tr": "Kemik Ürpert",
+            "en": "Bone Chill"
+          },
+          "hedefBüyü": "kemik-ürpert",
+          "hedefHareket": null
         },
         {
-          "tr": "Alev Oku",
-          "en": "Fire Bolt"
+          "metin": {
+            "tr": "Alev Oku",
+            "en": "Fire Bolt"
+          },
+          "hedefBüyü": "alev-oku",
+          "hedefHareket": null
         },
         {
-          "tr": "Asit Püskürt",
-          "en": "Poison Spray"
+          "metin": {
+            "tr": "Asit Püskürt",
+            "en": "Poison Spray"
+          },
+          "hedefBüyü": "asit-püskürt",
+          "hedefHareket": null
         },
         {
-          "tr": "Dondurma Işını",
-          "en": "Ray of Frost"
+          "metin": {
+            "tr": "Dondurma Işını",
+            "en": "Ray of Frost"
+          },
+          "hedefBüyü": "dondurma-ışını",
+          "hedefHareket": null
         },
         {
-          "tr": "Şokkavra",
-          "en": "Shocking Grasp"
+          "metin": {
+            "tr": "Şokkavra",
+            "en": "Shocking Grasp"
+          },
+          "hedefBüyü": "şokkavra",
+          "hedefHareket": null
         },
         {
-          "tr": "Silah Muhafazası",
-          "en": "Blade Ward"
+          "metin": {
+            "tr": "Silah Muhafazası",
+            "en": "Blade Ward"
+          },
+          "hedefBüyü": "silah-muhafazası",
+          "hedefHareket": null
         },
         {
-          "tr": "Arkadaşlık",
-          "en": "Friends"
+          "metin": {
+            "tr": "Arkadaşlık",
+            "en": "Friends"
+          },
+          "hedefBüyü": "arkadaşlık",
+          "hedefHareket": null
         },
         {
-          "tr": "Raks Eden Işıklar",
-          "en": "Dancing Lights"
+          "metin": {
+            "tr": "Raks Eden Işıklar",
+            "en": "Dancing Lights"
+          },
+          "hedefBüyü": "raks-eden-ışıklar",
+          "hedefHareket": null
         },
         {
-          "tr": "Işık",
-          "en": "Light"
+          "metin": {
+            "tr": "Işık",
+            "en": "Light"
+          },
+          "hedefBüyü": "ışık",
+          "hedefHareket": null
         },
         {
-          "tr": "Büyücü Eli",
-          "en": "Mage Hand"
+          "metin": {
+            "tr": "Büyücü Eli",
+            "en": "Mage Hand"
+          },
+          "hedefBüyü": "büyücü-eli",
+          "hedefHareket": null
         },
         {
-          "tr": "Küçük İllüzyon",
-          "en": "Minor Illusion"
+          "metin": {
+            "tr": "Küçük İllüzyon",
+            "en": "Minor Illusion"
+          },
+          "hedefBüyü": "küçük-illüzyon",
+          "hedefHareket": null
         },
         {
-          "tr": "Ölülerin Çağrısı",
-          "en": "Toll the Dead"
+          "metin": {
+            "tr": "Ölülerin Çağrısı",
+            "en": "Toll the Dead"
+          },
+          "hedefBüyü": "ölülerin-çağrısı",
+          "hedefHareket": null
         },
         {
-          "tr": "İsabetli Vuruş",
-          "en": "True Strike"
+          "metin": {
+            "tr": "İsabetli Vuruş",
+            "en": "True Strike"
+          },
+          "hedefBüyü": "isabetli-vuruş",
+          "hedefHareket": null
         }
       ]
     },
@@ -106,56 +170,108 @@
       "tür": "büyü",
       "seçenekler": [
         {
-          "tr": "Melf'in Asit Oku",
-          "en": "Melf's Acid Arrow"
+          "metin": {
+            "tr": "Melf'in Asit Oku",
+            "en": "Melf's Acid Arrow"
+          },
+          "hedefBüyü": "melfin-asit-oku",
+          "hedefHareket": null
         },
         {
-          "tr": "Mistik Kilit",
-          "en": "Arcane Lock"
+          "metin": {
+            "tr": "Mistik Kilit",
+            "en": "Arcane Lock"
+          },
+          "hedefBüyü": "mistik-kilit",
+          "hedefHareket": null
         },
         {
-          "tr": "Karanlık",
-          "en": "Darkness"
+          "metin": {
+            "tr": "Karanlık",
+            "en": "Darkness"
+          },
+          "hedefBüyü": "karanlık",
+          "hedefHareket": null
         },
         {
-          "tr": "Ani Rüzgâr",
-          "en": "Gust of Wind"
+          "metin": {
+            "tr": "Ani Rüzgâr",
+            "en": "Gust of Wind"
+          },
+          "hedefBüyü": "ani-rüzgâr",
+          "hedefHareket": null
         },
         {
-          "tr": "Kavurucu Işın",
-          "en": "Scorching Ray"
+          "metin": {
+            "tr": "Kavurucu Işın",
+            "en": "Scorching Ray"
+          },
+          "hedefBüyü": "kavurucu-ışın",
+          "hedefHareket": null
         },
         {
-          "tr": "Parçala",
-          "en": "Shatter"
+          "metin": {
+            "tr": "Parçala",
+            "en": "Shatter"
+          },
+          "hedefBüyü": "parçala",
+          "hedefHareket": null
         },
         {
-          "tr": "Yakan Eller",
-          "en": "Burning Hands"
+          "metin": {
+            "tr": "Yakan Eller",
+            "en": "Burning Hands"
+          },
+          "hedefBüyü": "yakan-eller",
+          "hedefHareket": null
         },
         {
-          "tr": "Kromatik Küre",
-          "en": "Chromatic Orb"
+          "metin": {
+            "tr": "Kromatik Küre",
+            "en": "Chromatic Orb"
+          },
+          "hedefBüyü": "kromatik-küre",
+          "hedefHareket": null
         },
         {
-          "tr": "Büyücü Zırhı",
-          "en": "Mage Armour"
+          "metin": {
+            "tr": "Büyücü Zırhı",
+            "en": "Mage Armour"
+          },
+          "hedefBüyü": "büyücü-zırhı",
+          "hedefHareket": null
         },
         {
-          "tr": "İyiden ve Kötüden Koruma",
-          "en": "Protection from Evil and Good"
+          "metin": {
+            "tr": "İyiden ve Kötüden Koruma",
+            "en": "Protection from Evil and Good"
+          },
+          "hedefBüyü": "iyiden-ve-kötüden-koruma",
+          "hedefHareket": null
         },
         {
-          "tr": "Kalkan",
-          "en": "Shield"
+          "metin": {
+            "tr": "Kalkan",
+            "en": "Shield"
+          },
+          "hedefBüyü": "kalkan",
+          "hedefHareket": null
         },
         {
-          "tr": "Gök Gürültüsü Patlaması",
-          "en": "Thunderwave"
+          "metin": {
+            "tr": "Gök Gürültüsü Patlaması",
+            "en": "Thunderwave"
+          },
+          "hedefBüyü": "gök-gürültüsü-patlaması",
+          "hedefHareket": null
         },
         {
-          "tr": "Cadı Çarpması",
-          "en": "Witch Bolt"
+          "metin": {
+            "tr": "Cadı Çarpması",
+            "en": "Witch Bolt"
+          },
+          "hedefBüyü": "cadı-çarpması",
+          "hedefHareket": null
         }
       ]
     }

@@ -17,24 +17,44 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Ayı Kalbi",
-          "en": "Bear Heart"
+          "metin": {
+            "tr": "Ayı Kalbi",
+            "en": "Bear Heart"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Kartal Kalbi",
-          "en": "Eagle Heart"
+          "metin": {
+            "tr": "Kartal Kalbi",
+            "en": "Eagle Heart"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Geyik Kalbi",
-          "en": "Elk Heart"
+          "metin": {
+            "tr": "Geyik Kalbi",
+            "en": "Elk Heart"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Kaplan Kalbi",
-          "en": "Tiger Heart"
+          "metin": {
+            "tr": "Kaplan Kalbi",
+            "en": "Tiger Heart"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Kurt Kalbi",
-          "en": "Wolf Heart"
+          "metin": {
+            "tr": "Kurt Kalbi",
+            "en": "Wolf Heart"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     },
@@ -50,44 +70,84 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Yaratık Tezahürü: Ayı",
-          "en": "Aspect of the Beast: Bear"
+          "metin": {
+            "tr": "Yaratık Tezahürü: Ayı",
+            "en": "Aspect of the Beast: Bear"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Yaratık Tezahürü: Şempanze",
-          "en": "Aspect of the Beast: Chimpanzee"
+          "metin": {
+            "tr": "Yaratık Tezahürü: Şempanze",
+            "en": "Aspect of the Beast: Chimpanzee"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Yaratık Tezahürü: Timsah",
-          "en": "Aspect of the Beast: Crocodile"
+          "metin": {
+            "tr": "Yaratık Tezahürü: Timsah",
+            "en": "Aspect of the Beast: Crocodile"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Yaratık Tezahürü: Kartal",
-          "en": "Aspect of the Beast: Eagle"
+          "metin": {
+            "tr": "Yaratık Tezahürü: Kartal",
+            "en": "Aspect of the Beast: Eagle"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Yaratık Tezahürü: Geyik",
-          "en": "Aspect of the Beast: Elk"
+          "metin": {
+            "tr": "Yaratık Tezahürü: Geyik",
+            "en": "Aspect of the Beast: Elk"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Yaratık Tezahürü: Bal Porsuğu",
-          "en": "Aspect of the Beast: Honey Badger"
+          "metin": {
+            "tr": "Yaratık Tezahürü: Bal Porsuğu",
+            "en": "Aspect of the Beast: Honey Badger"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Yaratık Tezahürü: Aygır",
-          "en": "Aspect of the Beast: Stallion"
+          "metin": {
+            "tr": "Yaratık Tezahürü: Aygır",
+            "en": "Aspect of the Beast: Stallion"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Yaratık Tezahürü: Kaplan",
-          "en": "Aspect of the Beast: Tiger"
+          "metin": {
+            "tr": "Yaratık Tezahürü: Kaplan",
+            "en": "Aspect of the Beast: Tiger"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Yaratık Tezahürü: Kurt",
-          "en": "Aspect of the Beast: Wolf"
+          "metin": {
+            "tr": "Yaratık Tezahürü: Kurt",
+            "en": "Aspect of the Beast: Wolf"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Yaratık Tezahürü: Kutup Porsuğu",
-          "en": "Aspect of the Beast: Wolverine"
+          "metin": {
+            "tr": "Yaratık Tezahürü: Kutup Porsuğu",
+            "en": "Aspect of the Beast: Wolverine"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

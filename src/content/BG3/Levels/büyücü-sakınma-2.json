@@ -41,96 +41,188 @@
       "tür": "büyü",
       "seçenekler": [
         {
-          "tr": "Yakan Eller",
-          "en": "Burning Hands"
+          "metin": {
+            "tr": "Yakan Eller",
+            "en": "Burning Hands"
+          },
+          "hedefBüyü": "yakan-eller",
+          "hedefHareket": null
         },
         {
-          "tr": "Kişi Cezbet",
-          "en": "Charm Person"
+          "metin": {
+            "tr": "Kişi Cezbet",
+            "en": "Charm Person"
+          },
+          "hedefBüyü": "kişi-cezbet",
+          "hedefHareket": null
         },
         {
-          "tr": "Kromatik Küre",
-          "en": "Chromatic Orb"
+          "metin": {
+            "tr": "Kromatik Küre",
+            "en": "Chromatic Orb"
+          },
+          "hedefBüyü": "kromatik-küre",
+          "hedefHareket": null
         },
         {
-          "tr": "Renk Serpintisi",
-          "en": "Colour Spray"
+          "metin": {
+            "tr": "Renk Serpintisi",
+            "en": "Colour Spray"
+          },
+          "hedefBüyü": "renk-serpintisi",
+          "hedefHareket": null
         },
         {
-          "tr": "Kılık Değiştir",
-          "en": "Disguise Self"
+          "metin": {
+            "tr": "Kılık Değiştir",
+            "en": "Disguise Self"
+          },
+          "hedefBüyü": "kılık-değiştir",
+          "hedefHareket": null
         },
         {
-          "tr": "Hızlı Geri Çekilme",
-          "en": "Expeditious Retreat"
+          "metin": {
+            "tr": "Hızlı Geri Çekilme",
+            "en": "Expeditious Retreat"
+          },
+          "hedefBüyü": "hızlı-geri-çekilme",
+          "hedefHareket": null
         },
         {
-          "tr": "Suni Yaşam",
-          "en": "False Life"
+          "metin": {
+            "tr": "Suni Yaşam",
+            "en": "False Life"
+          },
+          "hedefBüyü": "suni-yaşam",
+          "hedefHareket": null
         },
         {
-          "tr": "Tüy Düşüşü",
-          "en": "Feather Fall"
+          "metin": {
+            "tr": "Tüy Düşüşü",
+            "en": "Feather Fall"
+          },
+          "hedefBüyü": "tüy-düşüşü",
+          "hedefHareket": null
         },
         {
-          "tr": "Evcil Çağır",
-          "en": "Find Familiar"
+          "metin": {
+            "tr": "Evcil Çağır",
+            "en": "Find Familiar"
+          },
+          "hedefBüyü": "evcil-çağır",
+          "hedefHareket": null
         },
         {
-          "tr": "Sis Bulutu",
-          "en": "Fog Cloud"
+          "metin": {
+            "tr": "Sis Bulutu",
+            "en": "Fog Cloud"
+          },
+          "hedefBüyü": "sis-bulutu",
+          "hedefHareket": null
         },
         {
-          "tr": "Yağ",
-          "en": "Grease"
+          "metin": {
+            "tr": "Yağ",
+            "en": "Grease"
+          },
+          "hedefBüyü": "yağ",
+          "hedefHareket": null
         },
         {
-          "tr": "Buz Hançeri",
-          "en": "Ice Knife"
+          "metin": {
+            "tr": "Buz Hançeri",
+            "en": "Ice Knife"
+          },
+          "hedefBüyü": "buz-hançeri",
+          "hedefHareket": null
         },
         {
-          "tr": "Büyük Sıçrama",
-          "en": "Enhance Leap"
+          "metin": {
+            "tr": "Büyük Sıçrama",
+            "en": "Enhance Leap"
+          },
+          "hedefBüyü": "büyük-sıçrama",
+          "hedefHareket": null
         },
         {
-          "tr": "Uzun Bacak",
-          "en": "Longstrider"
+          "metin": {
+            "tr": "Uzun Bacak",
+            "en": "Longstrider"
+          },
+          "hedefBüyü": "uzun-bacak",
+          "hedefHareket": null
         },
         {
-          "tr": "Büyücü Zırhı",
-          "en": "Mage Armour"
+          "metin": {
+            "tr": "Büyücü Zırhı",
+            "en": "Mage Armour"
+          },
+          "hedefBüyü": "büyücü-zırhı",
+          "hedefHareket": null
         },
         {
-          "tr": "Büyü Okları",
-          "en": "Magic Missile"
+          "metin": {
+            "tr": "Büyü Okları",
+            "en": "Magic Missile"
+          },
+          "hedefBüyü": "büyü-okları",
+          "hedefHareket": null
         },
         {
-          "tr": "İyiden ve Kötüden Koruma",
-          "en": "Protection from Evil and Good"
+          "metin": {
+            "tr": "İyiden ve Kötüden Koruma",
+            "en": "Protection from Evil and Good"
+          },
+          "hedefBüyü": "iyiden-ve-kötüden-koruma",
+          "hedefHareket": null
         },
         {
-          "tr": "Hastalık Işını",
-          "en": "Ray of Sickness"
+          "metin": {
+            "tr": "Hastalık Işını",
+            "en": "Ray of Sickness"
+          },
+          "hedefBüyü": "hastalık-ışını",
+          "hedefHareket": null
         },
         {
-          "tr": "Kalkan",
-          "en": "Shield"
+          "metin": {
+            "tr": "Kalkan",
+            "en": "Shield"
+          },
+          "hedefBüyü": "kalkan",
+          "hedefHareket": null
         },
         {
-          "tr": "Uyku",
-          "en": "Sleep"
+          "metin": {
+            "tr": "Uyku",
+            "en": "Sleep"
+          },
+          "hedefBüyü": "uyku",
+          "hedefHareket": null
         },
         {
-          "tr": "Tasha'nın Çirkin Kahkahası",
-          "en": "Tasha's Hideous Laughter"
+          "metin": {
+            "tr": "Tasha'nın Çirkin Kahkahası",
+            "en": "Tasha's Hideous Laughter"
+          },
+          "hedefBüyü": "tashanın-çirkin-kahkahası",
+          "hedefHareket": null
         },
         {
-          "tr": "Gök Gürültüsü Patlaması",
-          "en": "Thunderwave"
+          "metin": {
+            "tr": "Gök Gürültüsü Patlaması",
+            "en": "Thunderwave"
+          },
+          "hedefBüyü": "gök-gürültüsü-patlaması",
+          "hedefHareket": null
         },
         {
-          "tr": "Cadı Çarpması",
-          "en": "Witch Bolt"
+          "metin": {
+            "tr": "Cadı Çarpması",
+            "en": "Witch Bolt"
+          },
+          "hedefBüyü": "cadı-çarpması",
+          "hedefHareket": null
         }
       ]
     }

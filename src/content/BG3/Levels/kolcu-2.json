@@ -17,44 +17,84 @@
       "tür": "büyü",
       "seçenekler": [
         {
-          "tr": "Hayvan Dostluğu",
-          "en": "Animal Friendship"
+          "metin": {
+            "tr": "Hayvan Dostluğu",
+            "en": "Animal Friendship"
+          },
+          "hedefBüyü": "hayvan-dostluğu",
+          "hedefHareket": null
         },
         {
-          "tr": "Yaraları İyileştir",
-          "en": "Cure Wounds"
+          "metin": {
+            "tr": "Yaraları İyileştir",
+            "en": "Cure Wounds"
+          },
+          "hedefBüyü": "yaraları-iyileştir",
+          "hedefHareket": null
         },
         {
-          "tr": "Tuzaklı Saldırı",
-          "en": "Ensnaring Strike"
+          "metin": {
+            "tr": "Tuzaklı Saldırı",
+            "en": "Ensnaring Strike"
+          },
+          "hedefBüyü": "tuzaklı-saldırı",
+          "hedefHareket": null
         },
         {
-          "tr": "Sis Bulutu",
-          "en": "Fog Cloud"
+          "metin": {
+            "tr": "Sis Bulutu",
+            "en": "Fog Cloud"
+          },
+          "hedefBüyü": "sis-bulutu",
+          "hedefHareket": null
         },
         {
-          "tr": "Şifalı Yemiş",
-          "en": "Goodberry"
+          "metin": {
+            "tr": "Şifalı Yemiş",
+            "en": "Goodberry"
+          },
+          "hedefBüyü": "şifalı-yemiş",
+          "hedefHareket": null
         },
         {
-          "tr": "Diken Sağanağı",
-          "en": "Hail of Thorns"
+          "metin": {
+            "tr": "Diken Sağanağı",
+            "en": "Hail of Thorns"
+          },
+          "hedefBüyü": "diken-sağanağı",
+          "hedefHareket": null
         },
         {
-          "tr": "Avcının Damgası",
-          "en": "Hunter's Mark"
+          "metin": {
+            "tr": "Avcının Damgası",
+            "en": "Hunter's Mark"
+          },
+          "hedefBüyü": "avcının-damgası",
+          "hedefHareket": null
         },
         {
-          "tr": "Büyük Sıçrama",
-          "en": "Enhance Leap"
+          "metin": {
+            "tr": "Büyük Sıçrama",
+            "en": "Enhance Leap"
+          },
+          "hedefBüyü": "büyük-sıçrama",
+          "hedefHareket": null
         },
         {
-          "tr": "Uzun Bacak",
-          "en": "Longstrider"
+          "metin": {
+            "tr": "Uzun Bacak",
+            "en": "Longstrider"
+          },
+          "hedefBüyü": "uzun-bacak",
+          "hedefHareket": null
         },
         {
-          "tr": "Hayvanlarla Konuş",
-          "en": "Speak with Animals"
+          "metin": {
+            "tr": "Hayvanlarla Konuş",
+            "en": "Speak with Animals"
+          },
+          "hedefBüyü": "hayvanlarla-konuş",
+          "hedefHareket": null
         }
       ]
     },
@@ -70,20 +110,36 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Okçuluk",
-          "en": "Archery"
+          "metin": {
+            "tr": "Okçuluk",
+            "en": "Archery"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Savunma",
-          "en": "Defence"
+          "metin": {
+            "tr": "Savunma",
+            "en": "Defence"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Düello",
-          "en": "Duelling"
+          "metin": {
+            "tr": "Düello",
+            "en": "Duelling"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Çifte Silahlı Dövüş",
-          "en": "Two-Weapon Fighting"
+          "metin": {
+            "tr": "Çifte Silahlı Dövüş",
+            "en": "Two-Weapon Fighting"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

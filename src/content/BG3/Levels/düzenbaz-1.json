@@ -17,48 +17,92 @@
       "tür": "yeterlilik",
       "seçenekler": [
         {
-          "tr": "Akrobasi",
-          "en": "Acrobatics"
+          "metin": {
+            "tr": "Akrobasi",
+            "en": "Acrobatics"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Atletizm",
-          "en": "Athletics"
+          "metin": {
+            "tr": "Atletizm",
+            "en": "Athletics"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Aldatma",
-          "en": "Deception"
+          "metin": {
+            "tr": "Aldatma",
+            "en": "Deception"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Sezgi",
-          "en": "Insight"
+          "metin": {
+            "tr": "Sezgi",
+            "en": "Insight"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Gözdağı",
-          "en": "Intimidation"
+          "metin": {
+            "tr": "Gözdağı",
+            "en": "Intimidation"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "İnceleme",
-          "en": "Investigation"
+          "metin": {
+            "tr": "İnceleme",
+            "en": "Investigation"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Tespit",
-          "en": "Perception"
+          "metin": {
+            "tr": "Tespit",
+            "en": "Perception"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Performans",
-          "en": "Performance"
+          "metin": {
+            "tr": "Performans",
+            "en": "Performance"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "İkna",
-          "en": "Persuasion"
+          "metin": {
+            "tr": "İkna",
+            "en": "Persuasion"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "El Becerisi",
-          "en": "Sleight of Hand"
+          "metin": {
+            "tr": "El Becerisi",
+            "en": "Sleight of Hand"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Gizlilik",
-          "en": "Stealth"
+          "metin": {
+            "tr": "Gizlilik",
+            "en": "Stealth"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     },
@@ -74,76 +118,148 @@
       "tür": "yeterlilik",
       "seçenekler": [
         {
-          "tr": "Akrobasi",
-          "en": "Acrobatics"
+          "metin": {
+            "tr": "Akrobasi",
+            "en": "Acrobatics"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Hayvan İdaresi",
-          "en": "Animal Handling"
+          "metin": {
+            "tr": "Hayvan İdaresi",
+            "en": "Animal Handling"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Mistik Kültür",
-          "en": "Arcana"
+          "metin": {
+            "tr": "Mistik Kültür",
+            "en": "Arcana"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Atletizm",
-          "en": "Athletics"
+          "metin": {
+            "tr": "Atletizm",
+            "en": "Athletics"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Aldatma",
-          "en": "Deception"
+          "metin": {
+            "tr": "Aldatma",
+            "en": "Deception"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Tarih Bilgisi",
-          "en": "History"
+          "metin": {
+            "tr": "Tarih Bilgisi",
+            "en": "History"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Sezgi",
-          "en": "Insight"
+          "metin": {
+            "tr": "Sezgi",
+            "en": "Insight"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Gözdağı",
-          "en": "Intimidation"
+          "metin": {
+            "tr": "Gözdağı",
+            "en": "Intimidation"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "İnceleme",
-          "en": "Investigation"
+          "metin": {
+            "tr": "İnceleme",
+            "en": "Investigation"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Sıhhiye",
-          "en": "Medicine"
+          "metin": {
+            "tr": "Sıhhiye",
+            "en": "Medicine"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Tabiat",
-          "en": "Nature"
+          "metin": {
+            "tr": "Tabiat",
+            "en": "Nature"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Tespit",
-          "en": "Perception"
+          "metin": {
+            "tr": "Tespit",
+            "en": "Perception"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Performans",
-          "en": "Performance"
+          "metin": {
+            "tr": "Performans",
+            "en": "Performance"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "İkna",
-          "en": "Persuasion"
+          "metin": {
+            "tr": "İkna",
+            "en": "Persuasion"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Din Kültürü",
-          "en": "Religion"
+          "metin": {
+            "tr": "Din Kültürü",
+            "en": "Religion"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "El Becerisi",
-          "en": "Sleight of Hand"
+          "metin": {
+            "tr": "El Becerisi",
+            "en": "Sleight of Hand"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Gizlilik",
-          "en": "Stealth"
+          "metin": {
+            "tr": "Gizlilik",
+            "en": "Stealth"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Yaban İrfanı",
-          "en": "Survival"
+          "metin": {
+            "tr": "Yaban İrfanı",
+            "en": "Survival"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

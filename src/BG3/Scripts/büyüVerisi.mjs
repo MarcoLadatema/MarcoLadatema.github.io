@@ -13,6 +13,20 @@ import { birleşikLsxKayıtları, kimliğeÇevir, statKayıtları, öznitelik } 
  * `büyüÜret.mjs`'in, kaynak `sınıfHareketiÜret.mjs`'in işidir.
  */
 
+const EN_YÜKSEK_BÜYÜ_SEVİYESİ = 6;
+
+/** Karşılıklar oyunun resmî çevirisinden doğrulanmıştır (karar 56). */
+const OKULLAR = {
+  Abjuration: "sakınma",
+  Conjuration: "çağırma",
+  Divination: "kehanet",
+  Enchantment: "efsun",
+  Evocation: "oluşturma",
+  Illusion: "illüzyon",
+  Necromancy: "ölüm-büyüsü",
+  Transmutation: "dönüştürme",
+};
+
 /** Büyü verisi tek dosyada değil, etki türüne göre dokuza bölünmüş. */
 const BÜYÜ_DOSYALARI = [
   "Spell_Target.txt",
@@ -117,6 +131,9 @@ export function büyüVerisi(çeviri, metin) {
     ad: öznitelik(gövde, "Name") ?? "",
     büyüler: (öznitelik(gövde, "Spells") ?? "").split(";").filter(Boolean),
   }));
+
+  /** Liste `UUID`'sinden içindeki stats adlarına. */
+  const büyüListesiHaritası = new Map(büyüListeleri.map((liste) => [liste.kimlik, liste.büyüler]));
 
   const adaylar = [...new Set(büyüListeleri.flatMap((liste) => liste.büyüler))].filter(büyüVarMı);
   const adayKümesi = new Set(adaylar);
@@ -351,7 +368,131 @@ export function büyüVerisi(çeviri, metin) {
     gösterimAdı,
     kullanımSüresi,
     kökler,
+    büyüListeleri: büyüListesiHaritası,
     sahiplerini,
     eşleşmeyenListeler,
+    ...sınıflandır(),
   };
+
+  // #region Sınıflandırma ve kimlik
+
+  /**
+   * Hangi kökün hangi koleksiyona ve hangi kimliğe gittiğini belirler.
+   *
+   * Bu, katmanın "büyüye özgü alan yorumlamam" kuralının bilinçli istisnasıdır.
+   * `seviye` ve `okul` yalnızca kaydın **var olup olmadığını** belirlediği için
+   * burada okunur; hasar, menzil ve kaynak hâlâ üreticilerin işidir.
+   *
+   * Sebebi `sınıfÜret.mjs`: seviye tablosundaki seçenekleri kayıtlara bağlamak
+   * için kimliği bilmesi gerekiyor (karar 57) ve kimlik kuralını üçüncü kez
+   * kopyalamak, üç kopyanın zamanla ayrışması demekti. Kimliğin tek otoritesi
+   * burasıdır; üreticiler onu hesaplamaz, okur.
+   */
+  function sınıflandır() {
+    const atlananlar = { adsız: [], okulsuz: [], seviyesiYüksek: [], sahipsiz: [] };
+    const bazbüyüSayılanlar = [];
+    const büyüAdayları = [];
+    const hareketAdayları = [];
+
+    for (const [statAdı, varyantlar] of kökler) {
+      const ad = gösterimAdı(statAdı);
+      if (!ad) {
+        atlananlar.adsız.push(statAdı);
+        continue;
+      }
+
+      if (!bayraklar(statAdı).includes("IsSpell")) {
+        /* Sahibi bir sınıfa çözülemeyen hareket bu koleksiyona ait değil (karar 63). */
+        const sahipler = sahiplerini(varyantlar);
+        if (sahipler.sınıflar.length === 0) {
+          atlananlar.sahipsiz.push(`${ad.tr} (${statAdı})`);
+          continue;
+        }
+        hareketAdayları.push({ statAdı, varyantlar, ad, sahipler });
+        continue;
+      }
+
+      const okul = OKULLAR[(büyüAlanı(statAdı, "SpellSchool") ?? "").trim()];
+      if (!okul) {
+        atlananlar.okulsuz.push(statAdı);
+        continue;
+      }
+
+      /*
+       * `Level` alanı olmayan büyü bazbüyüdür. Bazbüyülerin çoğu `Level "0"`
+       * yazar ama hepsi yazmaz: Gözbağı ve Gürültülü Kılıç alanı hiç taşımıyor
+       * ve seviyesizliği eleme ölçütü sayan eski kural ikisini de düşürüyordu.
+       */
+      const hamSeviye = büyüAlanı(statAdı, "Level");
+      if (hamSeviye === null) bazbüyüSayılanlar.push(statAdı);
+      const seviye = hamSeviye === null ? 0 : Number(hamSeviye);
+      if (seviye > EN_YÜKSEK_BÜYÜ_SEVİYESİ) {
+        atlananlar.seviyesiYüksek.push(`${statAdı} (${seviye})`);
+        continue;
+      }
+
+      büyüAdayları.push({ statAdı, varyantlar, ad, seviye, okul });
+    }
+
+    /**
+     * Kimlik ancak bütün adlar hesaplandıktan sonra verilebilir: çakışma tek
+     * bir kayda bakarak görülemez. Resmî çeviri iki kayda aynı adı verdiğinde
+     * kimliğe ayırt edici bir ek gelir (karar 30) — büyüde okul, harekette
+     * sahip sınıf. Ayrım sıraya değil içeriğe dayandığı için yeni bir kayıt
+     * eklendiğinde var olan kimlikler kaymaz.
+     */
+    function kimlikAta(adaylar, ekBelirle) {
+      const adaGöre = new Map();
+      for (const aday of adaylar) {
+        const temel = kimliğeÇevir(aday.ad.tr);
+        if (!adaGöre.has(temel)) adaGöre.set(temel, []);
+        adaGöre.get(temel).push(aday);
+      }
+
+      const ekAlanlar = [];
+      for (const [temel, küme] of adaGöre) {
+        for (const aday of küme) {
+          aday.kimlik = küme.length === 1 ? temel : `${temel}-${ekBelirle(aday)}`;
+          if (küme.length > 1) ekAlanlar.push(`${aday.kimlik} (${aday.ad.en})`);
+        }
+      }
+      return ekAlanlar;
+    }
+
+    const okulEklenenler = kimlikAta(büyüAdayları, (aday) => aday.okul);
+    const sınıfEklenenler = kimlikAta(hareketAdayları, (aday) => aday.sahipler.sınıflar[0]);
+
+    /**
+     * Herhangi bir varyant adından kayda ulaşan tablo.
+     *
+     * Büyü listeleri kökü değil varyantı taşıyabilir; seçenek bağlanırken
+     * elimizde olan ad odur.
+     */
+    const kayıtTablosu = new Map();
+    for (const aday of büyüAdayları) {
+      for (const varyant of aday.varyantlar) {
+        kayıtTablosu.set(varyant, { koleksiyon: "büyüler", kimlik: aday.kimlik });
+      }
+    }
+    for (const aday of hareketAdayları) {
+      for (const varyant of aday.varyantlar) {
+        kayıtTablosu.set(varyant, { koleksiyon: "sınıfHareketleri", kimlik: aday.kimlik });
+      }
+    }
+
+    return {
+      büyüKayıtları: büyüAdayları,
+      hareketKayıtları: hareketAdayları,
+      kimlikBul: (statAdı) => kayıtTablosu.get(statAdı) ?? null,
+      sınıflandırmaRaporu: {
+        atlananlar,
+        bazbüyüSayılanlar,
+        okulEklenenler,
+        sınıfEklenenler,
+        büyüDeğil: hareketAdayları.length + atlananlar.sahipsiz.length,
+      },
+    };
+  }
+
+  // #endregion
 }

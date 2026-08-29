@@ -17,56 +17,108 @@
       "tür": "büyü",
       "seçenekler": [
         {
-          "tr": "Melf'in Asit Oku",
-          "en": "Melf's Acid Arrow"
+          "metin": {
+            "tr": "Melf'in Asit Oku",
+            "en": "Melf's Acid Arrow"
+          },
+          "hedefBüyü": "melfin-asit-oku",
+          "hedefHareket": null
         },
         {
-          "tr": "Mistik Kilit",
-          "en": "Arcane Lock"
+          "metin": {
+            "tr": "Mistik Kilit",
+            "en": "Arcane Lock"
+          },
+          "hedefBüyü": "mistik-kilit",
+          "hedefHareket": null
         },
         {
-          "tr": "Karanlık",
-          "en": "Darkness"
+          "metin": {
+            "tr": "Karanlık",
+            "en": "Darkness"
+          },
+          "hedefBüyü": "karanlık",
+          "hedefHareket": null
         },
         {
-          "tr": "Ani Rüzgâr",
-          "en": "Gust of Wind"
+          "metin": {
+            "tr": "Ani Rüzgâr",
+            "en": "Gust of Wind"
+          },
+          "hedefBüyü": "ani-rüzgâr",
+          "hedefHareket": null
         },
         {
-          "tr": "Kavurucu Işın",
-          "en": "Scorching Ray"
+          "metin": {
+            "tr": "Kavurucu Işın",
+            "en": "Scorching Ray"
+          },
+          "hedefBüyü": "kavurucu-ışın",
+          "hedefHareket": null
         },
         {
-          "tr": "Parçala",
-          "en": "Shatter"
+          "metin": {
+            "tr": "Parçala",
+            "en": "Shatter"
+          },
+          "hedefBüyü": "parçala",
+          "hedefHareket": null
         },
         {
-          "tr": "Yakan Eller",
-          "en": "Burning Hands"
+          "metin": {
+            "tr": "Yakan Eller",
+            "en": "Burning Hands"
+          },
+          "hedefBüyü": "yakan-eller",
+          "hedefHareket": null
         },
         {
-          "tr": "Kromatik Küre",
-          "en": "Chromatic Orb"
+          "metin": {
+            "tr": "Kromatik Küre",
+            "en": "Chromatic Orb"
+          },
+          "hedefBüyü": "kromatik-küre",
+          "hedefHareket": null
         },
         {
-          "tr": "Büyücü Zırhı",
-          "en": "Mage Armour"
+          "metin": {
+            "tr": "Büyücü Zırhı",
+            "en": "Mage Armour"
+          },
+          "hedefBüyü": "büyücü-zırhı",
+          "hedefHareket": null
         },
         {
-          "tr": "İyiden ve Kötüden Koruma",
-          "en": "Protection from Evil and Good"
+          "metin": {
+            "tr": "İyiden ve Kötüden Koruma",
+            "en": "Protection from Evil and Good"
+          },
+          "hedefBüyü": "iyiden-ve-kötüden-koruma",
+          "hedefHareket": null
         },
         {
-          "tr": "Kalkan",
-          "en": "Shield"
+          "metin": {
+            "tr": "Kalkan",
+            "en": "Shield"
+          },
+          "hedefBüyü": "kalkan",
+          "hedefHareket": null
         },
         {
-          "tr": "Gök Gürültüsü Patlaması",
-          "en": "Thunderwave"
+          "metin": {
+            "tr": "Gök Gürültüsü Patlaması",
+            "en": "Thunderwave"
+          },
+          "hedefBüyü": "gök-gürültüsü-patlaması",
+          "hedefHareket": null
         },
         {
-          "tr": "Cadı Çarpması",
-          "en": "Witch Bolt"
+          "metin": {
+            "tr": "Cadı Çarpması",
+            "en": "Witch Bolt"
+          },
+          "hedefBüyü": "cadı-çarpması",
+          "hedefHareket": null
         }
       ]
     }

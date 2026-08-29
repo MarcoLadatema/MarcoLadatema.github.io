@@ -41,28 +41,52 @@
       "tür": "yeterlilik",
       "seçenekler": [
         {
-          "tr": "Atletizm",
-          "en": "Athletics"
+          "metin": {
+            "tr": "Atletizm",
+            "en": "Athletics"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Sezgi",
-          "en": "Insight"
+          "metin": {
+            "tr": "Sezgi",
+            "en": "Insight"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Gözdağı",
-          "en": "Intimidation"
+          "metin": {
+            "tr": "Gözdağı",
+            "en": "Intimidation"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Sıhhiye",
-          "en": "Medicine"
+          "metin": {
+            "tr": "Sıhhiye",
+            "en": "Medicine"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "İkna",
-          "en": "Persuasion"
+          "metin": {
+            "tr": "İkna",
+            "en": "Persuasion"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Din Kültürü",
-          "en": "Religion"
+          "metin": {
+            "tr": "Din Kültürü",
+            "en": "Religion"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

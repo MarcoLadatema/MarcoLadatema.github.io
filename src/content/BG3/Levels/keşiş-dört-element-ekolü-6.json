@@ -17,60 +17,116 @@
       "tür": "büyü",
       "seçenekler": [
         {
-          "tr": "Poyraz Kavrayışı",
-          "en": "Clench of the North Wind"
+          "metin": {
+            "tr": "Poyraz Kavrayışı",
+            "en": "Clench of the North Wind"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "poyraz-kavrayışı"
         },
         {
-          "tr": "Alev Fırtınasının Kalbi",
-          "en": "Embrace of the Inferno"
+          "metin": {
+            "tr": "Alev Fırtınasının Kalbi",
+            "en": "Embrace of the Inferno"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "alev-fırtınasının-kalbi"
         },
         {
-          "tr": "Zirve Gonku",
-          "en": "Gong of the Summit"
+          "metin": {
+            "tr": "Zirve Gonku",
+            "en": "Gong of the Summit"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "zirve-gonku"
         },
         {
-          "tr": "Şiir Bıçağı",
-          "en": "Blade of Rime"
+          "metin": {
+            "tr": "Şiir Bıçağı",
+            "en": "Blade of Rime"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "şiir-bıçağı"
         },
         {
-          "tr": "Dağ Soğuğu",
-          "en": "Chill of the Mountain"
+          "metin": {
+            "tr": "Dağ Soğuğu",
+            "en": "Chill of the Mountain"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "dağ-soğuğu"
         },
         {
-          "tr": "Ateş Yılanın Dişleri",
-          "en": "Fangs of the Fire Snake"
+          "metin": {
+            "tr": "Ateş Yılanın Dişleri",
+            "en": "Fangs of the Fire Snake"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "ateş-yılanın-dişleri"
         },
         {
-          "tr": "Dört Gök Gürültüsü Yumruğu",
-          "en": "Fist of Four Thunders"
+          "metin": {
+            "tr": "Dört Gök Gürültüsü Yumruğu",
+            "en": "Fist of Four Thunders"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "dört-gök-gürültüsü-yumruğu"
         },
         {
-          "tr": "Yılmaz Hava Yumruğu",
-          "en": "Fist of Unbroken Air"
+          "metin": {
+            "tr": "Yılmaz Hava Yumruğu",
+            "en": "Fist of Unbroken Air"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "yılmaz-hava-yumruğu"
         },
         {
-          "tr": "Gale Ruhlarının Akını",
-          "en": "Rush of the Gale Spirits"
+          "metin": {
+            "tr": "Gale Ruhlarının Akını",
+            "en": "Rush of the Gale Spirits"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "gale-ruhlarının-akını"
         },
         {
-          "tr": "Buzu Şekillendirme",
-          "en": "Shaping of the Ice"
+          "metin": {
+            "tr": "Buzu Şekillendirme",
+            "en": "Shaping of the Ice"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "buzu-şekillendirme"
         },
         {
-          "tr": "Elemental Denge Küresi",
-          "en": "Sphere of Elemental Balance"
+          "metin": {
+            "tr": "Elemental Denge Küresi",
+            "en": "Sphere of Elemental Balance"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "elemental-denge-küresi"
         },
         {
-          "tr": "Süpüren Kor Saldırısı",
-          "en": "Sweeping Cinder Strike"
+          "metin": {
+            "tr": "Süpüren Kor Saldırısı",
+            "en": "Sweeping Cinder Strike"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "süpüren-kor-saldırısı"
         },
         {
-          "tr": "Fırtınanın Dokunuşu",
-          "en": "Touch of the Storm"
+          "metin": {
+            "tr": "Fırtınanın Dokunuşu",
+            "en": "Touch of the Storm"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "fırtınanın-dokunuşu"
         },
         {
-          "tr": "Su Kırbacı",
-          "en": "Water Whip"
+          "metin": {
+            "tr": "Su Kırbacı",
+            "en": "Water Whip"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "su-kırbacı"
         }
       ]
     }

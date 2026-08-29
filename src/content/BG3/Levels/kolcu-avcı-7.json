@@ -17,16 +17,28 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Kalabalıktan Kaç",
-          "en": "Escape the Horde"
+          "metin": {
+            "tr": "Kalabalıktan Kaç",
+            "en": "Escape the Horde"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Çelik İrade",
-          "en": "Steel Will"
+          "metin": {
+            "tr": "Çelik İrade",
+            "en": "Steel Will"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Çoklu Saldırı Savunması",
-          "en": "Multiattack Defence"
+          "metin": {
+            "tr": "Çoklu Saldırı Savunması",
+            "en": "Multiattack Defence"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

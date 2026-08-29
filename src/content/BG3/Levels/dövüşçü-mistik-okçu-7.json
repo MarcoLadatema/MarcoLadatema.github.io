@@ -41,36 +41,68 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Mistik Atış: Kovuşturan Ok",
-          "en": "Arcane Shot: Banishing Arrow"
+          "metin": {
+            "tr": "Mistik Atış: Kovuşturan Ok",
+            "en": "Arcane Shot: Banishing Arrow"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "mistik-atış-kovuşturan-ok"
         },
         {
-          "tr": "Mistik Atış: Ayartan Ok",
-          "en": "Arcane Shot: Beguiling Arrow"
+          "metin": {
+            "tr": "Mistik Atış: Ayartan Ok",
+            "en": "Arcane Shot: Beguiling Arrow"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "mistik-atış-ayartan-ok"
         },
         {
-          "tr": "Mistik Atış: Patlayan Ok",
-          "en": "Arcane Shot: Bursting Arrow"
+          "metin": {
+            "tr": "Mistik Atış: Patlayan Ok",
+            "en": "Arcane Shot: Bursting Arrow"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "mistik-atış-patlayan-ok"
         },
         {
-          "tr": "Mistik Atış: Acizleştiren Ok",
-          "en": "Arcane Shot: Enfeebling Arrow"
+          "metin": {
+            "tr": "Mistik Atış: Acizleştiren Ok",
+            "en": "Arcane Shot: Enfeebling Arrow"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "mistik-atış-acizleştiren-ok"
         },
         {
-          "tr": "Mistik Atış: Kavrayan Ok",
-          "en": "Arcane Shot: Grasping Arrow"
+          "metin": {
+            "tr": "Mistik Atış: Kavrayan Ok",
+            "en": "Arcane Shot: Grasping Arrow"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "mistik-atış-kavrayan-ok"
         },
         {
-          "tr": "Mistik Atış: Güdümlü Ok",
-          "en": "Arcane Shot: Seeking Arrow"
+          "metin": {
+            "tr": "Mistik Atış: Güdümlü Ok",
+            "en": "Arcane Shot: Seeking Arrow"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "mistik-atış-güdümlü-ok"
         },
         {
-          "tr": "Mistik Atış: Gölge Ok",
-          "en": "Arcane Shot: Shadow Arrow"
+          "metin": {
+            "tr": "Mistik Atış: Gölge Ok",
+            "en": "Arcane Shot: Shadow Arrow"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "mistik-atış-gölge-ok"
         },
         {
-          "tr": "Mistik Atış: Delici Ok",
-          "en": "Arcane Shot: Piercing Arrow"
+          "metin": {
+            "tr": "Mistik Atış: Delici Ok",
+            "en": "Arcane Shot: Piercing Arrow"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": "mistik-atış-delici-ok"
         }
       ]
     }

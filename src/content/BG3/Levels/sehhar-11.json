@@ -17,24 +17,44 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "Ölüm Çemberi",
-          "en": "Circle of Death"
+          "metin": {
+            "tr": "Ölüm Çemberi",
+            "en": "Circle of Death"
+          },
+          "hedefBüyü": "ölüm-çemberi",
+          "hedefHareket": null
         },
         {
-          "tr": "Mistik Geçit",
-          "en": "Arcane Gate"
+          "metin": {
+            "tr": "Mistik Geçit",
+            "en": "Arcane Gate"
+          },
+          "hedefBüyü": "mistik-geçit",
+          "hedefHareket": null
         },
         {
-          "tr": "Göz Isırığı",
-          "en": "Eyebite"
+          "metin": {
+            "tr": "Göz Isırığı",
+            "en": "Eyebite"
+          },
+          "hedefBüyü": "göz-ısırığı",
+          "hedefHareket": null
         },
         {
-          "tr": "Etten Taşa Dönüşüm",
-          "en": "Flesh to Stone"
+          "metin": {
+            "tr": "Etten Taşa Dönüşüm",
+            "en": "Flesh to Stone"
+          },
+          "hedefBüyü": "etten-taşa-dönüşüm",
+          "hedefHareket": null
         },
         {
-          "tr": "Hortlak Yarat",
-          "en": "Create Undead"
+          "metin": {
+            "tr": "Hortlak Yarat",
+            "en": "Create Undead"
+          },
+          "hedefBüyü": "hortlak-yarat",
+          "hedefHareket": null
         }
       ]
     }

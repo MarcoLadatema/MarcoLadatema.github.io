@@ -41,28 +41,52 @@
       "tür": "yeterlilik",
       "seçenekler": [
         {
-          "tr": "Hayvan İdaresi",
-          "en": "Animal Handling"
+          "metin": {
+            "tr": "Hayvan İdaresi",
+            "en": "Animal Handling"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Atletizm",
-          "en": "Athletics"
+          "metin": {
+            "tr": "Atletizm",
+            "en": "Athletics"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Gözdağı",
-          "en": "Intimidation"
+          "metin": {
+            "tr": "Gözdağı",
+            "en": "Intimidation"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Tabiat",
-          "en": "Nature"
+          "metin": {
+            "tr": "Tabiat",
+            "en": "Nature"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Tespit",
-          "en": "Perception"
+          "metin": {
+            "tr": "Tespit",
+            "en": "Perception"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Yaban İrfanı",
-          "en": "Survival"
+          "metin": {
+            "tr": "Yaban İrfanı",
+            "en": "Survival"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }

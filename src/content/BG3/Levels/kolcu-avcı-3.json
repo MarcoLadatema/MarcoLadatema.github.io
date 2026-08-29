@@ -17,16 +17,28 @@
       "tür": "özellik",
       "seçenekler": [
         {
-          "tr": "İzbandut Katili",
-          "en": "Colossus Slayer"
+          "metin": {
+            "tr": "İzbandut Katili",
+            "en": "Colossus Slayer"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Dev Katili",
-          "en": "Giant Killer"
+          "metin": {
+            "tr": "Dev Katili",
+            "en": "Giant Killer"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         },
         {
-          "tr": "Akın Kıran",
-          "en": "Horde Breaker"
+          "metin": {
+            "tr": "Akın Kıran",
+            "en": "Horde Breaker"
+          },
+          "hedefBüyü": null,
+          "hedefHareket": null
         }
       ]
     }
