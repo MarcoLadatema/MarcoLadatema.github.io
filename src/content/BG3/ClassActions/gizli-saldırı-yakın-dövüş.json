@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Gizli Saldırı (Yakın Dövüş)",
+    "en": "Sneak Attack (Melee)"
+  },
+  "adresParçası": {
+    "tr": "gizli-saldırı-yakın-dövüş",
+    "en": "sneak-attack-melee"
+  },
+  "özet": {
+    "tr": "Avantaja sahip olduğun düşmana ekstra hasar verir.",
+    "en": "Deal extra damage to a foe you have Advantage against."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/gizli-saldırı-yakın-dövüş.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "düzenbaz"
+  ],
+  "altSınıflar": []
+}

@@ -187,6 +187,14 @@
     "evet": "Yes",
     "hayır": "No"
   },
+  "sınıfHareketleri": {
+    "başlık": "Class Actions",
+    "giriş": "The {sayı} actions classes and subclasses use in combat. They are not spells; instead of spell slots they spend their own resources — Ki points, Wild Shape charges, Channel Oath.",
+    "kaynakYok": "Costs no resource",
+    "bedeli": "Cost",
+    "sınıfDüzeyi": "Open to the whole class",
+    "kapsamNotu": "The list only shows actions that come from a class. Dragonborn breath comes from a race and Charger from a feat; neither belongs here."
+  },
   "yetenekler": {
     "akrobasi": "Acrobatics",
     "hayvan-idaresi": "Animal Handling",

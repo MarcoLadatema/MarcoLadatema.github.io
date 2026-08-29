@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Üçüncü Göz: Karanlık Görüş",
+    "en": "Third Eye: Darkvision"
+  },
+  "adresParçası": {
+    "tr": "üçüncü-göz-karanlık-görüş",
+    "en": "third-eye-darkvision"
+  },
+  "özet": {
+    "tr": "24 m menzile kadar karanlıkta görme kabiliyeti kazanırsın.",
+    "en": "You gain the ability to see in the dark out to a range of 24 m."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/üçüncü-göz-karanlık-görüş.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "büyücü"
+  ],
+  "altSınıflar": [
+    "büyücü-kehanet"
+  ]
+}

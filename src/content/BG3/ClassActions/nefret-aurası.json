@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Nefret Aurası",
+    "en": "Aura of Hate"
+  },
+  "adresParçası": {
+    "tr": "nefret-aurası",
+    "en": "aura-of-hate"
+  },
+  "özet": {
+    "tr": "Sen ve yakınındaki tüm zebaniler ya da hortlaklar yakın dövüş silahlarıyla ekstra Karizma Etkeni (en az 1) Yakın Dövüş Silahı hasarı hasar verirsiniz.",
+    "en": "You and any nearby fiends and undead gain an additional Charisma Modifier (minimum 1) Melee Weapon damage to damage dealt with melee weapons."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/nefret-aurası.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": null,
+  "kaynak": null,
+  "sınıflar": [
+    "paladin"
+  ],
+  "altSınıflar": [
+    "paladin-yeminbozan"
+  ]
+}

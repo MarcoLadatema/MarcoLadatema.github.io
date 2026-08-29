@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Gölge Sanatı: Karanlık",
+    "en": "Shadow Arts: Darkness"
+  },
+  "adresParçası": {
+    "tr": "gölge-sanatı-karanlık",
+    "en": "shadow-arts-darkness"
+  },
+  "özet": {
+    "tr": "İçindeki yaratıkları Tam Perdeleyen ve Kör Eden karanlık bir örtü yaratırsın. Yaratıkların örtünün içine ya da içinden dışına menzilli saldırı yapamaz.",
+    "en": "Create a dark shroud that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of it."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/gölge-sanatı-karanlık.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-gölge-ekolü"
+  ]
+}

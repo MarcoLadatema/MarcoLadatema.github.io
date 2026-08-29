@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Kopya Çağır",
+    "en": "Invoke Duplicity"
+  },
+  "adresParçası": {
+    "tr": "kopya-çağır",
+    "en": "invoke-duplicity"
+  },
+  "özet": {
+    "tr": "Düşmanlarının dikkatini bir illüzyonla dağıtırsın. İllüzyonun 3 m yakınındayken sen ve müttefiklerinin Saldırı Zarları Avantajlı olur.",
+    "en": "Distract your enemies with an illusion. Within 3 m of the illusion, Attack Rolls have Advantage for you and your allies."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/kopya-çağır.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "İlahi Aktarım",
+    "en": "Channel Divinity"
+  },
+  "sınıflar": [
+    "ruhban"
+  ],
+  "altSınıflar": [
+    "ruhban-hilekârlık-âlemi"
+  ]
+}

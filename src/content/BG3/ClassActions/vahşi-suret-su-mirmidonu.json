@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Vahşi Suret: Su Mirmidonu",
+    "en": "Wild Shape: Water Myrmidon"
+  },
+  "adresParçası": {
+    "tr": "vahşi-suret-su-mirmidonu",
+    "en": "wild-shape-water-myrmidon"
+  },
+  "özet": {
+    "tr": "Bir su mirmidonunun şeklini alırsın.",
+    "en": "Take the shape of a water myrmidon."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/vahşi-suret-su-mirmidonu.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Vahşi Suret Kullanımı",
+    "en": "Wild Shape Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-ay-kümesi"
+  ]
+}

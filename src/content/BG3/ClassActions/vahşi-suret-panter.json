@@ -1,0 +1,30 @@
+{
+  "ad": {
+    "tr": "Vahşi Suret: Panter",
+    "en": "Wild Shape: Panther"
+  },
+  "adresParçası": {
+    "tr": "vahşi-suret-panter",
+    "en": "wild-shape-panther"
+  },
+  "özet": {
+    "tr": "Düşmanlarının çevresinde görünmez bir şekilde Sinsice Dolaşabilen bir panter şeklini alırsın.",
+    "en": "Take the shape of a panther that can Prowl around invisibly."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/vahşi-suret-panter.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Vahşi Suret Kullanımı",
+    "en": "Wild Shape Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-ay-kümesi",
+    "druid-spor-kümesi",
+    "druid-toprak-kümesi",
+    "druid-yıldız-kümesi"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "ad": {
+    "tr": "Vahşi Suret: Kedi",
+    "en": "Wild Shape: Cat"
+  },
+  "adresParçası": {
+    "tr": "vahşi-suret-kedi",
+    "en": "wild-shape-cat"
+  },
+  "özet": {
+    "tr": "Düşmanların dikkatini dağıtmak için Miyavlayan ve dikkat çekmeyen bir kedinin şeklini alırsın. 2 can puanı sahibidir.",
+    "en": "Take the shape of a cat that can avoid attention and Meow to distract enemies. It has 2 hit points."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/vahşi-suret-kedi.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Vahşi Suret Kullanımı",
+    "en": "Wild Shape Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-ay-kümesi",
+    "druid-spor-kümesi",
+    "druid-toprak-kümesi",
+    "druid-yıldız-kümesi"
+  ]
+}

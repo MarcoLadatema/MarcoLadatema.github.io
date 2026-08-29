@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Gidişatı Değiştir",
+    "en": "Turn the Tide"
+  },
+  "adresParçası": {
+    "tr": "gidişatı-değiştir",
+    "en": "turn-the-tide"
+  },
+  "özet": {
+    "tr": "Bağırıp yakındaki tüm düşman olmayan yaratıkları iyileştirirsin.",
+    "en": "Shout out and heal all nearby non-enemy creatures."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/gidişatı-değiştir.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Düstur Aktarımı Kullanımı",
+    "en": "Channel Oath Charge"
+  },
+  "sınıflar": [
+    "paladin"
+  ],
+  "altSınıflar": [
+    "paladin-hükümran-düsturu"
+  ]
+}

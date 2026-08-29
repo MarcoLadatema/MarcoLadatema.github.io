@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Ahlaki Berraklık",
+    "en": "Righteous Clarity"
+  },
+  "adresParçası": {
+    "tr": "ahlaki-berraklık",
+    "en": "righteous-clarity"
+  },
+  "özet": {
+    "tr": "Kendini ya da bir müttefikini hedef alıp hedefin Yeterlilik Bonusunu Saldırı Zarlarına eklemesini sağlarsın.",
+    "en": "Target yourself or an ally to additionally grant the target's Proficiency Bonus to their Attack Rolls."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/ahlaki-berraklık.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Düstur Aktarımı Kullanımı",
+    "en": "Channel Oath Charge"
+  },
+  "sınıflar": [
+    "paladin"
+  ],
+  "altSınıflar": [
+    "paladin-hükümran-düsturu"
+  ]
+}

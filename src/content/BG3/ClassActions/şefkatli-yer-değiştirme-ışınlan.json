@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Şefkatli Yer Değiştirme: Işınlan",
+    "en": "Benign Transposition: Teleport"
+  },
+  "adresParçası": {
+    "tr": "şefkatli-yer-değiştirme-ışınlan",
+    "en": "benign-transposition-teleport"
+  },
+  "özet": {
+    "tr": "Yakınındaki boş bir yere ışınlan ya da bir müttefikinle yer değiştir.",
+    "en": "Teleport to a nearby, unoccupied space, or swap places with an ally."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/şefkatli-yer-değiştirme-ışınlan.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "büyücü"
+  ],
+  "altSınıflar": [
+    "büyücü-çağırma"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Vahşi Suret: Ayı",
+    "en": "Wild Shape: Bear"
+  },
+  "adresParçası": {
+    "tr": "vahşi-suret-ayı",
+    "en": "wild-shape-bear"
+  },
+  "özet": {
+    "tr": "Düşmanlarını Kışkırtabilen bir kutup ayısının şeklini alırsın. Kutup ayısı 30 can puanı başlangıç sağlık puanına sahiptir, bu miktar her iki druid seviyesi başına artar.",
+    "en": "Assume the shape of a polar bear that can Goad enemies into attacking it. The polar bear has a starting health of 30 hit points that increases every two druid levels."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/vahşi-suret-ayı.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Vahşi Suret Kullanımı",
+    "en": "Wild Shape Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-ay-kümesi"
+  ]
+}

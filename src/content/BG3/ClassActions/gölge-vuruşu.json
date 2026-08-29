@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Gölge Vuruşu",
+    "en": "Shadow Strike"
+  },
+  "adresParçası": {
+    "tr": "gölge-vuruşu",
+    "en": "shadow-strike"
+  },
+  "özet": {
+    "tr": "Gizli bir konumdan bir düşmana ışınlanırsın ve ona ürpertici, gölgelerin psişik gaddarlığıyla dolu bir darbe indirirsin.",
+    "en": "Teleport to a foe from a hidden position, striking them with the creeping, psychic ferocity of the shadows themselves."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/gölge-vuruşu.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-gölge-ekolü"
+  ]
+}

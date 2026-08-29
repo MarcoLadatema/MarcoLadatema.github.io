@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Hayvanları ve Bitkileri Cezbet",
+    "en": "Charm Animals and Plants"
+  },
+  "adresParçası": {
+    "tr": "hayvanları-ve-bitkileri-cezbet",
+    "en": "charm-animals-and-plants"
+  },
+  "özet": {
+    "tr": "Fey büyüsünü yönlendirip yakınlardaki hayvanları ve bitkileri Cezbedersin.",
+    "en": "Channel fey magic to Charm nearby beasts and plants."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/hayvanları-ve-bitkileri-cezbet.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "İlahi Aktarım",
+    "en": "Channel Divinity"
+  },
+  "sınıflar": [
+    "ruhban"
+  ],
+  "altSınıflar": [
+    "ruhban-doğa-âlemi"
+  ]
+}

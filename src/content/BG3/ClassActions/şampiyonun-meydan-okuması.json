@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Şampiyonun Meydan Okuması",
+    "en": "Champion Challenge"
+  },
+  "adresParçası": {
+    "tr": "şampiyonun-meydan-okuması",
+    "en": "champion-challenge"
+  },
+  "özet": {
+    "tr": "Etrafındaki düşmanlara meydan okursun, onları sadece sana saldırmaya zorlarsın. Başka hedeflere yapabilecekleri saldırılar Dezavantajlı olur.",
+    "en": "Challenge the enemies around you, compelling them to attack only you. Any attacks they might make against other targets have Disadvantage."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/şampiyonun-meydan-okuması.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Düstur Aktarımı Kullanımı",
+    "en": "Channel Oath Charge"
+  },
+  "sınıflar": [
+    "paladin"
+  ],
+  "altSınıflar": [
+    "paladin-hükümran-düsturu"
+  ]
+}

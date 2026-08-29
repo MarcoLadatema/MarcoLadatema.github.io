@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Ki Yankısı: Patlama",
+    "en": "Ki Resonation: Blast"
+  },
+  "adresParçası": {
+    "tr": "ki-yankısı-patlama",
+    "en": "ki-resonation-blast"
+  },
+  "özet": {
+    "tr": "Ki'si seninkiyle Yankılanan bir yaratığın ki enerjisini patlatırsın, yaratığa ve 5 m yakınındaki herkese vurursun.",
+    "en": "Detonate the ki of a creature Resonating with you, hitting the creature and anyone within 5 m of it."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/ki-yankısı-patlama.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": null,
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-açık-el-ekolü"
+  ]
+}

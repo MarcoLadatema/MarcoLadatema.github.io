@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "İnançsızları Defet",
+    "en": "Turn the Faithless"
+  },
+  "adresParçası": {
+    "tr": "inançsızları-defet",
+    "en": "turn-the-faithless"
+  },
+  "özet": {
+    "tr": "Yakındaki feyleri ve zebanileri Defedersin. Kaçmaya zorlanırlar ve sana yaklaşamazlar.",
+    "en": "Turn nearby fey and fiends. They are forced to flee and cannot come close to you."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/inançsızları-defet.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Düstur Aktarımı Kullanımı",
+    "en": "Channel Oath Charge"
+  },
+  "sınıflar": [
+    "paladin"
+  ],
+  "altSınıflar": [
+    "paladin-kadimler-düsturu"
+  ]
+}

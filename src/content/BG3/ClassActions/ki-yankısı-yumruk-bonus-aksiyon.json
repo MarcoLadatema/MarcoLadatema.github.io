@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Ki Yankısı: Yumruk (Bonus Aksiyon)",
+    "en": "Ki Resonation: Punch (Bonus Action)"
+  },
+  "adresParçası": {
+    "tr": "ki-yankısı-yumruk-bonus-aksiyon",
+    "en": "ki-resonation-punch-bonus-action"
+  },
+  "özet": {
+    "tr": "Bir yaratığa çıplak yumruğunla vurarak yaratığın vücudundaki ki enerjisinin senin ki enerjinle Yankılanmasını sağlarsın.",
+    "en": "Hit a creature with your bare fists, making the ki in its body Resonate with yours."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/ki-yankısı-yumruk-bonus-aksiyon.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-açık-el-ekolü"
+  ]
+}

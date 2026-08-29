@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Yılmaz Hava Yumruğu",
+    "en": "Fist of Unbroken Air"
+  },
+  "adresParçası": {
+    "tr": "yılmaz-hava-yumruğu",
+    "en": "fist-of-unbroken-air"
+  },
+  "özet": {
+    "tr": "Hedefi 6 m geri itersin ve Düşürürsün.",
+    "en": "Push the target back 6 m and knock it Prone."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/yılmaz-hava-yumruğu.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

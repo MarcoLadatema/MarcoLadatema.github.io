@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "İğneli Sözler",
+    "en": "Cutting Words"
+  },
+  "adresParçası": {
+    "tr": "iğneli-sözler",
+    "en": "cutting-words"
+  },
+  "özet": {
+    "tr": "Hedef Saldırı Zarlarına, Kabiliyet Denemelerine ya da verdiği hasarlara [1] ceza alır.",
+    "en": "The target receives a [1] penalty to Attack Roll, Ability Check or damage dealt."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/iğneli-sözler.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": null,
+  "kaynak": null,
+  "sınıflar": [
+    "ozan"
+  ],
+  "altSınıflar": []
+}

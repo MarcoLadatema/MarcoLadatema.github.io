@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Keskinsolo",
+    "en": "Bladesong"
+  },
+  "adresParçası": {
+    "tr": "keskinsolo",
+    "en": "bladesong"
+  },
+  "özet": {
+    "tr": "Keskinsolonu başlatırsın. Zırh Sınıfına +2 (5. seviyeden 3, 9. seviyeden 4) bonus kazanırsın ve hareket hızın 3 m artar. Aynı zamanda Akrobasi yeteneklerine Avantaj kazanırken Dayanıklılık Kurtarma Atışlarına +2 (5. seviyeden 3, 9. seviyeden 4) bonus alırsın.",
+    "en": "Invoke the Bladesong. You gain a +2 (3 from level 5, 4 from level 9) bonus to Armour Class and your movement speed increases by 3 m. You also gain Advantage in Acrobatics and a +2 (3 from level 5, 4 from level 9) bonus to Constitution Saving Throws."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/keskinsolo.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": null,
+  "kaynak": {
+    "tr": "Keskinsolo Gücü",
+    "en": "Bladesong Power"
+  },
+  "sınıflar": [
+    "büyücü"
+  ],
+  "altSınıflar": [
+    "büyücü-çelik-şakıtan"
+  ]
+}

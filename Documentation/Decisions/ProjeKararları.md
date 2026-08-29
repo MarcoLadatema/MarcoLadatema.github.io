@@ -1056,6 +1056,42 @@ Aynı geçişte iki terim düzeltildi: `kurtarmaZarı` alanı **`kurtarmaAtış�
 
 ---
 
+## 63. Sınıf hareketleri: ad, kapsam ve sahiplik
+
+Karar 58 bu kayıtları büyü koleksiyonunun dışına almıştı; bu karar nereye gittiklerini söyler.
+
+### Ad oyunun sözlüğünden
+
+Oyun bunlara **"Class Actions" → Sınıf Hareketleri** der; "Class Features" ise **Sınıf Özellikleri**'dir ve pasifleri karşılar. 182 kaydın hepsi aksiyon harcayan aktif hareketlerdir, dolayısıyla ilki doğrudur.
+
+`yetenek` kullanılamazdı — karar 36'dan beri Skill'i karşılıyor. `hareketler` de kullanılamazdı: `hareket` büyü bileşeni enum değerimizdir (`sözel` / `hareket`) ve aynı kod tabanında iki anlama gelirdi.
+
+### Kapsam: sınıf kaynaklılar
+
+Sahibi bir sınıfa ya da alt sınıfa çözülemeyen kayıt alınmaz. Dışarıda kalan 9 kaydın sekizi gerçekten sınıf kaynaklı değil: beş ejderdoğan nefesi **ırktan**, iki Hücum hareketi **marifetten**, Astral Kültür yine ırktan gelir. Dokuzuncusu — Kutsal Eller: Güçlü Şifa — yalnızca Minthara'nın NPC listesinde geçiyor ve oyuncuya bağlanamıyor; bilinen bir boşluktur ve üretici her çalıştırmada adıyla raporlar.
+
+### Sahiplik üç yoldan aranır
+
+İlk iki yol büyü üreticisinden gelir: ilerlemenin listeyi çağırması, ve liste adının sınıf adını içermesi. **Üçüncüsü pasif zinciridir ve bu fazda eklendi:** ilerleme bir pasif seçtirir ya da ekler, pasif de hareketi `UnlockSpell(...)` ile açar.
+
+Üçüncü yol olmadan 15 hareket sahipsiz kalıyordu ve aralarında **Savaş Ustası manevralarının tamamı** vardı — Dövüşçü'nün en önemli seçimi. Gizli Saldırı, Pervasız Saldırı ve Akın Kıran da aynı yoldan geldi.
+
+Sahiplik **alt sınıf çözünürlüğünde** tutulur. Veri o ayrımı taşıyor (Dört Element Ekolü 18, Spor Kümesi 12, Yıldız Kümesi 12) ve Keşiş başlığı altında eritilirse hangisinin hangi ekole ait olduğu kaybolur. Bu, büyülerin tersidir: büyü sınıf düzeyinde listelenir çünkü sınıf sayfası zaten alt sınıflarını gösterir.
+
+### Detay sayfası yok
+
+Tanrılarla aynı gerekçe (karar 55): kayıt ad, açıklama, kaynak ve kullanım süresinden ibarettir. 364 ince sayfa üretmek yerine hepsi sahibine göre gruplanmış tek sayfada durur ve her kaydın **ilk görünüşü** bir çapa taşır — 182 kayıt 209 kez görünür, çünkü bir hareket birden fazla sahibin altında olabilir.
+
+`artıEksi` de taşımazlar. 182 kayda yorum yazmak Faz 8'in yükünü ikiye katlar ve söylenecek şey sınıf sayfasında zaten söylenmiş olur.
+
+### Okuma katmanı ayrıldı
+
+İki üretici aynı kaynağı okur: dokuz stats dosyası, büyü listeleri, varyant birleştirmesi, sahiplik eşlemesi. Faz 2'de tooltip mantığı iki üreticide kopyalanmıştı ve **her kopyada ayrı bir hata** doğmuştu; o ders `büyüVerisi.mjs`'in varlık sebebidir.
+
+Ayırma bir yan kazanç getirdi: pasif yolu artık büyülere de uygulanıyor ve **16 büyü kaydının sınıf listesi düzeldi.** Sehhar'ın `PactOfTheTome` ile aldığı bazbüyüler, Kolcu'nun Gözde Düşman seçenekleri (Kutsal Alev, İsabetli Vuruş) ve Ejder Kökenli'nin ata rengine göre verdiği bedava büyüler (Agathys Zırhı, Tasha'nın Çirkin Kahkahası, Yağ) önceden hiçbir sınıfa bağlı görünmüyordu.
+
+---
+
 ## Açık kalan kararlar
 
 Aşağıdakiler henüz karara bağlanmadı ve ilgili faz başlamadan önce çözülmesi gerekir:

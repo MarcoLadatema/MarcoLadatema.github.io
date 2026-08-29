@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Büyü Hanesi Yarat",
+    "en": "Create Spell Slot"
+  },
+  "adresParçası": {
+    "tr": "büyü-hanesi-yarat",
+    "en": "create-spell-slot"
+  },
+  "özet": {
+    "tr": "büyü hanesi açmak için Sihir Puanı harcarsın.",
+    "en": "Spend Sorcery Points to unlock a spell slot."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/büyü-hanesi-yarat.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Sihir Puanı",
+    "en": "Sorcery Point(s)"
+  },
+  "sınıflar": [
+    "sihirbaz"
+  ],
+  "altSınıflar": []
+}

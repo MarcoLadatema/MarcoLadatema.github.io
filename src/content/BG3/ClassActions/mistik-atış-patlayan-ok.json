@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Mistik Atış: Patlayan Ok",
+    "en": "Arcane Shot: Bursting Arrow"
+  },
+  "adresParçası": {
+    "tr": "mistik-atış-patlayan-ok",
+    "en": "arcane-shot-bursting-arrow"
+  },
+  "özet": {
+    "tr": "Okunun çarptığında patlaması ve 3 m içindeki hedeflere ekstra 2d6 Güç hasarı hasar vermesi için Oluşturma büyüsü kullanırsın.",
+    "en": "Use Evocation magic to make your arrow explode on impact and deal an additional 2d6 Force damage to targets within 3 m."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/mistik-atış-patlayan-ok.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Mistik Ok",
+    "en": "Arcane Arrow"
+  },
+  "sınıflar": [
+    "dövüşçü"
+  ],
+  "altSınıflar": [
+    "dövüşçü-mistik-okçu"
+  ]
+}

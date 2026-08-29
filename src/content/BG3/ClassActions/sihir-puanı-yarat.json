@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Sihir Puanı Yarat",
+    "en": "Create Sorcery Points"
+  },
+  "adresParçası": {
+    "tr": "sihir-puanı-yarat",
+    "en": "create-sorcery-points"
+  },
+  "özet": {
+    "tr": "Sihir Puanı kazanmak için büyü hanesi harcarsın.",
+    "en": "Spend spell slots to gain Sorcery Points."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/sihir-puanı-yarat.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "sihirbaz"
+  ],
+  "altSınıflar": []
+}

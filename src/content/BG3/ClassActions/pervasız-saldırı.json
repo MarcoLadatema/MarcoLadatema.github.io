@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Pervasız Saldırı",
+    "en": "Reckless Attack"
+  },
+  "adresParçası": {
+    "tr": "pervasız-saldırı",
+    "en": "reckless-attack"
+  },
+  "özet": {
+    "tr": "Sonraki turuna kadar Saldırı Zarlarına Avantaj sahibi olursun ama düşman da sana karşı attığı saldırı zarlarına Avantaj kazanır.",
+    "en": "Until your next turn, you have Advantage on Attack Rolls, but enemies also have Advantage against you."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/pervasız-saldırı.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "barbar"
+  ],
+  "altSınıflar": []
+}

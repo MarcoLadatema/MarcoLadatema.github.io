@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Rüzgâr Adımı: Serbest Kalma",
+    "en": "Step of the Wind: Disengage"
+  },
+  "adresParçası": {
+    "tr": "rüzgâr-adımı-serbest-kalma",
+    "en": "step-of-the-wind-disengage"
+  },
+  "özet": {
+    "tr": "Serbest Kalarak güvenle geri çekilirsin. Sıçramak artık bonus aksiyon harcamaz.",
+    "en": "Retreat to safety by Disengaging. Jump no longer requires a bonus action."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/rüzgâr-adımı-serbest-kalma.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": []
+}

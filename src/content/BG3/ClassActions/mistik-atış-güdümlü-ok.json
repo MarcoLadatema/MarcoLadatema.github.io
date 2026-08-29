@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Mistik Atış: Güdümlü Ok",
+    "en": "Arcane Shot: Seeking Arrow"
+  },
+  "adresParçası": {
+    "tr": "mistik-atış-güdümlü-ok",
+    "en": "arcane-shot-seeking-arrow"
+  },
+  "özet": {
+    "tr": "Okunun bir hedefi arayıp bulması için Kehanet büyüsü kullanırsın. Ok ekstra 1d6 Güç hasarı verir ve ihtimale bağlı olarak Peri Ateşi uygular.",
+    "en": "Use Divination magic to make your arrow seek a target. The arrow deals an additional 1d6 Force damage and possibly applies Faerie Fire."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/mistik-atış-güdümlü-ok.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Mistik Ok",
+    "en": "Arcane Arrow"
+  },
+  "sınıflar": [
+    "dövüşçü"
+  ],
+  "altSınıflar": [
+    "dövüşçü-mistik-okçu"
+  ]
+}

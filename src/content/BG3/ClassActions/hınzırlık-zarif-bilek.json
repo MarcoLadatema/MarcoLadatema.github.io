@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Hınzırlık: Zarif Bilek",
+    "en": "Dirty Trick: Flick o' the Wrist"
+  },
+  "adresParçası": {
+    "tr": "hınzırlık-zarif-bilek",
+    "en": "dirty-trick-flick-o-the-wrist"
+  },
+  "özet": {
+    "tr": "Silahı rakibine ani bir şekilde dokundurup ihtimale bağlı olarak Silahsızlandırırsın.",
+    "en": "Flick your weapon at a target and possibly Disarm them."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/hınzırlık-zarif-bilek.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "düzenbaz"
+  ],
+  "altSınıflar": [
+    "düzenbaz-deli-fişek"
+  ]
+}

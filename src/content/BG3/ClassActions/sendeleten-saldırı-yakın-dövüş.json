@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Sendeleten Saldırı (Yakın Dövüş)",
+    "en": "Trip Attack (Melee)"
+  },
+  "adresParçası": {
+    "tr": "sendeleten-saldırı-yakın-dövüş",
+    "en": "trip-attack-melee"
+  },
+  "özet": {
+    "tr": "İhtimale bağlı olarak hedefi Düşüren güçlü bir saldırı.",
+    "en": "A powerful attack that possibly knocks the target Prone."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/sendeleten-saldırı-yakın-dövüş.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "dövüşçü"
+  ],
+  "altSınıflar": [
+    "dövüşçü-savaş-ustası"
+  ]
+}

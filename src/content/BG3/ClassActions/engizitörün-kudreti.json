@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Engizitörün Kudreti",
+    "en": "Inquisitor's Might"
+  },
+  "adresParçası": {
+    "tr": "engizitörün-kudreti",
+    "en": "inquisitors-might"
+  },
+  "özet": {
+    "tr": "Sen ya da müttefikinin silah saldırıları fazladan Karizma Etkeni (en az 1) Işıltı hasarı verir ve düşmanları 1 turluğuna Şaşırtabilir.",
+    "en": "You or an ally's weapon attacks deal an additional Charisma Modifier (minimum 1) Radiant damage and can Daze enemies for 1 turn."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/engizitörün-kudreti.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Düstur Aktarımı Kullanımı",
+    "en": "Channel Oath Charge"
+  },
+  "sınıflar": [
+    "paladin"
+  ],
+  "altSınıflar": [
+    "paladin-intikam-düsturu"
+  ]
+}

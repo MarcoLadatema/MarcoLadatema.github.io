@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Yaylım Ateşi",
+    "en": "Volley"
+  },
+  "adresParçası": {
+    "tr": "yaylım-ateşi",
+    "en": "volley"
+  },
+  "özet": {
+    "tr": "Yakındaki düşmanların üzerine bir dizi büyülü geniş başlı ok fırlatırsın.",
+    "en": "Fire a cascade of magical broadheads and bodkin arrows upon nearby foes."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/yaylım-ateşi.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "kolcu"
+  ],
+  "altSınıflar": [
+    "kolcu-avcı"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Mistik Atış: Delici Ok",
+    "en": "Arcane Shot: Piercing Arrow"
+  },
+  "adresParçası": {
+    "tr": "mistik-atış-delici-ok",
+    "en": "arcane-shot-piercing-arrow"
+  },
+  "özet": {
+    "tr": "Dönüştürme büyüsü kullanarak atış hattındaki herkese saldırırsın. Her hedef bir Kurtarma Atışı başarmalı yoksa ekstra 1d6 Delme hasarı alır.",
+    "en": "Use Transmutation magic to attack all those within the line of your shot. Each target must succeed a Saving Throw or be dealt an additional 1d6 Piercing damage."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/mistik-atış-delici-ok.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Mistik Ok",
+    "en": "Arcane Arrow"
+  },
+  "sınıflar": [
+    "dövüşçü"
+  ],
+  "altSınıflar": [
+    "dövüşçü-mistik-okçu"
+  ]
+}

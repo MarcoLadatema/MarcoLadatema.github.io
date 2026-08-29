@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Su Kırbacı",
+    "en": "Water Whip"
+  },
+  "adresParçası": {
+    "tr": "su-kırbacı",
+    "en": "water-whip"
+  },
+  "özet": {
+    "tr": "İhtimale bağlı olarak hedefi sana doğru çeker ya da onu Düşürür.",
+    "en": "Possibly pulls the target towards you or knocks it Prone."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/su-kırbacı.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

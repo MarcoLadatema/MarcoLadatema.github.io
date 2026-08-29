@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Ateş ve Suyun Harmonisi",
+    "en": "Harmony of Fire and Water"
+  },
+  "adresParçası": {
+    "tr": "ateş-ve-suyun-harmonisi",
+    "en": "harmony-of-fire-and-water"
+  },
+  "özet": {
+    "tr": "Dövüşte değilken Ki Puanlarının yarısını geri kazanırsın. (küsurat aşağı yuvarlanır).",
+    "en": "While not in combat, regain half your Ki Points (rounded down)."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/ateş-ve-suyun-harmonisi.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

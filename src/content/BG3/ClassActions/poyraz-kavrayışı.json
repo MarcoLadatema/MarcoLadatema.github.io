@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Poyraz Kavrayışı",
+    "en": "Clench of the North Wind"
+  },
+  "adresParçası": {
+    "tr": "poyraz-kavrayışı",
+    "en": "clench-of-the-north-wind"
+  },
+  "özet": {
+    "tr": "İnsansı bir düşmanı Sabitlersin. Hareket edemez, aksiyon alamaz ya da reaksiyon veremez. 3 m içindeki saldırılar her zaman Kritik Vuruşlu yapılır.",
+    "en": "Hold a humanoid enemy still. They can't move, act or react. Attacks from within 3m are always Critical Hits."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/poyraz-kavrayışı.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

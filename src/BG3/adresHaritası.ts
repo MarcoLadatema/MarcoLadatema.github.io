@@ -33,6 +33,10 @@ const marifetlerSlugu: Record<Dil, string> = { tr: "marifetler", en: "feats" };
 const tanrılarSlugu: Record<Dil, string> = { tr: "tanrılar", en: "deities" };
 const kabiliyetlerSlugu: Record<Dil, string> = { tr: "kabiliyetler", en: "abilities" };
 const büyülerSlugu: Record<Dil, string> = { tr: "büyüler", en: "spells" };
+const sınıfHareketleriSlugu: Record<Dil, string> = {
+  tr: "sınıf-hareketleri",
+  en: "class-actions",
+};
 
 const diller: Dil[] = ["tr", "en"];
 
@@ -83,7 +87,14 @@ export type RehberKonumu =
   | { tür: "tanrıListesi"; kimlik: string }
   | { tür: "kabiliyetler"; kimlik: string }
   | { tür: "büyüListesi"; kimlik: string }
-  | { tür: "büyü"; kimlik: string; büyü: KayıtAdresi };
+  | { tür: "büyü"; kimlik: string; büyü: KayıtAdresi }
+  /*
+   * Sınıf hareketleri de yalnızca liste sayfasıdır (karar 63). Kayıt ad,
+   * açıklama, kaynak ve kullanım süresinden ibarettir; 182 ince sayfa yerine
+   * hepsi sahibine göre gruplanmış tek sayfada durur — tanrılarla aynı
+   * gerekçe (karar 55).
+   */
+  | { tür: "sınıfHareketleri"; kimlik: string };
 
 export function rehberlerSlugu(dil: Dil): string {
   return rehberlerSegmenti[dil];
@@ -160,6 +171,10 @@ export function büyüYolu(dil: Dil, kimlik: string, büyü: KayıtAdresi): stri
   return `${büyüListesiYolu(dil, kimlik)}/${büyü.adresParçası[dil]}`;
 }
 
+export function sınıfHareketleriYolu(dil: Dil, kimlik: string): string {
+  return `${rehberAnaYolu(dil, kimlik)}/${sınıfHareketleriSlugu[dil]}`;
+}
+
 export function marifetListesiYolu(dil: Dil, kimlik: string): string {
   return `${rehberAnaYolu(dil, kimlik)}/${marifetlerSlugu[dil]}`;
 }
@@ -201,6 +216,8 @@ export function rehberKonumYolu(dil: Dil, konum: RehberKonumu): string {
       return büyüListesiYolu(dil, konum.kimlik);
     case "büyü":
       return büyüYolu(dil, konum.kimlik, konum.büyü);
+    case "sınıfHareketleri":
+      return sınıfHareketleriYolu(dil, konum.kimlik);
     default:
       return rehberAnaYolu(dil, konum.kimlik);
   }
@@ -332,6 +349,8 @@ export async function rehberYolları(): Promise<RehberYolu[]> {
       büyü: { kimlik: kayıt.id, adresParçası: kayıt.data.adresParçası },
     });
   }
+
+  konumlar.push({ tür: "sınıfHareketleri", kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ });
 
   // Tanrılar ve kabiliyetler yalnızca liste sayfasıdır; kayıt yolu üretilmez.
   konumlar.push({ tür: "tanrıListesi", kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ });

@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Alev Fırtınasının Kalbi",
+    "en": "Embrace of the Inferno"
+  },
+  "adresParçası": {
+    "tr": "alev-fırtınasının-kalbi",
+    "en": "embrace-of-the-inferno"
+  },
+  "özet": {
+    "tr": "Damarlarında yanan ateşi 3 (9. seviyeden 4) ışın şeklinde püskürtürsün. Her ışın 2d6 Ateş hasarı verir.",
+    "en": "Expel the fire burning through your veins as 3 (4 from level 9) flaming rays. Each ray deals 2d6 Fire damage."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/alev-fırtınasının-kalbi.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

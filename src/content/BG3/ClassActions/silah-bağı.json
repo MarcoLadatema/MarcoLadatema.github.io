@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Silah Bağı",
+    "en": "Weapon Bond"
+  },
+  "adresParçası": {
+    "tr": "silah-bağı",
+    "en": "weapon-bond"
+  },
+  "özet": {
+    "tr": "Ana elindeki silaha kendini ritüel olarak bağlarsın. Silah elinden düşemez ve Fırlatıldığı zaman otomatik olarak senin eline geri döner.",
+    "en": "Ritually bind the weapon in your main hand. The weapon can't be knocked out of your hand, and it automatically returns to you when Thrown."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/silah-bağı.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "dövüşçü"
+  ],
+  "altSınıflar": [
+    "dövüşçü-mistik-şövalye"
+  ]
+}

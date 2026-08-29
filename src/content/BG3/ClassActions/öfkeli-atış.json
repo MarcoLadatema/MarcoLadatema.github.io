@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Öfkeli Atış",
+    "en": "Enraged Throw"
+  },
+  "adresParçası": {
+    "tr": "öfkeli-atış",
+    "en": "enraged-throw"
+  },
+  "özet": {
+    "tr": "Bir nesneyi ya da yaratığı kaldırıp hedefe fırlatırsın. Hedefe fazladan hasar verirsin ve onu Düşürürsün.",
+    "en": "Pick up an item or creature and throw it at a target, dealing additional damage and knocking it Prone."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/öfkeli-atış.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "barbar"
+  ],
+  "altSınıflar": [
+    "barbar-başıbozuk"
+  ]
+}

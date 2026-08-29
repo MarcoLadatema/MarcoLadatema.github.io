@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Tabiatın Gazabı",
+    "en": "Nature's Wrath"
+  },
+  "adresParçası": {
+    "tr": "tabiatın-gazabı",
+    "en": "natures-wrath"
+  },
+  "özet": {
+    "tr": "Bir düşmanı Zapt Edersin. Hareket edemez. Ona karşı atılan Saldırı Zarları Avantajlıdır. Düşmanın Saldırı Zarları ve Çeviklik Kurtarma Atışları Dezavantaj alır.",
+    "en": "Restrain an enemy. They cannot move. Attack Rolls against them have Advantage. Their Attack Rolls and Dexterity saves have Disadvantage."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/tabiatın-gazabı.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Düstur Aktarımı Kullanımı",
+    "en": "Channel Oath Charge"
+  },
+  "sınıflar": [
+    "paladin"
+  ],
+  "altSınıflar": [
+    "paladin-kadimler-düsturu"
+  ]
+}

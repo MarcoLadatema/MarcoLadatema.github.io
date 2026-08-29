@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Kem Silahşörün Laneti",
+    "en": "Hexblade's Curse"
+  },
+  "adresParçası": {
+    "tr": "kem-silahşörün-laneti",
+    "en": "hexblades-curse"
+  },
+  "özet": {
+    "tr": "Bir hedefi lanetlersin. Hedefe karşı attığın hasar zarları Yeterlilik Bonusun kadar bonus kazanır. Hedefe Kritik Vuruş yapmak için atman gereken zar 1 azalır.",
+    "en": "Curse a target. Your damage rolls against the target gain a bonus equal to your Proficiency Bonus. The number you need to roll a Critical Hit while attacking the target is also reduced by 1."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/kem-silahşörün-laneti.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "sehhar"
+  ],
+  "altSınıflar": [
+    "sehhar-kem-silahşör"
+  ]
+}

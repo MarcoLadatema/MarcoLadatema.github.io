@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Akın Kıran (Yakın Dövüş)",
+    "en": "Horde Breaker (Melee)"
+  },
+  "adresParçası": {
+    "tr": "akın-kıran-yakın-dövüş",
+    "en": "horde-breaker-melee"
+  },
+  "özet": {
+    "tr": "Birbirine yakın duran iki yaratığı hedef alırsın. İlk yaratığa saldırıp ikincisine serbest saldırı hakkı kazanırsın.",
+    "en": "Target two creatures standing close to each other. Attack the first creature and get a free shot at the second."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/akın-kıran-yakın-dövüş.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "kolcu"
+  ],
+  "altSınıflar": [
+    "kolcu-avcı"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Kindar Izdırap",
+    "en": "Spiteful Suffering"
+  },
+  "adresParçası": {
+    "tr": "kindar-ızdırap",
+    "en": "spiteful-suffering"
+  },
+  "özet": {
+    "tr": "Hedef her tur 1d4 + Karizma Etkeni (en az 1) Çürüme hasarı alır ve ona karşı atılan Saldırı Zarları Avantajlıdır.",
+    "en": "The target takes 1d4 + Charisma Modifier (minimum 1) Necrotic damage each turn and Attack Rolls against it have Advantage."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/kindar-ızdırap.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Düstur Aktarımı Kullanımı",
+    "en": "Channel Oath Charge"
+  },
+  "sınıflar": [
+    "paladin"
+  ],
+  "altSınıflar": [
+    "paladin-yeminbozan"
+  ]
+}

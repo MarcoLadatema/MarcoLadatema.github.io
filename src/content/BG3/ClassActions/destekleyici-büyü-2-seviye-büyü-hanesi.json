@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Destekleyici Büyü: 2. Seviye Büyü Hanesi",
+    "en": "Bolstering Magic: Level 2 Spell Slot"
+  },
+  "adresParçası": {
+    "tr": "destekleyici-büyü-2-seviye-büyü-hanesi",
+    "en": "bolstering-magic-level-2-spell-slot"
+  },
+  "özet": {
+    "tr": "Sen veya bir müttefikin bir 2 Seviye Büyü Hanesi kazanırsınız.",
+    "en": "You or an ally recover a Level 2 spell slot."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/destekleyici-büyü-2-seviye-büyü-hanesi.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "barbar"
+  ],
+  "altSınıflar": [
+    "barbar-yabani-büyü"
+  ]
+}

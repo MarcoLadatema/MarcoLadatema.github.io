@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Adanmışlık Aurası",
+    "en": "Aura of Devotion"
+  },
+  "adresParçası": {
+    "tr": "adanmışlık-aurası",
+    "en": "aura-of-devotion"
+  },
+  "özet": {
+    "tr": "Sen ve yakınındaki müttefiklerin Cezbedilemezsiniz. Bilinçsiz kalırsan aura kaybolur.",
+    "en": "You and any nearby allies can't be Charmed. The aura disappears if you fall Unconscious."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/adanmışlık-aurası.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": null,
+  "kaynak": null,
+  "sınıflar": [
+    "paladin"
+  ],
+  "altSınıflar": [
+    "paladin-adanmışlık-düsturu"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Yaşamı Koru",
+    "en": "Preserve Life"
+  },
+  "adresParçası": {
+    "tr": "yaşamı-koru",
+    "en": "preserve-life"
+  },
+  "özet": {
+    "tr": "Tüm müttefiklerini tazeleyen iyileştirici bir enerji yaratırsın.",
+    "en": "Evoke a healing energy that restores your allies"
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/yaşamı-koru.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "İlahi Aktarım",
+    "en": "Channel Divinity"
+  },
+  "sınıflar": [
+    "ruhban"
+  ],
+  "altSınıflar": [
+    "ruhban-yaşam-âlemi"
+  ]
+}

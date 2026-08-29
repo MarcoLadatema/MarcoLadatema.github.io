@@ -1,0 +1,182 @@
+---
+import { getCollection } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { altSınıfYolu, rehberAnaYolu, sınıfYolu } from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+}
+
+const { dil, kimlik } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const hareketler = await getCollection("sınıfHareketleri");
+const sınıflar = await getCollection("sınıflar");
+const altSınıflar = await getCollection("altSınıflar");
+
+const adaGöre = <T extends { data: { ad: Record<Dil, string> } }>(önceki: T, sonraki: T) =>
+  önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil);
+
+/**
+ * Gruplama sahibe göredir ve iki katmanlıdır.
+ *
+ * Bir hareket birden fazla sahibe ait olabilir ve her birinin altında görünür;
+ * Kurnaz Aksiyon hem Düzenbaz'ın hem onu alan alt sınıfların listesindedir.
+ * Tekrar burada kayıp değil, doğru cevaptır — okuyucu sınıfına bakar.
+ *
+ * Alt sınıf ayrı bir katmandır çünkü veri o çözünürlükte: Dört Element
+ * Ekolü'nün 18 hareketi Keşiş başlığı altında eritilirse hangisinin ekole ait
+ * olduğu kaybolur (karar 63).
+ */
+type Hareket = (typeof hareketler)[number];
+
+/**
+ * Çapa yalnızca kaydın **ilk** görünüşüne verilir.
+ *
+ * Aynı `id` iki kez basılırsa HTML geçersiz olur ve tarayıcı çapaya
+ * gittiğinde hangisine gideceği belirsizleşir. 182 kayıt 209 kez görünüyor;
+ * 27 tekrar sessizce çift kimlik üretiyordu.
+ */
+const çapaVerilenler = new Set<string>();
+
+function çapala(kayıtlar: Hareket[]) {
+  return kayıtlar.map((hareket) => {
+    const ilkMi = !çapaVerilenler.has(hareket.id);
+    çapaVerilenler.add(hareket.id);
+    return { hareket, çapa: ilkMi ? `hareket-${hareket.id}` : undefined };
+  });
+}
+
+const görünenGruplar = sınıflar
+  .sort(adaGöre)
+  .map((sınıf) => {
+    const sınıfınHepsi = hareketler.filter((hareket) =>
+      hareket.data.sınıflar.some((atıf) => atıf.id === sınıf.id),
+    );
+
+    /* Alt sınıfı olmayanlar sınıfın tamamına açıktır; başa alınırlar. */
+    const sınıfDüzeyi = çapala(
+      sınıfınHepsi.filter((hareket) => hareket.data.altSınıflar.length === 0).sort(adaGöre),
+    );
+
+    const altGruplar = altSınıflar
+      .filter((altSınıf) => altSınıf.data.sınıf.id === sınıf.id)
+      .sort(adaGöre)
+      .map((altSınıf) => ({
+        altSınıf,
+        kayıtlar: sınıfınHepsi
+          .filter((hareket) => hareket.data.altSınıflar.some((atıf) => atıf.id === altSınıf.id))
+          .sort(adaGöre),
+      }))
+      .filter((grup) => grup.kayıtlar.length > 0)
+      .map((grup) => ({ altSınıf: grup.altSınıf, kayıtlar: çapala(grup.kayıtlar) }));
+
+    return { sınıf, sınıfDüzeyi, altGruplar, toplam: sınıfınHepsi.length };
+  })
+  .filter((grup) => grup.toplam > 0);
+---
+
+<RehberDüzeni
+  başlık={`${r.sınıfHareketleri.başlık} — ${r.bg3.başlık}`}
+  dil={dil}
+  konum={{ tür: "sınıfHareketleri", kimlik }}
+  açıklama={r.sınıfHareketleri.giriş.replace("{sayı}", String(hareketler.length))}
+>
+  <a class="rehber-üst-bağlantı" href={rehberAnaYolu(dil, kimlik)}>
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {r.bg3.başlık}
+  </a>
+
+  <h1>{r.sınıfHareketleri.başlık}</h1>
+  <p class="rehber-giriş">
+    {r.sınıfHareketleri.giriş.replace("{sayı}", String(hareketler.length))}
+  </p>
+  <p class="hareket-kapsam-notu">{r.sınıfHareketleri.kapsamNotu}</p>
+
+  {
+    görünenGruplar.map((grup) => (
+      <section class="alt-kayıt-bölümü">
+        <h2>
+          <a
+            href={sınıfYolu(dil, kimlik, {
+              kimlik: grup.sınıf.id,
+              adresParçası: grup.sınıf.data.adresParçası,
+            })}
+          >
+            {grup.sınıf.data.ad[dil]}
+          </a>
+        </h2>
+
+        {grup.sınıfDüzeyi.length > 0 && (
+          <>
+            <h3 class="hareket-alt-başlık">{r.sınıfHareketleri.sınıfDüzeyi}</h3>
+            <dl class="hareket-listesi">
+              {grup.sınıfDüzeyi.map(({ hareket, çapa }) => (
+                <div class="hareket" id={çapa}>
+                  <dt>
+                    {hareket.data.ad[dil]}
+                    <span class="hareket-künye">
+                      {hareket.data.kullanımSüresi && (
+                        <span class="künye-öğe">
+                          {r.kullanımSüreleri[hareket.data.kullanımSüresi]}
+                        </span>
+                      )}
+                      <span class="künye-öğe">
+                        {hareket.data.kaynak
+                          ? `${r.sınıfHareketleri.bedeli}: ${hareket.data.kaynak[dil]}`
+                          : r.sınıfHareketleri.kaynakYok}
+                      </span>
+                    </span>
+                  </dt>
+                  <dd>{hareket.data.özet[dil]}</dd>
+                </div>
+              ))}
+            </dl>
+          </>
+        )}
+
+        {grup.altGruplar.map((altGrup) => (
+          <>
+            <h3 class="hareket-alt-başlık">
+              <a
+                href={altSınıfYolu(
+                  dil,
+                  kimlik,
+                  { kimlik: grup.sınıf.id, adresParçası: grup.sınıf.data.adresParçası },
+                  { kimlik: altGrup.altSınıf.id, adresParçası: altGrup.altSınıf.data.adresParçası },
+                )}
+              >
+                {altGrup.altSınıf.data.ad[dil]}
+              </a>
+            </h3>
+            <dl class="hareket-listesi">
+              {altGrup.kayıtlar.map(({ hareket, çapa }) => (
+                <div class="hareket" id={çapa}>
+                  <dt>
+                    {hareket.data.ad[dil]}
+                    <span class="hareket-künye">
+                      {hareket.data.kullanımSüresi && (
+                        <span class="künye-öğe">
+                          {r.kullanımSüreleri[hareket.data.kullanımSüresi]}
+                        </span>
+                      )}
+                      <span class="künye-öğe">
+                        {hareket.data.kaynak
+                          ? `${r.sınıfHareketleri.bedeli}: ${hareket.data.kaynak[dil]}`
+                          : r.sınıfHareketleri.kaynakYok}
+                      </span>
+                    </span>
+                  </dt>
+                  <dd>{hareket.data.özet[dil]}</dd>
+                </div>
+              ))}
+            </dl>
+          </>
+        ))}
+      </section>
+    ))
+  }
+</RehberDüzeni>

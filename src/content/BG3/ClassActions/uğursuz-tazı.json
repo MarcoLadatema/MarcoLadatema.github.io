@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Uğursuz Tazı",
+    "en": "Hound of Ill Omen"
+  },
+  "adresParçası": {
+    "tr": "uğursuz-tazı",
+    "en": "hound-of-ill-omen"
+  },
+  "özet": {
+    "tr": "Karanlıktan bir yaratık çağırırsın.",
+    "en": "Summon forth a creature of darkness."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/uğursuz-tazı.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Sihir Puanı",
+    "en": "Sorcery Point(s)"
+  },
+  "sınıflar": [
+    "sihirbaz"
+  ],
+  "altSınıflar": [
+    "sihirbaz-gölge-büyüsü"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Aksiyon Taşkını",
+    "en": "Action Surge"
+  },
+  "adresParçası": {
+    "tr": "aksiyon-taşkını",
+    "en": "action-surge"
+  },
+  "özet": {
+    "tr": "Bu tur kullanılmak üzere anında ekstra bir aksiyon kazanırsın.",
+    "en": "Immediately gain an extra action to use this turn."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/aksiyon-taşkını.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": null,
+  "kaynak": null,
+  "sınıflar": [
+    "dövüşçü"
+  ],
+  "altSınıflar": []
+}

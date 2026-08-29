@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Darbe Yağmuru: İt",
+    "en": "Flurry of Blows: Push"
+  },
+  "adresParçası": {
+    "tr": "darbe-yağmuru-it",
+    "en": "flurry-of-blows-push"
+  },
+  "özet": {
+    "tr": "Art arda iki kez hızlıca yumruk atarsın ve ihtimale bağlı olarak hedefini 5 m uzağa itersin.",
+    "en": "Punch twice in quick succession and possibly push the target 5 m away."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/darbe-yağmuru-it.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-açık-el-ekolü"
+  ]
+}

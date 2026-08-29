@@ -1,0 +1,30 @@
+{
+  "ad": {
+    "tr": "Vahşi Suret: Örümcek",
+    "en": "Wild Shape: Spider"
+  },
+  "adresParçası": {
+    "tr": "vahşi-suret-örümcek",
+    "en": "wild-shape-spider"
+  },
+  "özet": {
+    "tr": "Düşmanlarını Ağa Düşürebilen bir dev örümceğin şeklini alırsın. Dev örümcek 20 can puanı başlangıç sağlık puanına sahiptir, bu miktar her iki druid seviyesi başına artar.",
+    "en": "Assume the shape of a giant spider that can Enweb enemies. The giant spider has a starting health of 20 hit points that increases every two druid levels."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/vahşi-suret-örümcek.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Vahşi Suret Kullanımı",
+    "en": "Wild Shape Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-ay-kümesi",
+    "druid-spor-kümesi",
+    "druid-toprak-kümesi",
+    "druid-yıldız-kümesi"
+  ]
+}

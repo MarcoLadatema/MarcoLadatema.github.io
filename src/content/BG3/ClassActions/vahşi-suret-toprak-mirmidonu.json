@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Vahşi Suret: Toprak Mirmidonu",
+    "en": "Wild Shape: Earth Myrmidon"
+  },
+  "adresParçası": {
+    "tr": "vahşi-suret-toprak-mirmidonu",
+    "en": "wild-shape-earth-myrmidon"
+  },
+  "özet": {
+    "tr": "Bir toprak mirmidonunun şeklini alırsın.",
+    "en": "Take the shape of an earth myrmidon."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/vahşi-suret-toprak-mirmidonu.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Vahşi Suret Kullanımı",
+    "en": "Wild Shape Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-ay-kümesi"
+  ]
+}

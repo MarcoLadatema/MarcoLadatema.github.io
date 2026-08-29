@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Şans Bük",
+    "en": "Bend Luck"
+  },
+  "adresParçası": {
+    "tr": "şans-bük",
+    "en": "bend-luck"
+  },
+  "özet": {
+    "tr": "Hedefin Kabiliyet Denemelerine 1d4 bonus ya da ceza verirsin. Bu bonus ya da cezayı bir hedefin Saldırı Zarına ya da Kurtarma Atışına bir reaksiyonla uygulayabilirsin.",
+    "en": "Give a target a 1d4 bonus or penalty to Ability Checks. You can also apply this bonus or penalty to a target's Attack Roll or Saving Throw as a reaction."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/şans-bük.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": null,
+  "kaynak": {
+    "tr": "Sihir Puanı",
+    "en": "Sorcery Point(s)"
+  },
+  "sınıflar": [
+    "sihirbaz"
+  ],
+  "altSınıflar": [
+    "sihirbaz-yabani-büyü"
+  ]
+}

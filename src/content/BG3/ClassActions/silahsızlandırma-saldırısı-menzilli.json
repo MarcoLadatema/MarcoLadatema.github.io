@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Silahsızlandırma Saldırısı (Menzilli)",
+    "en": "Disarming Attack (Ranged)"
+  },
+  "adresParçası": {
+    "tr": "silahsızlandırma-saldırısı-menzilli",
+    "en": "disarming-attack-ranged"
+  },
+  "özet": {
+    "tr": "Dikkatini rakibinin ellerine odaklarsın ve tuttukları silahları düşürmeye zorlarsın.",
+    "en": "Focus your shot on your foe's hands and possibly force them to drop the weapons they are holding."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/silahsızlandırma-saldırısı-menzilli.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "dövüşçü"
+  ],
+  "altSınıflar": [
+    "dövüşçü-savaş-ustası"
+  ]
+}

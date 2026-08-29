@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Mistik Atış: Ayartan Ok",
+    "en": "Arcane Shot: Beguiling Arrow"
+  },
+  "adresParçası": {
+    "tr": "mistik-atış-ayartan-ok",
+    "en": "arcane-shot-beguiling-arrow"
+  },
+  "özet": {
+    "tr": "Ekstra 2d6 Psişik hasarı vermek için Efsun büyüsü kullanırsın. Hedef başarılı bir Kurtarma Atışı yapamazsa Cezbedilir.",
+    "en": "Use Enchantment magic to deal an additional 2d6 Psychic damage. Target must succeed a Saving Throw or become Charmed."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/mistik-atış-ayartan-ok.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "dövüşçü"
+  ],
+  "altSınıflar": [
+    "dövüşçü-mistik-okçu"
+  ]
+}

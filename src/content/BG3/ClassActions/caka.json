@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Caka",
+    "en": "Panache"
+  },
+  "adresParçası": {
+    "tr": "caka",
+    "en": "panache"
+  },
+  "özet": {
+    "tr": "Düşmanlarını ayartmak için bir İkna denemesi yaparsın, karşı taraf da buna bir Sezgi denemesiyle karşılık verir. Başarısız olan düşmanlar Caka: Dezavantaj alır, başarısız olan ama düşmanın olmayan diğerleri Cezbedilir.",
+    "en": "Roll a Persuasion check to beguile a humanoid, who must contest it with an Insight check. Enemies who fail gain Panache: Disadvantage; others who fail become Charmed."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/caka.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "düzenbaz"
+  ],
+  "altSınıflar": [
+    "düzenbaz-deli-fişek"
+  ]
+}

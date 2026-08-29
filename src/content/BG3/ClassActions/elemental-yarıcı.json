@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Elemental Yarıcı",
+    "en": "Elemental Cleaver"
+  },
+  "adresParçası": {
+    "tr": "elemental-yarıcı",
+    "en": "elemental-cleaver"
+  },
+  "özet": {
+    "tr": "Ezeli kudretini silahına yönlendirirsin. Hiddetinin sonuna kadar silahın ekstra Asit, Soğuk, Ateş, Yıldırım ya da Ses hasarı verir, Fırlatma özelliği kazanır. Fırlatılırsa anında eline geri döner.",
+    "en": "Channel primordial might into your weapon. Until the end of your Rage, your weapon will deal additional Acid, Cold, Fire, Lightning, or Thunder damage, and gain the Thrown property. If thrown, it will immediately reappear in your hand."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/elemental-yarıcı.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": null,
+  "kaynak": null,
+  "sınıflar": [
+    "barbar"
+  ],
+  "altSınıflar": [
+    "barbar-dev"
+  ]
+}

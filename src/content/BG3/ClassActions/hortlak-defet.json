@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Hortlak Defet",
+    "en": "Turn Undead"
+  },
+  "adresParçası": {
+    "tr": "hortlak-defet",
+    "en": "turn-undead"
+  },
+  "özet": {
+    "tr": "Seni görebilen tüm hortlakları Defetmek için dua edersin.",
+    "en": "Pray to Turn all undead that can see you."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/hortlak-defet.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "İlahi Aktarım",
+    "en": "Channel Divinity"
+  },
+  "sınıflar": [
+    "ruhban"
+  ],
+  "altSınıflar": []
+}

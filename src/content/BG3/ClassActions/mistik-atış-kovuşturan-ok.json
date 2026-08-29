@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Mistik Atış: Kovuşturan Ok",
+    "en": "Arcane Shot: Banishing Arrow"
+  },
+  "adresParçası": {
+    "tr": "mistik-atış-kovuşturan-ok",
+    "en": "arcane-shot-banishing-arrow"
+  },
+  "özet": {
+    "tr": "İhtimale bağlı olarak hedefini Fey Yabanı'na Kovmak için Sakınma büyüsü kullanırsın.",
+    "en": "Use Abjuration magic to potentially Banish your target to the Feywild."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/mistik-atış-kovuşturan-ok.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "dövüşçü"
+  ],
+  "altSınıflar": [
+    "dövüşçü-mistik-okçu"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "İlahi Darbe: Silah",
+    "en": "Divine Strike: Weapon"
+  },
+  "adresParçası": {
+    "tr": "ilahi-darbe-silah",
+    "en": "divine-strike-weapon"
+  },
+  "özet": {
+    "tr": "Her tur bir kez yakın dövüş silahının hasarına ek olarak 1d8 Yakın Dövüş Silahı hasarı verirsin.",
+    "en": "Once per turn deal 1d8 Melee Weapon damage in addition to your melee weapon damage."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/ilahi-darbe-silah.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "ruhban"
+  ],
+  "altSınıflar": [
+    "ruhban-harp-âlemi"
+  ]
+}

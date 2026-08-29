@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Buzu Şekillendirme",
+    "en": "Shaping of the Ice"
+  },
+  "adresParçası": {
+    "tr": "buzu-şekillendirme",
+    "en": "shaping-of-the-ice"
+  },
+  "özet": {
+    "tr": "Tırmanılabilir bir buz küpü yaratırsın.",
+    "en": "Create a climbable ice cube."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/buzu-şekillendirme.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

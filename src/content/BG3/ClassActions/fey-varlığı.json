@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Fey Varlığı",
+    "en": "Fey Presence"
+  },
+  "adresParçası": {
+    "tr": "fey-varlığı",
+    "en": "fey-presence"
+  },
+  "özet": {
+    "tr": "Fey Yabanının ayartıcı büyüsüyle yakındaki düşmanlarını Cezbeder ya da Korkutursun.",
+    "en": "Charm or Frighten nearby foes with the feywild's beguiling, disturbing magics."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/fey-varlığı.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "sehhar"
+  ],
+  "altSınıflar": [
+    "sehhar-başfey"
+  ]
+}

@@ -671,7 +671,7 @@ Seviye kayıtlarındaki büyü seçenekleri (202 benzersiz ad) büyü kayıtlar�
 | **5a**  | ✅ **kapandı** — kapsam denetimi ve veri boşlukları                                         |
 | **5b**  | ✅ **kapandı** — terminoloji                                                                |
 | **5c**  | ✅ **kapandı** — büyü sayfaları ve süzgeç                                                   |
-| **5d**  | Sınıf yetenekleri koleksiyonu (karar 58): şema, üretici, sayfalar                           |
+| **5d**  | ✅ **kapandı** — sınıf hareketleri koleksiyonu                                              |
 | **5e**  | Bağlama (karar 57): `seçenekler` hedef alanı, üreticinin çözümü, `ilişkiDenetimi` kapsaması |
 | **5f**  | Sayfalara bakarak gözden geçirme — Faz 3'ün dersi gereği zorunlu adım                       |
 
@@ -719,6 +719,20 @@ Sıra gerekçesi: veri tamamlanmadan bağlama yapılırsa Gürültülü Kılıç
 - Süzgeci temizleme düğmesi kutuları boşaltıyor ama listeyi güncellemiyordu: `reset` olayı kutular temizlenmeden önce tetikleniyor ve sonrasına ertelemek için kullanılan `requestAnimationFrame` **arka plan sekmesinde hiç çalışmıyor.** Sıfırlama artık elle yapılıyor; zamanlamaya bağlı değil.
 
 **Doğrulama:** üreticiler ikinci çalıştırmada hiçbir kayda dokunmuyor; üç denetim çıkış kodu 0; `npm run build` 822 sayfa. Süzgeç tarayıcıda sınandı: adres satırından kurulum, beş eksenin birlikte süzmesi, boş sonuç durumu ve temizleme düğmesi çalışıyor; iki dilde de etiketler doğru.
+
+### 5d — kapandı (27 Ağustos 2026)
+
+**182 sınıf hareketi üretildi** ve sahibine göre gruplanmış tek liste sayfasında toplandı (karar 63). Faz 2'nin "seviyesiz 111 yetenek" maddesi böylece kapandı; 5a'da silinen iki kayıt (Küçük Çağırım: Su Yarat, Mantar İstilası) burada geri geldi.
+
+**Sahiplik için üçüncü bir yol açıldı: pasif zinciri.** İlerleme bir pasif seçtirir, pasif hareketi `UnlockSpell(...)` ile açar. Bu yol olmadan 15 hareket sahipsiz kalıyordu ve **Savaş Ustası manevralarının tamamı** onların arasındaydı.
+
+**Okuma katmanı `büyüVerisi.mjs`'e ayrıldı.** İki üretici aynı kaynağı okuyor; Faz 2'de aynı mantık kopyalanınca her kopyada ayrı bir hata doğmuştu. Ayırmanın yan kazancı: pasif yolu büyülere de uygulandı ve **16 büyünün sınıf listesi düzeldi** — Sehhar'ın Kadim Cilt Paktı bazbüyüleri, Kolcu'nun Gözde Düşman seçenekleri, Ejder Kökenli'nin ata rengine göre verdiği büyüler.
+
+**Kapsam dışı kalan 9 kayıt adıyla raporlanıyor:** beş ejderdoğan nefesi ve Astral Kültür ırktan, iki Hücum hareketi marifetten gelir. Dokuzuncusu Kutsal Eller: Güçlü Şifa — yalnızca Minthara'nın NPC listesinde geçiyor ve oyuncuya bağlanamıyor. **Bilinen bir boşluktur;** sessiz kalmaması için üretici her çalıştırmada adını basar.
+
+**Sayfa yazarken çıkan hata:** bir hareket birden fazla sahibin altında görünüyor (182 kayıt, 209 görünüm) ve her görünüş aynı `id` çapasını basıyordu. Geçersiz HTML ve 5e'nin bağlayacağı çapayı belirsiz kılan bir kusur; çapa artık yalnızca ilk görünüşe veriliyor. Derleme bunu da yakalamıyordu.
+
+**Doğrulama:** yedi üretici ikinci çalıştırmada **1131 kaydın hiçbirine dokunmuyor**; üç denetim çıkış kodu 0; `npm run build` 824 sayfa; derlenmiş çıktıda 12 sınıf bölümü, 54 alt sınıf başlığı, 209 hareket kaydı ve 182 benzersiz çapa var.
 
 **Devralınan iki madde alt fazlara yerleşti:**
 
