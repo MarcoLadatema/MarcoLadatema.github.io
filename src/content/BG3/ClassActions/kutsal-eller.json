@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Kutsal Eller",
+    "en": "Lay on Hands"
+  },
+  "adresParçası": {
+    "tr": "kutsal-eller",
+    "en": "lay-on-hands"
+  },
+  "özet": {
+    "tr": "Tüm hastalıkları ve zehirleri tedavi etmek için kutsal dokunuşunu kullanırsın.",
+    "en": "Use your blessed touch to heal a creature or cure it of all diseases and poisons."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/kutsal-eller.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Kutsal Eller Kullanımları",
+    "en": "Lay on Hands Charge(s)"
+  },
+  "sınıflar": [
+    "paladin"
+  ],
+  "altSınıflar": []
+}

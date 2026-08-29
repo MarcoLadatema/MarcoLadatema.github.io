@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Vahşi Suret: Hava Mirmidonu",
+    "en": "Wild Shape: Air Myrmidon"
+  },
+  "adresParçası": {
+    "tr": "vahşi-suret-hava-mirmidonu",
+    "en": "wild-shape-air-myrmidon"
+  },
+  "özet": {
+    "tr": "Bir hava mirmidonunun şeklini alırsın.",
+    "en": "Take the shape of an air myrmidon."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/vahşi-suret-hava-mirmidonu.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Vahşi Suret Kullanımı",
+    "en": "Wild Shape Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-ay-kümesi"
+  ]
+}

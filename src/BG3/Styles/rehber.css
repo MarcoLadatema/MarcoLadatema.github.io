@@ -654,3 +654,54 @@
 }
 
 /* #endregion */
+
+/* #region Sınıf hareketleri listesi */
+
+.hareket-kapsam-notu {
+  max-width: 46rem;
+  margin: -1rem 0 2rem;
+  font-size: 0.85rem;
+  color: var(--renk-metin-ikincil);
+}
+
+.hareket-alt-başlık {
+  margin: 1.25rem 0 0.5rem;
+  font-size: 1rem;
+}
+
+.hareket-listesi {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0 0 1.5rem;
+}
+
+.hareket {
+  padding: 0.85rem 1.1rem;
+  background: var(--renk-yüzey);
+  border: 1px solid var(--renk-kenar);
+  border-radius: var(--yarıçap);
+}
+
+.hareket dt {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+.hareket dd {
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--renk-metin-ikincil);
+}
+
+.hareket-künye {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  font-weight: 400;
+}
+
+/* #endregion */

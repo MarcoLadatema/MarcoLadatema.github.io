@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Koruma Aurası",
+    "en": "Aura of Protection"
+  },
+  "adresParçası": {
+    "tr": "koruma-aurası",
+    "en": "aura-of-protection"
+  },
+  "özet": {
+    "tr": "Sen ve yakınındaki müttefiklerin Kurtarma Atışlarına +Karizma Etkeni (en az 1) bonus alırsınız. Bilinçsiz kalırsan aura kaybolur.",
+    "en": "You and any nearby allies gain a +Charisma Modifier (minimum 1) bonus to Saving Throws. The aura disappears if you fall Unconscious."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/koruma-aurası.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": null,
+  "kaynak": null,
+  "sınıflar": [
+    "paladin"
+  ],
+  "altSınıflar": []
+}

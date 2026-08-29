@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Yıldızlı Form: Okçu",
+    "en": "Starry Form: Archer"
+  },
+  "adresParçası": {
+    "tr": "yıldızlı-form-okçu",
+    "en": "starry-form-archer"
+  },
+  "özet": {
+    "tr": "Üstünde okçu şeklinde bir takımyıldız belirir. Bu Yıldızlı Formdayken bir Bonus Aksiyon olarak Işıltılı Ok kullanabilirsin.",
+    "en": "A constellation of an archer appears on you. As a Bonus Action while in this Starry Form, you can cast Luminous Arrow."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/yıldızlı-form-okçu.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Vahşi Suret Kullanımı",
+    "en": "Wild Shape Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-yıldız-kümesi"
+  ]
+}

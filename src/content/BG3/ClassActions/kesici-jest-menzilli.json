@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Kesici Jest (Menzilli)",
+    "en": "Slashing Flourish (Ranged)"
+  },
+  "adresParçası": {
+    "tr": "kesici-jest-menzilli",
+    "en": "slashing-flourish-ranged"
+  },
+  "özet": {
+    "tr": "Aynı anda 2 düşmana saldırırsın.",
+    "en": "Attack up to 2 enemies at once."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/kesici-jest-menzilli.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "ozan"
+  ],
+  "altSınıflar": [
+    "ozan-cenk-mektebi"
+  ]
+}

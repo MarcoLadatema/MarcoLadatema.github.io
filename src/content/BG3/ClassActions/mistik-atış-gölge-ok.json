@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Mistik Atış: Gölge Ok",
+    "en": "Arcane Shot: Shadow Arrow"
+  },
+  "adresParçası": {
+    "tr": "mistik-atış-gölge-ok",
+    "en": "arcane-shot-shadow-arrow"
+  },
+  "özet": {
+    "tr": "Ekstra 2d6 Psişik hasarı vermek için İllüzyon büyüsü kullanırsın. Hedef başarılı bir Kurtarma Atışı yapamazsa Kör olur.",
+    "en": "Use Illusion magic to deal an additional 2d6 Psychic damage. Target must succeed a Saving Throw or become Blinded."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/mistik-atış-gölge-ok.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "dövüşçü"
+  ],
+  "altSınıflar": [
+    "dövüşçü-mistik-okçu"
+  ]
+}

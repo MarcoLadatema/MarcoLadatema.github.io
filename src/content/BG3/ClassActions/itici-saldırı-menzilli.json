@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "İtici Saldırı (Menzilli)",
+    "en": "Pushing Attack (Ranged)"
+  },
+  "adresParçası": {
+    "tr": "itici-saldırı-menzilli",
+    "en": "pushing-attack-ranged"
+  },
+  "özet": {
+    "tr": "Hedefini 4.5 m geri itersin.",
+    "en": "Pushes your target back 4.5 m."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/itici-saldırı-menzilli.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "dövüşçü"
+  ],
+  "altSınıflar": [
+    "dövüşçü-savaş-ustası"
+  ]
+}

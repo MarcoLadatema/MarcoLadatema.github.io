@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Mistik Toparlanma",
+    "en": "Arcane Recovery"
+  },
+  "adresParçası": {
+    "tr": "mistik-toparlanma",
+    "en": "arcane-recovery"
+  },
+  "özet": {
+    "tr": "Dövüşte değilken büyü hanelerini yeniler.",
+    "en": "Replenish spell slots while out of combat. You cannot restore spell slots above 5th level."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/mistik-toparlanma.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Mistik Toparlanma Kullanımı",
+    "en": "Arcane Recovery Charge"
+  },
+  "sınıflar": [
+    "büyücü"
+  ],
+  "altSınıflar": []
+}

@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Yıldızlı Form: Ejderha",
+    "en": "Starry Form: Dragon"
+  },
+  "adresParçası": {
+    "tr": "yıldızlı-form-ejderha",
+    "en": "starry-form-dragon"
+  },
+  "özet": {
+    "tr": "Üstünde bilge bir ejderha şeklinde bir takımyıldızı belirir. Bir büyü Konsantrasyonunu devam ettirmek için Kurtarma Atışı yaptığında 9 veya daha düşük gelen bir zar sonucu otomatik olarak 10 kabul edilir. Bu Yıldızlı Formdayken bir Bonus Aksiyon olarak Göz Kamaştıran Nefes kullanabilirsin.",
+    "en": "A constellation of a wise dragon appears on you. When you make a Saving Throw to maintain Concentration on a spell, a roll result of 9 or lower is considered a 10. As a Bonus Action while in this Starry Form, you can cast Dazzling Breath."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/yıldızlı-form-ejderha.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Vahşi Suret Kullanımı",
+    "en": "Wild Shape Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-yıldız-kümesi"
+  ]
+}

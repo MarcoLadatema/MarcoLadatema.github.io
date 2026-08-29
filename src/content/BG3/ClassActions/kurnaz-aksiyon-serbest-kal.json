@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Kurnaz Aksiyon: Serbest Kal",
+    "en": "Cunning Action: Disengage"
+  },
+  "adresParçası": {
+    "tr": "kurnaz-aksiyon-serbest-kal",
+    "en": "cunning-action-disengage"
+  },
+  "özet": {
+    "tr": "Güvenle geri çekilirsin: Hareket etmek Fırsat Saldırısı tetiklemez.",
+    "en": "Retreat safely: moving won't provoke Opportunity Attacks."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/kurnaz-aksiyon-serbest-kal.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "düzenbaz"
+  ],
+  "altSınıflar": []
+}

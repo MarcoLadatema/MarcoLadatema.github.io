@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Zihin Dinginliği",
+    "en": "Stillness of Mind"
+  },
+  "adresParçası": {
+    "tr": "zihin-dinginliği",
+    "en": "stillness-of-mind"
+  },
+  "özet": {
+    "tr": "Cezbedilmiş veya Korku durumlarını kaldırırsın.",
+    "en": "Remove Charmed or Frightened conditions."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/zihin-dinginliği.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": []
+}

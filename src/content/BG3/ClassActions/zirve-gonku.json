@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Zirve Gonku",
+    "en": "Gong of the Summit"
+  },
+  "adresParçası": {
+    "tr": "zirve-gonku",
+    "en": "gong-of-the-summit"
+  },
+  "özet": {
+    "tr": "Yakındaki tüm yaratıklara ve nesnelere hasar verir. Taş gibi inorganik bir maddeden oluşan yaratıklar Kurtarma Atışlarına Dezavantaj alır.",
+    "en": "Damages all nearby creatures and objects. Creatures made of inorganic material such as stone have Disadvantage on their Saving Throw."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/zirve-gonku.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

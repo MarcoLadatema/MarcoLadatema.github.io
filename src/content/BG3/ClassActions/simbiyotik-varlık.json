@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Simbiyotik Varlık",
+    "en": "Symbiotic Entity"
+  },
+  "adresParçası": {
+    "tr": "simbiyotik-varlık",
+    "en": "symbiotic-entity"
+  },
+  "özet": {
+    "tr": "Onlara sahipken Druid seviyen × 4 kadar geçici can puanı kazanır ve ekstra 1d6 Çürüme hasarı verirsin. Spor Halesini iki kat hasarlı gerçekleştirebilirsin.",
+    "en": "Gain your Druid level × 4 temporary hit points and deal an additional 1d6 Necrotic damage while you have them. Cast Halo of Spores with double damage."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/simbiyotik-varlık.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Vahşi Suret Kullanımı",
+    "en": "Wild Shape Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-spor-kümesi"
+  ]
+}

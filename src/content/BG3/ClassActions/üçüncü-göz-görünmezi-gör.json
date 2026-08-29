@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Üçüncü Göz: Görünmezi Gör",
+    "en": "Third Eye: See Invisibility"
+  },
+  "adresParçası": {
+    "tr": "üçüncü-göz-görünmezi-gör",
+    "en": "third-eye-see-invisibility"
+  },
+  "özet": {
+    "tr": "Görünmez yaratıkları görür hâle gelirsin ve ihtimale bağlı olarak onları diğerleri için görünür kılarsın.",
+    "en": "Become able to see Invisible creatures, and possibly reveal them to others."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/üçüncü-göz-görünmezi-gör.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "büyücü"
+  ],
+  "altSınıflar": [
+    "büyücü-kehanet"
+  ]
+}

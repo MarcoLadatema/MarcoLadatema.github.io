@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Vahşi Suret: Ateş Mirmidonu",
+    "en": "Wild Shape: Fire Myrmidon"
+  },
+  "adresParçası": {
+    "tr": "vahşi-suret-ateş-mirmidonu",
+    "en": "wild-shape-fire-myrmidon"
+  },
+  "özet": {
+    "tr": "Bir ateş mirmidonunun şeklini alırsın.",
+    "en": "Take the shape of a fire myrmidon."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/vahşi-suret-ateş-mirmidonu.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Vahşi Suret Kullanımı",
+    "en": "Wild Shape Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-ay-kümesi"
+  ]
+}

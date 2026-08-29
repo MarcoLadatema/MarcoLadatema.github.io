@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Toparlanma",
+    "en": "Rally"
+  },
+  "adresParçası": {
+    "tr": "toparlanma",
+    "en": "rally"
+  },
+  "özet": {
+    "tr": "Galeyana getiren bir haykırışla bir müttefikine 8 geçici can puanı kazandırırsın.",
+    "en": "Grant an ally 8 temporary hit points with a bolstering cry."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/toparlanma.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Üstünlük Zarı",
+    "en": "Superiority Die"
+  },
+  "sınıflar": [
+    "dövüşçü"
+  ],
+  "altSınıflar": [
+    "dövüşçü-savaş-ustası"
+  ]
+}

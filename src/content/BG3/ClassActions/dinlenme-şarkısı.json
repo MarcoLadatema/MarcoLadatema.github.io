@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Dinlenme Şarkısı",
+    "en": "Song of Rest"
+  },
+  "adresParçası": {
+    "tr": "dinlenme-şarkısı",
+    "en": "song-of-rest"
+  },
+  "özet": {
+    "tr": "Sen ve müttefiklerin Kısa Dinlenme yapmış gibi tazelenirsiniz.",
+    "en": "You and your allies are revitalised as though you would have taken a Short Rest."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/dinlenme-şarkısı.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "ozan"
+  ],
+  "altSınıflar": []
+}

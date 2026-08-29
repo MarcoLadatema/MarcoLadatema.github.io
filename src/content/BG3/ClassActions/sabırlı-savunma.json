@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Sabırlı Savunma",
+    "en": "Patient Defence"
+  },
+  "adresParçası": {
+    "tr": "sabırlı-savunma",
+    "en": "patient-defence"
+  },
+  "özet": {
+    "tr": "Sana karşı atılan tüm Saldırı Zarları Dezavantajlıdır ve Çeviklik Kurtarma Atışların Avantajlıdır.",
+    "en": "Attack Rolls against you have Disadvantage, and you have Advantage on Dexterity Saving Throws."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/sabırlı-savunma.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": []
+}

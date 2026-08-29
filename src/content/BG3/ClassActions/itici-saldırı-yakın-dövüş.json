@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "İtici Saldırı (Yakın Dövüş)",
+    "en": "Pushing Attack (Melee)"
+  },
+  "adresParçası": {
+    "tr": "itici-saldırı-yakın-dövüş",
+    "en": "pushing-attack-melee"
+  },
+  "özet": {
+    "tr": "Hedefini 4.5 m geri itersin.",
+    "en": "Pushes your target back 4.5 m."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/itici-saldırı-yakın-dövüş.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "dövüşçü"
+  ],
+  "altSınıflar": [
+    "dövüşçü-savaş-ustası"
+  ]
+}

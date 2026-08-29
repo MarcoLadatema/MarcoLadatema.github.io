@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Kolcunun Yoldaşı",
+    "en": "Ranger's Companion"
+  },
+  "adresParçası": {
+    "tr": "kolcunun-yoldaşı",
+    "en": "rangers-companion"
+  },
+  "özet": {
+    "tr": "Maceralarına eşlik edip seninle birlikte savaşabilecek bir hayvan yoldaş kazanırsın.",
+    "en": "Gain a beast companion that accompanies you on your adventures and fights alongside you."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/kolcunun-yoldaşı.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "kolcu"
+  ],
+  "altSınıflar": [
+    "kolcu-hayvan-efendisi"
+  ]
+}

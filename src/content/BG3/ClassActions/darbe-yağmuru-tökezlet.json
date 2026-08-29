@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Darbe Yağmuru: Tökezlet",
+    "en": "Flurry of Blows: Stagger"
+  },
+  "adresParçası": {
+    "tr": "darbe-yağmuru-tökezlet",
+    "en": "flurry-of-blows-stagger"
+  },
+  "özet": {
+    "tr": "Art arda iki kez hızlıca yumruk atarsın ve hedefini Sarsarsın, reaksiyon almasına engel olursun.",
+    "en": "Punch twice in quick succession and Stagger the target, making it unable to take reactions."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/darbe-yağmuru-tökezlet.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-açık-el-ekolü"
+  ]
+}

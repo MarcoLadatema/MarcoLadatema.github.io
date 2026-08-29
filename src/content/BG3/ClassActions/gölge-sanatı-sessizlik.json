@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Gölge Sanatı: Sessizlik",
+    "en": "Shadow Arts: Silence"
+  },
+  "adresParçası": {
+    "tr": "gölge-sanatı-sessizlik",
+    "en": "shadow-arts-silence"
+  },
+  "özet": {
+    "tr": "Ses geçirmez bir küre yaratırsın. İçindeki herkes Susturulur ve Ses hasarına Bağışık olur.",
+    "en": "Create a sound-proof sphere. All within are Silenced and Immune to Thunder damage."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/gölge-sanatı-sessizlik.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-gölge-ekolü"
+  ]
+}

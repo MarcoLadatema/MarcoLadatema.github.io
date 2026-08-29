@@ -5,6 +5,7 @@ import {
   büyüListesiYolu,
   kabiliyetlerYolu,
   marifetListesiYolu,
+  sınıfHareketleriYolu,
   geçmişListesiYolu,
   rehberlerYolu,
   sınıfListesiYolu,
@@ -31,6 +32,7 @@ if (!rehber) throw new Error(`Rehber kaydı bulunamadı: ${kimlik}`);
  * büyülerde sayı 224 ve elle takip edilecek kadar oynak değil.
  */
 const büyüSayısı = (await getCollection("büyüler")).length;
+const hareketSayısı = (await getCollection("sınıfHareketleri")).length;
 
 /**
  * Bölümler oyunun kendi ayrımına göre gruplanır: sınıf, ırk ve geçmiş
@@ -63,6 +65,11 @@ const bölümGrupları = [
         başlık: r.büyüler.başlık,
         giriş: r.büyüler.giriş.replace("{sayı}", String(büyüSayısı)),
         yol: büyüListesiYolu(dil, kimlik),
+      },
+      {
+        başlık: r.sınıfHareketleri.başlık,
+        giriş: r.sınıfHareketleri.giriş.replace("{sayı}", String(hareketSayısı)),
+        yol: sınıfHareketleriYolu(dil, kimlik),
       },
       {
         başlık: r.marifetler.başlık,

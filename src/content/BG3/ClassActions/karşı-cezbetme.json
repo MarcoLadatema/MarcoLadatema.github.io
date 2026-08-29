@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Karşı Cezbetme",
+    "en": "Countercharm"
+  },
+  "adresParçası": {
+    "tr": "karşı-cezbetme",
+    "en": "countercharm"
+  },
+  "özet": {
+    "tr": "Sen ve 9 m yakınındaki tüm müttefiklerin Cezbedilme ya da Korkma durumlarına karşı attığınız Kurtarma Atışlarına Avantaj kazanırsınız.",
+    "en": "You and any allies within 9 m have Advantage on Saving Throws against being Charmed or Frightened."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/karşı-cezbetme.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "ozan"
+  ],
+  "altSınıflar": []
+}

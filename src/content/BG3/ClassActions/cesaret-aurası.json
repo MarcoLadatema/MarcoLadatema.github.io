@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Cesaret Aurası",
+    "en": "Aura of Courage"
+  },
+  "adresParçası": {
+    "tr": "cesaret-aurası",
+    "en": "aura-of-courage"
+  },
+  "özet": {
+    "tr": "Sen ve yakınındaki müttefiklerin Korkutulamazsınız. Bilinçsiz kalırsan aura kaybolur.",
+    "en": "You and any nearby allies can't be Frightened. The aura disappears if you fall Unconscious."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/cesaret-aurası.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": null,
+  "kaynak": null,
+  "sınıflar": [
+    "paladin"
+  ],
+  "altSınıflar": []
+}

@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "İlahi Darbe: Ses",
+    "en": "Divine Strike: Thunder"
+  },
+  "adresParçası": {
+    "tr": "ilahi-darbe-ses",
+    "en": "divine-strike-thunder"
+  },
+  "özet": {
+    "tr": "Her tur bir kez, yakın dövüş saldırısı yaptığında silahının Yakın Dövüş Silahı hasarı'na ek olarak 1d8 Ses hasarı verirsin.",
+    "en": "Once per turn deal 1d8 Thunder damage in addition to your weapon's Melee Weapon damage when you make a melee attack."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/ilahi-darbe-ses.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "ruhban"
+  ],
+  "altSınıflar": [
+    "ruhban-fırtına-âlemi"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Orta Yerde Gizlen",
+    "en": "Hide in Plain Sight"
+  },
+  "adresParçası": {
+    "tr": "orta-yerde-gizlen",
+    "en": "hide-in-plain-sight"
+  },
+  "özet": {
+    "tr": "Kendini ortama göre kamufle edip Görünmez olursun ve sabit durduğun sürece Gizlilik Denemelerine +10 alırsın.",
+    "en": "Camouflage yourself with your environment to become Invisible and gain a +10 bonus to Stealth Checks, as long as you stand still."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/orta-yerde-gizlen.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "kolcu"
+  ],
+  "altSınıflar": []
+}

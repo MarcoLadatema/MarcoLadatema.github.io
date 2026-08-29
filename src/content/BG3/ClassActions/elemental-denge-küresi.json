@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Elemental Denge Küresi",
+    "en": "Sphere of Elemental Balance"
+  },
+  "adresParçası": {
+    "tr": "elemental-denge-küresi",
+    "en": "sphere-of-elemental-balance"
+  },
+  "özet": {
+    "tr": "3d8 Ses hasarı veren ve ihtimale bağlı olarak çarptığı yerde bir yüzey yaratan bir küre fırlatırsın.",
+    "en": "Hurl a sphere that deals 3d8 Thunder damage and possibly creates a surface on impact."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/elemental-denge-küresi.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

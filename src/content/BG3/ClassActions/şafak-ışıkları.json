@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Şafak Işıkları",
+    "en": "Radiance of the Dawn"
+  },
+  "adresParçası": {
+    "tr": "şafak-ışıkları",
+    "en": "radiance-of-the-dawn"
+  },
+  "özet": {
+    "tr": "Güneşin ilahi gücü her türlü büyülü karanlığı defeder.",
+    "en": "The sun's divine power dispels any magical darkness."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/şafak-ışıkları.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "İlahi Aktarım",
+    "en": "Channel Divinity"
+  },
+  "sınıflar": [
+    "ruhban"
+  ],
+  "altSınıflar": [
+    "ruhban-ışık-âlemi"
+  ]
+}

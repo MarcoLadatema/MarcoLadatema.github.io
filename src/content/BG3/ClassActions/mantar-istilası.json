@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Mantar İstilası",
+    "en": "Fungal Infestation"
+  },
+  "adresParçası": {
+    "tr": "mantar-istilası",
+    "en": "fungal-infestation"
+  },
+  "özet": {
+    "tr": "Bir cesedi küflenmiş bir zombi olarak kaldırırsın.",
+    "en": "Raise a mildewed, mould-encrusted zombie from a corpse."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/mantar-istilası.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "reaksiyon",
+  "kaynak": {
+    "tr": "Mantar İstilası Şarjı",
+    "en": "Fungal Infestation Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-spor-kümesi"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Kurnaz Aksiyon: Depar",
+    "en": "Cunning Action: Dash"
+  },
+  "adresParçası": {
+    "tr": "kurnaz-aksiyon-depar",
+    "en": "cunning-action-dash"
+  },
+  "özet": {
+    "tr": "Bu tur daha fazla mesafe katedersin: Hareket hızın iki katına çıkar.",
+    "en": "Cover more distance this turn: double your movement speed."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/kurnaz-aksiyon-depar.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "düzenbaz"
+  ],
+  "altSınıflar": []
+}

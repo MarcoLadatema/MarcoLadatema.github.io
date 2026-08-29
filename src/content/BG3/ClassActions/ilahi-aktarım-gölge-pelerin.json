@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "İlahi Aktarım: Gölge Pelerin",
+    "en": "Channel Divinity: Cloak of Shadows"
+  },
+  "adresParçası": {
+    "tr": "ilahi-aktarım-gölge-pelerin",
+    "en": "channel-divinity-cloak-of-shadows"
+  },
+  "özet": {
+    "tr": "Perdelenmiş isen kendini gölgelerle sarmalayıp Görünmez olursun.",
+    "en": "Wrap yourself in shadows to become Invisible if you are obscured."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/ilahi-aktarım-gölge-pelerin.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "İlahi Aktarım",
+    "en": "Channel Divinity"
+  },
+  "sınıflar": [
+    "ruhban"
+  ],
+  "altSınıflar": [
+    "ruhban-hilekârlık-âlemi"
+  ]
+}

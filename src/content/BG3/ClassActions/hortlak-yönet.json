@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Hortlak Yönet",
+    "en": "Control Undead"
+  },
+  "adresParçası": {
+    "tr": "hortlak-yönet",
+    "en": "control-undead"
+  },
+  "özet": {
+    "tr": "Düsturunun gücünü kullanıp bir hortlağı kontrol edersin. Hortlak seni her yere takip eder ve düşmanlarına saldırır.",
+    "en": "Use the power of your Oath to gain control over an undead creature. The undead will follow you around and attack your enemies."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/hortlak-yönet.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Düstur Aktarımı Kullanımı",
+    "en": "Channel Oath Charge"
+  },
+  "sınıflar": [
+    "paladin"
+  ],
+  "altSınıflar": [
+    "paladin-yeminbozan"
+  ]
+}

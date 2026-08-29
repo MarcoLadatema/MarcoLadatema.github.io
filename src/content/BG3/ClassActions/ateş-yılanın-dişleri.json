@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Ateş Yılanın Dişleri",
+    "en": "Fangs of the Fire Snake"
+  },
+  "adresParçası": {
+    "tr": "ateş-yılanın-dişleri",
+    "en": "fangs-of-the-fire-snake"
+  },
+  "özet": {
+    "tr": "Düşmanını uzaktan vurursun. Sıradaki yakın dövüş saldırıların ekstra 1d4 Ateş hasarı verir.",
+    "en": "Hit your foe from afar. Your next melee attacks deal an additional 1d4 Fire damage."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/ateş-yılanın-dişleri.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

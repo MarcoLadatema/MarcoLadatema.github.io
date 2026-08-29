@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Gölge Sanatları: İz Bırakmadan Geç",
+    "en": "Shadow Arts: Pass Without Trace"
+  },
+  "adresParçası": {
+    "tr": "gölge-sanatları-iz-bırakmadan-geç",
+    "en": "shadow-arts-pass-without-trace"
+  },
+  "özet": {
+    "tr": "Sana ve yakınındaki yoldaşlarına Gizlilik Denemelerinde +10 bonus veren gölge ve sessizlik örtüsü çağırırsın.",
+    "en": "Call forth a veil of shadows and silence that gives you and all nearby companions a +10 bonus to Stealth Checks."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/gölge-sanatları-iz-bırakmadan-geç.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-gölge-ekolü"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Hareketli Jest (Menzilli)",
+    "en": "Mobile Flourish (Ranged)"
+  },
+  "adresParçası": {
+    "tr": "hareketli-jest-menzilli",
+    "en": "mobile-flourish-ranged"
+  },
+  "özet": {
+    "tr": "Hedefini 6 m geri itmek için büyük bir güçle okunu ateşlersin. Sonrasında hedefine Işınlanabilirsin.",
+    "en": "Shoot a target with enough force to push it back 6 m. Afterwards, you can Teleport to the target."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/hareketli-jest-menzilli.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "ozan"
+  ],
+  "altSınıflar": [
+    "ozan-cenk-mektebi"
+  ]
+}

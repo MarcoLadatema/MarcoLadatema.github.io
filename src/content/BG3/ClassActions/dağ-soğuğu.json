@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Dağ Soğuğu",
+    "en": "Chill of the Mountain"
+  },
+  "adresParçası": {
+    "tr": "dağ-soğuğu",
+    "en": "chill-of-the-mountain"
+  },
+  "özet": {
+    "tr": "Soğuk dağ rüzgârlarını çağırıp hedefin Hareket Hızını 3 mazaltırsın.",
+    "en": "Call forth the cold mountain winds and reduce the target's movement speed by 3 m."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/dağ-soğuğu.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

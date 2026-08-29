@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Rüzgâr Adımı: Depar",
+    "en": "Step of the Wind: Dash"
+  },
+  "adresParçası": {
+    "tr": "rüzgâr-adımı-depar",
+    "en": "step-of-the-wind-dash"
+  },
+  "özet": {
+    "tr": "Hareket hızın iki katına çıkar. Sıçramak artık bonus aksiyon harcamaz.",
+    "en": "Double your movement speed. Jump no longer requires a bonus action."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/rüzgâr-adımı-depar.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": []
+}

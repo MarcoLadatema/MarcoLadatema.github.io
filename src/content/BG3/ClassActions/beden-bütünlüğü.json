@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Beden Bütünlüğü",
+    "en": "Wholeness of Body"
+  },
+  "adresParçası": {
+    "tr": "beden-bütünlüğü",
+    "en": "wholeness-of-body"
+  },
+  "özet": {
+    "tr": "Ki Puanlarının yarısını geri kazanırsın ve geçici bir Beden Bütünlüğü durumuna girer, ki puanlarını geri kazanır ve ekstra bir bonus aksiyon alırsın.",
+    "en": "Regain half your Ki Points and enter a temporary state of Wholeness where you regain ki points and have an extra bonus action."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/beden-bütünlüğü.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-açık-el-ekolü"
+  ]
+}

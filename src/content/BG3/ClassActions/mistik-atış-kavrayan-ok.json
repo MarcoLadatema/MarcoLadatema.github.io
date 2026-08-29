@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Mistik Atış: Kavrayan Ok",
+    "en": "Arcane Shot: Grasping Arrow"
+  },
+  "adresParçası": {
+    "tr": "mistik-atış-kavrayan-ok",
+    "en": "arcane-shot-grasping-arrow"
+  },
+  "özet": {
+    "tr": "Ekstra 2d6 Zehir hasarı verir. Etkilenen varlığın Hareket Hızı 3 m azalır ve hareket ettiğinde 2d6 Kesme hasarı alır.",
+    "en": "Deal an additional 2d6 Poison damage. Affected entity's Movement Speed is reduced by 3 m and it will take 2d6 Slashing damage when it moves."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/mistik-atış-kavrayan-ok.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "dövüşçü"
+  ],
+  "altSınıflar": [
+    "dövüşçü-mistik-okçu"
+  ]
+}

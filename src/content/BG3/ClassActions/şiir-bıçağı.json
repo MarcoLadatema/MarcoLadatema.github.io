@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Şiir Bıçağı",
+    "en": "Blade of Rime"
+  },
+  "adresParçası": {
+    "tr": "şiir-bıçağı",
+    "en": "blade-of-rime"
+  },
+  "özet": {
+    "tr": "1d10 Delme hasarı veren bir buz parçası fırlatırsın. Patlar ve yakındaki herkese 2d6 Soğuk hasarı verir. Bir buz yüzeyi bırakır.",
+    "en": "Throw a shard of ice that deals 1d10 Piercing damage. It explodes and deals 2d6 Cold damage to anyone nearby. It leaves an ice surface."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/şiir-bıçağı.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

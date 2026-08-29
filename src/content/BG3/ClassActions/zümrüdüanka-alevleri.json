@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Zümrüdüanka Alevleri",
+    "en": "Flames of the Phoenix"
+  },
+  "adresParçası": {
+    "tr": "zümrüdüanka-alevleri",
+    "en": "flames-of-the-phoenix"
+  },
+  "özet": {
+    "tr": "Parmaklarından temas hâlinde patlayan ve çevresindeki her şeyi tutuşturan parlak bir alev ateşlersin.",
+    "en": "Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/zümrüdüanka-alevleri.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

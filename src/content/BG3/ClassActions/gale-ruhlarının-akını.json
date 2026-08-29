@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Gale Ruhlarının Akını",
+    "en": "Rush of the Gale Spirits"
+  },
+  "adresParçası": {
+    "tr": "gale-ruhlarının-akını",
+    "en": "rush-of-the-gale-spirits"
+  },
+  "özet": {
+    "tr": "Güçlü bir rüzgâr çağırıp tüm bulutları temizler ve tüm yaratıkları 5 m geri itip Dengelerini Kaybetmeye zorlarsın.",
+    "en": "Summon a strong wind that clears all clouds and pushes creatures back 5 m, forcing them Off Balance."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/gale-ruhlarının-akını.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

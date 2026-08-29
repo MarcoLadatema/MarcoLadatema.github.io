@@ -1,0 +1,30 @@
+{
+  "ad": {
+    "tr": "Vahşi Suret: Kurt",
+    "en": "Wild Shape: Wolf"
+  },
+  "adresParçası": {
+    "tr": "vahşi-suret-kurt",
+    "en": "wild-shape-wolf"
+  },
+  "özet": {
+    "tr": "Düşmanlarının Dikkatini Dağıtan ve müttefiklerini Galeyana Getiren bir azılı kurdun şeklini alırsın. Azılı kurt 18 can puanı başlangıç sağlık puanına sahiptir, bu miktar her iki druid seviyesi başına artar.",
+    "en": "Assume the shape of a dire wolf that can Incite allies and Distract enemies. The dire wolf has a starting health of 18 hit points that increases every two druid levels."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/vahşi-suret-kurt.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Vahşi Suret Kullanımı",
+    "en": "Wild Shape Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-ay-kümesi",
+    "druid-spor-kümesi",
+    "druid-toprak-kümesi",
+    "druid-yıldız-kümesi"
+  ]
+}

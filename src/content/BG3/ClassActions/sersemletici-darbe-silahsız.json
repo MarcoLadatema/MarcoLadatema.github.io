@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Sersemletici Darbe (Silahsız)",
+    "en": "Stunning Strike (Unarmed)"
+  },
+  "adresParçası": {
+    "tr": "sersemletici-darbe-silahsız",
+    "en": "stunning-strike-unarmed"
+  },
+  "özet": {
+    "tr": "İhtimale bağlı olarak hedefi Sersemletir.",
+    "en": "Possibly Stuns the target."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/sersemletici-darbe-silahsız.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": []
+}

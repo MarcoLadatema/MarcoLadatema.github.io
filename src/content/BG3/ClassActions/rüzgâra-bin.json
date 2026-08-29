@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Rüzgâra Bin",
+    "en": "Ride the Wind"
+  },
+  "adresParçası": {
+    "tr": "rüzgâra-bin",
+    "en": "ride-the-wind"
+  },
+  "özet": {
+    "tr": "Uçma yeteneği kazanırsın.",
+    "en": "Gain the ability to Fly."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/rüzgâra-bin.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Soluklanma",
+    "en": "Second Wind"
+  },
+  "adresParçası": {
+    "tr": "soluklanma",
+    "en": "second-wind"
+  },
+  "özet": {
+    "tr": "Dayanıklılık gücünü kullanarak kendini iyileştirirsin.",
+    "en": "Draw on your stamina to heal yourself."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/soluklanma.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "dövüşçü"
+  ],
+  "altSınıflar": []
+}

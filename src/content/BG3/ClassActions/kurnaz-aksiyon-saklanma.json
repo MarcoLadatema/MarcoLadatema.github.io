@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Kurnaz Aksiyon: Saklanma",
+    "en": "Cunning Action: Hide"
+  },
+  "adresParçası": {
+    "tr": "kurnaz-aksiyon-saklanma",
+    "en": "cunning-action-hide"
+  },
+  "özet": {
+    "tr": "Başarılı Gizlilik denemeleri yaparak düşmanlarından saklanırsın. Karanlıkta kal ve düşmanların görüş hattından uzak dur. Saldırmak ya da büyü yapmak konumunu açık eder.",
+    "en": "Hide from enemies by succeeding Stealth checks. Stick to the dark and avoid enemy sightlines. Attacking or casting a spell will reveal your location."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/kurnaz-aksiyon-saklanma.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "düzenbaz"
+  ],
+  "altSınıflar": []
+}

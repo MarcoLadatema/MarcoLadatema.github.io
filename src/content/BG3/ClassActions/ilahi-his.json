@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "İlahi His",
+    "en": "Divine Sense"
+  },
+  "adresParçası": {
+    "tr": "ilahi-his",
+    "en": "divine-sense"
+  },
+  "özet": {
+    "tr": "Semaviler, zebaniler ve hortlaklara karşı atılan Saldırı Zarlarına Avantaj kazanırsın.",
+    "en": "Gain Advantage on Attack Rolls against celestials, fiends, and undead."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/ilahi-his.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "paladin"
+  ],
+  "altSınıflar": []
+}

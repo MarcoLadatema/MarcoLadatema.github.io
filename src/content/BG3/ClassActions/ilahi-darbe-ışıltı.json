@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "İlahi Darbe: Işıltı",
+    "en": "Divine Strike: Radiant"
+  },
+  "adresParçası": {
+    "tr": "ilahi-darbe-ışıltı",
+    "en": "divine-strike-radiant"
+  },
+  "özet": {
+    "tr": "Parıldayan bir ışıltıyla kaplanmış silahınla bir düşmana vurursun.",
+    "en": "Strike a foe with your weapon as it becomes wreathed in gleaming radiance."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/ilahi-darbe-ışıltı.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "ruhban"
+  ],
+  "altSınıflar": [
+    "ruhban-yaşam-âlemi"
+  ]
+}

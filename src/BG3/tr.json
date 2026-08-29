@@ -187,6 +187,14 @@
     "evet": "Evet",
     "hayır": "Hayır"
   },
+  "sınıfHareketleri": {
+    "başlık": "Sınıf Hareketleri",
+    "giriş": "Sınıfların ve alt sınıfların aksiyon olarak kullandığı {sayı} hareket. Büyü değildirler; büyü hanesi yerine Ki puanı, Vahşi Suret hakkı, Düstur Gücü gibi kendi kaynaklarını harcarlar.",
+    "kaynakYok": "Kaynak harcamaz",
+    "bedeli": "Bedeli",
+    "sınıfDüzeyi": "Sınıfın tamamına açık",
+    "kapsamNotu": "Liste yalnızca sınıftan gelen hareketleri gösterir. Ejderdoğan nefesi ırktan, Hücum marifetten gelir ve buraya girmez."
+  },
   "yetenekler": {
     "akrobasi": "Akrobasi",
     "hayvan-idaresi": "Hayvan İdaresi",

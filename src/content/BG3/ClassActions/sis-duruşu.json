@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Sis Duruşu",
+    "en": "Mist Stance"
+  },
+  "adresParçası": {
+    "tr": "sis-duruşu",
+    "en": "mist-stance"
+  },
+  "özet": {
+    "tr": "Küçük bir sis bulutuna dönüşürsün. Düşemez ve küçük açıklıklardan geçebilir. Hasar alması çok zordur.",
+    "en": "Transform into a tiny mist cloud. It can't fall, and fits through small openings. It is very hard to damage."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/sis-duruşu.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

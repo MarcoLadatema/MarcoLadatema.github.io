@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "İlahi Darbe: Çürüme",
+    "en": "Divine Strike: Necrotic"
+  },
+  "adresParçası": {
+    "tr": "ilahi-darbe-çürüme",
+    "en": "divine-strike-necrotic"
+  },
+  "özet": {
+    "tr": "Her tur bir kez, yakın dövüş saldırısı yaptığında silahının Yakın Dövüş Silahı hasarı'na ek olarak 1d8 Çürüme hasarı verirsin.",
+    "en": "Once per turn deal 1d8 Necrotic damage in addition to your weapon's Melee Weapon damage when you make a melee attack."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/ilahi-darbe-çürüme.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "ruhban"
+  ],
+  "altSınıflar": [
+    "ruhban-ölüm-âlemi"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Akın Kıran (Menzilli)",
+    "en": "Horde Breaker (Ranged)"
+  },
+  "adresParçası": {
+    "tr": "akın-kıran-menzilli",
+    "en": "horde-breaker-ranged"
+  },
+  "özet": {
+    "tr": "Birbirine yakın duran iki yaratığı hedef alırsın. İlk yaratığı vurur, ikincisine serbest saldırı hakkı kazanırsın.",
+    "en": "Target two creatures standing close to each other. Shoot the first creature and get a free shot at the second."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/akın-kıran-menzilli.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "kolcu"
+  ],
+  "altSınıflar": [
+    "kolcu-avcı"
+  ]
+}

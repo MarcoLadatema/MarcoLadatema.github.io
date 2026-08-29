@@ -287,6 +287,44 @@ const seviyeKayıtları = koleksiyon(
  */
 const tanrılar = koleksiyon("Gods", z.object({ ...sayfalıTaban }));
 
+/**
+ * Sınıf hareketleri — oyunun terimiyle "Class Actions" (karar 63).
+ *
+ * Motor bunları büyü olarak tanımlar ve büyü listelerinde tutar ama `IsSpell`
+ * bayrağı taşımazlar (karar 58): Vahşi Suret formları, Savaş Ustası
+ * manevraları, Channel Divinity, Kurnaz Aksiyon, Dört Element disiplinleri.
+ *
+ * Büyü şemasının `seviye` ve `okul` alanlarını taşımazlar — 182 kaydın
+ * yalnızca 15'inde okul, 3'ünde seviye var ve ikisi de anlamlı değil. Ayırt
+ * edici olan **harcadıkları kaynaktır**: Ki puanı, Vahşi Suret hakkı, Düstur
+ * Gücü, Üstünlük Zarı.
+ *
+ * `artıEksi` taşımazlar. Tanrılarla aynı gerekçe (karar 55): kayıt ad,
+ * açıklama ve iki mekanik alandan ibarettir ve detay sayfası yoktur; 182
+ * kayda yorum yazmak Faz 8'in yükünü ikiye katlar, karşılığında kazanılan
+ * şey sınıf sayfasında zaten söylenmiş olur.
+ */
+const sınıfHareketleri = koleksiyon(
+  "ClassActions",
+  z.object({
+    ...sayfalıTaban,
+    /** Aksiyon türü. 13 harekette yoktur — pasif tetiklenir ya da bedelsizdir. */
+    kullanımSüresi: kullanımSüresi.nullable(),
+    /**
+     * Harcanan kaynak, oyunun kendi adıyla ("Ki Puanı", "Vahşi Suret").
+     * Seviye kayıtlarındaki `kaynaklar` alanıyla aynı sözlükten gelir.
+     */
+    kaynak: çokDilliMetin.nullable(),
+    /**
+     * Hareketi veren sınıf ve alt sınıflar. İkisi ayrı tutulur çünkü veri bu
+     * çözünürlükte: Dört Element Ekolü'nün 18 hareketi Keşiş'in altında
+     * eritilirse hangi ekole ait oldukları kaybolur.
+     */
+    sınıflar: z.array(reference("sınıflar")),
+    altSınıflar: z.array(reference("altSınıflar")),
+  }),
+);
+
 const marifetler = koleksiyon(
   "Feats",
   z.object({
@@ -522,6 +560,7 @@ export const rehberKoleksiyonları = {
   seviyeKayıtları,
   marifetler,
   büyüler,
+  sınıfHareketleri,
   eşyalar,
   güçlendirmeler,
   ırklar,

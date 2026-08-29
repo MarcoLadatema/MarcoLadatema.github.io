@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Defansif Jest (Menzilli)",
+    "en": "Defensive Flourish (Ranged)"
+  },
+  "adresParçası": {
+    "tr": "defansif-jest-menzilli",
+    "en": "defensive-flourish-ranged"
+  },
+  "özet": {
+    "tr": "Savunmada kalarak saldırırsın, vurursan Zırh Sınıfını 4 artırırsın.",
+    "en": "Attack defensively, increasing your Armour Class by 4 if you hit."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/defansif-jest-menzilli.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "ozan"
+  ],
+  "altSınıflar": [
+    "ozan-cenk-mektebi"
+  ]
+}

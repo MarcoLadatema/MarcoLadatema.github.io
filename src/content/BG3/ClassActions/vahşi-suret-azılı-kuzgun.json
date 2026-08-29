@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Vahşi Suret: Azılı Kuzgun",
+    "en": "Wild Shape: Dire Raven"
+  },
+  "adresParçası": {
+    "tr": "vahşi-suret-azılı-kuzgun",
+    "en": "wild-shape-dire-raven"
+  },
+  "özet": {
+    "tr": "Düşmanlarını Kör Eden ve dikkat çekmeyen bir azılı kuzgunun şeklini alırsın. 13 can puanı sahibidir.",
+    "en": "Take the shape of a dire raven that can avoid attention and Blind enemies. It has 13 hit points."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/vahşi-suret-azılı-kuzgun.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Vahşi Suret Kullanımı",
+    "en": "Wild Shape Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-ay-kümesi"
+  ]
+}

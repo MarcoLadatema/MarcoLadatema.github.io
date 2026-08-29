@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Ayıltan Farkındalık",
+    "en": "Sobering Realisation"
+  },
+  "adresParçası": {
+    "tr": "ayıltan-farkındalık",
+    "en": "sobering-realisation"
+  },
+  "özet": {
+    "tr": "Sarhoş bir hedefe vurup ekstra Psişik hasar vererek ayıltırsın. Başarılı bir vuruşta keşiş aynı zamanda Partinin Yaşamını kaybeder.",
+    "en": "Hit a Drunk target and sober them up by dealing bonus Psychic damage. On a successful hit, the monk also loses Life of the Party."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/ayıltan-farkındalık.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-ayyaş-ustanın-ekolü"
+  ]
+}

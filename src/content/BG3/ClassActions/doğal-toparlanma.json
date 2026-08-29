@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Doğal Toparlanma",
+    "en": "Natural Recovery"
+  },
+  "adresParçası": {
+    "tr": "doğal-toparlanma",
+    "en": "natural-recovery"
+  },
+  "özet": {
+    "tr": "Dövüşte değilken harcanmış büyü hanelerini yenilersin.",
+    "en": "Replenish expended spell slots while out of combat."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/doğal-toparlanma.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Doğal Toparlanma Kullanımı",
+    "en": "Natural Recovery Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-toprak-kümesi"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Fırtınanın Dokunuşu",
+    "en": "Touch of the Storm"
+  },
+  "adresParçası": {
+    "tr": "fırtınanın-dokunuşu",
+    "en": "touch-of-the-storm"
+  },
+  "özet": {
+    "tr": "Hedef reaksiyon kullanamaz. Bu büyü, metal zırhlı yaratıklar üstünde Avantaj sahibidir.",
+    "en": "The target cannot use reactions. This spell has Advantage on creatures with metal armour."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/fırtınanın-dokunuşu.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

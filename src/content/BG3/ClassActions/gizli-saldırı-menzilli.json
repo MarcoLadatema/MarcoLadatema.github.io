@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Gizli Saldırı (Menzilli)",
+    "en": "Sneak Attack (Ranged)"
+  },
+  "adresParçası": {
+    "tr": "gizli-saldırı-menzilli",
+    "en": "sneak-attack-ranged"
+  },
+  "özet": {
+    "tr": "Avantaja sahip olduğun düşmana ekstra hasar verir.",
+    "en": "Deal extra damage to a foe you have Advantage against."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/gizli-saldırı-menzilli.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "düzenbaz"
+  ],
+  "altSınıflar": []
+}

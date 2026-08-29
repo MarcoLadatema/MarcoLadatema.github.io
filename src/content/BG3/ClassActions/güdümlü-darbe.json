@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Güdümlü Darbe",
+    "en": "Guided Strike"
+  },
+  "adresParçası": {
+    "tr": "güdümlü-darbe",
+    "en": "guided-strike"
+  },
+  "özet": {
+    "tr": "Saldırı Zarına +10 bonus kazanırsın.",
+    "en": "You gain a +10 bonus to your Attack Roll."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/güdümlü-darbe.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": null,
+  "kaynak": {
+    "tr": "İlahi Aktarım",
+    "en": "Channel Divinity"
+  },
+  "sınıflar": [
+    "ruhban"
+  ],
+  "altSınıflar": [
+    "ruhban-harp-âlemi"
+  ]
+}

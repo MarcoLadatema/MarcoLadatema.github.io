@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Yıldızlı Form: Kadeh",
+    "en": "Starry Form: Chalice"
+  },
+  "adresParçası": {
+    "tr": "yıldızlı-form-kadeh",
+    "en": "starry-form-chalice"
+  },
+  "özet": {
+    "tr": "Üstünde hayat veren bir kadeh şeklinde bir takımyıldızı belirir. Büyü hanesi harcayan iyileştirme büyüleri yaptığında Kadehin Şifası özelliğini kullanabilirsin.",
+    "en": "A constellation of a life-giving chalice appears on you. Whenever you cast a healing spell that consumes a spell slot, you can cast Chalice Healing."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/yıldızlı-form-kadeh.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Vahşi Suret Kullanımı",
+    "en": "Wild Shape Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-yıldız-kümesi"
+  ]
+}

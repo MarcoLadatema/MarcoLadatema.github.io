@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "İlahi Çarpma",
+    "en": "Divine Smite"
+  },
+  "adresParçası": {
+    "tr": "ilahi-çarpma",
+    "en": "divine-smite"
+  },
+  "özet": {
+    "tr": "Zebanilere ve hortlaklara ekstra 1d8 Işıltı hasarı verir.",
+    "en": "Deals an additional 1d8 Radiant damage to fiends and undead."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/ilahi-çarpma.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "paladin"
+  ],
+  "altSınıflar": []
+}

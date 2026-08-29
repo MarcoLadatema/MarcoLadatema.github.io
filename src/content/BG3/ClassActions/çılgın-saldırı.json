@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Çılgın Saldırı",
+    "en": "Frenzied Strike"
+  },
+  "adresParçası": {
+    "tr": "çılgın-saldırı",
+    "en": "frenzied-strike"
+  },
+  "özet": {
+    "tr": "Bonus aksiyon olarak elindeki silahla bir yakın dövüş saldırısı yaparsın.",
+    "en": "As a bonus action, make a melee attack with your equipped weapon."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/çılgın-saldırı.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": null,
+  "sınıflar": [
+    "barbar"
+  ],
+  "altSınıflar": [
+    "barbar-başıbozuk"
+  ]
+}

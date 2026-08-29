@@ -1,0 +1,30 @@
+{
+  "ad": {
+    "tr": "Vahşi Suret: Dip Rothé",
+    "en": "Wild Shape: Deep Rothé"
+  },
+  "adresParçası": {
+    "tr": "vahşi-suret-dip-rothé",
+    "en": "wild-shape-deep-roth"
+  },
+  "özet": {
+    "tr": "Rakseden Işıklar büyüsünü yapan ve düşmanlarına Hücum Eden bir dip rothénin şeklini alırsın. Dip rothé 23 can puanı başlangıç sağlık puanına sahiptir, bu miktar her iki druid seviyesi başına artar.",
+    "en": "Assume the shape of a deep rothé that casts Dancing Lights and Charges its enemies. The deep rothé has a starting health of 23 hit points that increases every two druid levels."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/vahşi-suret-dip-rothé.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Vahşi Suret Kullanımı",
+    "en": "Wild Shape Charge"
+  },
+  "sınıflar": [
+    "druid"
+  ],
+  "altSınıflar": [
+    "druid-ay-kümesi",
+    "druid-spor-kümesi",
+    "druid-toprak-kümesi",
+    "druid-yıldız-kümesi"
+  ]
+}

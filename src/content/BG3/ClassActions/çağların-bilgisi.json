@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Çağların Bilgisi",
+    "en": "Knowledge of the Ages"
+  },
+  "adresParçası": {
+    "tr": "çağların-bilgisi",
+    "en": "knowledge-of-the-ages"
+  },
+  "özet": {
+    "tr": "Seçtiğin bir Kabiliyetin tüm Yetenekleriyle Yeterlilik kazanırsın.",
+    "en": "Gain Proficiency in all Skills of a chosen Ability."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/çağların-bilgisi.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "İlahi Aktarım",
+    "en": "Channel Divinity"
+  },
+  "sınıflar": [
+    "ruhban"
+  ],
+  "altSınıflar": [
+    "ruhban-bilgi-âlemi"
+  ]
+}

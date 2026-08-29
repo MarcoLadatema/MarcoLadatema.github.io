@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Süpüren Kor Saldırısı",
+    "en": "Sweeping Cinder Strike"
+  },
+  "adresParçası": {
+    "tr": "süpüren-kor-saldırısı",
+    "en": "sweeping-cinder-strike"
+  },
+  "özet": {
+    "tr": "Öne uzattığın parmaklarından ateş püskürtür ve yanabilen her şeyi tutuşturursun.",
+    "en": "Expel fire from your outstretched hands and ignite anything flammable."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/süpüren-kor-saldırısı.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

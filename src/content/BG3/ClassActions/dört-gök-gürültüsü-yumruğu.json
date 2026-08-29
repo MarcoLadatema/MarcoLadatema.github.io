@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Dört Gök Gürültüsü Yumruğu",
+    "en": "Fist of Four Thunders"
+  },
+  "adresParçası": {
+    "tr": "dört-gök-gürültüsü-yumruğu",
+    "en": "fist-of-four-thunders"
+  },
+  "özet": {
+    "tr": "Tüm yaratıkları ve nesneleri geri iten şiddetli bir ses dalgası açığa çıkarırsın.",
+    "en": "Release a wave of thunderous force that pushes away all creatures and objects."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/dört-gök-gürültüsü-yumruğu.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-dört-element-ekolü"
+  ]
+}

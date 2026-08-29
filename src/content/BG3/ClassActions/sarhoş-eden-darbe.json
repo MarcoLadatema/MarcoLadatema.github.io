@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Sarhoş Eden Darbe",
+    "en": "Intoxicating Strike"
+  },
+  "adresParçası": {
+    "tr": "sarhoş-eden-darbe",
+    "en": "intoxicating-strike"
+  },
+  "özet": {
+    "tr": "Bir yaratığa çıplak yumruklarınla vurursun ve ihtimale bağlı olarak Sarhoş edersin.",
+    "en": "Hit a creature with your bare fists and possibly get them Drunk."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/sarhoş-eden-darbe.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "kaynak": {
+    "tr": "Ki Puanları",
+    "en": "Ki Point(s)"
+  },
+  "sınıflar": [
+    "keşiş"
+  ],
+  "altSınıflar": [
+    "keşiş-ayyaş-ustanın-ekolü"
+  ]
+}

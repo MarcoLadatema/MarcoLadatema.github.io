@@ -1,0 +1,27 @@
+{
+  "ad": {
+    "tr": "Hasımlık Yemini",
+    "en": "Vow of Enmity"
+  },
+  "adresParçası": {
+    "tr": "hasımlık-yemini",
+    "en": "vow-of-enmity"
+  },
+  "özet": {
+    "tr": "Bir düşmana karşı attığın Saldırı Zarlarına Avantaj kazanırsın.",
+    "en": "Gain Advantage on Attack Rolls against an enemy."
+  },
+  "ikon": "/bg3/ikonlar/sınıf-hareketleri/hasımlık-yemini.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "bonus-aksiyon",
+  "kaynak": {
+    "tr": "Düstur Aktarımı Kullanımı",
+    "en": "Channel Oath Charge"
+  },
+  "sınıflar": [
+    "paladin"
+  ],
+  "altSınıflar": [
+    "paladin-intikam-düsturu"
+  ]
+}
