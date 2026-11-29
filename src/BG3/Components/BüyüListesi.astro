@@ -40,7 +40,7 @@ const kullanılanHasarTürleri = [...new Set(büyüler.flatMap((büyü) => büy�
 ---
 
 <RehberDüzeni
-  başlık={`${r.büyüler.başlık} — ${r.bg3.başlık}`}
+  başlık={`${r.büyüler.başlık} | ${r.bg3.başlık}`}
   dil={dil}
   konum={{ tür: "büyüListesi", kimlik }}
   açıklama={r.büyüler.giriş.replace("{sayı}", String(büyüler.length))}
@@ -168,7 +168,7 @@ const kullanılanHasarTürleri = [...new Set(büyüler.flatMap((büyü) => büy�
 <script is:inline>
   /*
    * Süzgeç yalnızca sunucunun bastığı listeyi gizler; hiçbir kart burada
-   * üretilmez. Form `hidden` doğar ve bu betik onu açar — JavaScript
+   * üretilmez. Form `hidden` doğar ve bu betik onu açar. JavaScript
    * çalışmazsa süzgeç hiç görünmez ve liste tam kalır (karar 59).
    */
   const form = document.getElementById("büyü-süzgeci");
@@ -243,7 +243,7 @@ const kullanılanHasarTürleri = [...new Set(büyüler.flatMap((büyü) => büy�
   /*
    * Sıfırlama tarayıcıya bırakılmaz. `reset` olayı kutular temizlenmeden
    * önce tetiklenir; sonrasına ertelemek için `requestAnimationFrame`
-   * kullanmak ise arka plan sekmesinde çalışmaz — kutular boşalır, liste
+   * kullanmak ise arka plan sekmesinde çalışmaz: kutular boşalır, liste
    * süzülü kalır. Kutuları burada temizlemek zamanlamayı tümüyle kaldırır.
    */
   form.addEventListener("reset", (olay) => {

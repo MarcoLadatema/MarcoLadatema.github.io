@@ -73,7 +73,7 @@
     "konu": "Subject",
     "bağlam": "Context",
     "bağlamOpsiyonel": "(optional)",
-    "seçiniz": "— Select —",
+    "seçiniz": "Select",
     "mesaj": "Message",
     "gönder": "Send",
     "başarıMesajı": "Your message has been sent. I'll get back to you soon.",

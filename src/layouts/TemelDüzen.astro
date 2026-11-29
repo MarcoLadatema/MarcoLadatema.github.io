@@ -27,8 +27,8 @@ const ogGörselUrl = new URL(ogGörsel ?? "/assets/og-varsayılan.png", Astro.si
 const sayfaUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const ogBaşlık =
   başlık === "Ana Sayfa" || başlık === "Home"
-    ? `Marco La'datema — Geliştirici, Yapıcı, Oyuncu`
-    : `${başlık} — Marco La'datema`;
+    ? `Marco La'datema | Geliştirici, Yapıcı, Oyuncu`
+    : `${başlık} | Marco La'datema`;
 const t = çeviriAl(dil);
 
 // Diller arası eşleşme adres haritasından gelir; bölüm slug'ları dile göre
@@ -53,7 +53,7 @@ const ingilizceYol = dizinBiçimine(dil === "en" ? sayfaYolu : diğerYol);
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{başlık} — Marco La'datema</title>
+    <title>{başlık} | Marco La'datema</title>
 
     <meta name="description" content={açıklama ?? ""} />
 
