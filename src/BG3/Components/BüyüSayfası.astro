@@ -42,12 +42,12 @@ const özellikler = [
 ].filter((öğe) => öğe !== null);
 
 const kurtarmaMetni = veri.kurtarmaAtışı
-  ? [r.kabiliyetler[veri.kurtarmaAtışı], veri.kurtarmaBaşarısı?.[dil]].filter(Boolean).join(" — ")
+  ? [r.kabiliyetler[veri.kurtarmaAtışı], veri.kurtarmaBaşarısı?.[dil]].filter(Boolean).join(": ")
   : null;
 ---
 
 <RehberDüzeni
-  başlık={`${veri.ad[dil]} — ${r.bg3.başlık}`}
+  başlık={`${veri.ad[dil]} | ${r.bg3.başlık}`}
   dil={dil}
   konum={{ tür: "büyü", kimlik, büyü }}
   açıklama={veri.özet[dil]}
