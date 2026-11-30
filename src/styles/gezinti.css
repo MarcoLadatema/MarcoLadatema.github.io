@@ -25,8 +25,9 @@
 .gezinti-logo img {
   height: 40px;
   width: auto;
-  /* Logo koyu lacivert; koyu zeminde kaybolmasın diye açılır. Açık temada kapatılır. */
-  filter: brightness(2.2) contrast(0.9) saturate(0.8);
+  /* Logo koyu lacivert; koyu zeminde kaybolmasın diye açılır ve hafif parlar. Açık temada kapatılır. */
+  filter: drop-shadow(0 0 1px #8ba8bf) drop-shadow(0 0 5px rgba(126, 200, 227, 0.55))
+    brightness(1.5);
 }
 
 [data-tema="açık"] .gezinti-logo img {
