@@ -9,7 +9,7 @@
 
 .one-cikan-platform {
   background: var(--renk-yüzey);
-  border: 1px solid rgba(126, 200, 227, 0.3);
+  border: 1px solid color-mix(in srgb, var(--renk-vurgu) 30%, transparent);
   border-radius: var(--yarıçap);
   padding: 1.25rem;
   display: flex;
@@ -27,8 +27,8 @@
   width: 52px;
   height: 52px;
   border-radius: var(--yarıçap);
-  background: rgba(126, 200, 227, 0.1);
-  border: 0.5px solid rgba(126, 200, 227, 0.3);
+  background: color-mix(in srgb, var(--renk-vurgu) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--renk-vurgu) 30%, transparent);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -115,7 +115,7 @@
   background: var(--renk-kenar);
   color: var(--renk-metin-ikincil);
   font-size: 0.6rem;
-  font-family: var(--font-başlık);
+  font-family: var(--font-mono);
   white-space: nowrap;
   padding: 2px 6px;
   border-radius: 4px;
@@ -129,7 +129,7 @@
 .mini-platform-adi {
   font-size: 0.75rem;
   color: var(--renk-metin-ikincil);
-  font-family: var(--font-başlık);
+  font-family: var(--font-arayüz);
 }
 
 @media (max-width: 768px) {
@@ -145,13 +145,13 @@
 [data-tema="açık"] .mini-platform-kart i[style*="color: #ffffff"],
 [data-tema="açık"] #one-cikan-ikon[style*="color: rgb(255, 255, 255)"],
 [data-tema="açık"] #one-cikan-ikon[style*="color: #ffffff"] {
-  color: #1a2633 !important;
+  color: #231f1b !important;
 }
 
 [data-tema="açık"] #one-cikan-ikon-kap[style*="background: rgb(255, 255, 255)"],
 [data-tema="açık"] #one-cikan-ikon-kap[style*="background: #ffffff"] {
-  background: rgba(26, 38, 51, 0.08) !important;
-  border-color: rgba(26, 38, 51, 0.2) !important;
+  background: rgba(35, 31, 27, 0.08) !important;
+  border-color: rgba(35, 31, 27, 0.2) !important;
 }
 
 /* #endregion */

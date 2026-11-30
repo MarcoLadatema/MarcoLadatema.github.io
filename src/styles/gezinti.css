@@ -4,7 +4,7 @@
   position: sticky;
   top: 0;
   z-index: 100;
-  background-color: rgba(20, 29, 38, 0.95);
+  background-color: var(--renk-gezinti-zemin);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--renk-kenar);
   padding: 0 2rem;
@@ -25,9 +25,8 @@
 .gezinti-logo img {
   height: 40px;
   width: auto;
-  /* Logo koyu lacivert; koyu zeminde kaybolmasın diye açılır ve hafif parlar. Açık temada kapatılır. */
-  filter: drop-shadow(0 0 1px #8ba8bf) drop-shadow(0 0 5px rgba(126, 200, 227, 0.55))
-    brightness(1.5);
+  /* Logo koyu lacivert; koyu zeminde kaybolmasın diye açılır ve vurgu renginde hafif parlar. Açık temada kapatılır. */
+  filter: drop-shadow(0 0 1px #c9a77a) drop-shadow(0 0 5px rgba(232, 160, 93, 0.45)) brightness(1.5);
 }
 
 [data-tema="açık"] .gezinti-logo img {
@@ -57,7 +56,7 @@
 }
 
 .gezinti-menü a {
-  font-family: var(--font-başlık);
+  font-family: var(--font-arayüz);
   font-size: 0.95rem;
   color: var(--renk-metin-ikincil);
   transition: color var(--geçiş);
@@ -155,7 +154,7 @@
 }
 
 .ayarlar-etiket {
-  font-family: var(--font-başlık);
+  font-family: var(--font-arayüz);
   font-size: 0.8rem;
   color: var(--renk-metin-ikincil);
   letter-spacing: 0.05em;
@@ -180,7 +179,7 @@
   border: none;
   cursor: pointer;
   color: var(--renk-metin-ikincil);
-  font-family: var(--font-başlık);
+  font-family: var(--font-arayüz);
   font-size: 0.7rem;
   transition:
     background-color var(--geçiş),
@@ -224,7 +223,7 @@
   align-items: center;
   justify-content: center;
   padding: 0.5rem;
-  font-family: var(--font-başlık);
+  font-family: var(--font-arayüz);
   font-size: 0.85rem;
   color: var(--renk-metin-ikincil);
   text-decoration: none;
@@ -270,7 +269,7 @@
   border: none;
   cursor: pointer;
   color: var(--renk-metin-ikincil);
-  font-family: var(--font-başlık);
+  font-family: var(--font-arayüz);
   font-size: 0.7rem;
   transition:
     background-color var(--geçiş),
@@ -292,7 +291,7 @@
   align-items: center;
   justify-content: center;
   height: var(--boyut-harf-alanı);
-  font-family: var(--font-başlık);
+  font-family: var(--font-arayüz);
   font-weight: 600;
   line-height: 1;
 }
@@ -343,7 +342,7 @@
   display: flex;
   align-items: center;
   padding: 0.6rem 1rem;
-  font-family: var(--font-başlık);
+  font-family: var(--font-arayüz);
   font-size: 0.95rem;
   color: var(--renk-metin-ikincil);
   text-decoration: none;

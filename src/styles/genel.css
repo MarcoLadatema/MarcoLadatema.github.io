@@ -8,99 +8,92 @@
 /* Harici CDN yerine paketten sunulur: sürüm sabit, gizlilik korunur, istek dış sunucuya gitmez. */
 /* Yalnızca latin ve latin-ext: Türkçe karakterler (ğ, ş, ı, İ) latin-ext içindedir.
    Kiril, Yunan ve Vietnamca alt kümeleri dağıtıma dahil edilmez. */
-@import "@fontsource/outfit/latin-300.css";
-@import "@fontsource/outfit/latin-ext-300.css";
-@import "@fontsource/outfit/latin-400.css";
-@import "@fontsource/outfit/latin-ext-400.css";
-@import "@fontsource/outfit/latin-500.css";
-@import "@fontsource/outfit/latin-ext-500.css";
-@import "@fontsource/outfit/latin-600.css";
-@import "@fontsource/outfit/latin-ext-600.css";
+@import "@fontsource/fraunces/latin-500.css";
+@import "@fontsource/fraunces/latin-ext-500.css";
+@import "@fontsource/fraunces/latin-600.css";
+@import "@fontsource/fraunces/latin-ext-600.css";
 @import "@fontsource/inter/latin-400.css";
 @import "@fontsource/inter/latin-ext-400.css";
 @import "@fontsource/inter/latin-500.css";
 @import "@fontsource/inter/latin-ext-500.css";
+@import "@fontsource/jetbrains-mono/latin-400.css";
+@import "@fontsource/jetbrains-mono/latin-ext-400.css";
+@import "@fontsource/jetbrains-mono/latin-500.css";
+@import "@fontsource/jetbrains-mono/latin-ext-500.css";
 @import "@tabler/icons-webfont/dist/tabler-icons.min.css";
 /* #endregion */
 
 /* #region Tema Değişkenleri */
 
+/* Palet: sıcak kömür (koyu) ve krem kâğıt (açık), tek vurgu rengi kehribar/bakır.
+   Metin/zemin çiftlerinin hepsi WCAG AA (4,5:1) üzerindedir. */
 :root,
 [data-tema="koyu"] {
-  --renk-arkaplan: #141d26;
-  --renk-yüzey: #1e2d3d;
-  --renk-kenar: #2d4158;
-  --renk-vurgu: #7ec8e3;
-  --renk-vurgu-koyu: #5aadc8;
-  --renk-metin: #e8f0f7;
-  --renk-metin-ikincil: #8ba8bf;
+  --renk-arkaplan: #1a1714;
+  --renk-yüzey: #231f1b;
+  --renk-kenar: #3a332c;
+  --renk-vurgu: #e8a05d;
+  --renk-vurgu-koyu: #c98240;
+  --renk-metin: #f3ece3;
+  --renk-metin-ikincil: #a89c8d;
 
-  --font-başlık: "Outfit", sans-serif;
+  --renk-gezinti-zemin: rgba(26, 23, 20, 0.95);
+
+  /* Kategori ve durum etiketleri */
+  --renk-etiket-oyun: #e0917a;
+  --renk-etiket-uygulama: #9ab88a;
+  --renk-etiket-eklenti: #b49cc4;
+  --renk-etiket-cihaz: #dcb674;
+
+  --font-başlık: "Fraunces", Georgia, serif;
   --font-gövde: "Inter", sans-serif;
+  --font-arayüz: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
 
   --geçiş: 0.2s ease;
-  --yarıçap: 8px;
+  --yarıçap: 4px;
 }
 
 [data-tema="açık"] {
-  --renk-arkaplan: #f0f4f8;
-  --renk-yüzey: #ffffff;
-  --renk-kenar: #d0dce8;
-  --renk-vurgu: #2d7d9a;
-  --renk-vurgu-koyu: #1a6080;
-  --renk-metin: #1a2633;
-  --renk-metin-ikincil: #4a6580;
-}
+  --renk-arkaplan: #f6f1e9;
+  --renk-yüzey: #fffdf8;
+  --renk-kenar: #ddd2c2;
+  --renk-vurgu: #a8561a;
+  --renk-vurgu-koyu: #8a4512;
+  --renk-metin: #231f1b;
+  --renk-metin-ikincil: #6b6055;
 
-[data-tema="açık"] .gezinti {
-  background-color: rgba(240, 244, 248, 0.95);
-}
+  --renk-gezinti-zemin: rgba(246, 241, 233, 0.95);
 
-[data-tema="açık"] .mobil-menü {
-  background-color: rgba(240, 244, 248, 0.98);
-}
-
-[data-tema="açık"] ::-webkit-scrollbar-track {
-  background: #f0f4f8;
-}
-
-[data-tema="açık"] ::-webkit-scrollbar-thumb {
-  background: #d0dce8;
+  --renk-etiket-oyun: #a8452d;
+  --renk-etiket-uygulama: #4f7a3d;
+  --renk-etiket-eklenti: #7a5a96;
+  --renk-etiket-cihaz: #8a6416;
 }
 
 @media (prefers-color-scheme: light) {
   :root:not([data-tema]) {
-    --renk-arkaplan: #f0f4f8;
-    --renk-yüzey: #ffffff;
-    --renk-kenar: #d0dce8;
-    --renk-vurgu: #2d7d9a;
-    --renk-vurgu-koyu: #1a6080;
-    --renk-metin: #1a2633;
-    --renk-metin-ikincil: #4a6580;
-  }
-}
+    --renk-arkaplan: #f6f1e9;
+    --renk-yüzey: #fffdf8;
+    --renk-kenar: #ddd2c2;
+    --renk-vurgu: #a8561a;
+    --renk-vurgu-koyu: #8a4512;
+    --renk-metin: #231f1b;
+    --renk-metin-ikincil: #6b6055;
 
-@media (prefers-color-scheme: light) {
-  :root:not([data-tema]) .gezinti {
-    background-color: rgba(240, 244, 248, 0.95);
-  }
+    --renk-gezinti-zemin: rgba(246, 241, 233, 0.95);
 
-  :root:not([data-tema]) .mobil-menü {
-    background-color: rgba(240, 244, 248, 0.98);
+    --renk-etiket-oyun: #a8452d;
+    --renk-etiket-uygulama: #4f7a3d;
+    --renk-etiket-eklenti: #7a5a96;
+    --renk-etiket-cihaz: #8a6416;
   }
 
-  :root:not([data-tema]) ::-webkit-scrollbar-track {
-    background: #f0f4f8;
-  }
-
-  :root:not([data-tema]) ::-webkit-scrollbar-thumb {
-    background: #d0dce8;
-  }
   :root:not([data-tema]) .mini-platform-kart i[style*="color: rgb(255, 255, 255)"],
   :root:not([data-tema]) .mini-platform-kart i[style*="color: #ffffff"],
   :root:not([data-tema]) #one-cikan-ikon[style*="color: rgb(255, 255, 255)"],
   :root:not([data-tema]) #one-cikan-ikon[style*="color: #ffffff"] {
-    color: #1a2633 !important;
+    color: #231f1b !important;
   }
 }
 

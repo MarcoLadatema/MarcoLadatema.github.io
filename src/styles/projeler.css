@@ -106,54 +106,45 @@ a.proje-karti {
 }
 
 .etiket {
-  font-size: 0.75rem;
-  padding: 3px 10px;
-  border-radius: 100px;
-  border: 0.5px solid var(--renk-kenar);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.01em;
+  padding: 2px 7px;
+  border-radius: 2px;
+  border: 1px solid var(--renk-kenar);
   color: var(--renk-metin-ikincil);
 }
 
 .etiket-oyun {
-  border-color: #7ec8e3;
-  color: #7ec8e3;
+  border-color: var(--renk-etiket-oyun);
+  color: var(--renk-etiket-oyun);
 }
 
-.etiket-uygulama {
-  border-color: #7eb8a0;
-  color: #7eb8a0;
+.etiket-uygulama,
+.etiket-tamamlandi {
+  border-color: var(--renk-etiket-uygulama);
+  color: var(--renk-etiket-uygulama);
 }
 
 .etiket-eklenti {
-  border-color: #a07ec8;
-  color: #a07ec8;
+  border-color: var(--renk-etiket-eklenti);
+  color: var(--renk-etiket-eklenti);
 }
 
-.etiket-cihaz {
-  border-color: #c8a07e;
-  color: #c8a07e;
+.etiket-cihaz,
+.etiket-prototip {
+  border-color: var(--renk-etiket-cihaz);
+  color: var(--renk-etiket-cihaz);
 }
 
 .etiket-gelistiriliyor {
-  border-color: rgba(126, 200, 227, 0.4);
-  color: #7ec8e3;
-  background: rgba(126, 200, 227, 0.08);
-}
-
-.etiket-tamamlandi {
-  border-color: rgba(126, 184, 160, 0.4);
-  color: #7eb8a0;
-  background: rgba(126, 184, 160, 0.08);
+  border-color: var(--renk-vurgu);
+  color: var(--renk-vurgu);
 }
 
 .etiket-rafa {
   border-color: var(--renk-kenar);
   color: var(--renk-metin-ikincil);
-}
-
-.etiket-prototip {
-  border-color: rgba(200, 180, 126, 0.4);
-  color: #c8b47e;
-  background: rgba(200, 180, 126, 0.08);
 }
 
 /* #endregion */
@@ -166,7 +157,7 @@ a.proje-karti {
 
 .geri-bağlantı {
   display: inline-block;
-  font-family: var(--font-başlık);
+  font-family: var(--font-arayüz);
   font-size: 0.9rem;
   color: var(--renk-metin-ikincil);
   margin-bottom: 2rem;
@@ -213,10 +204,9 @@ a.proje-karti {
   gap: 0.5rem;
   font-size: 0.85rem;
   padding: 4px 12px;
-  border-radius: 100px;
-  border: 0.5px solid rgba(200, 180, 126, 0.4);
-  color: #c8b47e;
-  background: rgba(200, 180, 126, 0.08);
+  border-radius: 2px;
+  border: 1px solid var(--renk-etiket-cihaz);
+  color: var(--renk-etiket-cihaz);
   width: fit-content;
 }
 
