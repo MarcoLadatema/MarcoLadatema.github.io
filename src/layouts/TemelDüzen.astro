@@ -79,6 +79,7 @@ const ingilizceYol = dizinBiçimine(dil === "en" ? sayfaYolu : diğerYol);
     <link rel="canonical" href={sayfaUrl} />
     <link rel="alternate" hreflang="tr" href={new URL(türkçeYol, Astro.site).toString()} />
     <link rel="alternate" hreflang="en" href={new URL(ingilizceYol, Astro.site).toString()} />
+    <link rel="alternate" hreflang="x-default" href={new URL(türkçeYol, Astro.site).toString()} />
 
     <TemaBaşlatıcı />
   </head>
