@@ -22,9 +22,9 @@ const türikonu: Record<string, string> = {
 };
 
 const türrengi: Record<string, string> = {
-  ödül: "#c8a07e",
-  "kilometre-taşı": "#7ec8e3",
-  yayın: "#7eb8a0",
+  ödül: "var(--renk-etiket-cihaz)",
+  "kilometre-taşı": "var(--renk-vurgu)",
+  yayın: "var(--renk-etiket-uygulama)",
 };
 
 const türetiketi: Record<string, string> = {
@@ -54,7 +54,7 @@ const türetiketi: Record<string, string> = {
             <div class="zaman-aciklama">{veri.açıklama[dil]}</div>
             <span
               class="zaman-rozet"
-              style={`border-color: ${renk}40; color: ${renk}; background: ${renk}12;`}
+              style={`border-color: color-mix(in srgb, ${renk} 25%, transparent); color: ${renk}; background: color-mix(in srgb, ${renk} 7%, transparent);`}
             >
               <i class={`ti ${türikonu[veri.tür]}`} aria-hidden="true" />
               {etiket}

@@ -28,7 +28,7 @@
 }
 
 .zaman-tarih {
-  font-family: var(--font-başlık);
+  font-family: var(--font-mono);
   font-size: 0.8rem;
   letter-spacing: 0.05em;
 }
@@ -53,8 +53,8 @@
   gap: 5px;
   font-size: 0.75rem;
   padding: 3px 10px;
-  border-radius: 100px;
-  border: 0.5px solid;
+  border-radius: 2px;
+  border: 1px solid;
   width: fit-content;
 }
 
