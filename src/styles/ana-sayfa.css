@@ -1,61 +1,63 @@
 /* #region Karşılama */
 
 .karşılama {
-  padding: 5rem 0 4rem;
+  padding: clamp(3.5rem, 10vw, 7rem) 0 clamp(3rem, 8vw, 5rem);
 }
 
 .karşılama-başlık {
   font-family: var(--font-başlık);
-  font-size: 3rem;
+  font-size: clamp(2.3rem, 8.5vw, 4.2rem);
   font-weight: 500;
   color: var(--renk-metin);
-  line-height: 1.2;
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+  overflow-wrap: break-word;
   margin-bottom: 1.25rem;
 }
 
 .karşılama-başlık span {
   color: var(--renk-vurgu);
+  font-style: italic;
 }
 
 .karşılama-alt-başlık {
-  font-size: 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
   color: var(--renk-metin-ikincil);
   margin-bottom: 2rem;
 }
 
 .karşılama-buton {
   display: inline-block;
-  font-family: var(--font-başlık);
+  font-family: var(--font-arayüz);
   font-size: 0.95rem;
-  padding: 0.65rem 1.5rem;
+  font-weight: 500;
+  padding: 0.7rem 1.5rem;
   border: 1px solid var(--renk-vurgu);
-  color: var(--renk-vurgu);
-  border-radius: var(--yarıçap);
+  background-color: var(--renk-vurgu);
+  color: var(--renk-arkaplan);
+  border-radius: 2px;
   transition:
     background-color var(--geçiş),
-    color var(--geçiş);
+    border-color var(--geçiş);
 }
 
 .karşılama-buton:hover {
-  background-color: var(--renk-vurgu);
+  background-color: var(--renk-metin);
+  border-color: var(--renk-metin);
   color: var(--renk-arkaplan);
-}
-
-@media (max-width: 768px) {
-  .karşılama-başlık {
-    font-size: 2rem;
-  }
 }
 
 /* #endregion */
 /* #region Bölümler */
 
 .ana-bölüm {
-  margin-top: 5rem;
+  margin-top: 6rem;
 }
 
 .bölüm-başlık {
-  font-size: 1.5rem;
+  font-size: clamp(1.5rem, 4vw, 2rem);
   font-weight: 500;
   color: var(--renk-metin);
   margin-bottom: 1.5rem;
@@ -86,7 +88,7 @@
 }
 
 .tüm-projeler-link a {
-  font-family: var(--font-başlık);
+  font-family: var(--font-arayüz);
   font-size: 0.9rem;
   color: var(--renk-metin-ikincil);
   transition: color var(--geçiş);
@@ -99,14 +101,21 @@
 .iletisime-gec-bolumu {
   padding: 3rem 2rem;
   background: var(--renk-yüzey);
-  border: 0.5px solid var(--renk-kenar);
-  border-radius: var(--yarıçap);
+  border: 1px solid var(--renk-kenar);
+  border-radius: 6px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 1rem;
   margin-bottom: 2rem;
   max-width: 480px;
+}
+
+/* Kutunun içindeki başlıkta çizgi olmaz: kutu zaten bölümü ayırır. */
+.iletisime-gec-bolumu .bölüm-başlık {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
 }
 
 .iletisime-gec-bolumu p {

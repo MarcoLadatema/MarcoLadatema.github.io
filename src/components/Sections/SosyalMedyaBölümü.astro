@@ -68,7 +68,7 @@ const sıralıPlatformlar = platformlar.sort((a, b) => a.data.sıra - b.data.sı
               data-url={platform.data.url}
               data-ikon={platform.data.ikon}
               data-aciklama={platform.data.açıklama ?? ""}
-              data-renk={platform.data.renk ?? "#7ec8e3"}
+              data-renk={platform.data.renk ?? "#e8a05d"}
               data-hazır={platform.data.hazır === false ? "false" : "true"}
             >
               <i
@@ -104,7 +104,7 @@ const sıralıPlatformlar = platformlar.sort((a, b) => a.data.sıra - b.data.sı
         const url = kart.dataset.url ?? "";
         const ikon = kart.dataset.ikon ?? "";
         const aciklama = kart.dataset.aciklama ?? "";
-        const renk = kart.dataset.renk ?? "#7ec8e3";
+        const renk = kart.dataset.renk ?? "#e8a05d";
         const hazır = kart.dataset.hazır !== "false";
         const ikonKap = document.getElementById("one-cikan-ikon-kap") as HTMLElement;
 
