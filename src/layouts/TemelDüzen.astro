@@ -3,6 +3,15 @@ import "../styles/genel.css";
 import "../styles/gezinti.css";
 import { çeviriAl, type Dil } from "../i18n/çeviriAraçları";
 import { diğerDilYolu } from "../i18n/adresHaritası";
+// Yazı tipleri sayfa çizildikten sonra yüklenince metin yeniden boyutlanıp içeriği aşağı itiyordu
+// (Lighthouse CLS). Önden yükleme bunu önler. Türkçe karakterler (ğ, ş, ı, İ, ü) latin-ext
+// alt kümesindedir; İngilizce sayfada gereksiz yere indirilmesin diye yalnızca "tr" için eklenir.
+import fraunces from "@fontsource/fraunces/files/fraunces-latin-500-normal.woff2?url";
+import frauncesExt from "@fontsource/fraunces/files/fraunces-latin-ext-500-normal.woff2?url";
+import inter from "@fontsource/inter/files/inter-latin-400-normal.woff2?url";
+import interExt from "@fontsource/inter/files/inter-latin-ext-400-normal.woff2?url";
+import mono from "@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2?url";
+import monoExt from "@fontsource/jetbrains-mono/files/jetbrains-mono-latin-ext-400-normal.woff2?url";
 import TemaBaşlatıcı from "../components/TemaBaşlatıcı.astro";
 import YükleniyorAnimasyon from "../components/YükleniyorAnimasyon.astro";
 import Gezinti from "../components/Gezinti.astro";
@@ -81,6 +90,12 @@ const ingilizceYol = dizinBiçimine(dil === "en" ? sayfaYolu : diğerYol);
     <link rel="alternate" hreflang="tr" href={new URL(türkçeYol, Astro.site).toString()} />
     <link rel="alternate" hreflang="en" href={new URL(ingilizceYol, Astro.site).toString()} />
     <link rel="alternate" hreflang="x-default" href={new URL(türkçeYol, Astro.site).toString()} />
+
+    {
+      [fraunces, inter, mono, ...(dil === "tr" ? [frauncesExt, interExt, monoExt] : [])].map(
+        (yol) => <link rel="preload" href={yol} as="font" type="font/woff2" crossorigin />,
+      )
+    }
 
     <TemaBaşlatıcı />
   </head>
