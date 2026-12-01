@@ -53,7 +53,7 @@ Kod standardı `C:\MarcoLadatema\Standards\GeliştiriciStandardı.md` dosyasınd
 
 ## Yazı tipleri ve ikonlar
 
-Fraunces, Inter, JetBrains Mono ve Tabler Icons harici bir CDN'den değil, npm paketlerinden yerel olarak sunulur. Bu, sürümü sabitler ve ziyaretçinin isteğinin üçüncü taraf sunuculara gitmesini önler.
+Fraunces, Inter, JetBrains Mono ve Tabler Icons harici bir CDN'den değil, npm paketlerinden yerel olarak sunulur. Bu, sürümü sabitler ve ziyaretçinin isteğinin üçüncü taraf sunuculara gitmesini önler. Tabler'in tam yazı tipi yaklaşık 460 KB olduğundan `scripts/ikonAltKümesi.mjs` onu yalnızca sitede kullanılan ikonlara indirir (yaklaşık 7 KB); betik `npm run dev` ve `npm run build` öncesinde kendiliğinden çalışır, yeni bir ikon adı eklemek için elle bir şey yapmak gerekmez.
 
 ## Lisans
 

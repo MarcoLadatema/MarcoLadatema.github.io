@@ -3,6 +3,9 @@ dist/
 # generated types
 .astro/
 
+# ikon alt kümesi (scripts/ikonAltKümesi.mjs üretir)
+src/styles/ikonlar/
+
 # dependencies
 node_modules/
 
