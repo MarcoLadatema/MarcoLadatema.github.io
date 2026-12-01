@@ -119,6 +119,9 @@
 
 .lisans-özeti a {
   white-space: nowrap;
+  /* Metinden yalnızca renkle ayrılmasın (erişilebilirlik). */
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 /* #endregion */

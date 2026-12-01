@@ -17,3 +17,6 @@ dist/
 .astro/
 
 package-lock.json
+
+# Üretilen ikon alt kümesi (scripts/ikonAltKümesi.mjs).
+src/styles/ikonlar/
