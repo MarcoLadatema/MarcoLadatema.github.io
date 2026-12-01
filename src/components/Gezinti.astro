@@ -200,11 +200,12 @@ const mevcutYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil))
 
   function temayıUygula(seçim: TemaSeçimi) {
     const köklü = document.documentElement;
-    if (seçim === "koyu" || (seçim === "otomatik" && sistemTemasıKoyu())) {
-      köklü.setAttribute("data-tema", "koyu");
-    } else {
-      köklü.setAttribute("data-tema", "açık");
-    }
+    const koyuMu = seçim === "koyu" || (seçim === "otomatik" && sistemTemasıKoyu());
+    köklü.setAttribute("data-tema", koyuMu ? "koyu" : "açık");
+
+    // Tarayıcı çubuğu rengi, --renk-arkaplan değerleriyle aynı olmalı (genel.css).
+    const temaRengi = document.querySelector('meta[name="theme-color"]');
+    if (temaRengi) temaRengi.setAttribute("content", koyuMu ? "#1a1714" : "#f6f1e9");
   }
 
   function aktifSeçeneğiGüncelle(seçim: TemaSeçimi) {
