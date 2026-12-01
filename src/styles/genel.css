@@ -164,6 +164,30 @@ a:hover {
 }
 
 /* #endregion */
+/* #region Erişilebilirlik */
+
+/* Klavyeyle gezen biri odaklı öğeyi her yerde görebilmeli. Fare tıklaması bu halkayı çıkarmaz. */
+:focus-visible {
+  outline: 2px solid var(--renk-vurgu);
+  outline-offset: 2px;
+}
+
+/* Hareketten rahatsız olan ziyaretçinin tercihi: geçişler ve kaydırma animasyonu kapanır. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* #endregion */
 /* #region Düzen */
 
 main {
