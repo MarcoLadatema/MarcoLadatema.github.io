@@ -15,6 +15,9 @@
         "en": "Plants take maximum damage from this spell, and have Disadvantage on the Saving Throw against it."
       },
       "tür": "büyü",
+      "hedefBüyü": "viran",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Protect a creature from death. The next time damage would reduce it to 0 hit points, it remains conscious with 1 hit point left."
       },
       "tür": "büyü",
+      "hedefBüyü": "ölüm-muhafazası",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

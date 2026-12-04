@@ -15,6 +15,9 @@
         "en": "You gain a +10 bonus to your Attack Roll."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "güdümlü-darbe",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

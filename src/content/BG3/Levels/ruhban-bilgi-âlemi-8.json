@@ -15,6 +15,9 @@
         "en": "Your god grants you even more intense power. You can add your Wisdom Modifier to the damage you deal with Cleric cantrips."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

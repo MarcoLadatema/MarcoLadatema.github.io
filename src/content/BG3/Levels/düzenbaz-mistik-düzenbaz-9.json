@@ -15,6 +15,9 @@
         "en": "While you are Hidden, your targets have Disadvantage on Saving Throws against your spells."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

@@ -15,30 +15,48 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Zincir Paktı",
             "en": "Pact of the Chain"
           },
+          "açıklama": {
+            "tr": "Bir evcilin hizmetini kazanırsın, bir fey ruhu seçtiğin şekli alır. Bu bir hayvan, imp ya da quasit olabilir.",
+            "en": "Gain the service of a familiar, a fey spirit that takes a form of your choosing. This can be an animal, imp, or quasit."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kılıç Paktı",
             "en": "Pact of the Blade"
           },
+          "açıklama": {
+            "tr": "Bir pakt silahı Çağırabilirsin ya da kullandığın silahı Bağlayarak büyülü hâle getirirsin.",
+            "en": "You can Summon a pact weapon, or Bind the one you are wielding, making it magical."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kadim Cilt Paktı",
             "en": "Pact of the Tome"
           },
+          "açıklama": {
+            "tr": "Hamin sana 'Gölgeler Kitabı' denen bir cilt bahşeder; bu sayede Rehberlik, Acımasız Alay ve Dikenli Kamçı büyülerini yapabilirsin.",
+            "en": "Your patron grants you a grimoire called 'The Book of Shadows', which allows you to cast Guidance, Vicious Mockery, and Thorn Whip."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

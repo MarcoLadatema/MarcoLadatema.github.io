@@ -15,6 +15,9 @@
         "en": "Flick your weapon at a target and possibly Disarm them."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "hınzırlık-zarif-bilek",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Insult a creature: it has Disadvantage on its next Attack Roll."
       },
       "tür": "büyü",
+      "hedefBüyü": "hınzırlık-acımasız-alay",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Toss a handful of sand at your enemy and possibly Blind them."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "hınzırlık-kum-at",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

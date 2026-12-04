@@ -1,7 +1,14 @@
 ---
 import { getCollection, getEntry } from "astro:content";
 import type { Dil } from "../../i18n/çeviriAraçları";
-import { ırkListesiYolu, ırkYolu, type KayıtAdresi } from "../adresHaritası";
+import {
+  büyüYolu,
+  sınıfHareketleriYolu,
+  ırkHareketiYolu,
+  ırkListesiYolu,
+  ırkYolu,
+  type KayıtAdresi,
+} from "../adresHaritası";
 import { rehberÇevirisi } from "../çeviri";
 import RehberDüzeni from "./RehberDüzeni.astro";
 import YorumBloğu from "./YorumBloğu.astro";
@@ -27,17 +34,76 @@ const adaGöre = (
   sonraki: { data: { ad: Record<Dil, string> } },
 ) => önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil);
 
-const çocuklar = ırklar.filter((aday) => aday.data.üstIrk?.id === yaprak.kimlik);
-const altIrklar = çocuklar.filter((aday) => !aday.data.hikâyeyeÖzgü).sort(adaGöre);
-const hikâyeÇocukları = çocuklar.filter((aday) => aday.data.hikâyeyeÖzgü).sort(adaGöre);
+/* Hikâyeye özgü kayıt zincirden çıkarıldığı için (karar 68) bir alt ırkın
+   hikâyeye özgü olması artık mümkün değil; ayrıştırmaya gerek yok. */
+const altIrklar = ırklar.filter((aday) => aday.data.üstIrk?.id === yaprak.kimlik).sort(adaGöre);
 
 /** Üst ırk sayfasına dönüş; kök ırkta liste sayfasına döner. */
 const üstZincir = zincir.slice(0, -1);
 const üstKayıt = veri.üstIrk ? await getEntry("ırklar", veri.üstIrk.id) : null;
 
+/**
+ * Bağlar üretim anında çözülmüştür (karar 57); burada yapılan iş kimliği
+ * adrese çevirmektir. Tek tablo iki yeri besler: kazanılan özellik (Drow'un
+ * Karanlık'ı) ve seçim listesi ("1 bazbüyü seç").
+ */
+const büyüAdresleri = new Map(
+  (await getCollection("büyüler")).map((büyü) => [
+    büyü.id,
+    büyüYolu(dil, kimlik, { kimlik: büyü.id, adresParçası: büyü.data.adresParçası }),
+  ]),
+);
+
+const ırkHareketiAdresleri = new Map(
+  (await getCollection("ırkHareketleri")).map((hareket) => [
+    hareket.id,
+    ırkHareketiYolu(dil, kimlik, {
+      kimlik: hareket.id,
+      adresParçası: hareket.data.adresParçası,
+    }),
+  ]),
+);
+
+/*
+ * Sınıf hareketinin kendi sayfası yoktur; liste sayfasındaki çapasına gidilir
+ * (karar 63). Tablo yalnızca gerçekten sınıf hareketi hedefleyen bir seçenek
+ * varsa kurulur — bugün hiç yok, ama şema bunu mümkün kılıyor.
+ */
+const sınıfHareketiHedefiVar = veri.özellikler.some((özellik) =>
+  özellik.seçenekler.some((seçenek) => seçenek.hedefHareket !== null),
+);
+const hareketAdresleri = sınıfHareketiHedefiVar
+  ? new Map(
+      (await getCollection("sınıfHareketleri")).map((hareket) => [
+        hareket.id,
+        `${sınıfHareketleriYolu(dil, kimlik)}#hareket-${hareket.id}`,
+      ]),
+    )
+  : new Map<string, string>();
+
+function özelliğinYolu(özellik: (typeof veri.özellikler)[number]): string | null {
+  if (özellik.hedefBüyü) return büyüAdresleri.get(özellik.hedefBüyü.id) ?? null;
+  if (özellik.hedefIrkHareketi) {
+    return ırkHareketiAdresleri.get(özellik.hedefIrkHareketi.id) ?? null;
+  }
+  return null;
+}
+
+function seçenekleriÇöz(seçenekler: (typeof veri.özellikler)[number]["seçenekler"]) {
+  return seçenekler.map((seçenek) => ({
+    metin: seçenek.metin[dil],
+    yol: seçenek.hedefBüyü
+      ? (büyüAdresleri.get(seçenek.hedefBüyü.id) ?? null)
+      : seçenek.hedefHareket
+        ? (hareketAdresleri.get(seçenek.hedefHareket.id) ?? null)
+        : null,
+  }));
+}
+
 const künye = [
   { etiket: r.ırklar.hız, değer: `${veri.hız} ${r.ırklar.metre}` },
   { etiket: r.ırklar.boyut, değer: r.boyutlar[veri.boyut] },
+  { etiket: r.ırklar.yaratıkTürü, değer: r.yaratıkTürleri[veri.yaratıkTürü] },
   {
     etiket: r.ırklar.karanlıkGörüş,
     değer: veri.karanlıkGörüş
@@ -63,6 +129,11 @@ const künye = [
 
   <h1>{veri.ad[dil]}</h1>
   <p class="rehber-giriş">{veri.özet[dil]}</p>
+  {
+    /* Seçilemeyen kayıt bunu kendi sayfasında da söylemeli; listeye dönmeden
+      buraya gelen okuyucu bölümün girişini görmez. */
+  }
+  {veri.hikâyeyeÖzgü && <p class="künye-notu">{r.ırklar.hikâyeNotu}</p>}
 
   <dl class="künye">
     {
@@ -85,7 +156,11 @@ const künye = [
           {veri.özellikler.map((özellik) => (
             <div class="künye-satır">
               <dt>
-                {özellik.ad[dil]}
+                {özelliğinYolu(özellik) ? (
+                  <a href={özelliğinYolu(özellik)!}>{özellik.ad[dil]}</a>
+                ) : (
+                  özellik.ad[dil]
+                )}
                 {/* Irk özellikleri tek seferde gelmez; 1. seviyede gelen
                     çoğunluk olduğu için yalnızca sonrakiler işaretlenir. */}
                 {özellik.seviye > 1 && (
@@ -94,7 +169,27 @@ const künye = [
                   </span>
                 )}
               </dt>
-              <dd>{özellik.açıklama[dil]}</dd>
+              <dd>
+                {özellik.açıklama[dil]}
+                {özellik.seçenekler.length > 0 && (
+                  <details class="kazanım-seçenekler">
+                    <summary>
+                      {r.ilerleme.seçenek.replace("{sayı}", String(özellik.seçenekler.length))}
+                    </summary>
+                    <ul class="seçenek-listesi">
+                      {seçenekleriÇöz(özellik.seçenekler).map((seçenek) => (
+                        <li>
+                          {seçenek.yol ? (
+                            <a href={seçenek.yol}>{seçenek.metin}</a>
+                          ) : (
+                            <span class="seçenek-ad">{seçenek.metin}</span>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
+                )}
+              </dd>
             </div>
           ))}
         </dl>
@@ -110,31 +205,6 @@ const künye = [
         <h2>{r.ırklar.altIrklar}</h2>
         <ul class="kart-kılavuzu">
           {altIrklar.map((altIrk) => (
-            <li>
-              <a
-                class="içerik-kartı"
-                href={ırkYolu(dil, kimlik, [
-                  ...zincir,
-                  { kimlik: altIrk.id, adresParçası: altIrk.data.adresParçası },
-                ])}
-              >
-                <span class="içerik-kartı-ad">{altIrk.data.ad[dil]}</span>
-                <span class="içerik-kartı-özet">{altIrk.data.özet[dil]}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </section>
-    )
-  }
-
-  {
-    hikâyeÇocukları.length > 0 && (
-      <section class="alt-kayıt-bölümü">
-        <h2>{r.ırklar.hikâyeBaşlık}</h2>
-        <p class="rehber-giriş">{r.ırklar.hikâyeGiriş}</p>
-        <ul class="kart-kılavuzu">
-          {hikâyeÇocukları.map((altIrk) => (
             <li>
               <a
                 class="içerik-kartı"

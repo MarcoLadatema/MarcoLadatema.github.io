@@ -14,6 +14,8 @@
   "ikon": "/bg3/ikonlar/sınıflar/barbar.png",
   "patchSürümü": "patch-8",
   "hitZarı": "d12",
+  "başlangıçSağlığı": 12,
+  "seviyeBaşınaSağlık": 7,
   "birincilKabiliyet": [
     "güç"
   ],

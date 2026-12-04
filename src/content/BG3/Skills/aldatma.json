@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Aldatma",
+    "en": "Deception"
+  },
+  "adresParçası": {
+    "tr": "aldatma",
+    "en": "deception"
+  },
+  "özet": {
+    "tr": "Yalan söyler ve hile yaparsın. Gerçeği manipüle edersin.",
+    "en": "Lie and cheat. Manipulate the truth."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/aldatma.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "karizma",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

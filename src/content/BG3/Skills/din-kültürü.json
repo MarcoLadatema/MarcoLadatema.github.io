@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Din Kültürü",
+    "en": "Religion"
+  },
+  "adresParçası": {
+    "tr": "din-kültürü",
+    "en": "religion"
+  },
+  "özet": {
+    "tr": "İlahları tanırsın. Kutsal ritüelleri anlarsın.",
+    "en": "Recognise deities. Understand holy rites."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/din-kültürü.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "zeka",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

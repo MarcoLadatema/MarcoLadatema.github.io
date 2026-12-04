@@ -10,6 +10,8 @@ import {
   rehberlerYolu,
   sınıfListesiYolu,
   tanrıListesiYolu,
+  yetenekListesiYolu,
+  ırkHareketiListesiYolu,
   ırkListesiYolu,
 } from "../adresHaritası";
 import { rehberÇevirisi } from "../çeviri";
@@ -31,13 +33,40 @@ if (!rehber) throw new Error(`Rehber kaydı bulunamadı: ${kimlik}`);
  * elle yazıyor ("Oyundaki 41 marifet") ve oyun güncellendiğinde eskiyecekler;
  * büyülerde sayı 224 ve elle takip edilecek kadar oynak değil.
  */
-const büyüSayısı = (await getCollection("büyüler")).length;
+/*
+ * Sayılar koleksiyondan gelir; kart özeti ile bölüm sayfasının girişi aynı
+ * sayıyı iki ayrı metinde tekrar ettiği için elle yazılsalardı biri eskirdi.
+ */
+const büyüler = await getCollection("büyüler");
+const bazbüyüSayısı = büyüler.filter((büyü) => büyü.data.seviye === 0).length;
+const büyüSayıları = {
+  "{bazbüyü}": String(bazbüyüSayısı),
+  "{seviyeli}": String(büyüler.length - bazbüyüSayısı),
+};
 const hareketSayısı = (await getCollection("sınıfHareketleri")).length;
+const marifetSayısı = (await getCollection("marifetler")).length;
+const tanrıSayısı = (await getCollection("tanrılar")).length;
+const yetenekSayısı = (await getCollection("yetenekler")).length;
+const ırkHareketiSayısı = (await getCollection("ırkHareketleri")).length;
+
+function sayılarıYaz(kalıp: string, değerler: Record<string, string>): string {
+  return Object.entries(değerler).reduce(
+    (metin, [yerTutucu, değer]) => metin.replaceAll(yerTutucu, değer),
+    kalıp,
+  );
+}
 
 /**
  * Bölümler oyunun kendi ayrımına göre gruplanır: sınıf, ırk ve geçmiş
- * karakter oluşturulurken seçilir; marifet ise yalnızca belirli seviye
- * atlamalarında. Dördünü tek listede eşit göstermek bu farkı gizler.
+ * karakter yaratılırken seçilir; marifet ise yalnızca belirli seviye
+ * atlamalarında. Hepsini tek listede eşit göstermek bu farkı gizler.
+ *
+ * Tanrılar üçüncü grupta durur: yalnızca Ruhban'ın yaratımında seçilir ve
+ * mekanik bir kazanım vermez — diğerleri gibi her karakterin önüne çıkan bir
+ * adım değildir.
+ *
+ * Kart özeti bölüm sayfasının girişinden ayrıdır: kartın işi konuyu bir
+ * cümlede tanıtmaktır, ayrıntı bölümün kendi sayfasına aittir.
  *
  * Yeni bölüm ilgili gruba eklenir; sıra sayfadaki sırayı belirler.
  */
@@ -46,15 +75,19 @@ const bölümGrupları = [
     başlık: r.bg3.karakterOluşturma,
     giriş: r.bg3.karakterOluşturmaGiriş,
     bölümler: [
-      { başlık: r.sınıflar.başlık, giriş: r.sınıflar.giriş, yol: sınıfListesiYolu(dil, kimlik) },
-      { başlık: r.ırklar.başlık, giriş: r.ırklar.giriş, yol: ırkListesiYolu(dil, kimlik) },
-      { başlık: r.geçmişler.başlık, giriş: r.geçmişler.giriş, yol: geçmişListesiYolu(dil, kimlik) },
+      { başlık: r.sınıflar.başlık, özet: r.sınıflar.kartÖzeti, yol: sınıfListesiYolu(dil, kimlik) },
+      { başlık: r.ırklar.başlık, özet: r.ırklar.kartÖzeti, yol: ırkListesiYolu(dil, kimlik) },
+      { başlık: r.geçmişler.başlık, özet: r.geçmişler.giriş, yol: geçmişListesiYolu(dil, kimlik) },
       {
         başlık: r.kabiliyetlerSayfası.başlık,
-        giriş: r.kabiliyetlerSayfası.giriş,
+        özet: r.kabiliyetlerSayfası.giriş,
         yol: kabiliyetlerYolu(dil, kimlik),
       },
-      { başlık: r.tanrılar.başlık, giriş: r.tanrılar.giriş, yol: tanrıListesiYolu(dil, kimlik) },
+      {
+        başlık: r.yeteneklerSayfası.başlık,
+        özet: r.yeteneklerSayfası.kartÖzeti.replace("{sayı}", String(yetenekSayısı)),
+        yol: yetenekListesiYolu(dil, kimlik),
+      },
     ],
   },
   {
@@ -63,18 +96,34 @@ const bölümGrupları = [
     bölümler: [
       {
         başlık: r.büyüler.başlık,
-        giriş: r.büyüler.giriş.replace("{sayı}", String(büyüSayısı)),
+        özet: sayılarıYaz(r.büyüler.kartÖzeti, büyüSayıları),
         yol: büyüListesiYolu(dil, kimlik),
       },
       {
         başlık: r.sınıfHareketleri.başlık,
-        giriş: r.sınıfHareketleri.giriş.replace("{sayı}", String(hareketSayısı)),
+        özet: r.sınıfHareketleri.kartÖzeti.replace("{sayı}", String(hareketSayısı)),
         yol: sınıfHareketleriYolu(dil, kimlik),
       },
       {
+        başlık: r.ırkHareketleri.başlık,
+        özet: r.ırkHareketleri.kartÖzeti.replace("{sayı}", String(ırkHareketiSayısı)),
+        yol: ırkHareketiListesiYolu(dil, kimlik),
+      },
+      {
         başlık: r.marifetler.başlık,
-        giriş: r.marifetler.giriş,
+        özet: r.marifetler.kartÖzeti.replace("{sayı}", String(marifetSayısı)),
         yol: marifetListesiYolu(dil, kimlik),
+      },
+    ],
+  },
+  {
+    başlık: r.bg3.oyunEvreni,
+    giriş: r.bg3.oyunEvreniGiriş,
+    bölümler: [
+      {
+        başlık: r.tanrılar.başlık,
+        özet: r.tanrılar.kartÖzeti.replace("{sayı}", String(tanrıSayısı)),
+        yol: tanrıListesiYolu(dil, kimlik),
       },
     ],
   },
@@ -105,7 +154,7 @@ const bölümGrupları = [
             <li>
               <a class="bölüm-kartı" href={bölüm.yol}>
                 <span class="bölüm-kartı-ad">{bölüm.başlık}</span>
-                <span class="bölüm-kartı-özet">{bölüm.giriş}</span>
+                <span class="bölüm-kartı-özet">{bölüm.özet}</span>
               </a>
             </li>
           ))}
@@ -117,6 +166,5 @@ const bölümGrupları = [
   <div class="rehber-bilgi-kutusu">
     <h2>{r.bg3.hazırlanıyorBaşlık}</h2>
     <p>{r.bg3.hazırlanıyorMetin}</p>
-    <p class="rehber-sürüm">{r.bg3.sürüm}</p>
   </div>
 </RehberDüzeni>

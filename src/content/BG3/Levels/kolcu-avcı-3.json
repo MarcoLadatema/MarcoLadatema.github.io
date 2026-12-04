@@ -15,30 +15,48 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "İzbandut Katili",
             "en": "Colossus Slayer"
           },
+          "açıklama": {
+            "tr": "Her tur başına, hedefin sağlık puanı maksimumdan düşükse silahlı saldırın fazladan 1z8 hasar verir.",
+            "en": "Once per turn, your weapon attack deals an extra 1d8 damage if the target is below its hit point maximum."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Dev Katili",
             "en": "Giant Killer"
           },
+          "açıklama": {
+            "tr": "Büyük bir yaratık sana saldırırsa reaksiyonunu yakın dövüş saldırısı yapmak için kullanabilirsin.",
+            "en": "If a Large or bigger creature attacks you, you can use your reaction to make a melee attack."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Akın Kıran",
             "en": "Horde Breaker"
           },
+          "açıklama": {
+            "tr": "Birbirlerine yakın iki yaratığı hedefleyip, onlara hızlı bir şekilde saldırırsın.",
+            "en": "Target two creatures standing close to each other, attacking them in quick succession."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

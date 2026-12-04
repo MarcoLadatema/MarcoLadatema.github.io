@@ -15,6 +15,9 @@
         "en": "You or an ally receive a +1d4 bonus to Attack Rolls and Ability Checks."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "destekleyici-büyü-lütuf",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "You or an ally recover a Level 1 spell slot."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "destekleyici-büyü-1-seviye-büyü-hanesi",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "You or an ally recover a Level 2 spell slot."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "destekleyici-büyü-2-seviye-büyü-hanesi",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

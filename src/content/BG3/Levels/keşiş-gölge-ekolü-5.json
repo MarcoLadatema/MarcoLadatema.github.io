@@ -15,6 +15,9 @@
         "en": "Wrap yourself in shadows to become Invisible if you are obscured."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "gölge-pelerini",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

@@ -16,6 +16,7 @@
   "üstIrk": "gnom",
   "hız": 7.5,
   "boyut": "küçük",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": 24,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Karanlıkta 24 m uzaklığa kadar görebilirsin.",
         "en": "You can see in the dark up to 24 m."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -38,7 +42,10 @@
         "tr": "Gizlilik Denemelerinde Avantajın olur.",
         "en": "You have Advantage on Stealth Checks."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

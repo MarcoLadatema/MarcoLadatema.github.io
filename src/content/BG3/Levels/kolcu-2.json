@@ -15,86 +15,139 @@
         "en": ""
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Hayvan Dostluğu",
             "en": "Animal Friendship"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "hayvan-dostluğu",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Yaraları İyileştir",
             "en": "Cure Wounds"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "yaraları-iyileştir",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Tuzaklı Saldırı",
             "en": "Ensnaring Strike"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "tuzaklı-saldırı",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Sis Bulutu",
             "en": "Fog Cloud"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "sis-bulutu",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Şifalı Yemiş",
             "en": "Goodberry"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "şifalı-yemiş",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Diken Sağanağı",
             "en": "Hail of Thorns"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "diken-sağanağı",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Avcının Damgası",
             "en": "Hunter's Mark"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "avcının-damgası",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Büyük Sıçrama",
             "en": "Enhance Leap"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "büyük-sıçrama",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Uzun Bacak",
             "en": "Longstrider"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "uzun-bacak",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Hayvanlarla Konuş",
             "en": "Speak with Animals"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "hayvanlarla-konuş",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     },
@@ -108,38 +161,61 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Okçuluk",
             "en": "Archery"
           },
+          "açıklama": {
+            "tr": "Menzilli silah saldırılarına +2 bonus alırsın.",
+            "en": "You gain a +2 bonus to ranged weapon attacks."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Savunma",
             "en": "Defence"
           },
+          "açıklama": {
+            "tr": "Zırh kuşanmışken, Zırh Sınıfı için +1 bonus kazanırsın.",
+            "en": "You gain a +1 bonus to Armour Class while wearing armour."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Düello",
             "en": "Duelling"
           },
+          "açıklama": {
+            "tr": "Çift-Elli olmayan bir yakın dövüş silahını tek elinle kuşandığında ve diğer elin boş kaldığında o silahla ekstra 2 hasar verirsin.",
+            "en": "When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Çifte Silahlı Dövüş",
             "en": "Two-Weapon Fighting"
           },
+          "açıklama": {
+            "tr": "Ters elindeki silahla saldırı yaptığında, saldırı hasarına Kabiliyet Etkenini ekleyebilirsin.",
+            "en": "When you make an attack with your off-hand weapon, you can add your Ability Modifier to the damage of the attack."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

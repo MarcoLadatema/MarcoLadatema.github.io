@@ -15,6 +15,9 @@
         "en": "Summon a wall of razor-sharp blades that turns the area into Difficult Terrain and damages anyone foolish enough to come close."
       },
       "tür": "büyü",
+      "hedefBüyü": "bıçak-bariyeri",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Raise a corpse as a heinous mummy that fights by your side."
       },
       "tür": "büyü",
+      "hedefBüyü": "hortlak-yarat",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Reduce a target's maximum hit points, but never below 1."
       },
       "tür": "büyü",
+      "hedefBüyü": "şer",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Heal a target's wounds and remove Blindness and any diseases."
       },
       "tür": "büyü",
+      "hedefBüyü": "iyileştir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "You and everyone around can't be poisoned, diseased, or frightened. Your HP increases, and you make Wisdom Saves with Advantage."
       },
       "tür": "büyü",
+      "hedefBüyü": "kahramanlar-sofrası",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -75,6 +90,9 @@
         "en": "Beseech one of these otherworldly entities for aid."
       },
       "tür": "büyü",
+      "hedefBüyü": "düzlemsel-müttefik",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

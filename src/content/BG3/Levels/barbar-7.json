@@ -15,6 +15,9 @@
         "en": "You have honed your instincts to the utmost degree. You gain a +3 bonus to Initiative and can't be Surprised."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

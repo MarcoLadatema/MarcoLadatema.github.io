@@ -15,6 +15,9 @@
         "en": "You gain spells from your domain. They are Always Prepared."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Heal a creature you can touch."
       },
       "tür": "büyü",
+      "hedefBüyü": "yaraları-iyileştir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "The next Attack Roll against this target has Advantage."
       },
       "tür": "büyü",
+      "hedefBüyü": "ilahi-sille",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Heal a creature you can see."
       },
       "tür": "büyü",
+      "hedefBüyü": "iyileştirici-söz",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "Putrefy a creature with the necrotic energy filling your hands."
       },
       "tür": "büyü",
+      "hedefBüyü": "yara-aç",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -75,6 +90,9 @@
         "en": "Protect a creature from attacks: increase its Armour Class by 2."
       },
       "tür": "büyü",
+      "hedefBüyü": "inanç-kalkanı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -87,6 +105,9 @@
         "en": "Up to 3 creatures receive a -1d4 penalty to Attack Rolls and Saving Throws."
       },
       "tür": "büyü",
+      "hedefBüyü": "felaket",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -99,6 +120,9 @@
         "en": "Bless up to 3 creatures. They gain a +1d4 bonus to Attack Rolls and Saving Throws."
       },
       "tür": "büyü",
+      "hedefBüyü": "kutsama",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -111,6 +135,9 @@
         "en": "Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon."
       },
       "tür": "büyü",
+      "hedefBüyü": "emir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -123,6 +150,9 @@
         "en": "Call forth rain or destroy a water-based surface."
       },
       "tür": "büyü",
+      "hedefBüyü": "su-yarat-veya-yok-et",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -135,6 +165,9 @@
         "en": "Protect an ally against the attacks and powers of aberrations, celestials, elementals, fey, fiends, and undead."
       },
       "tür": "büyü",
+      "hedefBüyü": "iyiden-ve-kötüden-koruma",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -147,6 +180,9 @@
         "en": "You or an ally cannot be targeted until you attack or harm a creature. You can still take damage from area spells."
       },
       "tür": "büyü",
+      "hedefBüyü": "barınak",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -159,46 +195,74 @@
         "en": ""
       },
       "tür": "yeterlilik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Tarih Bilgisi",
             "en": "History"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "tarih-bilgisi"
         },
         {
           "metin": {
             "tr": "Sezgi",
             "en": "Insight"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "sezgi"
         },
         {
           "metin": {
             "tr": "Sıhhiye",
             "en": "Medicine"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "sıhhiye"
         },
         {
           "metin": {
             "tr": "İkna",
             "en": "Persuasion"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "ikna"
         },
         {
           "metin": {
             "tr": "Din Kültürü",
             "en": "Religion"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "din-kültürü"
         }
       ]
     },
@@ -212,78 +276,126 @@
         "en": ""
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Silah Muhafazası",
             "en": "Blade Ward"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "silah-muhafazası",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Patlayan Sinirler",
             "en": "Bursting Sinew"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "patlayan-sinirler",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Rehberlik",
             "en": "Guidance"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "rehberlik",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Işık",
             "en": "Light"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "ışık",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Alev Yarat",
             "en": "Produce Flame"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "alev-yarat",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Direnç",
             "en": "Resistance"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "direnç",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kutsal Alev",
             "en": "Sacred Flame"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "kutsal-alev",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Gözbağı",
             "en": "Thaumaturgy"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "gözbağı",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Ölülerin Çağrısı",
             "en": "Toll the Dead"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "ölülerin-çağrısı",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

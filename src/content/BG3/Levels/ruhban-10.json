@@ -15,6 +15,9 @@
         "en": "You can cast Divine Intervention to invoke your God's aid. Once used, this can never be used again."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,78 +30,126 @@
         "en": ""
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Silah Muhafazası",
             "en": "Blade Ward"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "silah-muhafazası",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Patlayan Sinirler",
             "en": "Bursting Sinew"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "patlayan-sinirler",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Rehberlik",
             "en": "Guidance"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "rehberlik",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Işık",
             "en": "Light"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "ışık",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Alev Yarat",
             "en": "Produce Flame"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "alev-yarat",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Direnç",
             "en": "Resistance"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "direnç",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kutsal Alev",
             "en": "Sacred Flame"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "kutsal-alev",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Gözbağı",
             "en": "Thaumaturgy"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "gözbağı",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Ölülerin Çağrısı",
             "en": "Toll the Dead"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "ölülerin-çağrısı",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

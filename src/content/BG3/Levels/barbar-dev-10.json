@@ -15,6 +15,9 @@
         "en": "Throw a creature or object that is Medium-sized or smaller."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "kuvvetli-devinim",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

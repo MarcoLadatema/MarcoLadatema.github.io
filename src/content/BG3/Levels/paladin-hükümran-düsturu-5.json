@@ -15,6 +15,9 @@
         "en": "Ward an ally. They gain Resistance to all damage, and a +1 bonus to their Armour Class and Saving Throws. Each time the ally takes damage, you take the same amount of damage."
       },
       "tür": "büyü",
+      "hedefBüyü": "muhafaza-bağı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Summon a floating, spectral weapon that attacks your enemies alongside you."
       },
       "tür": "büyü",
+      "hedefBüyü": "ruhani-silah",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

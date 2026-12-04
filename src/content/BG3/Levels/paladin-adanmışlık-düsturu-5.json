@@ -15,6 +15,9 @@
         "en": "Cure a creature from disease, poison, paralysis or blindness."
       },
       "tür": "büyü",
+      "hedefBüyü": "zayıf-onarım",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Create a sound-proof sphere. All within are Silenced and Immune to Thunder damage."
       },
       "tür": "büyü",
+      "hedefBüyü": "sessizlik",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

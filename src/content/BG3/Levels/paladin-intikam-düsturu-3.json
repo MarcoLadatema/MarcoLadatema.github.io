@@ -15,6 +15,9 @@
         "en": "Frighten an enemy. They'll have Disadvantage on Ability Checks and Attack Rolls, and they cannot move."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "düşmanı-reddet",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Gain Advantage on Attack Rolls against an enemy."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "hasımlık-yemini",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Up to 3 creatures receive a -1d4 penalty to Attack Rolls and Saving Throws."
       },
       "tür": "büyü",
+      "hedefBüyü": "felaket",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Mark a creature as your quarry to deal an additional 1d6 weapon damage whenever you hit it with a weapon attack."
       },
       "tür": "büyü",
+      "hedefBüyü": "avcının-damgası",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

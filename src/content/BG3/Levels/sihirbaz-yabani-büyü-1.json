@@ -15,6 +15,9 @@
         "en": "Activate to gain Advantage on your next Ability Check. Increased chance of Wild Magic surge afterwards."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Unruly magic sparks and fizzes through your veins. For sorcerers, each time you cast a spell of Level 1 or higher, your magic might surge and trigger a random magical effect. For barbarians, each time you rage a random magical effect will trigger."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

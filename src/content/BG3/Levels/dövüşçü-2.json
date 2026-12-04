@@ -15,6 +15,9 @@
         "en": "Immediately gain an extra action to use this turn."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "aksiyon-taşkını",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

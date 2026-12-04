@@ -15,6 +15,9 @@
         "en": "Blind a creature. Attack Rolls against it have Advantage and the foe attacks with Disadvantage."
       },
       "tür": "büyü",
+      "hedefBüyü": "körlük",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Weaken a foe: they deal half damage with weapon attacks using Strength."
       },
       "tür": "büyü",
+      "hedefBüyü": "zayıflatma-ışını",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

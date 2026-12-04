@@ -15,6 +15,9 @@
         "en": "Hide from enemies by succeeding Stealth checks. Stick to the dark and avoid enemy sightlines. Attacking or casting a spell will reveal your location."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "gölge-sanatı-saklan",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Call forth a veil of shadows and silence that gives you and all nearby companions a +10 bonus to Stealth Checks."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "gölge-sanatları-iz-bırakmadan-geç",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Create a dark shroud that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of it."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "gölge-sanatı-karanlık",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Grant a creature the ability to see in the dark out to a range of 12 m."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "gölge-sanatı-karanlık-görüş",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "Create an illusion that compels nearby creatures to investigate."
       },
       "tür": "büyü",
+      "hedefBüyü": "küçük-illüzyon",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -75,6 +90,9 @@
         "en": "Create a sound-proof sphere. All within are Silenced and Immune to Thunder damage."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "gölge-sanatı-sessizlik",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

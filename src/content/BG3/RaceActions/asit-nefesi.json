@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Asit Nefesi",
+    "en": "Acid Breath"
+  },
+  "adresParçası": {
+    "tr": "asit-nefesi",
+    "en": "acid-breath"
+  },
+  "özet": {
+    "tr": "Bir asit konisi püskürtürsün.",
+    "en": "Spew forth a cone of acid."
+  },
+  "ikon": "/bg3/ikonlar/ırk-hareketleri/asit-nefesi.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "tazelenme": "kısa-dinlenme",
+  "hasarTürleri": [
+    "asit"
+  ],
+  "ırklar": [
+    "ejderdoğan-bakır-ejderdoğan",
+    "ejderdoğan-siyah-ejderdoğan"
+  ]
+}

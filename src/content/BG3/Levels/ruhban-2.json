@@ -15,6 +15,9 @@
         "en": "Pray to Turn all undead that can see you."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "hortlak-defet",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

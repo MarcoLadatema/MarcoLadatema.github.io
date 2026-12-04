@@ -16,6 +16,7 @@
   "üstIrk": "yarı-elf",
   "hız": 9,
   "boyut": "orta",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": 12,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "9 m yarıçapı aydınlatırsın.",
         "en": "Illuminate a 9 m radius."
       },
-      "seviye": 1
+      "hedefBüyü": "raks-eden-ışıklar",
+      "hedefIrkHareketi": null,
+      "seviye": 1,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -38,7 +42,10 @@
         "tr": "Işığın içindeki hedefler görünür hâle gelir ve onlara karşı atılan Saldırı Zarları Avantajlıdır.",
         "en": "All targets within the light turn visible, and Attack Rolls against them have Advantage."
       },
-      "seviye": 3
+      "hedefBüyü": "drow-büyüsü-peri-ateşi",
+      "hedefIrkHareketi": null,
+      "seviye": 3,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -49,7 +56,10 @@
         "tr": "İçindeki yaratıkları Tam Perdeleyen ve Kör Eden karanlık bir örtü yaratırsın. Yaratıkların örtünün içine ya da içinden dışına menzilli saldırı yapamaz.",
         "en": "Create a dark shroud that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of it."
       },
-      "seviye": 5
+      "hedefBüyü": "karanlık",
+      "hedefIrkHareketi": null,
+      "seviye": 5,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

@@ -4,6 +4,7 @@ import type { Dil } from "../../i18n/çeviriAraçları";
 import { rehberAnaYolu } from "../adresHaritası";
 import { rehberÇevirisi } from "../çeviri";
 import RehberDüzeni from "./RehberDüzeni.astro";
+import Süzgeç from "./Süzgeç.astro";
 
 /**
  * Tanrı listesi. Detay sayfası yoktur — kayıt ad ve açıklamadan ibarettir
@@ -21,13 +22,15 @@ const r = rehberÇevirisi(dil);
 const tanrılar = (await getCollection("tanrılar")).sort((önceki, sonraki) =>
   önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil),
 );
+
+const giriş = r.tanrılar.giriş.replace("{sayı}", String(tanrılar.length));
 ---
 
 <RehberDüzeni
   başlık={`${r.tanrılar.başlık} — ${r.bg3.başlık}`}
   dil={dil}
   konum={{ tür: "tanrıListesi", kimlik }}
-  açıklama={r.tanrılar.giriş}
+  açıklama={giriş}
 >
   <a class="rehber-üst-bağlantı" href={rehberAnaYolu(dil, kimlik)}>
     <i class="ti ti-arrow-left" aria-hidden="true"></i>
@@ -35,12 +38,22 @@ const tanrılar = (await getCollection("tanrılar")).sort((önceki, sonraki) =>
   </a>
 
   <h1>{r.tanrılar.başlık}</h1>
-  <p class="rehber-giriş">{r.tanrılar.giriş}</p>
+  <p class="rehber-giriş">{giriş}</p>
+  {/* Ruhban adımı bölümün konusu değil, tanrı seçiminin oyundaki tek mekanik yeri. */}
+  <p class="künye-notu">{r.tanrılar.ruhbanNotu}</p>
+
+  {/* Tanrıların süzülecek bir ekseni yok; arama tek başına yeter. */}
+  <Süzgeç dil={dil} eksenler={[]} öğeSeçicisi=".tanrı-öğesi" />
 
   <ul class="kart-kılavuzu">
     {
+      /* Çapa, Ruhban'ın seviye tablosundaki tanrı seçiminin gideceği yerdir. */
       tanrılar.map((tanrı) => (
-        <li>
+        <li
+          id={`tanrı-${tanrı.id}`}
+          class="tanrı-öğesi"
+          data-ara={tanrı.data.ad[dil].toLocaleLowerCase(dil)}
+        >
           <div class="içerik-kartı içerik-kartı-durağan">
             <span class="içerik-kartı-ad">{tanrı.data.ad[dil]}</span>
             <span class="içerik-kartı-özet">{tanrı.data.özet[dil]}</span>

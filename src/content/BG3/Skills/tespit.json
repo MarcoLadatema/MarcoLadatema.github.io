@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Tespit",
+    "en": "Perception"
+  },
+  "adresParçası": {
+    "tr": "tespit",
+    "en": "perception"
+  },
+  "özet": {
+    "tr": "Etrafını gözlemler. Gizli detayları bulur.",
+    "en": "Observe your environment. Spot hidden details."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/tespit.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "bilgelik",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

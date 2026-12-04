@@ -15,6 +15,17 @@
         "en": "Your rage becomes all-consuming, repelling outside influence. While Frenzied, you can't be Charmed or Frightened, and Calm Emotions no longer ends your rage."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [
+        {
+          "metin": {
+            "tr": "Sakin Duygular",
+            "en": "Calm Emotions"
+          },
+          "büyü": "sakin-duygular"
+        }
+      ],
       "seçenekler": []
     }
   ],

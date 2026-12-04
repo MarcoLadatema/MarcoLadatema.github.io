@@ -15,6 +15,9 @@
         "en": "Heal your allies and increase their hit point maximum by 5 hit points."
       },
       "tür": "büyü",
+      "hedefBüyü": "destek",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Blind a creature. Attack Rolls against it have Advantage and the foe attacks with Disadvantage."
       },
       "tür": "büyü",
+      "hedefBüyü": "körlük",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Humanoids can't be Charmed, Frightened, or become enraged."
       },
       "tür": "büyü",
+      "hedefBüyü": "sakin-duygular",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Bestow a magical enhancement upon an ally. They gain Advantage on Ability Checks with a chosen Ability."
       },
       "tür": "büyü",
+      "hedefBüyü": "kabiliyet-geliştir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "Hold a humanoid enemy still. They can't move, act or react. Attacks from within 3 m are always Critical Hits."
       },
       "tür": "büyü",
+      "hedefBüyü": "kişi-sabitle",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -75,6 +90,9 @@
         "en": "Cure a creature from disease, poison, paralysis or blindness."
       },
       "tür": "büyü",
+      "hedefBüyü": "zayıf-onarım",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -87,6 +105,9 @@
         "en": "Heal all allies you can see."
       },
       "tür": "büyü",
+      "hedefBüyü": "şifa-duası",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -99,6 +120,9 @@
         "en": "Touch a creature to neutralise all poisons affecting it, and grant it protection against poisonous influences."
       },
       "tür": "büyü",
+      "hedefBüyü": "zehir-koruması",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -111,6 +135,9 @@
         "en": "Create a sound-proof sphere. All within are Silenced and Immune to Thunder damage."
       },
       "tür": "büyü",
+      "hedefBüyü": "sessizlik",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -123,6 +150,9 @@
         "en": "Summon a floating, spectral weapon that attacks your enemies alongside you."
       },
       "tür": "büyü",
+      "hedefBüyü": "ruhani-silah",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -135,6 +165,9 @@
         "en": "Ward an ally. They gain Resistance to all damage, and a +1 bonus to their Armour Class and Saving Throws. Each time the ally takes damage, you take the same amount of damage."
       },
       "tür": "büyü",
+      "hedefBüyü": "muhafaza-bağı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

@@ -15,70 +15,112 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
       "seçenekler": [
         {
           "metin": {
             "tr": "Mistik Atış: Kovuşturan Ok",
             "en": "Arcane Shot: Banishing Arrow"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": "mistik-atış-kovuşturan-ok"
+          "hedefHareket": "mistik-atış-kovuşturan-ok",
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Mistik Atış: Ayartan Ok",
             "en": "Arcane Shot: Beguiling Arrow"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": "mistik-atış-ayartan-ok"
+          "hedefHareket": "mistik-atış-ayartan-ok",
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Mistik Atış: Patlayan Ok",
             "en": "Arcane Shot: Bursting Arrow"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": "mistik-atış-patlayan-ok"
+          "hedefHareket": "mistik-atış-patlayan-ok",
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Mistik Atış: Acizleştiren Ok",
             "en": "Arcane Shot: Enfeebling Arrow"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": "mistik-atış-acizleştiren-ok"
+          "hedefHareket": "mistik-atış-acizleştiren-ok",
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Mistik Atış: Kavrayan Ok",
             "en": "Arcane Shot: Grasping Arrow"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": "mistik-atış-kavrayan-ok"
+          "hedefHareket": "mistik-atış-kavrayan-ok",
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Mistik Atış: Güdümlü Ok",
             "en": "Arcane Shot: Seeking Arrow"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": "mistik-atış-güdümlü-ok"
+          "hedefHareket": "mistik-atış-güdümlü-ok",
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Mistik Atış: Gölge Ok",
             "en": "Arcane Shot: Shadow Arrow"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": "mistik-atış-gölge-ok"
+          "hedefHareket": "mistik-atış-gölge-ok",
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Mistik Atış: Delici Ok",
             "en": "Arcane Shot: Piercing Arrow"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": "mistik-atış-delici-ok"
+          "hedefHareket": "mistik-atış-delici-ok",
+          "hedefYetenek": null
         }
       ]
     }

@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Gözdağı",
+    "en": "Intimidation"
+  },
+  "adresParçası": {
+    "tr": "gözdağı",
+    "en": "intimidation"
+  },
+  "özet": {
+    "tr": "Zorbalaşırsın. Tehdit eder ve korku salarsın.",
+    "en": "Be a bully. Threaten and induce fear."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/gözdağı.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "karizma",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

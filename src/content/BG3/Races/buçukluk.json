@@ -16,6 +16,7 @@
   "üstIrk": null,
   "hız": 7.5,
   "boyut": "küçük",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": null,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Bir Saldırı Zarı, Kabiliyet Denemesi veya Kurtarma Atışı için attığın zar 1 gelirse zarı yeniden atabilirsin ama yeni zar sonucunu kullanmak zorundasın.",
         "en": "When you roll a 1 on an Attack Roll, Ability Check, or Saving Throw, you can reroll the die and must use the new roll."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -38,7 +42,10 @@
         "tr": "Korkutulmaya karşı attığın Kurtarma Atışlarında Avantaj sahibisin.",
         "en": "You have Advantage on Saving Throws against being Frightened."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

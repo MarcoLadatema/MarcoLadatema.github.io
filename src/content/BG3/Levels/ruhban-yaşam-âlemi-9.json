@@ -15,6 +15,9 @@
         "en": "Unleash a soothing hum of energy that heals you and nearby allies."
       },
       "tür": "büyü",
+      "hedefBüyü": "toplu-yaraları-iyileştir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Touch a creature and negate any Charm, Petrification, Stun, or curse afflicting it."
       },
       "tür": "büyü",
+      "hedefBüyü": "güçlü-onarım",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

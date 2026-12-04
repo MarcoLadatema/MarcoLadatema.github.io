@@ -14,6 +14,8 @@
   "ikon": "/bg3/ikonlar/sınıflar/paladin.png",
   "patchSürümü": "patch-8",
   "hitZarı": "d10",
+  "başlangıçSağlığı": 10,
+  "seviyeBaşınaSağlık": 6,
   "birincilKabiliyet": [
     "güç"
   ],

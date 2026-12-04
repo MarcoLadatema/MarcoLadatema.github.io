@@ -15,94 +15,152 @@
         "en": ""
       },
       "tür": "yeterlilik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Akrobasi",
             "en": "Acrobatics"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "akrobasi"
         },
         {
           "metin": {
             "tr": "Atletizm",
             "en": "Athletics"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "atletizm"
         },
         {
           "metin": {
             "tr": "Aldatma",
             "en": "Deception"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "aldatma"
         },
         {
           "metin": {
             "tr": "Sezgi",
             "en": "Insight"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "sezgi"
         },
         {
           "metin": {
             "tr": "Gözdağı",
             "en": "Intimidation"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "gözdağı"
         },
         {
           "metin": {
             "tr": "İnceleme",
             "en": "Investigation"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "inceleme"
         },
         {
           "metin": {
             "tr": "Tespit",
             "en": "Perception"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "tespit"
         },
         {
           "metin": {
             "tr": "Performans",
             "en": "Performance"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "performans"
         },
         {
           "metin": {
             "tr": "İkna",
             "en": "Persuasion"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "ikna"
         },
         {
           "metin": {
             "tr": "El Becerisi",
             "en": "Sleight of Hand"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "el-becerisi"
         },
         {
           "metin": {
             "tr": "Gizlilik",
             "en": "Stealth"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "gizlilik"
         }
       ]
     },
@@ -112,154 +170,247 @@
         "en": "Gain expertise in 2 skills"
       },
       "açıklama": {
-        "tr": "",
-        "en": ""
+        "tr": "Uzmanlık, o yetenekteki yeterlilik bonusunu iki katına çıkarır.",
+        "en": "Expertise doubles your proficiency bonus for that skill."
       },
       "tür": "yeterlilik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Akrobasi",
             "en": "Acrobatics"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "akrobasi"
         },
         {
           "metin": {
             "tr": "Hayvan İdaresi",
             "en": "Animal Handling"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "hayvan-idaresi"
         },
         {
           "metin": {
             "tr": "Mistik Kültür",
             "en": "Arcana"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "mistik-kültür"
         },
         {
           "metin": {
             "tr": "Atletizm",
             "en": "Athletics"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "atletizm"
         },
         {
           "metin": {
             "tr": "Aldatma",
             "en": "Deception"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "aldatma"
         },
         {
           "metin": {
             "tr": "Tarih Bilgisi",
             "en": "History"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "tarih-bilgisi"
         },
         {
           "metin": {
             "tr": "Sezgi",
             "en": "Insight"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "sezgi"
         },
         {
           "metin": {
             "tr": "Gözdağı",
             "en": "Intimidation"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "gözdağı"
         },
         {
           "metin": {
             "tr": "İnceleme",
             "en": "Investigation"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "inceleme"
         },
         {
           "metin": {
             "tr": "Sıhhiye",
             "en": "Medicine"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "sıhhiye"
         },
         {
           "metin": {
             "tr": "Tabiat",
             "en": "Nature"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "tabiat"
         },
         {
           "metin": {
             "tr": "Tespit",
             "en": "Perception"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "tespit"
         },
         {
           "metin": {
             "tr": "Performans",
             "en": "Performance"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "performans"
         },
         {
           "metin": {
             "tr": "İkna",
             "en": "Persuasion"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "ikna"
         },
         {
           "metin": {
             "tr": "Din Kültürü",
             "en": "Religion"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "din-kültürü"
         },
         {
           "metin": {
             "tr": "El Becerisi",
             "en": "Sleight of Hand"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "el-becerisi"
         },
         {
           "metin": {
             "tr": "Gizlilik",
             "en": "Stealth"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "gizlilik"
         },
         {
           "metin": {
             "tr": "Yaban İrfanı",
             "en": "Survival"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "yaban-irfanı"
         }
       ]
     }

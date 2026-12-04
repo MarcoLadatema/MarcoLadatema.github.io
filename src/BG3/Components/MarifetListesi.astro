@@ -4,6 +4,7 @@ import type { Dil } from "../../i18n/çeviriAraçları";
 import { marifetYolu, rehberAnaYolu } from "../adresHaritası";
 import { rehberÇevirisi } from "../çeviri";
 import RehberDüzeni from "./RehberDüzeni.astro";
+import Süzgeç from "./Süzgeç.astro";
 
 interface Props {
   dil: Dil;
@@ -60,6 +61,29 @@ const tekiller = [...kümeler.values()]
   .map((küme) => küme[0])
   .sort(adaGöre);
 
+const giriş = r.marifetler.giriş.replace("{sayı}", String(marifetler.length));
+
+/** Süzgeç ekseninin okuduğu değerler; künye rozetleriyle aynı iki bayrak. */
+function marifetÖzellikleri(veri: { kabiliyetPuanıVerir: boolean; tekrarlanabilir: boolean }) {
+  return [
+    veri.kabiliyetPuanıVerir ? "kabiliyet-puanı" : "",
+    veri.tekrarlanabilir ? "tekrarlanabilir" : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
+}
+
+const süzgeçEksenleri = [
+  {
+    ad: "ozellik",
+    başlık: r.marifetler.özellikBaşlığı,
+    seçenekler: [
+      { değer: "kabiliyet-puanı", etiket: r.marifetler.kabiliyetPuanıVerir },
+      { değer: "tekrarlanabilir", etiket: r.marifetler.tekrarlanabilir },
+    ],
+  },
+];
+
 function künyeÖğeleri(veri: { kabiliyetPuanıVerir: boolean; tekrarlanabilir: boolean }): string[] {
   const öğeler: string[] = [];
   if (veri.kabiliyetPuanıVerir) öğeler.push(r.marifetler.kabiliyetPuanıVerir);
@@ -72,7 +96,7 @@ function künyeÖğeleri(veri: { kabiliyetPuanıVerir: boolean; tekrarlanabilir:
   başlık={`${r.marifetler.başlık} — ${r.bg3.başlık}`}
   dil={dil}
   konum={{ tür: "marifetListesi", kimlik }}
-  açıklama={r.marifetler.giriş}
+  açıklama={giriş}
 >
   <a class="rehber-üst-bağlantı" href={rehberAnaYolu(dil, kimlik)}>
     <i class="ti ti-arrow-left" aria-hidden="true"></i>
@@ -80,7 +104,14 @@ function künyeÖğeleri(veri: { kabiliyetPuanıVerir: boolean; tekrarlanabilir:
   </a>
 
   <h1>{r.marifetler.başlık}</h1>
-  <p class="rehber-giriş">{r.marifetler.giriş}</p>
+  <p class="rehber-giriş">{giriş}</p>
+
+  <Süzgeç
+    dil={dil}
+    eksenler={süzgeçEksenleri}
+    öğeSeçicisi=".marifet-öğesi"
+    bölümSeçicisi=".alt-kayıt-bölümü"
+  />
 
   {
     aileliKümeler.length > 0 && (
@@ -90,7 +121,11 @@ function künyeÖğeleri(veri: { kabiliyetPuanıVerir: boolean; tekrarlanabilir:
         {aileliKümeler.map((küme) => (
           <ul class="kart-kılavuzu marifet-ailesi">
             {küme.map((marifet) => (
-              <li>
+              <li
+                class="marifet-öğesi"
+                data-ara={marifet.data.ad[dil].toLocaleLowerCase(dil)}
+                data-ozellik={marifetÖzellikleri(marifet.data)}
+              >
                 <a
                   class="içerik-kartı"
                   href={marifetYolu(dil, kimlik, {
@@ -121,7 +156,11 @@ function künyeÖğeleri(veri: { kabiliyetPuanıVerir: boolean; tekrarlanabilir:
     <ul class="kart-kılavuzu">
       {
         tekiller.map((marifet) => (
-          <li>
+          <li
+            class="marifet-öğesi"
+            data-ara={marifet.data.ad[dil].toLocaleLowerCase(dil)}
+            data-ozellik={marifetÖzellikleri(marifet.data)}
+          >
             <a
               class="içerik-kartı"
               href={marifetYolu(dil, kimlik, {

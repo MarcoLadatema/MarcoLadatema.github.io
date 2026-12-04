@@ -45,30 +45,45 @@ const kabiliyet = z.enum(["güç", "çeviklik", "dayanıklılık", "zeka", "bilg
  * **Kabiliyet**. İkisi karıştırılmamalıdır; enum adları oyunun terimlerini
  * izler.
  */
+/** On sekiz yetenek; adlar oyunun resmî çevirisinden gelir (karar 56). */
 const yetenek = z.enum([
   "akrobasi",
   "hayvan-idaresi",
-  "gizemler",
+  "mistik-kültür",
   "atletizm",
   "aldatma",
-  "tarih",
+  "tarih-bilgisi",
   "sezgi",
-  "sindirme",
-  "araştırma",
-  "tıp",
-  "doğa",
-  "algı",
-  "gösteri",
+  "gözdağı",
+  "inceleme",
+  "sıhhiye",
+  "tabiat",
+  "tespit",
+  "performans",
   "ikna",
-  "din",
-  "el-çabukluğu",
-  "gizlenme",
-  "hayatta-kalma",
+  "din-kültürü",
+  "el-becerisi",
+  "gizlilik",
+  "yaban-irfanı",
 ]);
 
 const hitZarı = z.enum(["d6", "d8", "d10", "d12"]);
 const zırhTürü = z.enum(["hafif", "orta", "ağır", "kalkan"]);
 const boyut = z.enum(["küçük", "orta"]);
+
+/**
+ * Oyunun `DisplayTypeUUID` alanı. İlerleme tablosu olan 29 ırkın 28'i
+ * insansıdır; tek istisna Astarion'un vampir ırkıdır. Adlar oyunun resmî
+ * çevirisinden gelir — "Ölümsüz" değil **Hortlak** (karar 56).
+ */
+const yaratıkTürü = z.enum(["insansı", "hortlak"]);
+
+/**
+ * Oyunun `Cooldown` alanı. Adlar oyunun sözlüğünden gelir: "Kısa Dinlenme",
+ * "Uzun Dinlenme", "Savaş başına". Alanı olmayan harekette `null`'dur —
+ * Astral Kültür sınırsızdır.
+ */
+const tazelenme = z.enum(["kısa-dinlenme", "uzun-dinlenme", "savaş-başına"]);
 const zorluk = z.enum(["gezgin", "dengeli", "taktik", "onur"]);
 
 const nadirlik = z.enum(["sıradan", "nadir-olmayan", "nadir", "çok-nadir", "efsanevi", "hikâye"]);
@@ -171,6 +186,39 @@ const artıEksi = {
   dezavantaj: çokDilliListe,
 };
 
+/**
+ * Oyuncunun önüne çıkan seçim listesi. "4 yetenek seç" ya da "1 bazbüyü seç"
+ * demek yetmiyordu; hangi dörtten, hangi on altıdan seçileceği burada durur.
+ * Seçim olmayan kazanımlarda boştur.
+ *
+ * Seçenek bir büyüye, sınıf hareketine ya da yeteneğe karşılık geliyorsa
+ * bağı **üretici çözer** (karar 57); bileşen ada bakarak eşleştirme yapmaz.
+ * Ayrı alanlar tutulur çünkü Astro'nun `reference()` yardımcısı tek
+ * koleksiyon hedefler; üçü de `null` ise seçenek düz metindir — marifet ve
+ * Büyüötesi seçenekleri böyledir.
+ *
+ * Şekil tek yerde durur: seviye kazanımları ile ırk özellikleri aynı şeyi
+ * gösterir ve iki ayrı tanım, iki ayrı gösterim demek olurdu (karar 69).
+ */
+const seçenekListesi = z
+  .array(
+    z.object({
+      metin: çokDilliMetin,
+      /**
+       * Seçeneğin ne yaptığı — **yalnızca gidecek bir sayfası yoksa**
+       * doldurulur. Dövüş stilinin ya da Büyüötesi'nin kendi sayfası yoktur
+       * ve adı tek başına karar verdirmez; büyünün vardır ve açıklamasını
+       * orada okur. Kural olmasa 10.882 büyü seçeneğinin her biri
+       * açıklamasını da taşırdı.
+       */
+      açıklama: çokDilliMetin,
+      hedefBüyü: reference("büyüler").nullable(),
+      hedefHareket: reference("sınıfHareketleri").nullable(),
+      hedefYetenek: reference("yetenekler").nullable(),
+    }),
+  )
+  .default([]);
+
 function koleksiyon(klasör: string, şema: z.ZodTypeAny) {
   return defineCollection({
     loader: glob({ pattern: "**/*.json", base: `./src/content/BG3/${klasör}` }),
@@ -208,6 +256,13 @@ const sınıflar = koleksiyon(
     ...sayfalıTaban,
     ...artıEksi,
     hitZarı,
+    /**
+     * Sağlık puanı. BG3'te seviye atlarken zar atılmaz; oyun sabit bir değer
+     * verir ve `hitZarı` yalnızca **kısa dinlenmede** harcanan iyileşme
+     * kaynağıdır. Oyuncunun aradığı sayı bu ikisidir, zarın kendisi değil.
+     */
+    başlangıçSağlığı: z.number(),
+    seviyeBaşınaSağlık: z.number(),
     birincilKabiliyet: z.array(kabiliyet),
     kurtarmaYeterlilikleri: z.array(kabiliyet),
     zırhYeterlilikleri: z.array(zırhTürü),
@@ -265,25 +320,25 @@ const seviyeKayıtları = koleksiyon(
         açıklama: çokDilliMetin,
         tür: kazanımTürü,
         /*
-         * Seçim kazanımlarında oyuncunun önüne çıkan liste. "4 yetenek seç"
-         * demek yetmiyordu; hangi dörtten seçileceği burada durur. Seçim
-         * olmayan kazanımlarda boştur.
-         *
-         * Seçenek bir büyüye ya da sınıf hareketine karşılık geliyorsa bağı
-         * **üretici çözer** (karar 57); bileşen ada bakarak eşleştirme yapmaz.
-         * İki ayrı alan tutulur çünkü Astro'nun `reference()` yardımcısı tek
-         * koleksiyon hedefler; ikisi de `null` ise seçenek düz metindir —
-         * yetenek, marifet ve Büyüötesi seçenekleri böyledir.
+         * `AddSpells` ile doğrudan verilen büyünün ve sınıf hareketinin
+         * kaydı. Seçim listelerindeki bağla aynı kural (karar 57): üretici
+         * çözer, bileşen ada bakmaz. Pasif özelliklerde ikisi de `null`dır.
          */
-        seçenekler: z
-          .array(
-            z.object({
-              metin: çokDilliMetin,
-              hedefBüyü: reference("büyüler").nullable(),
-              hedefHareket: reference("sınıfHareketleri").nullable(),
-            }),
-          )
+        hedefBüyü: reference("büyüler").nullable(),
+        hedefHareket: reference("sınıfHareketleri").nullable(),
+        /**
+         * Açıklamanın **içinde** geçen büyü adları. Sehhar'ın Derin Pakt'ı
+         * üç büyü sayar ve okuyucu onları arayarak bulmak zorunda kalıyordu.
+         *
+         * Hangi kelimenin hangi büyü olduğunu oyun kendisi söyler: ham metin
+         * `<LSTag Type="Spell" Tooltip="Target_Haste">` taşır. Bağ o etiketten
+         * kurulur, ada bakarak değil (karar 57). `metin` alanı etiketin
+         * kapsadığı görünen sözcüktür ve dile göre değişir.
+         */
+        açıklamaBağları: z
+          .array(z.object({ metin: çokDilliMetin, büyü: reference("büyüler") }))
           .default([]),
+        seçenekler: seçenekListesi,
       }),
     ),
     büyüHaneleri: z.array(z.number()).nullable(),
@@ -300,6 +355,26 @@ const seviyeKayıtları = koleksiyon(
  * kayıt yalnızca ad ve açıklama taşır, ikisi de liste sayfasına sığar.
  */
 const tanrılar = koleksiyon("Gods", z.object({ ...sayfalıTaban }));
+
+/**
+ * On sekiz yetenek. Rehberde yalnızca bir enum değeriydi; "4 yetenek seç"
+ * satırındaki adlar hiçbir yere gitmiyordu (karar 70).
+ *
+ * Üç alanın üçü de oyundan gelir: ad `.loca`'dan, açıklama karakter
+ * sayfasının XAML'ından, `kabiliyet` ise `GLO_Skillchecks.txt`'teki
+ * `DB_GLO_Skillcheck_DefaultAbility` satırından.
+ *
+ * Kayıt kimlikleri `yetenek` enum'unun değerleriyle **birebir aynıdır**;
+ * geçmişlerin `yetenekYeterlilikleri` alanı böylece ada bakmadan eşleşir.
+ */
+const yetenekler = koleksiyon(
+  "Skills",
+  z.object({
+    ...sayfalıTaban,
+    ...artıEksi,
+    kabiliyet,
+  }),
+);
 
 /**
  * Sınıf hareketleri — oyunun terimiyle "Class Actions" (karar 63).
@@ -336,6 +411,28 @@ const sınıfHareketleri = koleksiyon(
      */
     sınıflar: z.array(reference("sınıflar")),
     altSınıflar: z.array(reference("altSınıflar")),
+  }),
+);
+
+/**
+ * Irk hareketleri — ejder nefesi, Astral Kültür, Duergar'ın Büyüt'ü (karar 71).
+ *
+ * Ayrı koleksiyondur çünkü hiçbirinin `seviye` ve `okul` alanı yoktur (büyü
+ * olamazlar, karar 61) ve hiçbiri bir sınıfa ait değildir (`sınıfHareketleri`
+ * tanımı sınıfa aittir, karar 63). Kaynak türü kayıt türünden okunur.
+ *
+ * Irkların verdiği her kayıt buraya girmez: 24 kaydın 15'i gerçek büyüdür ve
+ * büyü koleksiyonunda durur; ırk sayfası onlara bağlanır.
+ */
+const ırkHareketleri = koleksiyon(
+  "RaceActions",
+  z.object({
+    ...sayfalıTaban,
+    kullanımSüresi: kullanımSüresi.nullable(),
+    tazelenme: tazelenme.nullable(),
+    hasarTürleri: z.array(hasarTürü),
+    /** Hareketi veren ırk ve alt ırklar; tek koleksiyonda toplanırlar. */
+    ırklar: z.array(reference("ırklar")),
   }),
 );
 
@@ -472,6 +569,7 @@ const ırklar = koleksiyon(
     üstIrk: reference("ırklar").nullable(),
     hız: z.number(),
     boyut,
+    yaratıkTürü,
     karanlıkGörüş: z.number().nullable(),
     özellikler: z.array(
       z.object({
@@ -479,6 +577,20 @@ const ırklar = koleksiyon(
         açıklama: çokDilliMetin,
         /* Irk özellikleri tek seferde gelmez: Drow'un Karanlık'ı 5. seviyededir. */
         seviye: z.number().min(1).max(12),
+        /*
+         * Özellik bir kayda karşılık geliyorsa bağı üretici çözer (karar 57).
+         * Irkların verdiği 24 kaydın 15'i gerçek büyüdür, 9'u ırk hareketidir;
+         * ikisi ayrı alan çünkü `reference()` tek koleksiyon hedefler. Pasiften
+         * gelen özelliklerde ikisi de `null`'dur — gidecek sayfaları yoktur.
+         */
+        hedefBüyü: reference("büyüler").nullable().default(null),
+        hedefIrkHareketi: reference("ırkHareketleri").nullable().default(null),
+        /*
+         * "1 bazbüyü seç" bir kazanım değil seçimdir ve oyunun bu özellik
+         * için açıklaması yoktur; hangi on altıdan seçileceğini söylemeyen
+         * satır okuyucuya hiçbir şey vermiyordu.
+         */
+        seçenekler: seçenekListesi,
       }),
     ),
     hikâyeyeÖzgü: z.boolean(),
@@ -580,6 +692,8 @@ export const rehberKoleksiyonları = {
   ırklar,
   geçmişler,
   tanrılar,
+  yetenekler,
+  ırkHareketleri,
   originKarakterler,
   buildÖnerileri,
   başarımlar,

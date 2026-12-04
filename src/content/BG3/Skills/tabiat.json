@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Tabiat",
+    "en": "Nature"
+  },
+  "adresParçası": {
+    "tr": "tabiat",
+    "en": "nature"
+  },
+  "özet": {
+    "tr": "Bitkileri ve hayvanları tanı. Ağaçlara sarıl.",
+    "en": "Recognise plants and animals. Hug trees."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/tabiat.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "zeka",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

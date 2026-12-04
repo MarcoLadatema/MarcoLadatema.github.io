@@ -94,10 +94,33 @@ function locaOku(dil, dosyaAdı) {
   const yol = `${HAM_VERİ_KÖKÜ}/Loca/Localization/${dil}/${dosyaAdı}.xml`;
   const metin = readFileSync(yol, "utf8");
   const sözlük = new Map();
+  const bağlar = new Map();
   for (const eş of metin.matchAll(/contentuid="([^"]+)"[^>]*>([^<]*)</g)) {
     sözlük.set(eş[1], çöz(eş[2]));
+    const bulunan = büyüBağları(eş[2]);
+    if (bulunan.length > 0) bağlar.set(eş[1], bulunan);
   }
-  return sözlük;
+  return { sözlük, bağlar };
+}
+
+/**
+ * Metnin içinde geçen büyü adlarının hangi büyüye işaret ettiğini oyun
+ * **kendisi söylüyor**: `<LSTag Type="Spell" Tooltip="Target_Haste">Hızlandır
+ * </LSTag>`. Etiket temizlenirken bu bilgi atılıyordu ve geriye ada bakarak
+ * eşleştirmekten başka yol kalmıyordu — karar 57'nin reddettiği yöntem.
+ *
+ * Burada etiketin taşıdığı stats adı ile kapsadığı görünen metin birlikte
+ * saklanır; bağı kuran üretici ikisini de kullanır.
+ */
+function büyüBağları(hamMetin) {
+  const açık = hamMetin
+    .replaceAll("&amp;", "&")
+    .replaceAll("&lt;", "<")
+    .replaceAll("&gt;", ">")
+    .replaceAll("&quot;", '"');
+
+  const desen = /<LSTag\s+[^>]*Type="Spell"[^>]*Tooltip="([^"]+)"[^>]*>([^<]*)<\/LSTag>/g;
+  return [...açık.matchAll(desen)].map((eş) => ({ statAdı: eş[1], metin: eş[2].trim() }));
 }
 
 /**
@@ -106,6 +129,14 @@ function locaOku(dil, dosyaAdı) {
  * Metinler `&lt;LSTag Tooltip="..."&gt;Movement Speed&lt;/LSTag&gt;` gibi
  * gömülü etiketler taşır. Etiketin kendisi oyunun tooltip altyapısına aittir
  * ve rehbere sızmamalıdır; içindeki metin korunur.
+ *
+ * **Etiket iki kelimeyi birbirine yapıştırabilir.** Oyunun Türkçe metninde
+ * boşluk bazen etiketin dışında değil içinde kalmış:
+ * `…Tooltip="Target_Haste"&gt;Hızlandır&lt;/LSTag&gt;ve` — etiket silinince
+ * "Hızlandırve" çıkıyor. Hata Larian'ın dizgisindedir, temizleyicide değil;
+ * ama ekranda bizim hatamız gibi durur. İki yanı da harfse araya boşluk
+ * konur. Kural dardır: sözlükteki 41 metnin 39'u zaten kayıtlarımıza
+ * girmiyor, bugün etkilediği kayıt ikidir (Faz 5f).
  *
  * `[1]`, `[2]` gibi yer tutucular çalışma anında doldurulur ve burada
  * çözülemez; oldukları gibi bırakılır ve üretimin sonunda sayılırlar.
@@ -118,6 +149,7 @@ function çöz(metin) {
     .replaceAll("&quot;", '"')
     .replaceAll("&apos;", "'")
     .replace(/<br\s*\/?>/gi, " ")
+    .replace(/(\p{Letter})<\/?LSTag[^>]*>(\p{Letter})/gu, "$1 $2")
     .replace(/<\/?LSTag[^>]*>/gi, "")
     .replace(/[ \t]{2,}/g, " ")
     .trim();
@@ -140,8 +172,10 @@ export function yerTutucuVarMı(metin) {
  * sayıyı `birleştirici.mjs`'in `çeviriRaporuMetni()` işlevi basar.
  */
 export function çeviriDeposu() {
-  const en = locaOku("English", "english");
-  const tr = locaOku("Turkish", "turkish");
+  const ingilizceLoca = locaOku("English", "english");
+  const türkçeLoca = locaOku("Turkish", "turkish");
+  const en = ingilizceLoca.sözlük;
+  const tr = türkçeLoca.sözlük;
   const eksikler = new Set();
   const bulunamayanlar = new Set();
   let tersDizin = null;
@@ -195,6 +229,22 @@ export function çeviriDeposu() {
       return (
         tersDizin.dizin.get(aranan) ?? tersDizin.harfDuyarsız.get(aranan.toLowerCase()) ?? null
       );
+    },
+
+    /**
+     * Metnin içinde oyunun `LSTag` ile işaretlediği büyüler.
+     *
+     * İki dil ayrı ayrı döner çünkü etiketin kapsadığı görünen metin dile
+     * göre değişir; bağı kuran taraf hangi dilde hangi kelimeyi saracağını
+     * bilmelidir. Stats adı iki dilde de aynıdır.
+     */
+    büyüBağları(ham) {
+      if (!ham) return { tr: [], en: [] };
+      const kimlik = ham.split(";")[0];
+      return {
+        tr: türkçeLoca.bağlar.get(kimlik) ?? [],
+        en: ingilizceLoca.bağlar.get(kimlik) ?? [],
+      };
     },
 
     rapor() {
@@ -285,6 +335,69 @@ export function statKayıtları(dosyaAdı) {
     adlar: () => [...ham.keys()],
     /** Kaydın `using` ile devraldığı üst kaydın adı; yoksa `null`. */
     üstü: (ad) => ham.get(ad)?.üst ?? null,
+  };
+}
+
+// #endregion
+
+// #region arayüz sözlüğü
+
+/**
+ * Karakter sayfasının XAML'ı. Yeteneklerin ve kabiliyetlerin açıklamaları
+ * stats verisinde **yoktur**; oyun onları burada tutar ve her biri bir
+ * `.loca` tanıtıcısına bağlanır (karar 70).
+ *
+ * Yama paketi temel dosyayı `Override/` altında üstyazar; varsa o okunur.
+ * Sıra katman kuralının aynısıdır — sonra gelen kazanır.
+ */
+const ARAYÜZ_DOSYALARI = [
+  `${HAM_VERİ_KÖKÜ}/UI/Public/Game/GUI/Library/Tooltips.xaml`,
+  `${HAM_VERİ_KÖKÜ}/UI/Public/Game/GUI/Override/Clairmont/Library/Tooltips.xaml`,
+];
+
+/**
+ * Açıklama tanıtıcılarını `DataTrigger` bloklarından çıkarır.
+ *
+ * Blok `Binding="{Binding Skill}" Value="Acrobatics"` ile açılır ve içinde
+ * `TargetName="Description"` hedefine bir tanıtıcı bağlar. Aynı ad birden
+ * fazla blokta geçebilir — biri karakter sayfasının veri bağını kurar,
+ * açıklamayı taşımaz; bu yüzden **açıklama taşıyan son blok** kazanır.
+ */
+function arayüzAçıklamaları(metin) {
+  const bulunan = new Map();
+  for (const blok of metin.split("<DataTrigger ").slice(1)) {
+    const başlık = blok.slice(0, 200).match(/Binding="\{Binding (Skill|Ability)\}" Value="(\w+)"/);
+    if (!başlık) continue;
+
+    const gövde = blok.split("</DataTrigger>")[0];
+    const açıklama = gövde.match(/TargetName="Description"[^>]*Value="\{Binding Source='([^']+)'/);
+    if (açıklama) bulunan.set(`${başlık[1]}:${başlık[2]}`, açıklama[1]);
+  }
+  return bulunan;
+}
+
+/**
+ * Yetenek ve kabiliyet açıklamalarının tanıtıcıları.
+ *
+ * `yetenekAçıklaması("Acrobatics")` ve `kabiliyetAçıklaması("Strength")`
+ * bir `.loca` tanıtıcısı döndürür; metne çevirmek `çeviriDeposu` işidir.
+ */
+export function arayüzSözlüğü() {
+  const birleşik = new Map();
+  for (const yol of ARAYÜZ_DOSYALARI) {
+    let metin;
+    try {
+      metin = readFileSync(yol, "utf8");
+    } catch {
+      continue; // Yama paketi her kurulumda bulunmaz.
+    }
+    for (const [anahtar, tanıtıcı] of arayüzAçıklamaları(metin)) birleşik.set(anahtar, tanıtıcı);
+  }
+
+  return {
+    yetenekAçıklaması: (ad) => birleşik.get(`Skill:${ad}`) ?? null,
+    kabiliyetAçıklaması: (ad) => birleşik.get(`Ability:${ad}`) ?? null,
+    sayı: birleşik.size,
   };
 }
 

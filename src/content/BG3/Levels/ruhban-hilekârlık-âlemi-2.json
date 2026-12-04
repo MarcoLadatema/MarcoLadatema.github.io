@@ -15,6 +15,9 @@
         "en": "Distract your enemies with an illusion. Within 3 m of the illusion, Attack Rolls have Advantage for you and your allies."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "kopya-çağır",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

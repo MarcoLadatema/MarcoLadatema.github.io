@@ -15,6 +15,9 @@
         "en": "After you cast a Level 1 spell or higher you can Fly as a bonus action until the end of your turn without receiving Opportunity Attacks."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

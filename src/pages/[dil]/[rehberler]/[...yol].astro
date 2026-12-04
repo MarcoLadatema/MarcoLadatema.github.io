@@ -18,6 +18,10 @@ import BüyüSayfası from "../../../BG3/Components/BüyüSayfası.astro";
 import SınıfHareketiListesi from "../../../BG3/Components/SınıfHareketiListesi.astro";
 import TanrıListesi from "../../../BG3/Components/TanrıListesi.astro";
 import KabiliyetSayfası from "../../../BG3/Components/KabiliyetSayfası.astro";
+import YetenekListesi from "../../../BG3/Components/YetenekListesi.astro";
+import YetenekSayfası from "../../../BG3/Components/YetenekSayfası.astro";
+import IrkHareketiListesi from "../../../BG3/Components/IrkHareketiListesi.astro";
+import IrkHareketiSayfası from "../../../BG3/Components/IrkHareketiSayfası.astro";
 
 /**
  * Rehberin TEK rota dosyası (karar 21). Yakalayıcı parametre, liste
@@ -61,6 +65,18 @@ const { dil, konum } = Astro.props;
 {konum.tür === "sınıfHareketleri" && <SınıfHareketiListesi dil={dil} kimlik={konum.kimlik} />}
 {konum.tür === "tanrıListesi" && <TanrıListesi dil={dil} kimlik={konum.kimlik} />}
 {konum.tür === "kabiliyetler" && <KabiliyetSayfası dil={dil} kimlik={konum.kimlik} />}
+{konum.tür === "ırkHareketiListesi" && <IrkHareketiListesi dil={dil} kimlik={konum.kimlik} />}
+{
+  konum.tür === "ırkHareketi" && (
+    <IrkHareketiSayfası dil={dil} kimlik={konum.kimlik} hareket={konum.hareket} />
+  )
+}
+{konum.tür === "yetenekListesi" && <YetenekListesi dil={dil} kimlik={konum.kimlik} />}
+{
+  konum.tür === "yetenek" && (
+    <YetenekSayfası dil={dil} kimlik={konum.kimlik} yetenek={konum.yetenek} />
+  )
+}
 {konum.tür === "marifetListesi" && <MarifetListesi dil={dil} kimlik={konum.kimlik} />}
 {
   konum.tür === "marifet" && (

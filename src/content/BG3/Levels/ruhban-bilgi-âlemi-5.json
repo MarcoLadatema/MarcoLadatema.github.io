@@ -15,6 +15,9 @@
         "en": "Grant a semblance of life to a humanoid corpse, allowing it to answer up to 5 questions."
       },
       "tür": "büyü",
+      "hedefBüyü": "ölülerle-konuş",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Target up to 6 creatures and Slow them. Movement and actions are affected, and their AC and Dexterity saves are reduced by 2."
       },
       "tür": "büyü",
+      "hedefBüyü": "yavaşlat",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

@@ -15,6 +15,17 @@
         "en": "Your swarm deals additional damage to creatures marked by your Hunter's Mark."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [
+        {
+          "metin": {
+            "tr": "Avcının Damgası",
+            "en": "Hunter's Mark"
+          },
+          "büyü": "avcının-damgası"
+        }
+      ],
       "seçenekler": []
     },
     {
@@ -27,6 +38,9 @@
         "en": "Create a spectral hand that can manipulate and interact with objects."
       },
       "tür": "büyü",
+      "hedefBüyü": "büyücü-eli",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +53,9 @@
         "en": "All targets within the light turn visible, and Attack Rolls against them have Advantage."
       },
       "tür": "büyü",
+      "hedefBüyü": "peri-ateşi",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,30 +68,48 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Arı Lejyonu",
             "en": "Legion of Bees"
           },
+          "açıklama": {
+            "tr": "Yanında savaşacak bir arı sürüsüne sahip olursun. Her raunt bir kez, sen bir düşmana saldırdıktan sonra sürün sana üç şekilde yardımcı olabilir: Saldırıp ekstra Delme hasarı verebilir, düşmanı senden uzaklaştırabilir ya da seni daha güvenli bir konuma ışınlayabilir.",
+            "en": "You gain a swarm of bees that fights on your side. Once per round, the swarm can assist you in one of three ways after you attack an enemy: it can attack and deal additional Piercing damage, push the enemy away from you, or teleport you to a safer location."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Denizanası Sürüsü",
             "en": "Cloud of Jellyfish"
           },
+          "açıklama": {
+            "tr": "Yanında savaşacak bir denizanası sürüsüne sahip olursun. Her raunt bir kez, sen bir düşmana saldırdıktan sonra sürün sana üç şekilde yardımcı olabilir: Saldırıp ekstra Yıldırım hasarı verebilir, düşmanını Çarpabilir ya da seni daha güvenli bir konuma ışınlayabilir.",
+            "en": "You gain a swarm of jellyfish that fights on your side. Once per round, the swarm can assist you in one of three ways after you attack an enemy: it can attack and deal additional Lightning damage, Shock your enemy, or teleport you to a safer location."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Güve Sürüsü",
             "en": "Flurry of Moths"
           },
+          "açıklama": {
+            "tr": "Yanında savaşacak bir güve sürüsüne sahip olursun. Her raunt bir kez, sen bir düşmana saldırdıktan sonra sürün sana üç şekilde yardımcı olabilir: Saldırıp ekstra Psişik hasar verebilir, düşmanını Kör edebilir ya da seni daha güvenli bir konuma ışınlayabilir.",
+            "en": "You gain a swarm of moths that fights on your side. Once per round, the swarm can assist you in one of three ways after you attack an enemy: it can attack and deal additional Psychic damage, Blind your enemy, or teleport you to a safer location."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

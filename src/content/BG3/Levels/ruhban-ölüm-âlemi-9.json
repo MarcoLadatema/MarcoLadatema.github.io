@@ -15,6 +15,9 @@
         "en": "Craft a large cloud that inflicts 5d8 Poison damage per turn. You can reposition the cloud every turn."
       },
       "tür": "büyü",
+      "hedefBüyü": "katliam-bulutu",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Poison a target and possibly afflict them with a disease of your choice."
       },
       "tür": "büyü",
+      "hedefBüyü": "sirayet",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

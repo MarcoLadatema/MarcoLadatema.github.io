@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Ateş Nefesi",
+    "en": "Fire Breath"
+  },
+  "adresParçası": {
+    "tr": "ateş-nefesi-koni",
+    "en": "fire-breath-cone"
+  },
+  "özet": {
+    "tr": "Bir ateş konisi püskürtürsün.",
+    "en": "Spew forth a cone of fire."
+  },
+  "ikon": "/bg3/ikonlar/ırk-hareketleri/ateş-nefesi-koni.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "tazelenme": "kısa-dinlenme",
+  "hasarTürleri": [
+    "ateş"
+  ],
+  "ırklar": [
+    "ejderdoğan-altın-ejderdoğan",
+    "ejderdoğan-kırmızı-ejderdoğan"
+  ]
+}

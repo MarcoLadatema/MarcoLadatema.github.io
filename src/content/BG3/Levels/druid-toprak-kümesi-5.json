@@ -15,70 +15,113 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Arktik",
             "en": "Arctic"
           },
+          "açıklama": {
+            "tr": "Sulusepken Fırtınası ve İvmelen kazanırsın.",
+            "en": "Gain Sleet Storm and Haste."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Sahil",
             "en": "Coast"
           },
+          "açıklama": {
+            "tr": "Sulusepken Fırtınası ve Yıldırım Çağır kazanırsın.",
+            "en": "Gain Sleet Storm and Call Lightning."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Çöl",
             "en": "Desert"
           },
+          "açıklama": {
+            "tr": "Enerjiden Korun ve Hipnotik Desen kazanırsın.",
+            "en": "Gain Protection from Energy and Hypnotic Pattern."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Orman",
             "en": "Forest"
           },
+          "açıklama": {
+            "tr": "Yıldırım Çağır ve Bitki Büyüt kazanırsın.",
+            "en": "Gain Call Lighting and Plant Growth."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Çayır",
             "en": "Grassland"
           },
+          "açıklama": {
+            "tr": "Gün Işığı ve İvmelen kazanırsın.",
+            "en": "Gain Daylight and Haste."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Dağ",
             "en": "Mountain"
           },
+          "açıklama": {
+            "tr": "Yıldırım Oku ve Uçma büyülerini kazanırsın.",
+            "en": "Gain Lightning Bolt and Flight."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Bataklık",
             "en": "Swamp"
           },
+          "açıklama": {
+            "tr": "Kokuşmuş Bulut ve Vampir Dokunuşu kazanırsın.",
+            "en": "Gain Stinking Cloud and Vampiric Touch."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Karanlıkaltı",
             "en": "Underdark"
           },
+          "açıklama": {
+            "tr": "Gaz Formu ve Kokuşmuş Bulut kazanırsın.",
+            "en": "Gain Gaseous Form and Stinking Cloud."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

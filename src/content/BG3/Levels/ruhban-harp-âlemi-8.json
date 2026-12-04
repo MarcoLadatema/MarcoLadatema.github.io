@@ -15,6 +15,9 @@
         "en": "Once per turn deal 1d8 Melee Weapon damage in addition to your melee weapon damage."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "ilahi-darbe-silah",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

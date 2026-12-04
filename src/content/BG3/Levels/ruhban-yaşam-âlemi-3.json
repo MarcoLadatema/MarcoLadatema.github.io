@@ -15,6 +15,9 @@
         "en": "Heal your allies and increase their hit point maximum by 5 hit points."
       },
       "tür": "büyü",
+      "hedefBüyü": "destek",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Cure a creature from disease, poison, paralysis or blindness."
       },
       "tür": "büyü",
+      "hedefBüyü": "zayıf-onarım",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

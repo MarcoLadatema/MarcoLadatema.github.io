@@ -15,6 +15,9 @@
         "en": "Spend spell slots to gain Sorcery Points."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "sihir-puanı-yarat",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Spend Sorcery Points to unlock a spell slot."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "büyü-hanesi-yarat",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,150 +45,243 @@
         "en": ""
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Yakan Eller",
             "en": "Burning Hands"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "yakan-eller",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kişi Cezbet",
             "en": "Charm Person"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "kişi-cezbet",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kromatik Küre",
             "en": "Chromatic Orb"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "kromatik-küre",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Renk Serpintisi",
             "en": "Colour Spray"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "renk-serpintisi",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kılık Değiştir",
             "en": "Disguise Self"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "kılık-değiştir",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Hızlı Geri Çekilme",
             "en": "Expeditious Retreat"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "hızlı-geri-çekilme",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Suni Yaşam",
             "en": "False Life"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "suni-yaşam",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Tüy Düşüşü",
             "en": "Feather Fall"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "tüy-düşüşü",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Sis Bulutu",
             "en": "Fog Cloud"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "sis-bulutu",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Buz Hançeri",
             "en": "Ice Knife"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "buz-hançeri",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Büyük Sıçrama",
             "en": "Enhance Leap"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "büyük-sıçrama",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Büyücü Zırhı",
             "en": "Mage Armour"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "büyücü-zırhı",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Büyü Okları",
             "en": "Magic Missile"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "büyü-okları",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Hastalık Işını",
             "en": "Ray of Sickness"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "hastalık-ışını",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kalkan",
             "en": "Shield"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "kalkan",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Uyku",
             "en": "Sleep"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "uyku",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Gök Gürültüsü Patlaması",
             "en": "Thunderwave"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "gök-gürültüsü-patlaması",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Cadı Çarpması",
             "en": "Witch Bolt"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "cadı-çarpması",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     },
@@ -196,38 +295,61 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Büyüötesi: İhtiyatlı Büyü",
             "en": "Metamagic: Careful Spell"
           },
+          "açıklama": {
+            "tr": "Müttefikler büyülere karşı attıkları Kurtarma Atışlarında otomatik olarak başarılı olurlar. Büyü başına 1 Sihir Puanına mal olur.",
+            "en": "Allies automatically succeed Saving Throws against spells that require them. Costs 1 Sorcery Point per spell."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Büyüötesi: Irak Büyü",
             "en": "Metamagic: Distant Spell"
           },
+          "açıklama": {
+            "tr": "Büyülerinin menzilini %50 artırır. Yakın dövüş büyüleri 9 m menzile sahip olur. Büyü başına 1 Sihir Puanına mal olur.",
+            "en": "Increase the range of spells by 50%. Melee spells get a range of 9 m. Costs 1 Sorcery Point per spell."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Büyüötesi: Engin Büyü",
             "en": "Metamagic: Extended Spell"
           },
+          "açıklama": {
+            "tr": "Durumların, çağırmaların ve büyülerle yaratılan yüzeylerin süresini ikiye katlar. Büyü başına 1 Sihir Puanına mal olur.",
+            "en": "Double the duration of conditions, summons, and surfaces caused by spells. Costs 1 Sorcery Point per spell."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Büyüötesi: İkiz Büyü",
             "en": "Metamagic: Twinned Spell"
           },
+          "açıklama": {
+            "tr": "Sadece tek bir yaratığı hedef alan büyüler ekstra bir yaratığı daha hedef alır. Kullanılan her Büyü Hanesi seviyesi için 1 Sihir Puanına mal olur. Bazbüyüler de 1 Sihir Puanına mal olur.",
+            "en": "Spells that only target 1 creature can target an additional creature. Costs 1 Sorcery Point per spell slot level used. Cantrips also cost 1 Sorcery Point."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

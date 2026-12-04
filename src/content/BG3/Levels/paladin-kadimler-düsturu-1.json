@@ -15,6 +15,9 @@
         "en": "Oath of the Ancients paladins abide by the following tenets: Kindle the Light. Through acts of kindness, enkindle the light of hope in the bleakest hollows of despair. Shelter the Light. Where love blooms, stand against the devilry that would snip its stem. Preserve Your Own Light. Delight in culture and small joys to preserve the light in your own heart."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Heal yourself and all nearby allies for your Paladin level + Charisma Modifier + Proficiency Bonus hit points. Regain another your Paladin level + Charisma Modifier + Proficiency Bonus hit points next turn."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "iyileştiren-ışıltı",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

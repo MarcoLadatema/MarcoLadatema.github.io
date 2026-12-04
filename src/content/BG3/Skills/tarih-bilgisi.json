@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Tarih Bilgisi",
+    "en": "History"
+  },
+  "adresParçası": {
+    "tr": "tarih-bilgisi",
+    "en": "history"
+  },
+  "özet": {
+    "tr": "Dünyanın ve halklarının geçmişini hatırlar.",
+    "en": "Remember the past - of the world and its people."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/tarih-bilgisi.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "zeka",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

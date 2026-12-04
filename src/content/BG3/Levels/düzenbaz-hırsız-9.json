@@ -15,6 +15,9 @@
         "en": "Blend into the environment so completely that you become Invisible."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "mutlak-gizlenme",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

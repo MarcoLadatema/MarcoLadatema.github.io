@@ -15,6 +15,9 @@
         "en": "Channel fey magic to Charm nearby beasts and plants."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "hayvanları-ve-bitkileri-cezbet",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

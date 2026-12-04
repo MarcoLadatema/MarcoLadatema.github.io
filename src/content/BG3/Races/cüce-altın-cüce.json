@@ -16,6 +16,7 @@
   "üstIrk": "cüce",
   "hız": 7.5,
   "boyut": "orta",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": 12,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Maksimum Sağlık Puanın 1 artar ve her seviye atladığında 1 artmaya devam eder.",
         "en": "Your hit point maximum increases by 1, and increases by 1 again every time you gain a level."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

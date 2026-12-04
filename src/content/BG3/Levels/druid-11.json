@@ -15,6 +15,9 @@
         "en": "Heal a target's wounds and remove Blindness and any diseases."
       },
       "tür": "büyü",
+      "hedefBüyü": "iyileştir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "You and everyone around can't be poisoned, diseased, or frightened. Your HP increases, and you make Wisdom Saves with Advantage."
       },
       "tür": "büyü",
+      "hedefBüyü": "kahramanlar-sofrası",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "A beam of brilliant light sears and Blinds all creatures in its path."
       },
       "tür": "büyü",
+      "hedefBüyü": "güneş-ışını",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Create a wall of pliable, twisted thorns surrounded by Entangling vines."
       },
       "tür": "büyü",
+      "hedefBüyü": "diken-duvarı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "Transform yourself and all nearby party members into tiny clouds of mist to avoid attacks."
       },
       "tür": "büyü",
+      "hedefBüyü": "rüzgârda-yürü",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

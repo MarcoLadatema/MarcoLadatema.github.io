@@ -15,6 +15,9 @@
         "en": "Use your lightning-quick reflexes to protect yourself. When an attack hits you, you only take half the usual damage."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

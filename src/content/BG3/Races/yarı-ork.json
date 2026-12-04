@@ -16,6 +16,7 @@
   "üstIrk": null,
   "hız": 9,
   "boyut": "orta",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": 12,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Karanlıkta 12 m uzaklığa kadar görebilirsin.",
         "en": "You can see in the dark up to 12 m."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -38,7 +42,10 @@
         "tr": "0 Sağlık Puanına erişirsen Yığılmak yerine 1 can puanı kazanırsın.",
         "en": "If you reach 0 hit points, you regain 1 hit points instead of becoming Downed."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -49,7 +56,10 @@
         "tr": "Yakın dövüş silah saldırısıyla Kritik Vuruş yaptığında ekstra bir silah hasarı zarı atarsın.",
         "en": "When you land a Critical Hit with a melee weapon attack, you deal an extra dice of weapon damage."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -60,7 +70,10 @@
         "tr": "Yeterlilik Bonusunu attığın tüm Gözdağı zarlarına eklersin.",
         "en": "Add your Proficiency Bonus to any Intimidation roll."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

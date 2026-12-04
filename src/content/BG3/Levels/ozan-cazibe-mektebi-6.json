@@ -15,6 +15,9 @@
         "en": "Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "haşmetli-kisve-komut",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

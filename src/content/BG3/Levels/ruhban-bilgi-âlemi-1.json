@@ -15,6 +15,9 @@
         "en": "Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon."
       },
       "tür": "büyü",
+      "hedefBüyü": "emir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Put creatures into a magical slumber. Select targets up to a combined 24 hit points."
       },
       "tür": "büyü",
+      "hedefBüyü": "uyku",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -35,42 +41,65 @@
         "en": "Gain expertise in 2 skills"
       },
       "açıklama": {
-        "tr": "",
-        "en": ""
+        "tr": "Uzmanlık, o yetenekteki yeterlilik bonusunu iki katına çıkarır.",
+        "en": "Expertise doubles your proficiency bonus for that skill."
       },
       "tür": "yeterlilik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Mistik Kültür",
             "en": "Arcana"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "mistik-kültür"
         },
         {
           "metin": {
             "tr": "Tarih Bilgisi",
             "en": "History"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "tarih-bilgisi"
         },
         {
           "metin": {
             "tr": "Tabiat",
             "en": "Nature"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "tabiat"
         },
         {
           "metin": {
             "tr": "Din Kültürü",
             "en": "Religion"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "din-kültürü"
         }
       ]
     }

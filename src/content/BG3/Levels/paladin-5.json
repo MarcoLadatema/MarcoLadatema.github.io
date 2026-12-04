@@ -15,6 +15,9 @@
         "en": "Can make an additional free attack after making an unarmed or weapon attack. If you gain the Extra Attack feature from more than one class, they don't add together."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Heal your allies and increase their hit point maximum by 5 hit points."
       },
       "tür": "büyü",
+      "hedefBüyü": "destek",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Possibly marks your target with light, preventing it from turning Invisible."
       },
       "tür": "büyü",
+      "hedefBüyü": "damgalayan-çarpma",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Cure a creature from disease, poison, paralysis or blindness."
       },
       "tür": "büyü",
+      "hedefBüyü": "zayıf-onarım",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "Infuse a weapon with arcane energy. The weapon becomes magical, receiving a +1 bonus to Attack and Damage Rolls."
       },
       "tür": "büyü",
+      "hedefBüyü": "büyülü-silah",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -75,6 +90,9 @@
         "en": "Touch a creature to neutralise all poisons affecting it, and grant it protection against poisonous influences."
       },
       "tür": "büyü",
+      "hedefBüyü": "zehir-koruması",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

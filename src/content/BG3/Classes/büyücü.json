@@ -14,6 +14,8 @@
   "ikon": "/bg3/ikonlar/sınıflar/büyücü.png",
   "patchSürümü": "patch-8",
   "hitZarı": "d6",
+  "başlangıçSağlığı": 6,
+  "seviyeBaşınaSağlık": 4,
   "birincilKabiliyet": [
     "zeka"
   ],

@@ -15,6 +15,9 @@
         "en": "Adopt a new identity, changing your appearance."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "sızma-uzmanlığı",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

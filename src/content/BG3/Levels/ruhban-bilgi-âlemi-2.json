@@ -15,6 +15,9 @@
         "en": "Gain Proficiency in all Skills of a chosen Ability."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "çağların-bilgisi",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

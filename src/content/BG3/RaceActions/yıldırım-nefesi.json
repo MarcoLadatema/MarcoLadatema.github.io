@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Yıldırım Nefesi",
+    "en": "Lightning Breath"
+  },
+  "adresParçası": {
+    "tr": "yıldırım-nefesi",
+    "en": "lightning-breath"
+  },
+  "özet": {
+    "tr": "Bir yıldırım konisi püskürtürsün.",
+    "en": "Spew forth a cone of lightning."
+  },
+  "ikon": "/bg3/ikonlar/ırk-hareketleri/yıldırım-nefesi.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "tazelenme": "kısa-dinlenme",
+  "hasarTürleri": [
+    "yıldırım"
+  ],
+  "ırklar": [
+    "ejderdoğan-bronz-ejderdoğan",
+    "ejderdoğan-mavi-ejderdoğan"
+  ]
+}

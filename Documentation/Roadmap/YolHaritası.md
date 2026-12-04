@@ -30,7 +30,7 @@ Bunun yerine **dikey dilim** yaklaşımı uygulanır: önce tek bir içerik tür
 | 2   | Veri Çıkarma Altyapısı ✅        | 1          | Ham oyun verisinden JSON üreten hat          |
 | 3   | Dikey Dilim — Sınıflar ✅        | 2          | Uçtan uca çalışan sınıf bölümü               |
 | 4   | Irklar, Geçmişler, Marifetler ✅ | 3          | Karakter yaratımı verisi tamam               |
-| 5   | Büyü Veritabanı                  | 3          | 216 büyü kaydının doğrulanması ve yorumu     |
+| 5   | Büyü Veritabanı 🔶               | 3          | Büyü ve sınıf hareketi kayıtları, sayfaları  |
 | 6   | Eşya Veritabanı                  | 3          | Build'e etki eden eşyalar                    |
 | 7   | Güçlendirmeler ve Origin         | 6          | Kalıcı güçlendirmeler, karaktere özel içerik |
 | 8   | Yorum Katmanı                    | 4, 5, 6, 7 | Multiclass rehberi ve build önerileri        |
@@ -631,7 +631,7 @@ Ayrıca liste sayfası "sınıfların çoğu 4., 8. ve 12. seviyede" diyerek Dö
 
 ---
 
-## Faz 5 — Büyü Veritabanı ← **sıradaki**
+## Faz 5 — Büyü Veritabanı 🔶 **sürüyor** — 5a–5e kapandı, 5f gözden geçirmesi açık
 
 **Amaç:** Büyü ve cantrip kayıtlarının doğrulanması, sayfalanması ve yorumlanması.
 
@@ -666,14 +666,14 @@ Seviye kayıtlarındaki büyü seçenekleri (202 benzersiz ad) büyü kayıtlar�
 
 ### Alt fazlar
 
-| Alt faz | İş                                                                    |
-| ------- | --------------------------------------------------------------------- |
-| **5a**  | ✅ **kapandı** — kapsam denetimi ve veri boşlukları                   |
-| **5b**  | ✅ **kapandı** — terminoloji                                          |
-| **5c**  | ✅ **kapandı** — büyü sayfaları ve süzgeç                             |
-| **5d**  | ✅ **kapandı** — sınıf hareketleri koleksiyonu                        |
-| **5e**  | ✅ **kapandı** — seçeneklerin kayıtlara bağlanması                    |
-| **5f**  | Sayfalara bakarak gözden geçirme — Faz 3'ün dersi gereği zorunlu adım |
+| Alt faz | İş                                                  |
+| ------- | --------------------------------------------------- |
+| **5a**  | ✅ **kapandı** — kapsam denetimi ve veri boşlukları |
+| **5b**  | ✅ **kapandı** — terminoloji                        |
+| **5c**  | ✅ **kapandı** — büyü sayfaları ve süzgeç           |
+| **5d**  | ✅ **kapandı** — sınıf hareketleri koleksiyonu      |
+| **5e**  | ✅ **kapandı** — seçeneklerin kayıtlara bağlanması  |
+| **5f**  | 🔶 **sürüyor** — sayfalara bakarak gözden geçirme   |
 
 Sıra gerekçesi: veri tamamlanmadan bağlama yapılırsa Gürültülü Kılıç neredeyse her büyücü sayfasında bağsız kalır; terminoloji sayfalardan önce oturmazsa 432 sayfa yanlış terimle doğar.
 
@@ -746,11 +746,62 @@ Sıra gerekçesi: veri tamamlanmadan bağlama yapılırsa Gürültülü Kılıç
 
 **Doğrulama:** yedi üretici ikinci çalıştırmada 1131 kaydın hiçbirine dokunmuyor — kimlik ataması taşındıktan sonra büyü ve hareket çıktısı **bit düzeyinde aynı**. Üç denetim çıkış kodu 0; `npm run build` 824 sayfa. Derlenmiş çıktıda sihirbaz sayfası 689 büyü bağı, Dört Element Ekolü sayfası 56 hareket çapası basıyor ve **çapaların tamamı hedef sayfada mevcut**.
 
-**Devralınan iki madde alt fazlara yerleşti:**
+### 5f — sürüyor (27 Ağustos 2026'da başladı)
 
-- **Faz 2'den — `Selectors` çözümlemesi: kapandı.** 574 seviye kaydının 212'si boş görünüyordu çünkü kazanımların bir kısmı pasif olarak değil `SelectSpells(<büyüListesiUUID>, adet, seviye)` biçiminde verilir. Faz 3 sayıyı, Faz 4 adları çözdü; boş kayıt **53'e** indi. Kalan tek iş adları büyü sayfalarına bağlamaktır — **5e**.
-- **Faz 4'ten — `hasarTürü` miras zincirinden kirleniyor.** Üretici `DamageType` alanını `using` zinciriyle yukarı yürüyerek buluyor. Bir kayıt üst kaydından türetilip hasar türünü yalnızca kendi `DescriptionParams` alanında değiştiriyorsa, üretici üst kaydın türünü yazıyor. Gölge Bıçağı `using "Shout_FlameBlade"` yüzünden **psişik** yerine **ateş** gösteriyor. Ölçülen kapsam: 216 büyünün 3'ünde alan metinle çelişiyor (Gölge Bıçağı kesin hata; Buz Fırtınası hem soğuk hem ezici verdiği için şema sınırı; Böcek Sürüsü doğrulanmalı), 17'sinde alan boş olduğu hâlde metinde hasar türü geçiyor — bir kısmı doğru boştur (direnç büyüleri), bir kısmı gerçek eksiktir. Çözüm yönü: kayıt kendi `DescriptionParams`/`TooltipDamageList` alanında bir tür adlandırıyorsa miras yerine o kullanılır. `hasarTürü` tek değer tuttuğu için çift hasarlı büyüler ayrıca ele alınmalıdır — **5a**.
-- **Faz 3'ten — parşömen kuralı.** BG3'te büyü parşömenlerini **her sınıf kullanabilir**; masaüstü kuralından ayrılan bir noktadır. Rehber bunu hiçbir yerde söylemiyor ve büyü kayıtlarındaki `sınıflar` alanı "yalnızca bu sınıflar kullanabilir" izlenimi veriyor — **5c**.
+Gözden geçirme **kullanıcının sayfaları gezmesiyle** yürüyor; Faz 3'ün dersi gereği "üretici çalıştı, derleme geçti" kanıt sayılmıyor. İlk turda ana sayfalarda 22 nokta işaretlendi ve her birinin ne tür bir sorun olduğu tek tek soruldu.
+
+**Bulunan kusurların ortak deseni: metinlerin geliştiriciye göre yazılmış olması.** Ana sayfa girişi veri hattını anlatıyordu, bölüm kartları site mekaniğini ("filtreler şuna göre süzer"), geçmiş sayfası "hiçbir betikte kaydı yok" diyordu. Bunlar tek tek yanlış değil, **yanlış okuyucuya** yazılmıştı.
+
+**Kapanan 19 madde:**
+
+- **Metin:** ana giriş, dört bölüm kartı, iki bölüm girişi, "Rehber büyüyor" kutusu ve sürüm satırı yeniden yazıldı ya da kaldırıldı. Kart özeti artık bölüm sayfasının girişinden **ayrı bir alandır** (`kartÖzeti`) — aynı metnin iki bağlamda kullanılması kusurun kaynağıydı. Sayılar koleksiyondan geliyor, metne elle yazılmıyor.
+- **Ana sayfa yapısı:** "Oyun Evreni" grubu açıldı ve Tanrılar oraya taşındı — her karakterin önüne çıkan bir yaratım adımı değil. "Seviye İlerlemesi" başlığı **"Karakter Kazanımları"** oldu; büyülerin bir kısmı 1. seviyede gelir, başlık yanıltıcıydı.
+- **Sağlık zarı açıklandı.** Oyuncu "d12 ne demek" diye sordu ve haklıydı: BG3'te seviye atlarken zar atılmaz, sağlık sabit gelir; zar yalnızca kısa dinlenmede harcanır. Şema `başlangıçSağlığı` ve `seviyeBaşınaSağlık` alanlarını kazandı (`BaseHp`, `HpPerLevel`), kart rozeti `d12` yerine **`12 / +7 sağlık`** gösteriyor.
+- **Seviye tablosu.** Seçenekler virgülle dizilmek yerine satır satır duruyor ve **açıklamalarıyla** geliyor — açıklama zaten çözülüyor, `seçenekler()` onu atıyordu. Alt Sınıf Seçimi ve (Ruhban'da) Tanrı Seçimi satırları seçeneklerini listeliyor ve hepsi bağlı. Kazanımlar türe göre ayrıldı: Ruhban 1. seviye hücresi 12 satırdan 4 özellik + katlanan "11 büyü kazanılır" bloğuna indi.
+- **Süzgeç ortak bileşene taşındı** (`Süzgeç.astro`): katlanabilir, ada göre arama var, "Hasar yok" ekseni ve kullanım süresi eksenleri eklendi, ve marifet ile tanrı sayfalarında da çalışıyor. Eksenler veri olarak verilir; Faz 2'nin kopyalama dersi tekrarlanmadı.
+
+**Oyunun kendi metnindeki iki kusur ayırt edildi:**
+
+- `</LSTag>` sınırında kaybolan boşluk ("Hızlandırve"). Sözlükte 41 yerde var, kayıtlarımıza **2'si** giriyor. Çözücü iki yanı da harfse boşluk koyuyor.
+- Derin Pakt üç paktı tek paragrafta anlatıyor. Bütün içerikte **tek** kayıt; bölme veriyi bozmamak için **gösterimde** yapılıyor.
+
+**Açıklama içindeki büyü adları bağlandı.** Oyun hangi sözcüğün hangi büyü olduğunu `<LSTag Type="Spell" Tooltip="Target_Haste">` ile söylüyor; bağ o etiketten kuruluyor, addan değil. Bu şart: açıklamada "Hızlandır" yazıyor ama büyünün kayıttaki adı **"İvmelen"** — ada bakan yöntem yanlış sayfaya giderdi ya da hiç bulamazdı.
+
+**Yetenek enum'unun 12 anahtarı** oyunun terimlerine çevrildi (`gizlenme` → `gizlilik`, `algı` → `tespit`, `hayatta-kalma` → `yaban-irfanı`…); karar 56'nın aynısı.
+
+**Irk özelliğindeki bazbüyü seçimi bağlandı (karar 69).** Doğrulama sırasında bulundu: 86 ırk özelliğinin 3'ü açıklamasız duruyordu ve üçü de aynı "1 bazbüyü seç" seçicisiydi. Oyunun açıklaması yok çünkü o bir kazanım değil seçim. Irk ilerlemelerinin tamamında tek bir `SelectSpells` listesi var — 16 bazbüyü, hepsi kayda bağlandı. Seçenek şekli tek tanıma indirildi ve `ırkÜret` ortak büyü katmanına bağlanınca **beşinci okuyucu kopyası** da kalktı.
+
+**Yetenek sayfaları açıldı (karar 70).** 18 kayıtlık koleksiyon, liste ve detay sayfaları, ana sayfada kart; 824 → **862 sayfa**. Seviye tablosundaki yetenek seçenekleri artık bağlı (Ozan sayfasında 54 bağ, 18 benzersiz hedef, kırık yok).
+
+**Bu fazın en önemli düzeltmesi burada yapıldı.** "Oyunda yetenek açıklaması yok, metni biz yazarız" diye kaydedilmişti — **yanlıştı.** Açıklama sözlükte terimi tekrar etmediği için ada göre arama onu bulamamıştı. Metin `Public/Game/GUI/Library/Tooltips.xaml` içinde duruyor ve 18 yeteneğin de 6 kabiliyetin de resmî Türkçesi var. Kabiliyet bağı da çıkarım değil: `GLO_Skillchecks.txt` her satırda açıkça yazıyor.
+
+Kapsam denetiminin beşinci tekrarı: **veri "yok" demeden önce onu tutan dosya aranmalı.** Bu kez dosyayı bulan şey, `LSTag Tooltip="Acrobatics"` etiketinin nereye çözüldüğünü sormaktı.
+
+**Irk hareketleri koleksiyonu açıldı (karar 71).** Ölçüm üç küme gösterdi: ırkların verdiği 24 kayıttan **15'i zaten büyüydü** — eksik olan tek şey ırk sayfasının onlara bağlanmasıydı — **9'u hiçbir koleksiyonda yoktu** ve **0'ı sınıf hareketiydi.** Dokuzu kendi koleksiyonunu, bölümünü ve sayfalarını aldı; 862 → **882 sayfa**. Irk sayfalarındaki 32 özellik bağının hepsi çalışıyor.
+
+İki kayıt aynı adı taşıyordu ("Ateş Nefesi", sütun ve koni) ve **ayrı tutuldu** — birleştirmek Pirinç Ejderdoğan seçen oyuncudan gerçek bir mekanik farkı saklardı. Ek `Shape` alanından gelir, açıklama metninden değil: Asit ve Yıldırım kayıtları da `Square` olduğu hâlde metinleri onlara "koni" diyor.
+
+**Bölüm girişine yanlış bir cümle yazılacaktı.** "Uzun dinlenmede tazelenirler" denecekti; `Cooldown` alanı üç ayrı değer taşıyor (kısa dinlenme, uzun dinlenme, savaş başına) ve birinde hiç yok. Cümle yerine `tazelenme` alanı eklendi.
+
+### 5f — sıradaki oturumda yapılacaklar
+
+Kullanıcının işaretlediği 22 maddenin tamamı kapandı. Kalan iş gözden geçirmenin kendisidir:
+
+| İş                                          | Alınan karar                                                                                                                                                                                                                                                                                                                                                                      |
+| ------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Yetenek sayfaları** (işaret 5)            | ✅ **kapandı** — 18 kayıtlık koleksiyon, liste ve detay sayfaları, seviye tablosundaki seçenekler bağlandı. Ad, açıklama ve kabiliyetin üçü de oyundan gelir; tek kelime yazılmadı (karar 70).                                                                                                                                                                                    |
+| **Irktan gelen hareketler** (işaret 19, 15) | ✅ **kapandı** — 9 kayıtlık `ırkHareketleri` koleksiyonu, kendi bölümü ve sayfaları; ırkların verdiği 15 gerçek büyü de büyü sayfalarına bağlandı (karar 71).                                                                                                                                                                                                                     |
+| **Vampir'in yeri** (işaret 16, 17, 18)      | ✅ **kapandı** — kayıt kök düzeye çıkarıldı, adres `ırklar/vampir` oldu ve künyeye oyunun `DisplayTypeUUID` alanından `yaratıkTürü` geldi (karar 68). İşaret 18 bir veri eksiği değilmiş: `UndeadHighElfRevealed`'ın ilerleme tablosu Yüce Elf'inkiyle **birebir aynı** (`5fd1dfd5-…`), yani oyun bu ırka ırk düzeyinde hiçbir ek özellik vermiyor — vampirlik hikâyeden geliyor. |
+
+**Gözden geçirme ana sayfaların ötesine geçmedi.** İşaretlenen 22 nokta ana sayfalarda bulunmuştu; sınıf, ırk, büyü, yetenek ve hareket sayfalarının tek tek gezilmesi sürüyor. Faz 3'ün dersi gereği fazı kapatan şey üretici çıktısı değil bu gezinti olacak.
+
+**Çalışma notu:** şema her değiştiğinde **dev sunucusu yeniden başlatılmalı ve `.astro/` silinmelidir.** Bu oturumda üç kez `undefined` ve "0 sonuç" görüldü; üçünde de sebep eskimiş içerik önbelleğiydi, kod değildi. `dist` her seferinde doğruydu.
+
+**Devralınan üç madde alt fazlara dağıtıldı ve üçü de kapandı:**
+
+- **Faz 2'den — `Selectors` çözümlemesi ✅ (5e).** 574 seviye kaydının 212'si boş görünüyordu çünkü kazanımların bir kısmı pasif olarak değil `SelectSpells(<büyüListesiUUID>, adet, seviye)` biçiminde verilir. Faz 3 sayıyı, Faz 4 adları çözdü; boş kayıt **53'e** indi. Kalan tek iş adları büyü sayfalarına bağlamaktır — **5e**.
+- **Faz 4'ten — `hasarTürü` miras zincirinden kirleniyor ✅ (5a).** Üretici `DamageType` alanını `using` zinciriyle yukarı yürüyerek buluyor. Bir kayıt üst kaydından türetilip hasar türünü yalnızca kendi `DescriptionParams` alanında değiştiriyorsa, üretici üst kaydın türünü yazıyor. Gölge Bıçağı `using "Shout_FlameBlade"` yüzünden **psişik** yerine **ateş** gösteriyor. Ölçülen kapsam: 216 büyünün 3'ünde alan metinle çelişiyor (Gölge Bıçağı kesin hata; Buz Fırtınası hem soğuk hem ezici verdiği için şema sınırı; Böcek Sürüsü doğrulanmalı), 17'sinde alan boş olduğu hâlde metinde hasar türü geçiyor — bir kısmı doğru boştur (direnç büyüleri), bir kısmı gerçek eksiktir. Çözüm yönü: kayıt kendi `DescriptionParams`/`TooltipDamageList` alanında bir tür adlandırıyorsa miras yerine o kullanılır. `hasarTürü` tek değer tuttuğu için çift hasarlı büyüler ayrıca ele alınmalıdır — **5a**.
+- **Faz 3'ten — parşömen kuralı ✅ (5c).** BG3'te büyü parşömenlerini **her sınıf kullanabilir**; masaüstü kuralından ayrılan bir noktadır. Rehber bunu hiçbir yerde söylemiyor ve büyü kayıtlarındaki `sınıflar` alanı "yalnızca bu sınıflar kullanabilir" izlenimi veriyor — **5c**.
 
 **Tamamlanma koşulu:** Sınıf sayfasında "bu seviyede şu büyüleri seçebilirsin" satırındaki her büyü tıklanabilir ve kendi sayfasına gidiyor.
 

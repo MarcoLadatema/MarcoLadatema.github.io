@@ -15,6 +15,9 @@
         "en": "Take the shape of a dilophosaurus whose Corrosive Spit can dissolve a target's Armour Class."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-dilophosaurus",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Take the shape of an air myrmidon."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-hava-mirmidonu",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Take the shape of an earth myrmidon."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-toprak-mirmidonu",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Take the shape of a fire myrmidon."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-ateş-mirmidonu",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "Take the shape of a water myrmidon."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-su-mirmidonu",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

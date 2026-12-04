@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "El Becerisi",
+    "en": "Sleight of Hand"
+  },
+  "adresParçası": {
+    "tr": "el-becerisi",
+    "en": "sleight-of-hand"
+  },
+  "özet": {
+    "tr": "Becerikli parmaklarını kullan. Bir şeyler çal.\n\nKilitleri açmana, cepleri boşaltmana ve tuzakları etkisiz hâle getirmene yardımcı olur.",
+    "en": "Wield nimble fingers. Steal stuff.\n\nHelps you pick locks and pockets, and disarm traps."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/el-becerisi.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "çeviklik",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

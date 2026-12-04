@@ -1,0 +1,85 @@
+---
+import { getCollection } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { rehberAnaYolu, yetenekYolu } from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+import Süzgeç from "./Süzgeç.astro";
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+}
+
+const { dil, kimlik } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const yetenekler = (await getCollection("yetenekler")).sort((önceki, sonraki) =>
+  önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil),
+);
+
+const giriş = r.yeteneklerSayfası.giriş.replace("{sayı}", String(yetenekler.length));
+
+/**
+ * Süzgecin tek ekseni kabiliyettir; on sekiz kayıtta başka bir ayrım yok.
+ * Sıra oyunun karakter sayfasındaki sırayla aynı tutulur.
+ */
+const KABİLİYET_SIRASI = ["güç", "çeviklik", "zeka", "bilgelik", "karizma"] as const;
+
+const süzgeçEksenleri = [
+  {
+    ad: "kabiliyet",
+    başlık: r.yeteneklerSayfası.kabiliyet,
+    seçenekler: KABİLİYET_SIRASI.map((değer) => ({
+      değer,
+      etiket: r.kabiliyetler[değer],
+    })),
+  },
+];
+
+/* İlk cümle karta yeter; ikinci paragraf ayrıntıdır ve detay sayfasındadır. */
+const ilkParagraf = (metin: string) => metin.split("\n\n")[0] ?? metin;
+---
+
+<RehberDüzeni
+  başlık={`${r.yeteneklerSayfası.başlık} — ${r.bg3.başlık}`}
+  dil={dil}
+  konum={{ tür: "yetenekListesi", kimlik }}
+  açıklama={giriş}
+>
+  <a class="rehber-üst-bağlantı" href={rehberAnaYolu(dil, kimlik)}>
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {r.bg3.başlık}
+  </a>
+
+  <h1>{r.yeteneklerSayfası.başlık}</h1>
+  <p class="rehber-giriş">{giriş}</p>
+
+  <Süzgeç dil={dil} eksenler={süzgeçEksenleri} öğeSeçicisi=".yetenek-öğesi" />
+
+  <ul class="kart-kılavuzu">
+    {
+      yetenekler.map((yetenek) => (
+        <li
+          class="yetenek-öğesi"
+          data-ara={yetenek.data.ad[dil].toLocaleLowerCase(dil)}
+          data-kabiliyet={yetenek.data.kabiliyet}
+        >
+          <a
+            class="içerik-kartı"
+            href={yetenekYolu(dil, kimlik, {
+              kimlik: yetenek.id,
+              adresParçası: yetenek.data.adresParçası,
+            })}
+          >
+            <span class="içerik-kartı-ad">{yetenek.data.ad[dil]}</span>
+            <span class="içerik-kartı-özet">{ilkParagraf(yetenek.data.özet[dil])}</span>
+            <span class="içerik-kartı-künye">
+              <span class="künye-öğe">{r.kabiliyetler[yetenek.data.kabiliyet]}</span>
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</RehberDüzeni>

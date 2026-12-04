@@ -16,6 +16,7 @@
   "üstIrk": "buçukluk",
   "hız": 7.5,
   "boyut": "küçük",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": null,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Gizlilik Denemelerinde Avantajlı olursun.",
         "en": "You have Advantage on Stealth Checks."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

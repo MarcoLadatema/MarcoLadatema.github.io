@@ -15,6 +15,9 @@
         "en": "You can make two additional attacks after attacking with your main-hand weapon."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

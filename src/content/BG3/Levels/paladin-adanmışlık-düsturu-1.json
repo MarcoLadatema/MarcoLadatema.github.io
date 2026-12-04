@@ -15,6 +15,9 @@
         "en": "Oath of Devotion paladins abide by the following tenets: Courage. Stride dauntlessly into action. Compassion. Show clemency when prudent, and lend your arm to those in need. Duty. Tend your responsibilities, obey just laws, and support those entrusted to your care."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Grant an ally a vengeful aura that deals 1d4 Radiant damage to anyone who hits them with a melee attack."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "kutsal-sitem",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

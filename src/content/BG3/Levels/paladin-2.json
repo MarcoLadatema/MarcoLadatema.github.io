@@ -15,6 +15,9 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Deals an additional 1d8 Radiant damage to fiends and undead."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "ilahi-çarpma-reaksiyon",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Deals an additional 1d8 Radiant damage to fiends and undead."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "kritik-ilahi-çarpma-reaksiyon",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon."
       },
       "tür": "büyü",
+      "hedefBüyü": "emir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "Force an enemy to attack only you, giving it Disadvantage against other targets."
       },
       "tür": "büyü",
+      "hedefBüyü": "zoraki-düello",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -75,6 +90,9 @@
         "en": "Heal a creature you can touch."
       },
       "tür": "büyü",
+      "hedefBüyü": "yaraları-iyileştir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -87,6 +105,9 @@
         "en": "Possibly Frighten your target. They'll have Disadvantage on Ability Checks and Attack Rolls and be unable to move."
       },
       "tür": "büyü",
+      "hedefBüyü": "gazap-dolu-çarpma",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -99,6 +120,9 @@
         "en": "Bless up to 3 creatures. They gain a +1d4 bonus to Attack Rolls and Saving Throws."
       },
       "tür": "büyü",
+      "hedefBüyü": "kutsama",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -111,6 +135,9 @@
         "en": "Your weapon attacks deal an additional 1d4 Radiant damage."
       },
       "tür": "büyü",
+      "hedefBüyü": "ilahi-lütuf",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -123,6 +150,9 @@
         "en": "Make yourself or a target immune to Frightened and gain 5 temporary hit points each turn."
       },
       "tür": "büyü",
+      "hedefBüyü": "kahramanlık",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -135,6 +165,9 @@
         "en": "Protect an ally against the attacks and powers of aberrations, celestials, elementals, fey, fiends, and undead."
       },
       "tür": "büyü",
+      "hedefBüyü": "iyiden-ve-kötüden-koruma",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -147,6 +180,9 @@
         "en": "Deal an extra 1d6 Fire damage and set your target on fire: it takes 1d6 Fire damage every turn."
       },
       "tür": "büyü",
+      "hedefBüyü": "kavurucu-çarpma",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -159,6 +195,9 @@
         "en": "Protect a creature from attacks: increase its Armour Class by 2."
       },
       "tür": "büyü",
+      "hedefBüyü": "inanç-kalkanı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -171,6 +210,9 @@
         "en": "Pushes your target 3 m away and possibly knocks it Prone."
       },
       "tür": "büyü",
+      "hedefBüyü": "gök-gürültülü-çarpma",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -183,38 +225,61 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Savunma",
             "en": "Defence"
           },
+          "açıklama": {
+            "tr": "Zırh kuşanmışken, Zırh Sınıfı için +1 bonus kazanırsın.",
+            "en": "You gain a +1 bonus to Armour Class while wearing armour."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Düello",
             "en": "Duelling"
           },
+          "açıklama": {
+            "tr": "Çift-Elli olmayan bir yakın dövüş silahını tek elinle kuşandığında ve diğer elin boş kaldığında o silahla ekstra 2 hasar verirsin.",
+            "en": "When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Büyük Silahlı Dövüş",
             "en": "Great Weapon Fighting"
           },
+          "açıklama": {
+            "tr": "Çift Elli bir yakın dövüş silahıyla yaptığın saldırıda hasar zarın 1 ya da 2 geldiğinde o zar bir kereliğine tekrar atılır.",
+            "en": "When you roll a 1 or 2 on a damage die for an attack with a two-handed melee weapon, that die is rerolled once."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Koruma",
             "en": "Protection"
           },
+          "açıklama": {
+            "tr": "Bir kalkana sahipken, 1.5 m mesafe içindeki müttefiklerine yapılan bir saldırıya Dezavantaj verirsin. Düşmanını görebiliyor olman gereklidir.",
+            "en": "When you have a shield, impose Disadvantage on an attack against your allies when you are within 1.5 m. You must be able to see the attacker."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

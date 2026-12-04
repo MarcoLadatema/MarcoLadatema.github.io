@@ -15,6 +15,9 @@
         "en": "You have become an expert at moving through the wilderness. Difficult Terrain no longer slows you down."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "You have become an expert at moving through the wilderness. Plant-based surfaces with thorns, spines, or similar hazards no longer harm you."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "You have become an expert at moving through the wilderness. You have Advantage on Saving Throws against plants that are magically created to impede your movement."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Take the shape of a panther that can Prowl around invisibly."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-panter",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "Take the shape of an owlbear that can Rupture the ground and become Enraged."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-puhuayı",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

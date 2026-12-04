@@ -15,54 +15,87 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Okçuluk",
             "en": "Archery"
           },
+          "açıklama": {
+            "tr": "Menzilli silah saldırılarına +2 bonus alırsın.",
+            "en": "You gain a +2 bonus to ranged weapon attacks."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Savunma",
             "en": "Defence"
           },
+          "açıklama": {
+            "tr": "Zırh kuşanmışken, Zırh Sınıfı için +1 bonus kazanırsın.",
+            "en": "You gain a +1 bonus to Armour Class while wearing armour."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Düello",
             "en": "Duelling"
           },
+          "açıklama": {
+            "tr": "Çift-Elli olmayan bir yakın dövüş silahını tek elinle kuşandığında ve diğer elin boş kaldığında o silahla ekstra 2 hasar verirsin.",
+            "en": "When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Büyük Silahlı Dövüş",
             "en": "Great Weapon Fighting"
           },
+          "açıklama": {
+            "tr": "Çift Elli bir yakın dövüş silahıyla yaptığın saldırıda hasar zarın 1 ya da 2 geldiğinde o zar bir kereliğine tekrar atılır.",
+            "en": "When you roll a 1 or 2 on a damage die for an attack with a two-handed melee weapon, that die is rerolled once."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Koruma",
             "en": "Protection"
           },
+          "açıklama": {
+            "tr": "Bir kalkana sahipken, 1.5 m mesafe içindeki müttefiklerine yapılan bir saldırıya Dezavantaj verirsin. Düşmanını görebiliyor olman gereklidir.",
+            "en": "When you have a shield, impose Disadvantage on an attack against your allies when you are within 1.5 m. You must be able to see the attacker."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Çifte Silahlı Dövüş",
             "en": "Two-Weapon Fighting"
           },
+          "açıklama": {
+            "tr": "Ters elindeki silahla saldırı yaptığında, saldırı hasarına Kabiliyet Etkenini ekleyebilirsin.",
+            "en": "When you make an attack with your off-hand weapon, you can add your Ability Modifier to the damage of the attack."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

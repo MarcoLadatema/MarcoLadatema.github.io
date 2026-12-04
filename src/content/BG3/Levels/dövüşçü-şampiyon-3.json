@@ -15,6 +15,9 @@
         "en": "The number you need to roll a Critical Hit while attacking is reduced by 1. This effect can stack."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

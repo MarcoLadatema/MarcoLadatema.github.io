@@ -15,6 +15,9 @@
         "en": "Transform a creature into a harmless sheep."
       },
       "tür": "büyü",
+      "hedefBüyü": "şekil-değiştir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Teleport yourself and up to 1 adjacent ally to a place you can see. The ally cannot be larger than medium."
       },
       "tür": "büyü",
+      "hedefBüyü": "boyut-kapısı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

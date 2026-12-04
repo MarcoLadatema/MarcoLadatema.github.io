@@ -15,6 +15,9 @@
         "en": "You or an ally recover a Level 3 spell slot."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "destekleyici-büyü-3-seviye-büyü-hanesi",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

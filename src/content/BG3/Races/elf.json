@@ -16,6 +16,7 @@
   "üstIrk": null,
   "hız": 9,
   "boyut": "orta",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": 12,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Uzun-Kılıç, Kısa-Kılıç, Kısa Yay ve Uzun Yay silahlarında Yeterliliğe sahipsin.",
         "en": "You have Proficiency with the Longsword, Shortsword, Shortbow, and Longbow."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -38,7 +42,10 @@
         "tr": "Karanlıkta 12 m uzaklığa kadar görebilirsin.",
         "en": "You can see in the dark up to 12 m."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -49,7 +56,10 @@
         "tr": "Fey Yabanı zihnine bir perde çeker. Cezbedilmeye karşı yaptığın Kurtarma Atışlarında Avantaj kazanırsın ve büyü yoluyla uyutulamazsın.",
         "en": "You have Advantage on Saving Throws against being Charmed, and magic can't put you to sleep."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -60,7 +70,10 @@
         "tr": "Tespit yeteneğinde Yeterliliğe sahipsin.",
         "en": "You are Proficient in Perception."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

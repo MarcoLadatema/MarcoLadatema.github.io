@@ -15,6 +15,9 @@
         "en": "Command a creature to flee, move closer, freeze, drop to the ground or drop its weapon."
       },
       "tür": "büyü",
+      "hedefBüyü": "emir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Force an enemy to attack only you, giving it Disadvantage against other targets."
       },
       "tür": "büyü",
+      "hedefBüyü": "zoraki-düello",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Shout out and heal all nearby non-enemy creatures."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "gidişatı-değiştir",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Challenge the enemies around you, compelling them to attack only you. Any attacks they might make against other targets have Disadvantage."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "şampiyonun-meydan-okuması",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

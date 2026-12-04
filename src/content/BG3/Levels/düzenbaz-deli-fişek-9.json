@@ -15,6 +15,9 @@
         "en": "Roll a Persuasion check to beguile a humanoid, who must contest it with an Insight check. Enemies who fail gain Panache: Disadvantage; others who fail become Charmed."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "caka",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

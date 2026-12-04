@@ -15,6 +15,9 @@
         "en": "Your movement speed increases by 3 m while you are not wearing armour or using a shield."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Attack Rolls against you have Disadvantage, and you have Advantage on Dexterity Saving Throws."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "sabırlı-savunma",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Double your movement speed. Jump no longer requires a bonus action."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "rüzgâr-adımı-depar",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Retreat to safety by Disengaging. Jump no longer requires a bonus action."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "rüzgâr-adımı-serbest-kalma",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

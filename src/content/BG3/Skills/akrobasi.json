@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Akrobasi",
+    "en": "Acrobatics"
+  },
+  "adresParçası": {
+    "tr": "akrobasi",
+    "en": "acrobatics"
+  },
+  "özet": {
+    "tr": "Dengeni koru. Ayaklarının üstüne düş.\n\nİtilmeye karşı direnmene yardımcı olur.",
+    "en": "Keep your balance. Land on your feet.\n\nHelps you resist being shoved."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/akrobasi.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "çeviklik",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

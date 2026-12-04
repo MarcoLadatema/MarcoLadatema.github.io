@@ -15,6 +15,9 @@
         "en": "Fly to a target position."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "uç",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

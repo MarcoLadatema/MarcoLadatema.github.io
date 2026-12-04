@@ -15,6 +15,9 @@
         "en": "Channel primordial might into your weapon. Until the end of your Rage, your weapon will deal additional Acid, Cold, Fire, Lightning, or Thunder damage, and gain the Thrown property. If thrown, it will immediately reappear in your hand."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "elemental-yarıcı",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

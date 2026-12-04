@@ -15,70 +15,113 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Arktik",
             "en": "Arctic"
           },
+          "açıklama": {
+            "tr": "Kişi Sabitle ve Kazık Çıkar kazanırsın.",
+            "en": "Gain Hold Person and Spike Growth."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Sahil",
             "en": "Coast"
           },
+          "açıklama": {
+            "tr": "Ayna Suret ve Sis Sıçraması kazanırsın.",
+            "en": "Gain Mirror Image and Misty Step."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Çöl",
             "en": "Desert"
           },
+          "açıklama": {
+            "tr": "Bulanıklaştır ve Sustur kazanırsın.",
+            "en": "Gain Blur and Silence."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Orman",
             "en": "Forest"
           },
+          "açıklama": {
+            "tr": "Kabukpost ve Kişi Sabitle kazanırsın.",
+            "en": "Gain Barkskin and Hold Person."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Çayır",
             "en": "Grassland"
           },
+          "açıklama": {
+            "tr": "Görünmezlik ve İz Bırakmadan Geç kazanırsın.",
+            "en": "Gain Invisibility and Pass Without Trace."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Dağ",
             "en": "Mountain"
           },
+          "açıklama": {
+            "tr": "Ayna Suret ve Kazık Çıkar kazanırsın.",
+            "en": "Gain Mirror Image and Spike Growth."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Bataklık",
             "en": "Swamp"
           },
+          "açıklama": {
+            "tr": "Melf'in Asit Oku ve Karanlık büyülerini kazanırsın.",
+            "en": "Gain Melf's Acid Arrow and Darkness."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Karanlıkaltı",
             "en": "Underdark"
           },
+          "açıklama": {
+            "tr": "Ağ ve Sis Sıçraması kazanırsın.",
+            "en": "Gain Web and Misty Step."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

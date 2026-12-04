@@ -15,6 +15,9 @@
         "en": "Make a pillar of divine fire roar down from the heavens like the wrath of affronted angels."
       },
       "tür": "büyü",
+      "hedefBüyü": "alev-sütunu",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Paralyse a creature. It can't move, act or react. Attacks from within 3 m are always Critical Hits."
       },
       "tür": "büyü",
+      "hedefBüyü": "canavar-sabitle",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

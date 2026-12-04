@@ -16,6 +16,7 @@
   "üstIrk": "ejderdoğan",
   "hız": 9,
   "boyut": "orta",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": null,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Kadim ejderhaların kanı damarlarında akıyor. Yıldırım hasarına Dirençlisin.",
         "en": "The blood of ancient dragons flows through your veins. You are Resistant to Lightning damage."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -38,7 +42,10 @@
         "tr": "Bir yıldırım konisi püskürtürsün.",
         "en": "Spew forth a cone of lightning."
       },
-      "seviye": 1
+      "hedefBüyü": null,
+      "hedefIrkHareketi": "yıldırım-nefesi",
+      "seviye": 1,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

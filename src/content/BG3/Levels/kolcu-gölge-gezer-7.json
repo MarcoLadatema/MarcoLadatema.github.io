@@ -15,6 +15,9 @@
         "en": "You have honed your ability to resist the mind-altering powers of your prey. You gain Proficiency in Wisdom and Intelligence Saving Throws."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Yaban İrfanı",
+    "en": "Survival"
+  },
+  "adresParçası": {
+    "tr": "yaban-irfanı",
+    "en": "survival"
+  },
+  "özet": {
+    "tr": "Yabanda hayatta kalırsın. Avının izini sürersin.",
+    "en": "Stay alive in the wilds. Track prey."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/yaban-irfanı.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "bilgelik",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

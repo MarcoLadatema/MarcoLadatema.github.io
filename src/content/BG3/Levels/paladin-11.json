@@ -15,6 +15,9 @@
         "en": "Your attacks are suffused with divine might. Melee weapon attacks deal an additional 1d8 Radiant damage."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

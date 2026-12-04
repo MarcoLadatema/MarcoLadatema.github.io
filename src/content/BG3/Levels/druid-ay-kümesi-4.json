@@ -15,6 +15,17 @@
         "en": "Assume the shape of a deep rothé that casts Dancing Lights and Charges its enemies. The deep rothé has a starting health of 23 hit points that increases every two druid levels."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-dip-rothé",
+      "açıklamaBağları": [
+        {
+          "metin": {
+            "tr": "Rakseden Işıklar",
+            "en": "Dancing Lights"
+          },
+          "büyü": "raks-eden-ışıklar"
+        }
+      ],
       "seçenekler": []
     },
     {
@@ -27,6 +38,9 @@
         "en": "Take the shape of a dire raven that can avoid attention and Blind enemies. It has 13 hit points."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-azılı-kuzgun",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

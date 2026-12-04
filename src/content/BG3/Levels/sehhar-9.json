@@ -15,150 +15,243 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Kaos Kölesi",
             "en": "Minions of Chaos"
           },
+          "açıklama": {
+            "tr": "Elemental Çağır büyüsünü bir Sehhar büyü hanesi harcayarak yapabilirsin.",
+            "en": "You can cast Conjure Elemental with a Warlock spell slot."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Dünyadışı Atılma",
             "en": "Otherworldly Leap"
           },
+          "açıklama": {
+            "tr": "Bir büyü hanesi harcamadan Büyük Sıçrama yapabilirsin.",
+            "en": "You can cast the Enhance Leap spell without expending a spell slot."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Mezar Fısıltıları",
             "en": "Whispers of the Grave"
           },
+          "açıklama": {
+            "tr": "Bir büyü hanesi harcamadan Ölüyle Konuş büyüsünü yapabilirsin.",
+            "en": "You can cast Speak with Dead without expending a spell slot."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kadim Sırlar Kitabı",
             "en": "Book of Ancient Secrets"
           },
+          "açıklama": {
+            "tr": "Gölgeler Kitabına büyülü ritüeller işleyebilirsin. Hastalık Işını, Kromatik Küre ve Sustur büyülerini kazanırsın. Bu büyüleri her Uzun Dinlenmede bir kez yapabilirsin ve yaptığında büyü hanesi harcamazsın.",
+            "en": "You can inscribe magical rituals in your Book of Shadows. Gain the Ray of Sickness, Chromatic Orb, and Silence spells. You can cast these spells once per Long Rest, and they don't expend any spell slots when cast."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Dehşetli Sözcük",
             "en": "Dreadful Word"
           },
+          "açıklama": {
+            "tr": "Afallat büyüsünü bir Sehhar büyü hanesi harcayarak yapabilirsin.",
+            "en": "You can cast Confusion with a Warlock spell slot."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Et Yontucu",
             "en": "Sculptor of Flesh"
           },
+          "açıklama": {
+            "tr": "Biçim Değiştir büyüsünü bir Sehhar büyü hanesi harcayarak yapabilirsin.",
+            "en": "You can cast Polymorph with a Warlock spell slot."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Zihni Bulandır",
             "en": "Mire the Mind"
           },
+          "açıklama": {
+            "tr": "Yavaşlat büyüsünü bir Sehhar büyü hanesi harcayarak yapabilirsin.",
+            "en": "You can cast Slow with a Warlock spell slot."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Uğursuz Alamet",
             "en": "Sign of Ill Omen"
           },
+          "açıklama": {
+            "tr": "Lanet Bahşet büyüsünü bir Sehhar büyü hanesi harcayarak yapabilirsin.",
+            "en": "You can cast Bestow Curse with a Warlock spell slot."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Izdıraplı Patlama",
             "en": "Agonising Blast"
           },
+          "açıklama": {
+            "tr": "Mistik Patlama büyüsünü yaptığında Karizman negatif değilse Karizma Etkenin hasara eklenir.",
+            "en": "When you cast Eldritch Blast, add your Charisma Modifier to the damage it deals, unless it is negative."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Gölge Zırhı",
             "en": "Armour of Shadows"
           },
+          "açıklama": {
+            "tr": "İstediğin zaman bir büyü hanesi harcamadan Büyücü Zırhı büyüsünü yapabilirsin.",
+            "en": "You can cast Mage Armour on yourself at will, without expending a spell slot."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Hayvan Lisanı",
             "en": "Beast Speech"
           },
+          "açıklama": {
+            "tr": "İstediğin zaman bir büyü hanesi harcamadan Hayvanlarla Konuş büyüsünü yapabilirsin.",
+            "en": "You can cast Speak with Animals at will, without expending a spell slot."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Ayartıcı Etki",
             "en": "Beguiling Influence"
           },
+          "açıklama": {
+            "tr": "Haminin büyüleyici tılsımını çağırırsın. Aldatma ve İkna yeteneklerinde Yeterlilik kazanırsın.",
+            "en": "You invoke your patron's bewitching charm. You gain Proficiency in Deception and Persuasion."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Şeytan Görü",
             "en": "Devil's Sight"
           },
+          "açıklama": {
+            "tr": "Hem büyülü hem de büyülü olmayan şekilde karanlıkta 24 m mesafeye kadar normal biçimde görürsün.",
+            "en": "You can see normally in darkness, both magical and non-magical, to a distance of 24 m."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Şeytani Güç",
             "en": "Fiendish Vigour"
           },
+          "açıklama": {
+            "tr": "Bir Büyü Hanesi harcamadan, istediğin zaman kendine 1. seviye büyü olarak Suni Yaşam yapabilirsin.",
+            "en": "You can cast False Life on yourself at will as a Level 1 spell without expending a spell slot."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Binbir Surat Maskesi",
             "en": "Mask of Many Faces"
           },
+          "açıklama": {
+            "tr": "İstediğin zaman bir büyü hanesi harcamadan Kılık Değiştir büyüsünü yapabilirsin.",
+            "en": "You can cast Disguise Self at will, without expending a spell slot."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Gölgelerle Bütünleşik",
             "en": "One with Shadows"
           },
+          "açıklama": {
+            "tr": "Gölgelerle Bütünleşik büyüsünün nasıl yapıldığını öğrenirsin.",
+            "en": "You learn how to cast One with Shadows."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Püskürtücü Patlama",
             "en": "Repelling Blast"
           },
+          "açıklama": {
+            "tr": "Bir yaratığı Mistik Patlama ile vurduğunda yaratığı 4.5 m uzağa itebilirsin.",
+            "en": "When you hit a creature with Eldritch Blast, you can push the creature up to 4.5 m away from you."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Beş Kaderin Hırsızı",
             "en": "Thief of Five Fates"
           },
+          "açıklama": {
+            "tr": "Her bir Uzun Dinlenme başına bir Sehhar Büyü Hanesi kullanarak Kıyamet büyüsü yapabilirsin.",
+            "en": "Once per Long Rest, you can cast Bane using a Warlock Spell Slot."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

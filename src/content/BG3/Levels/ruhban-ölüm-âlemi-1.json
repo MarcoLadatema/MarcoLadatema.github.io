@@ -15,6 +15,9 @@
         "en": "Your Necromancy cantrips that only target 1 creature can target an additional creature."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Gain 7 temporary hit points."
       },
       "tür": "büyü",
+      "hedefBüyü": "suni-yaşam",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Possibly Poisons the target."
       },
       "tür": "büyü",
+      "hedefBüyü": "hastalık-ışını",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,30 +60,47 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
       "seçenekler": [
         {
           "metin": {
             "tr": "Patlayan Sinirler",
             "en": "Bursting Sinew"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "patlayan-sinirler",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kemik Ürpert",
             "en": "Bone Chill"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "kemik-ürpert",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Ölülerin Çağrısı",
             "en": "Toll the Dead"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "ölülerin-çağrısı",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

@@ -1,6 +1,6 @@
 # Website — Proje Yönergesi
 
-Çatı yönergesi (`../CLAUDE.md`) ve web kuralları (`../.claude/rules/web.md`) burada da geçerlidir. Aşağıdakiler yalnızca bu projeye özgü eklerdir.
+Marka yönergesi (`../CLAUDE.md`) ve web kuralları (`../.claude/rules/web.md`) burada da geçerlidir. Aşağıdakiler yalnızca bu projeye özgü eklerdir.
 
 ## Ne olduğu
 

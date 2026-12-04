@@ -16,6 +16,7 @@
   "üstIrk": "tiefling",
   "hız": 9,
   "boyut": "orta",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": 12,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Elindeki alev 9 m yarıçapında bir ışık yayar ve fırlatıldığında 1d8 Ateş hasarı verir.",
         "en": "A flame in your hand sheds a light in a 9 m radius and deals 1d8 Fire damage when thrown."
       },
-      "seviye": 1
+      "hedefBüyü": "alev-yarat",
+      "hedefIrkHareketi": null,
+      "seviye": 1,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -38,7 +42,10 @@
         "tr": "Sonraki saldırganına 3d10 Ateş hasarı veren alevlerle tepki verirsin.",
         "en": "React to your next attacker with flames that deal 3d10 Fire damage."
       },
-      "seviye": 3
+      "hedefBüyü": "cehennem-mirası-şeytani-sitem",
+      "hedefIrkHareketi": null,
+      "seviye": 3,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -49,7 +56,10 @@
         "tr": "İçindeki yaratıkları Tam Perdeleyen ve Kör Eden karanlık bir örtü yaratırsın. Yaratıkların örtünün içine ya da içinden dışına menzilli saldırı yapamaz.",
         "en": "Create a dark shroud that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of it."
       },
-      "seviye": 5
+      "hedefBüyü": "karanlık",
+      "hedefIrkHareketi": null,
+      "seviye": 5,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

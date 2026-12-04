@@ -51,7 +51,12 @@ function altSınıfSayısı(sınıfKimliği: string): number {
             <span class="içerik-kartı-ad">{sınıf.data.ad[dil]}</span>
             <span class="içerik-kartı-özet">{sınıf.data.özet[dil]}</span>
             <span class="içerik-kartı-künye">
-              <span class="künye-öğe">{sınıf.data.hitZarı}</span>
+              {/* Rozet zarı değil sağlığı gösterir; sınıflar dayanıklılığa göre böyle karşılaştırılır. */}
+              <span class="künye-öğe">
+                {r.sınıflar.kartSağlık
+                  .replace("{başlangıç}", String(sınıf.data.başlangıçSağlığı))
+                  .replace("{seviye}", String(sınıf.data.seviyeBaşınaSağlık))}
+              </span>
               <span class="künye-öğe">
                 {sınıf.data.birincilKabiliyet
                   .map((kabiliyet) => r.kabiliyetler[kabiliyet])

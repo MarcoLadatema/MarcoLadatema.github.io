@@ -16,6 +16,7 @@
   "üstIrk": "cüce",
   "hız": 7.5,
   "boyut": "orta",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": 24,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Karanlıkta 24 m uzaklığa kadar görebilirsin.",
         "en": "You can see in the dark up to 24 m."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -38,7 +42,10 @@
         "tr": "İllüzyonlara ve Cezbedilmeye ya da Felç Olma durumlarına karşı attığın Kurtarma Atışlarında Avantaj kazanırsın.",
         "en": "You have Advantage on Saving Throws against illusions and against being Charmed or Paralysed."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -49,7 +56,10 @@
         "tr": "Daha kuvvetli olmak için boyutunu büyütürsün.",
         "en": "Grow in size to become stronger."
       },
-      "seviye": 3
+      "hedefBüyü": null,
+      "hedefIrkHareketi": "büyüt",
+      "seviye": 3,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -60,7 +70,10 @@
         "tr": "Görünmez olursun.",
         "en": "Become Invisible."
       },
-      "seviye": 5
+      "hedefBüyü": null,
+      "hedefIrkHareketi": "görünmezlik",
+      "seviye": 5,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Büyüt",
+    "en": "Enlarge"
+  },
+  "adresParçası": {
+    "tr": "büyüt",
+    "en": "enlarge"
+  },
+  "özet": {
+    "tr": "Daha kuvvetli olmak için boyutunu büyütürsün.",
+    "en": "Grow in size to become stronger."
+  },
+  "ikon": "/bg3/ikonlar/ırk-hareketleri/büyüt.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "tazelenme": "uzun-dinlenme",
+  "hasarTürleri": [],
+  "ırklar": [
+    "cüce-duergar"
+  ]
+}

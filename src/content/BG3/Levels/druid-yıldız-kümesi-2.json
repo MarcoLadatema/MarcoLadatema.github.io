@@ -15,6 +15,9 @@
         "en": "You can expend a Wild Shape Charge to take on a Starry Form rather than transforming into a beast. You can take on Starry Form: Archer, Starry Form: Chalice, or Starry Form: Dragon."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "The target gains a +1d4 bonus to Ability Checks."
       },
       "tür": "büyü",
+      "hedefBüyü": "rehberlik",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "The next Attack Roll against this target has Advantage."
       },
       "tür": "büyü",
+      "hedefBüyü": "yıldız-haritası-ilahi-sille",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "The next Attack Roll against this target has Advantage."
       },
       "tür": "büyü",
+      "hedefBüyü": "ilahi-sille",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "Magically assume the shape of a beast."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -75,6 +90,9 @@
         "en": "Assume the shape of a giant badger that can Burrow into the ground. The badger has a starting health of 13 hit points that increases every two druid levels."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-porsuk",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -87,6 +105,9 @@
         "en": "Assume the shape of a giant spider that can Enweb enemies. The giant spider has a starting health of 20 hit points that increases every two druid levels."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-örümcek",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -99,6 +120,9 @@
         "en": "Assume the shape of a dire wolf that can Incite allies and Distract enemies. The dire wolf has a starting health of 18 hit points that increases every two druid levels."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-kurt",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -111,6 +135,9 @@
         "en": "Take the shape of a cat that can avoid attention and Meow to distract enemies. It has 2 hit points."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-kedi",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -123,6 +150,9 @@
         "en": "A constellation of an archer appears on you. As a Bonus Action while in this Starry Form, you can cast Luminous Arrow."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "yıldızlı-form-okçu",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -135,6 +165,9 @@
         "en": "A constellation of a life-giving chalice appears on you. Whenever you cast a healing spell that consumes a spell slot, you can cast Chalice Healing."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "yıldızlı-form-kadeh",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -147,6 +180,9 @@
         "en": "A constellation of a wise dragon appears on you. When you make a Saving Throw to maintain Concentration on a spell, a roll result of 9 or lower is considered a 10. As a Bonus Action while in this Starry Form, you can cast Dazzling Breath."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "yıldızlı-form-ejderha",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

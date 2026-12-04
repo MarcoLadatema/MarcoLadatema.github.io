@@ -15,6 +15,9 @@
         "en": "Poison a target and possibly afflict them with a disease of your choice."
       },
       "tür": "büyü",
+      "hedefBüyü": "sirayet",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Aberrations, celestials, elementals, fey, fiends, and undead have Disadvantage on Attack Rolls against you."
       },
       "tür": "büyü",
+      "hedefBüyü": "iyiyi-ve-kötüyü-defet",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Make a pillar of divine fire roar down from the heavens like the wrath of affronted angels."
       },
       "tür": "büyü",
+      "hedefBüyü": "alev-sütunu",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Touch a creature and negate any Charm, Petrification, Stun, or curse afflicting it."
       },
       "tür": "büyü",
+      "hedefBüyü": "güçlü-onarım",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "Locusts attack everyone within range, make the area Difficult Terrain, and impose Disadvantage on Perception Checks."
       },
       "tür": "büyü",
+      "hedefBüyü": "böcek-sürüsü",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -75,6 +90,9 @@
         "en": "Unleash a soothing hum of energy that heals you and nearby allies."
       },
       "tür": "büyü",
+      "hedefBüyü": "toplu-yaraları-iyileştir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -87,6 +105,9 @@
         "en": "Target an otherworldly creature and attach its consciousness to your own. It will follow and fight for you as an ally."
       },
       "tür": "büyü",
+      "hedefBüyü": "düzlemsel-bağlama",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

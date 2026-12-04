@@ -15,6 +15,9 @@
         "en": "If you hit an enemy with an Opportunity Attack, your movement speed increases by 4.5 m on your next turn."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

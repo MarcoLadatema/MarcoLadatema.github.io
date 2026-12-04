@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Mistik Kültür",
+    "en": "Arcana"
+  },
+  "adresParçası": {
+    "tr": "mistik-kültür",
+    "en": "arcana"
+  },
+  "özet": {
+    "tr": "Büyüyü tanırsın. Efsunlu eşyalarla etkileşime geçersin.",
+    "en": "Recognise magic. Interact with enchanted items."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/mistik-kültür.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "zeka",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

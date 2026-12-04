@@ -15,6 +15,9 @@
         "en": "Your animal companion can Dash, Disengage, and Help as a bonus action."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

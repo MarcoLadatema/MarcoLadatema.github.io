@@ -15,70 +15,113 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Arktik",
             "en": "Arctic"
           },
+          "açıklama": {
+            "tr": "Soğuk Konisi ve Sirayet büyülerini yapabilirsin.",
+            "en": "You can cast Cone of Cold and Contagion."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Sahil",
             "en": "Coast"
           },
+          "açıklama": {
+            "tr": "Elemental Çağır ve Güçlü Onarım büyülerini yapabilirsin.",
+            "en": "You can cast Conjure Elemental and Greater Restoration."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Çöl",
             "en": "Desert"
           },
+          "açıklama": {
+            "tr": "Taş Duvar ve Böcek İstilası büyülerini yapabilirsin.",
+            "en": "You can cast Wall of Stone and Insect Plague."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Orman",
             "en": "Forest"
           },
+          "açıklama": {
+            "tr": "Toplu Yara İyileştir ve Sirayet büyülerini yapabilirsin.",
+            "en": "You can cast Mass Cure Wounds and Contagion."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Çayır",
             "en": "Grassland"
           },
+          "açıklama": {
+            "tr": "Güçlü Onarım ve Böcek İstilası büyülerini yapabilirsin.",
+            "en": "You can cast Greater Restoration and Insect Plague."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Dağ",
             "en": "Mountain"
           },
+          "açıklama": {
+            "tr": "Taş Duvar ve Elemental Çağır büyülerini yapabilirsin.",
+            "en": "You can cast Wall of Stone and Conjure Elemental."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Bataklık",
             "en": "Swamp"
           },
+          "açıklama": {
+            "tr": "Böcek İstilası ve Katliam Bulutu büyülerini yapabilirsin.",
+            "en": "You can cast Insect Plague and Cloudkill."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Karanlıkaltı",
             "en": "Underdark"
           },
+          "açıklama": {
+            "tr": "Sirayet ve Katliam Bulutu büyülerini yapabilirsin.",
+            "en": "You can cast Contagion and Cloudkill."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

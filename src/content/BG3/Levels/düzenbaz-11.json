@@ -15,6 +15,9 @@
         "en": "When you make an Ability Check with a Skill you are Proficient with, the lowest result you can roll on the die is 10."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],
