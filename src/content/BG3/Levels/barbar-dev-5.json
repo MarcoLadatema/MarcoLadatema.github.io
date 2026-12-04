@@ -15,6 +15,9 @@
         "en": "Try to kick a target away. Your chances depend on your Athletics, and are higher if you're hidden or invisible."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "devlerin-çizmesi",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

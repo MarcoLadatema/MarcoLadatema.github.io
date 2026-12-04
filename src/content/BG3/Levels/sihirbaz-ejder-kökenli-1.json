@@ -15,6 +15,9 @@
         "en": "Dragon-like scales cover parts of your skin. When you aren't wearing armour, your base Armour Class is 13."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,86 +30,139 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Ejder Atası: Kırmızı (Ateş)",
             "en": "Draconic Ancestry: Red (Fire)"
           },
+          "açıklama": {
+            "tr": "6. seviyedeyken Ateş hasarı veren büyülerin daha kuvvetli olur ve Ateş hasarına Direnç kazanırsın.",
+            "en": "At Level 6, spells that deal Fire damage are more powerful, and you can become resistant to Fire damage."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Ejder Atası: Siyah (Asit)",
             "en": "Draconic Ancestry: Black (Acid)"
           },
+          "açıklama": {
+            "tr": "6. seviyedeyken Asit hasarı veren büyülerin daha kuvvetli olur ve Asit hasarına Direnç kazanırsın.",
+            "en": "At Level 6, spells that deal Acid damage are more powerful, and you can become resistant to Acid damage."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Ejder Atası: Mavi (Yıldırım)",
             "en": "Draconic Ancestry: Blue (Lightning)"
           },
+          "açıklama": {
+            "tr": "6. seviyedeyken Yıldırım hasarı veren büyülerin daha kuvvetli olur ve Yıldırım hasarına Direnç kazanırsın.",
+            "en": "At Level 6, spells that deal Lightning damage are more powerful, and you can become resistant to Lightning damage."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Ejder Atası: Beyaz (Soğuk)",
             "en": "Draconic Ancestry: White (Cold)"
           },
+          "açıklama": {
+            "tr": "6. seviyedeyken Soğuk hasarı veren büyülerin daha kuvvetli olur ve Soğuk hasarına Direnç kazanırsın.",
+            "en": "At Level 6, spells that deal Cold damage are more powerful, and you can become resistant to Cold damage."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Ejder Atası: Yeşil (Zehir)",
             "en": "Draconic Ancestry: Green (Poison)"
           },
+          "açıklama": {
+            "tr": "6. seviyedeyken Zehir hasarı veren büyülerin daha kuvvetli olur ve Zehir hasarına Direnç kazanırsın.",
+            "en": "At Level 6, spells that deal Poison damage are more powerful, and you can become resistant to Poison damage."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Ejder Atası: Altın (Ateş)",
             "en": "Draconic Ancestry: Gold (Fire)"
           },
+          "açıklama": {
+            "tr": "6. seviyedeyken Ateş hasarı veren büyülerin daha kuvvetli olur ve Ateş hasarına Direnç kazanırsın.",
+            "en": "At Level 6, spells that deal Fire damage are more powerful, and you can become resistant to Fire damage."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Ejder Atası: Gümüş (Soğuk)",
             "en": "Draconic Ancestry: Silver (Cold)"
           },
+          "açıklama": {
+            "tr": "6. seviyedeyken Soğuk hasarı veren büyülerin daha kuvvetli olur ve Soğuk hasarına Direnç kazanırsın.",
+            "en": "At Level 6, spells that deal Cold damage are more powerful, and you can become resistant to Cold damage."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Ejder Atası: Bronz (Yıldırım)",
             "en": "Draconic Ancestry: Bronze (Lightning)"
           },
+          "açıklama": {
+            "tr": "6. seviyedeyken Yıldırım hasarı veren büyülerin daha kuvvetli olur ve Yıldırım hasarına Direnç kazanırsın.",
+            "en": "At Level 6, spells that deal Lightning damage are more powerful, and you can become resistant to Lightning damage."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Ejder Atası: Bakır (Asit)",
             "en": "Draconic Ancestry: Copper (Acid)"
           },
+          "açıklama": {
+            "tr": "6. seviyedeyken Asit hasarı veren büyülerin daha kuvvetli olur ve Asit hasarına Direnç kazanırsın.",
+            "en": "At Level 6, spells that deal Acid damage are more powerful, and you can become resistant to Acid damage."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Ejder Atası: Pirinç (Ateş)",
             "en": "Draconic Ancestry: Brass (Fire)"
           },
+          "açıklama": {
+            "tr": "6. seviyedeyken Ateş hasarı veren büyülerin daha kuvvetli olur ve Ateş hasarına Direnç kazanırsın.",
+            "en": "At Level 6, spells that deal Fire damage are more powerful, and you can become resistant to Fire damage."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

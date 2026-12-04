@@ -15,6 +15,9 @@
         "en": "Teleport into the shadows. The next spell you cast that turn will benefit from Distant Spell without costing any Sorcery Points."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "gölge-yürüyüşü",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

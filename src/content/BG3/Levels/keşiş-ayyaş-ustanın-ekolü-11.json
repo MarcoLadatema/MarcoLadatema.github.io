@@ -15,6 +15,9 @@
         "en": "When you make an Ability Check, Attack Roll, or Saving Throw and have Disadvantage on the roll, you can spend 2 Ki Points to negate the Disadvantage for that roll."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

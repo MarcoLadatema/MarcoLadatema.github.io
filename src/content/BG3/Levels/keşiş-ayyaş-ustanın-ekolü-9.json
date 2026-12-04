@@ -15,6 +15,9 @@
         "en": "Hit a Drunk target and sober them up by dealing bonus Psychic damage. On a successful hit, the monk also loses Life of the Party."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "ayıltan-farkındalık",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

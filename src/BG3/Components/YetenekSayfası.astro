@@ -1,0 +1,139 @@
+---
+import { getCollection, getEntry } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import {
+  geçmişYolu,
+  kabiliyetlerYolu,
+  sınıfYolu,
+  yetenekListesiYolu,
+  type KayıtAdresi,
+} from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+import YorumBloğu from "./YorumBloğu.astro";
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+  yetenek: KayıtAdresi;
+}
+
+const { dil, kimlik, yetenek } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const kayıt = await getEntry("yetenekler", yetenek.kimlik);
+if (!kayıt) throw new Error(`Yetenek kaydı bulunamadı: ${yetenek.kimlik}`);
+const veri = kayıt.data;
+
+/* Oyunun metni paragraf ayracı olarak çift satır kullanır (karar 70). */
+const paragraflar = veri.özet[dil].split("\n\n").filter((parça) => parça.trim() !== "");
+
+/**
+ * Yeteneği hangi sınıfın seçebildiği ayrı bir alanda tutulmaz; seviye
+ * kayıtları bunu zaten söylüyor. Bağ `hedefYetenek` referansı üzerinden
+ * kurulur — ada bakan bir eşleştirme değil (karar 57).
+ */
+const seviyeler = await getCollection("seviyeKayıtları");
+const seçenSınıflar = new Set<string>();
+for (const seviye of seviyeler) {
+  if (seviye.data.altSınıf) continue;
+  for (const kazanım of seviye.data.kazanımlar) {
+    for (const seçenek of kazanım.seçenekler) {
+      if (seçenek.hedefYetenek?.id === yetenek.kimlik) seçenSınıflar.add(seviye.data.sınıf.id);
+    }
+  }
+}
+
+const adaGöre = (
+  önceki: { data: { ad: Record<Dil, string> } },
+  sonraki: { data: { ad: Record<Dil, string> } },
+) => önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil);
+
+const sınıflar = (await getCollection("sınıflar"))
+  .filter((sınıf) => seçenSınıflar.has(sınıf.id))
+  .sort(adaGöre);
+
+/**
+ * Geçmişin verdiği yeterlilikler enum değeri tutar ve yetenek kaydının
+ * kimliği o değerin aynısıdır (karar 70); eşleşme doğrudandır.
+ */
+const geçmişler = (await getCollection("geçmişler"))
+  .filter((geçmiş) => geçmiş.data.yetenekYeterlilikleri.includes(yetenek.kimlik))
+  .sort(adaGöre);
+---
+
+<RehberDüzeni
+  başlık={`${veri.ad[dil]} — ${r.bg3.başlık}`}
+  dil={dil}
+  konum={{ tür: "yetenek", kimlik, yetenek }}
+  açıklama={paragraflar[0] ?? veri.ad[dil]}
+>
+  <a class="rehber-üst-bağlantı" href={yetenekListesiYolu(dil, kimlik)}>
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {r.yeteneklerSayfası.başlık}
+  </a>
+
+  <h1>{veri.ad[dil]}</h1>
+  {paragraflar.map((paragraf) => <p class="rehber-giriş">{paragraf}</p>)}
+
+  <dl class="künye">
+    <div class="künye-satır">
+      <dt>{r.yeteneklerSayfası.kabiliyet}</dt>
+      <dd>
+        <a href={kabiliyetlerYolu(dil, kimlik)}>{r.kabiliyetler[veri.kabiliyet]}</a>
+      </dd>
+    </div>
+  </dl>
+
+  <YorumBloğu dil={dil} avantaj={veri.avantaj} dezavantaj={veri.dezavantaj} />
+
+  <section class="alt-kayıt-bölümü">
+    <h2>{r.yeteneklerSayfası.seçenSınıflar}</h2>
+    {
+      sınıflar.length > 0 ? (
+        <ul class="kart-kılavuzu">
+          {sınıflar.map((sınıf) => (
+            <li>
+              <a
+                class="içerik-kartı"
+                href={sınıfYolu(dil, kimlik, {
+                  kimlik: sınıf.id,
+                  adresParçası: sınıf.data.adresParçası,
+                })}
+              >
+                <span class="içerik-kartı-ad">{sınıf.data.ad[dil]}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="rehber-giriş">{r.yeteneklerSayfası.sınıfYok}</p>
+      )
+    }
+  </section>
+
+  <section class="alt-kayıt-bölümü">
+    <h2>{r.yeteneklerSayfası.verenGeçmişler}</h2>
+    {
+      geçmişler.length > 0 ? (
+        <ul class="kart-kılavuzu">
+          {geçmişler.map((geçmiş) => (
+            <li>
+              <a
+                class="içerik-kartı"
+                href={geçmişYolu(dil, kimlik, {
+                  kimlik: geçmiş.id,
+                  adresParçası: geçmiş.data.adresParçası,
+                })}
+              >
+                <span class="içerik-kartı-ad">{geçmiş.data.ad[dil]}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="rehber-giriş">{r.yeteneklerSayfası.geçmişYok}</p>
+      )
+    }
+  </section>
+</RehberDüzeni>

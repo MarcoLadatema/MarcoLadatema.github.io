@@ -15,6 +15,9 @@
         "en": "Evoke a healing energy that restores your allies"
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "yaşamı-koru",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

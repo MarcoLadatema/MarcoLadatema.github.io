@@ -15,6 +15,9 @@
         "en": "You are Immune to the negative effects of being Drunk. Once per day, when you drink alcohol, you regain half your Ki Points (rounded down)."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "You gain Proficiency in Performance."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Punch twice in quick succession and grant yourself an additional 3 m movement and the benefits of Disengage."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "ayyaş-tekniği",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

@@ -32,6 +32,8 @@ const geçmişlerSlugu: Record<Dil, string> = { tr: "geçmişler", en: "backgrou
 const marifetlerSlugu: Record<Dil, string> = { tr: "marifetler", en: "feats" };
 const tanrılarSlugu: Record<Dil, string> = { tr: "tanrılar", en: "deities" };
 const kabiliyetlerSlugu: Record<Dil, string> = { tr: "kabiliyetler", en: "abilities" };
+const yeteneklerSlugu: Record<Dil, string> = { tr: "yetenekler", en: "skills" };
+const ırkHareketleriSlugu: Record<Dil, string> = { tr: "ırk-hareketleri", en: "race-actions" };
 const büyülerSlugu: Record<Dil, string> = { tr: "büyüler", en: "spells" };
 const sınıfHareketleriSlugu: Record<Dil, string> = {
   tr: "sınıf-hareketleri",
@@ -79,6 +81,15 @@ export type RehberKonumu =
   | { tür: "geçmiş"; kimlik: string; geçmiş: KayıtAdresi }
   | { tür: "marifetListesi"; kimlik: string }
   | { tür: "marifet"; kimlik: string; marifet: KayıtAdresi }
+  | { tür: "yetenekListesi"; kimlik: string }
+  | { tür: "yetenek"; kimlik: string; yetenek: KayıtAdresi }
+  /*
+   * Irk hareketlerinin sınıf hareketlerinden farkı kendi sayfalarının
+   * olmasıdır: dokuz kayıt, sekizi ejder nefesi ve her biri farklı bir
+   * hasar türü taşıyor (karar 71).
+   */
+  | { tür: "ırkHareketiListesi"; kimlik: string }
+  | { tür: "ırkHareketi"; kimlik: string; hareket: KayıtAdresi }
   /*
    * Tanrılar ve kabiliyetler yalnızca liste sayfasıdır; kayıt başına detay
    * sayfası açılmaz. Tanrı kaydı ad ve açıklamadan ibarettir, kabiliyet ise
@@ -183,6 +194,22 @@ export function marifetYolu(dil: Dil, kimlik: string, marifet: KayıtAdresi): st
   return `${marifetListesiYolu(dil, kimlik)}/${marifet.adresParçası[dil]}`;
 }
 
+export function yetenekListesiYolu(dil: Dil, kimlik: string): string {
+  return `${rehberAnaYolu(dil, kimlik)}/${yeteneklerSlugu[dil]}`;
+}
+
+export function yetenekYolu(dil: Dil, kimlik: string, yetenek: KayıtAdresi): string {
+  return `${yetenekListesiYolu(dil, kimlik)}/${yetenek.adresParçası[dil]}`;
+}
+
+export function ırkHareketiListesiYolu(dil: Dil, kimlik: string): string {
+  return `${rehberAnaYolu(dil, kimlik)}/${ırkHareketleriSlugu[dil]}`;
+}
+
+export function ırkHareketiYolu(dil: Dil, kimlik: string, hareket: KayıtAdresi): string {
+  return `${ırkHareketiListesiYolu(dil, kimlik)}/${hareket.adresParçası[dil]}`;
+}
+
 /** Bir konumun verilen dildeki adresi. Dil değiştirme bu fonksiyondan geçer. */
 export function rehberKonumYolu(dil: Dil, konum: RehberKonumu): string {
   switch (konum.tür) {
@@ -212,6 +239,14 @@ export function rehberKonumYolu(dil: Dil, konum: RehberKonumu): string {
       return marifetListesiYolu(dil, konum.kimlik);
     case "marifet":
       return marifetYolu(dil, konum.kimlik, konum.marifet);
+    case "yetenekListesi":
+      return yetenekListesiYolu(dil, konum.kimlik);
+    case "yetenek":
+      return yetenekYolu(dil, konum.kimlik, konum.yetenek);
+    case "ırkHareketiListesi":
+      return ırkHareketiListesiYolu(dil, konum.kimlik);
+    case "ırkHareketi":
+      return ırkHareketiYolu(dil, konum.kimlik, konum.hareket);
     case "büyüListesi":
       return büyüListesiYolu(dil, konum.kimlik);
     case "büyü":
@@ -338,6 +373,24 @@ export async function rehberYolları(): Promise<RehberYolu[]> {
       tür: "marifet",
       kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ,
       marifet: { kimlik: kayıt.id, adresParçası: kayıt.data.adresParçası },
+    });
+  }
+
+  konumlar.push({ tür: "ırkHareketiListesi", kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ });
+  for (const kayıt of await getCollection("ırkHareketleri")) {
+    konumlar.push({
+      tür: "ırkHareketi",
+      kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ,
+      hareket: { kimlik: kayıt.id, adresParçası: kayıt.data.adresParçası },
+    });
+  }
+
+  konumlar.push({ tür: "yetenekListesi", kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ });
+  for (const kayıt of await getCollection("yetenekler")) {
+    konumlar.push({
+      tür: "yetenek",
+      kimlik: SINIF_BÖLÜMÜNÜN_REHBERİ,
+      yetenek: { kimlik: kayıt.id, adresParçası: kayıt.data.adresParçası },
     });
   }
 

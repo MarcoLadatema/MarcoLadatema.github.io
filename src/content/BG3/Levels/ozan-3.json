@@ -15,254 +15,412 @@
         "en": ""
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Körlük",
             "en": "Blindness"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "körlük",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Sakin Duygular",
             "en": "Calm Emotions"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "sakin-duygular",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Hançer Bulutu",
             "en": "Cloud of Daggers"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "hançer-bulutu",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Delilik Tacı",
             "en": "Crown of Madness"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "delilik-tacı",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Düşünce Sez",
             "en": "Detect Thoughts"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "düşünce-sez",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kabiliyet Geliştir",
             "en": "Enhance Ability"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "kabiliyet-geliştir",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Köleleştir",
             "en": "Enthrall"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "köleleştir",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Metal Isıt",
             "en": "Heat Metal"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "metal-ısıt",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kişi Sabitle",
             "en": "Hold Person"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "kişi-sabitle",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Görünmezlik",
             "en": "Invisibility"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "görünmezlik",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Tıklat",
             "en": "Knock"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "tıklat",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Zayıf Onarım",
             "en": "Lesser Restoration"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "zayıf-onarım",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Heyula Kuvveti",
             "en": "Phantasmal Force"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "heyula-kuvveti",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Görünmezi Gör",
             "en": "See Invisibility"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "görünmezi-gör",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Parçala",
             "en": "Shatter"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "parçala",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Sessizlik",
             "en": "Silence"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "sessizlik",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Hayvan Dostluğu",
             "en": "Animal Friendship"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "hayvan-dostluğu",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Felaket",
             "en": "Bane"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "felaket",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kişi Cezbet",
             "en": "Charm Person"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "kişi-cezbet",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Yaraları İyileştir",
             "en": "Cure Wounds"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "yaraları-iyileştir",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kılık Değiştir",
             "en": "Disguise Self"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "kılık-değiştir",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Ahenksiz Fısıltılar",
             "en": "Dissonant Whispers"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "ahenksiz-fısıltılar",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Peri Ateşi",
             "en": "Faerie Fire"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "peri-ateşi",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Tüy Düşüşü",
             "en": "Feather Fall"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "tüy-düşüşü",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "İyileştirici Söz",
             "en": "Healing Word"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "iyileştirici-söz",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kahramanlık",
             "en": "Heroism"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "kahramanlık",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Uzun Bacak",
             "en": "Longstrider"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "uzun-bacak",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Uyku",
             "en": "Sleep"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "uyku",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Hayvanlarla Konuş",
             "en": "Speak with Animals"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "hayvanlarla-konuş",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Tasha'nın Çirkin Kahkahası",
             "en": "Tasha's Hideous Laughter"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "tashanın-çirkin-kahkahası",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Gök Gürültüsü Patlaması",
             "en": "Thunderwave"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "gök-gürültüsü-patlaması",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     },
@@ -272,154 +430,247 @@
         "en": "Gain expertise in 2 skills"
       },
       "açıklama": {
-        "tr": "",
-        "en": ""
+        "tr": "Uzmanlık, o yetenekteki yeterlilik bonusunu iki katına çıkarır.",
+        "en": "Expertise doubles your proficiency bonus for that skill."
       },
       "tür": "yeterlilik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Akrobasi",
             "en": "Acrobatics"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "akrobasi"
         },
         {
           "metin": {
             "tr": "Hayvan İdaresi",
             "en": "Animal Handling"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "hayvan-idaresi"
         },
         {
           "metin": {
             "tr": "Mistik Kültür",
             "en": "Arcana"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "mistik-kültür"
         },
         {
           "metin": {
             "tr": "Atletizm",
             "en": "Athletics"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "atletizm"
         },
         {
           "metin": {
             "tr": "Aldatma",
             "en": "Deception"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "aldatma"
         },
         {
           "metin": {
             "tr": "Tarih Bilgisi",
             "en": "History"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "tarih-bilgisi"
         },
         {
           "metin": {
             "tr": "Sezgi",
             "en": "Insight"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "sezgi"
         },
         {
           "metin": {
             "tr": "Gözdağı",
             "en": "Intimidation"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "gözdağı"
         },
         {
           "metin": {
             "tr": "İnceleme",
             "en": "Investigation"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "inceleme"
         },
         {
           "metin": {
             "tr": "Sıhhiye",
             "en": "Medicine"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "sıhhiye"
         },
         {
           "metin": {
             "tr": "Tabiat",
             "en": "Nature"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "tabiat"
         },
         {
           "metin": {
             "tr": "Tespit",
             "en": "Perception"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "tespit"
         },
         {
           "metin": {
             "tr": "Performans",
             "en": "Performance"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "performans"
         },
         {
           "metin": {
             "tr": "İkna",
             "en": "Persuasion"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "ikna"
         },
         {
           "metin": {
             "tr": "Din Kültürü",
             "en": "Religion"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "din-kültürü"
         },
         {
           "metin": {
             "tr": "El Becerisi",
             "en": "Sleight of Hand"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "el-becerisi"
         },
         {
           "metin": {
             "tr": "Gizlilik",
             "en": "Stealth"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "gizlilik"
         },
         {
           "metin": {
             "tr": "Yaban İrfanı",
             "en": "Survival"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "yaban-irfanı"
         }
       ]
     }

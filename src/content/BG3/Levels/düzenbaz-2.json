@@ -15,6 +15,9 @@
         "en": "Hide from enemies by succeeding Stealth checks. Stick to the dark and avoid enemy sightlines. Attacking or casting a spell will reveal your location."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "kurnaz-aksiyon-saklanma",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Cover more distance this turn: double your movement speed."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "kurnaz-aksiyon-depar",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Retreat safely: moving won't provoke Opportunity Attacks."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "kurnaz-aksiyon-serbest-kal",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

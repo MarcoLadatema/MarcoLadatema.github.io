@@ -16,6 +16,7 @@
   "üstIrk": "cüce",
   "hız": 7.5,
   "boyut": "orta",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": 12,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Hafif ve Orta Zırhlarda Zırh Yeterliliğine sahip olursun.",
         "en": "You have Armour Proficiency with Light and Medium Armour."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

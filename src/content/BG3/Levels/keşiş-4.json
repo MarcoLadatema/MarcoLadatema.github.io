@@ -15,6 +15,9 @@
         "en": "When you fall, you can use your reaction to gain Resistance to Falling damage."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,8 @@
         "en": ""
       },
       "tür": "marifet",
+      "hedefBüyü": null,
+      "hedefHareket": null,
       "seçenekler": []
     }
   ],

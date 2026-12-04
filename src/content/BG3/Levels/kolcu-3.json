@@ -15,86 +15,139 @@
         "en": ""
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Hayvan Dostluğu",
             "en": "Animal Friendship"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "hayvan-dostluğu",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Yaraları İyileştir",
             "en": "Cure Wounds"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "yaraları-iyileştir",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Tuzaklı Saldırı",
             "en": "Ensnaring Strike"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "tuzaklı-saldırı",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Sis Bulutu",
             "en": "Fog Cloud"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "sis-bulutu",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Şifalı Yemiş",
             "en": "Goodberry"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "şifalı-yemiş",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Diken Sağanağı",
             "en": "Hail of Thorns"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "diken-sağanağı",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Avcının Damgası",
             "en": "Hunter's Mark"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "avcının-damgası",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Büyük Sıçrama",
             "en": "Enhance Leap"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "büyük-sıçrama",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Uzun Bacak",
             "en": "Longstrider"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "uzun-bacak",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Hayvanlarla Konuş",
             "en": "Speak with Animals"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "hayvanlarla-konuş",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

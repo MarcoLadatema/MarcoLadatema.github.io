@@ -100,11 +100,6 @@
   color: var(--renk-metin-ikincil);
 }
 
-.rehber-bilgi-kutusu .rehber-sürüm {
-  margin-top: 0.75rem;
-  font-size: 0.85rem;
-}
-
 /* #endregion */
 
 /* #region Alt bilgi lisans özeti */
@@ -516,13 +511,13 @@
   color: var(--renk-vurgu);
 }
 
-/* #region Büyü listesi ve süzgeci */
+/* #region Süzgeç */
 
 /*
  * Süzgeç sunucuda `hidden` doğar ve istemci betiği onu açar (karar 59).
  * JavaScript çalışmazsa görünmez ve liste tam hâliyle okunur.
  */
-.büyü-süzgeci {
+.süzgeç {
   display: grid;
   gap: 1rem;
   margin: 1.5rem 0;
@@ -532,13 +527,70 @@
   background: var(--renk-yüzey);
 }
 
-.büyü-süzgeci fieldset {
+.süzgeç fieldset {
   margin: 0;
   padding: 0;
   border: 0;
 }
 
-.büyü-süzgeci legend {
+/* Eksenler uzun listelerde sayfanın yarısını kaplıyordu; gövde katlanabilir. */
+.süzgeç-gövde {
+  display: grid;
+  gap: 1rem;
+}
+
+.süzgeç-arama {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.süzgeç-arama label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1 1 16rem;
+}
+
+.süzgeç-arama-etiketi {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--renk-metin-ikincil);
+}
+
+.süzgeç-arama input {
+  flex: 1;
+  min-width: 8rem;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--renk-kenar);
+  border-radius: 0.4rem;
+  background: var(--renk-yüzey);
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--renk-metin);
+}
+
+.süzgeç-katla {
+  padding: 0.25rem 0.7rem;
+  border: 1px solid var(--renk-kenar);
+  border-radius: 1rem;
+  background: none;
+  font: inherit;
+  font-size: 0.8rem;
+  color: var(--renk-metin-ikincil);
+  cursor: pointer;
+}
+
+.süzgeç-katla:hover {
+  border-color: var(--renk-vurgu);
+  color: var(--renk-vurgu);
+}
+
+.süzgeç legend {
   margin-bottom: 0.4rem;
   padding: 0;
   font-size: 0.75rem;
@@ -702,6 +754,46 @@
   flex-wrap: wrap;
   gap: 0.35rem;
   font-weight: 400;
+}
+
+/* #endregion */
+
+/* Künyenin altındaki açıklama satırı; künye ile yorum bloğu arasında durur. */
+.künye-notu {
+  max-width: 46rem;
+  margin: -1.5rem 0 2rem;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--renk-metin-ikincil);
+}
+
+/* #region Seviye tablosu seçenek listesi */
+
+/*
+ * Seçenekler virgülle dizildiğinde uzun listeler okunmuyordu. Her seçenek
+ * kendi satırındadır; gidecek bir sayfası yoksa açıklaması altına iner,
+ * çünkü "Düello" ile "Koruma" arasında ada bakarak karar verilemez.
+ */
+.seçenek-listesi {
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.seçenek-listesi li + li {
+  margin-top: 0.4rem;
+}
+
+.seçenek-ad {
+  font-weight: 500;
+}
+
+.seçenek-açıklama {
+  display: block;
+  margin-top: 0.1rem;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--renk-metin-ikincil);
 }
 
 /* #endregion */

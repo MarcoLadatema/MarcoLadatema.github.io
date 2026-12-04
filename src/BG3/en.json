@@ -9,26 +9,33 @@
   },
   "bg3": {
     "başlık": "Baldur's Gate 3 Guide",
-    "giriş": "This guide collects the game's classes, spells, items and permanent upgrades in one place. Mechanical data is generated from the game's own files; the texts use the game's official terminology.",
+    "giriş": "Everything that builds your character, in one place: classes and subclasses, spells, class actions and feats. See what you gain at each level and which choices you will be offered.",
     "karakterOluşturma": "Character Creation",
     "karakterOluşturmaGiriş": "What you pick when first creating a character.",
-    "seviyeİlerlemesi": "Level Progression",
-    "seviyeİlerlemesiGiriş": "What you pick as your character levels up.",
+    "seviyeİlerlemesi": "Character Gains",
+    "seviyeİlerlemesiGiriş": "What your class and your level-ups grant you — the first of them at level 1.",
+    "oyunEvreni": "The World",
+    "oyunEvreniGiriş": "The world your character lives in.",
     "hazırlanıyorBaşlık": "The guide is growing",
-    "hazırlanıyorMetin": "All of character creation and the feats are live. Spells, items and permanent upgrades will follow one by one.",
-    "sürüm": "Base version: Patch 8 / Hotfix #36"
+    "hazırlanıyorMetin": "The guide is still being written: new sections are added and existing ones keep growing."
   },
   "sınıflar": {
     "başlık": "Classes",
-    "giriş": "The game's 12 classes and 58 subclasses. Each page lays out progression level by level.",
+    "kartÖzeti": "The game's 12 classes and 58 subclasses. Your class decides what your character does; the subclass decides how.",
+    "giriş": "The game's 12 classes and 58 subclasses. Your class decides what your character does and the subclass decides how; both unfold level by level up to level 12.",
     "altSınıfSayısı": "subclasses",
     "hitZarı": "Hit Dice",
+    "başlangıçSağlığı": "Hit Points at Level 1",
+    "seviyeBaşınaSağlık": "Maximum Hit Points Per Level",
+    "sağlıkZarıNotu": "Hit dice are spent on a short rest to heal; you never roll them on level-up.",
+    "kartSağlık": "{başlangıç} / +{seviye} HP",
     "birincilKabiliyet": "Primary Ability",
     "kurtarma": "Saving Throws",
     "zırh": "Armour Proficiency",
     "silah": "Weapon Proficiency",
     "büyüKabiliyeti": "Spellcasting Ability",
     "altSınıfSeçimi": "Subclass Choice",
+    "tanrıSeçimi": "Deity Choice",
     "altSınıfSeçimiDeğer": "Level {seviye}",
     "altSınıflar": "Subclasses",
     "büyüYok": "No spellcasting",
@@ -43,6 +50,7 @@
     "büyüHaneleri": "Spell Slots",
     "kaynaklar": "Resources",
     "seçenek": "{sayı} options",
+    "kazanılanBüyü": "{sayı} spells gained",
     "boş": "—",
     "birleşikNot": "The table shows both the class and the subclass features."
   },
@@ -66,10 +74,12 @@
   },
   "ırklar": {
     "başlık": "Races",
-    "giriş": "The 11 races and 28 subraces available at character creation. Each page shows the race's speed, size and its own features.",
+    "kartÖzeti": "The 11 races and 28 subraces available at character creation. Your race sets your speed, size and the features you are born with.",
+    "giriş": "The 11 races and 28 subraces available at character creation. Your race sets your speed, size and the features you are born with; since Patch 5 none of them grant ability points.",
     "altIrkSayısı": "subraces",
     "hız": "Movement Speed",
     "boyut": "Size",
+    "yaratıkTürü": "Type",
     "karanlıkGörüş": "Darkvision",
     "karanlıkGörüşYok": "None",
     "metre": "m",
@@ -80,11 +90,16 @@
     "özellikYok": "This subrace adds no features of its own; the parent race's features apply.",
     "seviyede": "Level {seviye}",
     "hikâyeBaşlık": "Story-specific races",
-    "hikâyeGiriş": "Not selectable at character creation; they belong to story characters."
+    "hikâyeGiriş": "Not selectable at character creation; they belong to story characters.",
+    "hikâyeNotu": "This race cannot be chosen at character creation; it belongs to a story character."
   },
   "boyutlar": {
     "küçük": "Small",
     "orta": "Medium"
+  },
+  "yaratıkTürleri": {
+    "insansı": "Humanoid",
+    "hortlak": "Undead"
   },
   "geçmişler": {
     "başlık": "Backgrounds",
@@ -101,14 +116,15 @@
       "genel": "Not tied to an act",
       "uygulanmamış": "Never triggers in game"
     },
-    "uygulanmamışNot": "These goals are defined in the game files but registered by no script; they appear in the list yet cannot be completed.",
+    "uygulanmamışNot": "These goals never trigger in the game; they appear in the list yet cannot be completed.",
     "hedefYok": "This background has no inspiration goals.",
     "hikâyeBaşlık": "Story-specific backgrounds",
     "hikâyeGiriş": "Not selectable at character creation; they belong to story characters."
   },
   "marifetler": {
     "başlık": "Feats",
-    "giriş": "The game's 41 feats. Every class chooses a feat or an ability point at levels 4, 8 and 12; Fighters gain one more at level 6 and Rogues at level 10.",
+    "kartÖzeti": "The game's {sayı} feats. Permanent powers you can take instead of an ability score increase.",
+    "giriş": "A feat is a permanent power you can take instead of an ability score increase: a new action, a proficiency or a clear mechanical edge. Every class picks one at levels 4, 8 and 12; the game has {sayı} of them.",
     "kabiliyetPuanıVerir": "Grants ability points",
     "tekrarlanabilir": "Can be taken more than once",
     "gereklilikler": "Requirements",
@@ -120,6 +136,15 @@
     "seçimler": "Choices",
     "aileGiriş": "These feats are linked: one is a prerequisite for another, or they are class-specific variants of the same feat.",
     "diğerBaşlık": "Other Feats"
+  },
+  "süzgeç": {
+    "ara": "Search",
+    "araYer": "Search by name",
+    "katla": "Hide filters",
+    "temizle": "Clear filter",
+    "sonuç": "{sayı} results",
+    "sonuçYok": "No record matches this filter.",
+    "hasarsız": "No damage"
   },
   "büyüOkulları": {
     "sakınma": "Abjuration",
@@ -157,7 +182,8 @@
   },
   "büyüler": {
     "başlık": "Spells",
-    "giriş": "All {sayı} spells and cantrips in the game. The filters narrow by level, school, damage type, concentration and ritual.",
+    "kartÖzeti": "The game's {seviyeli} levelled spells and {bazbüyü} cantrips. Cantrips are unlimited; levelled spells spend a spell slot.",
+    "giriş": "The game's {seviyeli} levelled spells and {bazbüyü} cantrips. Cantrips cost no spell slot and can be cast without limit; most levelled spells grow stronger when cast from a higher slot.",
     "bazbüyü": "Cantrip",
     "seviyeBaşlığı": "Level {seviye}",
     "seviye": "Level",
@@ -189,35 +215,60 @@
   },
   "sınıfHareketleri": {
     "başlık": "Class Actions",
-    "giriş": "The {sayı} actions classes and subclasses use in combat. They are not spells; instead of spell slots they spend their own resources — Ki points, Wild Shape charges, Channel Oath.",
+    "kartÖzeti": "The {sayı} actions classes and subclasses use in combat. They are not spells; instead of spell slots they spend the class's own resource.",
+    "giriş": "The {sayı} actions classes and subclasses use. They are not spells: instead of spell slots they spend the class's own resource — Ki points, Wild Shape charges or Channel Oath. Most cost an action, some a bonus action or a reaction.",
     "kaynakYok": "Costs no resource",
     "bedeli": "Cost",
     "sınıfDüzeyi": "Open to the whole class",
-    "kapsamNotu": "The list only shows actions that come from a class. Dragonborn breath comes from a race and Charger from a feat; neither belongs here."
+    "kapsamNotu": "Actions granted by a race or a feat are not listed here."
   },
   "yetenekler": {
     "akrobasi": "Acrobatics",
     "hayvan-idaresi": "Animal Handling",
-    "gizemler": "Arcana",
+    "mistik-kültür": "Arcana",
     "atletizm": "Athletics",
     "aldatma": "Deception",
-    "tarih": "History",
+    "tarih-bilgisi": "History",
     "sezgi": "Insight",
-    "sindirme": "Intimidation",
-    "araştırma": "Investigation",
-    "tıp": "Medicine",
-    "doğa": "Nature",
-    "algı": "Perception",
-    "gösteri": "Performance",
+    "gözdağı": "Intimidation",
+    "inceleme": "Investigation",
+    "sıhhiye": "Medicine",
+    "tabiat": "Nature",
+    "tespit": "Perception",
+    "performans": "Performance",
     "ikna": "Persuasion",
-    "din": "Religion",
-    "el-çabukluğu": "Sleight of Hand",
-    "gizlenme": "Stealth",
-    "hayatta-kalma": "Survival"
+    "din-kültürü": "Religion",
+    "el-becerisi": "Sleight of Hand",
+    "gizlilik": "Stealth",
+    "yaban-irfanı": "Survival"
   },
   "tanrılar": {
     "başlık": "Deities",
-    "giriş": "Clerics choose a deity at level 1 during character creation. The choice grants no mechanical advantage; it changes dialogue and how some characters treat you."
+    "kartÖzeti": "{sayı} deities of the Faerûnian pantheon, each with their own domain, teachings and followers.",
+    "giriş": "The gods of Faerûn are part of how the world works: each has a domain, a teaching and followers of their own. You meet {sayı} of them in the game — some are a companion's faith, some sit at the centre of the story.",
+    "ruhbanNotu": "Clerics choose one at level 1. The choice grants no mechanical advantage but it changes some dialogue and how certain characters treat you."
+  },
+  "ırkHareketleri": {
+    "başlık": "Race Actions",
+    "kartÖzeti": "The {sayı} actions your race grants; they are not spells and cost no spell slots.",
+    "giriş": "Some races grant an action you can use in combat: the dragonborn's breath weapon, the githyanki's Astral Knowledge, the duergar's Enlarge and Invisibility. There are {sayı} of them and they are not spells — they cost no spell slots and each has its own recharge rule.",
+    "verenIrklar": "Races that grant this action",
+    "tazelenme": "Recharge"
+  },
+  "tazelenmeler": {
+    "kısa-dinlenme": "Short Rest",
+    "uzun-dinlenme": "Long Rest",
+    "savaş-başına": "Per combat"
+  },
+  "yeteneklerSayfası": {
+    "başlık": "Skills",
+    "kartÖzeti": "The {sayı} skills; each is tied to an ability and shapes how you interact with the world.",
+    "giriş": "Skills shape how you interact with the world: picking locks, persuading strangers, tracking prey, catching a lie. Every skill is tied to an ability and that ability's modifier is added to its checks. There are {sayı} skills; your class and background decide which ones you gain Proficiency in.",
+    "kabiliyet": "Ability",
+    "seçenSınıflar": "Classes that can choose this skill",
+    "sınıfYok": "No class can choose this skill from its own list.",
+    "verenGeçmişler": "Backgrounds that grant this skill",
+    "geçmişYok": "No background grants Proficiency in this skill."
   },
   "kabiliyetlerSayfası": {
     "başlık": "Ability Scores",

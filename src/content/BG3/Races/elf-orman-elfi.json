@@ -16,6 +16,7 @@
   "üstIrk": "elf",
   "hız": 10.5,
   "boyut": "orta",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": 12,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Hareket Hızın 1.5 m artar.",
         "en": "Your Movement Speed is increased by 1.5 m."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -38,7 +42,10 @@
         "tr": "Gizlilik yeteneğine Yeterlilik kazanırsın.",
         "en": "You gain Proficiency in Stealth."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

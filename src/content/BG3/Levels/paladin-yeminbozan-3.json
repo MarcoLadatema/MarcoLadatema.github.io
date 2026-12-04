@@ -15,6 +15,9 @@
         "en": "Use the power of your Oath to gain control over an undead creature. The undead will follow you around and attack your enemies."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "hortlak-yönet",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Let your darkest emotions burst forth as a menacing pulse to Frighten nearby enemies."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "dehşetli-çehre",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "React to your next attacker with flames that deal 2d10 Fire damage."
       },
       "tür": "büyü",
+      "hedefBüyü": "şeytani-sitem",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Putrefy a creature with the necrotic energy filling your hands."
       },
       "tür": "büyü",
+      "hedefBüyü": "yara-aç",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

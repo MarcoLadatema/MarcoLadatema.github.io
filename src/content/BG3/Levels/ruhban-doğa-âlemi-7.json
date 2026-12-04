@@ -15,6 +15,9 @@
         "en": "Make a beast fight alongside you. Every time the beast takes damage, it makes a Wisdom Saving Throw against your domination."
       },
       "tür": "büyü",
+      "hedefBüyü": "hayvana-hükmet",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Summon a giant vine capable of dragging creatures toward itself."
       },
       "tür": "büyü",
+      "hedefBüyü": "kavrayan-sarmaşık",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

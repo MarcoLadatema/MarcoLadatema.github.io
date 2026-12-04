@@ -1100,6 +1100,152 @@ Ayırma bir yan kazanç getirdi: pasif yolu artık büyülere de uygulanıyor ve
 
 ---
 
+## 64. Metin, onu okuyacak kişiye göre yazılır
+
+Faz 5f'in gözden geçirmesi tek bir kusuru defalarca buldu: metinler **geliştiriciye** yazılmıştı. Ana sayfa girişi veri hattını anlatıyordu ("mekanik veri oyunun kendi dosyalarından üretilir"), bölüm kartları site mekaniğini ("filtreler seviyeye, okula… göre süzer"), geçmiş sayfası "oyunun dosyalarında tanımlı ama hiçbir betikte kaydı yok" diyordu. Hiçbiri yanlış değildi; hepsi yanlış okuyucuya söylenmişti.
+
+Kural: oyundan gelmeyen her metin, **rehbere oyunu öğrenmeye gelen kişi** için yazılır. Uydurma, eksik ya da bağlama göre gereksiz ayrıntı taşıyan metin yazılmaz.
+
+### Kart özeti bölüm girişinden ayrıdır
+
+Kusurun yapısal kaynağı aynı metnin iki bağlamda kullanılmasıydı. Ana sayfadaki kartın işi konuyu **bir cümlede tanıtmak**, bölüm sayfasının girişinin işi **ayrıntı vermektir**. Bölümler artık `kartÖzeti` ve `giriş` alanlarını ayrı taşır.
+
+Sayılar metne elle yazılmaz; koleksiyondan gelir. Aynı sayının iki metinde tekrarlanması, birinin eskimesi demektir.
+
+### Yayın durumu ve sürüm rehberde yazmaz
+
+"Şu bölümler yayında, şunlar eklenecek" cümlesi rehbere gelen kişiye bir şey söylemez — ne olduğunu zaten görür — ve her bölüm eklendiğinde eskir. Hedeflenen oyun sürümü de öyle: BG3 artık içerik değiştiren güncelleme almıyor, rehber her zaman en son sürümü hedefler ve oyuncunun eski sürüme dönme imkânı yok. Sürüm bilgisi gerekirse kendi sayfasını alır.
+
+---
+
+## 65. Oyunun kendi metnindeki kusurlar ayırt edilir
+
+Rehberdeki her bozukluk bizim değildir. Faz 5f iki kusuru oyunun kendi Türkçe yerelleştirmesinde buldu:
+
+**Etiket sınırında kaybolan boşluk.** `…Tooltip="Target_Haste">Hızlandır</LSTag>ve` — etiket silinince "Hızlandırve" çıkıyor. Sözlükte 41 yerde var, içerik kayıtlarımıza ikisi giriyor. Çözücü artık iki yanı da harfse araya boşluk koyuyor: kural dardır ve yalnızca oyunun metninin bozuk olduğu yerde çalışır.
+
+**Tek paragrafta çoklu seçenek.** Derin Pakt üç paktı tek cümle dizisinde anlatıyor, oysa oyuncu birini seçer. Bütün içerikte tek kayıt. **Bölme gösterimde yapılır, veride değil** — kayıt oyunun metnini bozulmadan taşır ve `metinDenetimi` onu tanımaya devam eder.
+
+Ayrım şu: oyunun metni otoritedir ama onun dizgi hatası okuyucuya bizim hatamız gibi görünür. Düzeltme yapıldığında **nerede ve neden** yapıldığı yazılır, kapsamı ölçülür ve dar tutulur.
+
+---
+
+## 66. Metin içi bağ oyunun etiketinden kurulur
+
+Açıklamaların içinde geçen büyü adları tıklanabilir olmalıydı. Ada bakarak eşleştirme karar 57'de zaten reddedilmişti; Faz 5f bunun neden doğru olduğunu somut olarak gösterdi:
+
+> Derin Pakt açıklamasında **"Hızlandır"** yazıyor. Aynı büyünün kayıttaki adı **"İvmelen"**.
+
+Oyunun kendi metni iki yerde iki farklı ad kullanıyor. Ada bakan yöntem bu bağı ya hiç kuramaz ya da yanlış kurardı.
+
+Bağ, oyunun `<LSTag Type="Spell" Tooltip="Target_Haste">` etiketinden kurulur. `çeviriDeposu` etiketin taşıdığı stats adını ve kapsadığı görünen sözcüğü birlikte saklar; üretici stats adını kayda çevirir, bileşen o sözcüğü metinde bulup sarar. Aranan şey etiketin kapsadığı metnin ta kendisidir — ad araması değildir.
+
+---
+
+## 67. Süzgeç ortak bileşendir
+
+Büyü listesinin süzgeci marifet ve tanrı sayfalarına da gerekiyordu. Kopyalamak Faz 2'nin tooltip dersini tekrarlamak olurdu — aynı mantığın her kopyasında ayrı bir hata doğmuştu.
+
+`Süzgeç.astro` tektir; **eksenler veri olarak verilir.** Sözleşme iki taraflıdır: sayfa her süzülebilir öğeye `data-süzgeç` sınıfını, her eksen için `data-<eksen>` özniteliğini ve aranabilir metni `data-ara` içinde küçük harfle yazar; bileşen süzmeyi, aramayı, katlamayı ve adres eşitlemesini üstlenir.
+
+Taşıma bir hata ortaya çıkardı ve kaydedilmeye değer: **betik bileşenin durduğu yerde çalışır, yani listenin üstünde.** Eski süzgeç sayfanın sonundaydı ve sorun yoktu; ortak bileşende `querySelectorAll` hiçbir kart bulamadı ve süzgeç sessizce "0 sonuç" dedi. Kurulum artık DOM hazır olana kadar bekliyor.
+
+---
+
+## 68. Hikâyeye özgü kayıt soy zincirinden çıkarılır
+
+Vampir, oyunun verisinde Yüce Elf'in çocuğudur ve rehberde `ırklar/elf/yüce-elf/vampir` adresinde, künyesinde "Irk: Yüce Elf" satırıyla duruyordu. Bu **yanlış bir genelleme öğretiyor**: Astarion vampir olmadan önce Yüce Elf'ti, ama bundan her vampirin Yüce Elf olduğu çıkmaz.
+
+Kayıt kök düzeye çıkarıldı. Zincir **yalnızca çıktıda** kopar — `üstIrk` alanı `null` yazılır, ham veri olduğu gibi okunmaya devam eder ve hem ikon yolu hem `hikâyeyeÖzgüMü` ondan hesaplanır. Kimlik de değişmez: dosya `elf-yüce-elf-vampir.json` olarak kalır ve oyunun gerçek soyağacını taşır; kimlik hiçbir yerde görünmez, adresi `adresParçası` kurar.
+
+Bunun bir bedeli var ve bilinerek ödendi: üretici, oyunun söylemediği bir şeyi yazmış olur. Kabul edilebilir olmasının sebebi kuralın **dar ve ölçülü** olması — ölçüt `hikâyeyeÖzgü` alanının kendisidir ve bugün tek bir kaydı kapsar.
+
+Zincir koptuğu için `IrkSayfası`'ndaki "hikâyeye özgü çocuklar" bölümü ölü koda döndü ve silindi: `üstIrk` dolu olan bir kayıt artık hikâyeye özgü olamaz.
+
+### Yaratık türü oyunun kendi alanından gelir
+
+Kopan zincirin yerine ne yazılacağı soruldu ve **hiçbir şey uydurulmaması** seçildi. Oyun ayrımı zaten yapıyor: `DisplayTypeUUID` başka bir `Race` düğümüne işaret eder ve ilerleme tablosu olan 41 kaydın 40'ı `Humanoid`, yalnızca `UndeadHighElfRevealed` `Undead`'dir. Maskeli hâli (`UndeadHighElfHidden`) insansı görünür — Astarion vampirliğini gizlediği için.
+
+`yaratıkTürü` alanı buradan üretilir ve künyede görünür. Değerler yine oyunun sözlüğünden alındı: Türkçesi **"Ölümsüz" değil "Hortlak"**. Etiket de öyle — oyunda "Yaratık Türü" diye bir ifade yok, tek karşılık **"Tür"**dür ve etiket o olarak yazıldı.
+
+Alan yalnızca Vampir için eklenmedi; 40 ırkın hepsine değer katar ve şemanın oyunla örtüşmesini artırır.
+
+---
+
+## 69. Seçim listesi tek şekildir ve ırk özellikleri de onu kullanır
+
+Irk sayfalarındaki "1 bazbüyü seç" satırı açıklamasız duruyordu. Kusur üreticide değildi: oyunun bu özellik için açıklaması **yok**, çünkü o bir kazanım değil bir seçim. Satır, hangi büyülerden seçileceğini söylemeden okuyucuya hiçbir şey vermiyordu.
+
+Ölçüm dar bir alan gösterdi: ırk ilerlemelerinin tamamında **tek bir** `SelectSpells` listesi var — 16 bazbüyü, Yüce Elf, Yüce Yarı-Elf ve Vampir'de ortak. On altısı da büyü kayıtlarına bağlandı; bağlanamayan yok.
+
+Seçenek şekli `seçenekListesi` adıyla **tek yere** çıkarıldı ve hem seviye kazanımları hem ırk özellikleri onu kullanıyor. İki ayrı tanım, aynı kavramın iki ayrı gösterimi demek olurdu — bu kod tabanının defalarca cezalandırdığı desen. `hedefHareket` ırklarda bugün hep `null`'dur ve bu bir eksiklik değil: seçeneğin sınıf hareketi olmadığını söyler, tıpkı seviye kayıtlarındaki gibi.
+
+**Beşinci okuyucu kopyası da kalktı.** `ırkÜret` dokuz büyü dosyasını ve `SpellLists.lsx`'i kendi başına okuyordu; seçeneği kayda bağlamak kimliği bilmeyi gerektirdiği için (karar 57) `büyüVerisi.mjs`'e bağlandı ve yerel kopyalar silindi.
+
+Adres tabloları yalnızca seçim taşıyan ırkta kurulur — 40 ırkın 3'ünde seçim var ve kalan 37 sayfada 224 kayıtlık koleksiyonu taramanın karşılığı yok.
+
+---
+
+## 70. Yetenekler kendi koleksiyonunu alır; açıklamalar arayüz sözlüğünden gelir
+
+On sekiz yetenek rehberde yalnızca bir enum değeriydi. Seviye tablosundaki "4 yetenek seç" satırı adları sayıyor, hiçbirine gitmiyordu; oyuncunun asıl sorusu — "Sezgi ile İnceleme arasında ne fark var" — hiçbir yerde cevaplanmıyordu.
+
+### Metin uydurulmadı çünkü oyunda vardı
+
+Koleksiyon açılmadan önce şu tespit yapılmıştı: "oyunda yetenek açıklaması yok, metin doğrulanmış olgu olarak yazılır". **Yanlıştı.** Stats verisinde ve `.loca` sözlüğünde ada bakarak arandığı için bulunamamıştı; oysa sözlük açıklaması terimi tekrar etmiyor, bu yüzden ad araması onu bulamaz.
+
+Açıklamalar **karakter sayfasının XAML'ındadır**: `Public/Game/GUI/Library/Tooltips.xaml`, her yetenek için bir `DataTrigger` ve içinde açıklamayı bağlayan bir `.loca` tanıtıcısı. On sekiz yeteneğin on sekizinin de, altı kabiliyetin altısının da resmî Türkçe açıklaması var.
+
+Ders, kapsam denetiminin beşinci tekrarıdır: **veri "yok" demeden önce onu tutan dosyanın aranması gerekir.** Bu kez arama ada göre yapıldığı için başarısız oldu; dosyayı bulan şey `LSTag Tooltip="Acrobatics"` etiketinin nereye çözüldüğünü sormak oldu.
+
+Hat bu kaynağı da okur: `oyunVerisiÇıkar` `Game.pak`'tan ve yama paketinden `Tooltips.xaml`'i çıkarır, `arayüzSözlüğü()` tanıtıcıları verir. Yama paketi temel dosyayı `Override/` altında üstyazar ve okuyucu sonra geleni tercih eder — katman kuralının XAML'daki karşılığı. Yama paketinin adı sürümle değiştiği için desenle bulunur, elle yazılmaz.
+
+### Kabiliyet bağı da çıkarım değil
+
+Yeteneğin hangi kabiliyete bağlı olduğu `GLO_Skillchecks.txt`'te açıkça yazar: `DB_GLO_Skillcheck_DefaultAbility("Athletics","Strength")`. Sözlükteki yetenek adları kabiliyete göre gruplanmış sırada da duruyor ve oradan çıkarmak mümkündü — yapılmadı. **Sıra veri değildir**; `RewardLevel`'ın üç faz boyunca "seviye" sanılması (karar 53) aynı türden bir çıkarımdı.
+
+### Kimlik enum değeriyle aynıdır
+
+Kayıt kimlikleri (`akrobasi`, `yaban-irfanı`) `yetenek` enum'unun değerleriyle birebir aynıdır. Bu bir tesadüf değil, sözleşmedir: geçmişlerin `yetenekYeterlilikleri` alanı enum tutar ve sayfa "bu yeteneği veren geçmişler" listesini **ada bakmadan** kurar.
+
+### Sınıf listesi kayda yazılmaz
+
+"Bu yeteneği hangi sınıflar seçebilir" bilgisi yetenek kaydında durmaz; seviye kayıtları zaten söylüyor. `seçenekListesi` `hedefYetenek` alanını kazandı (karar 69'un şekli genişledi) ve sayfa o referansı tarayarak sınıfları bulur. Alternatif — üreticinin sınıf çözümünü ikinci kez yazması — altıncı okuyucu kopyası olurdu.
+
+---
+
+## 71. Irk hareketleri üçüncü türdür
+
+Ejderdoğanın nefes silahı rehberde hiçbir yere bağlanmıyordu: ırk sayfasında adı ve açıklaması vardı, sayfası yoktu, listelenmiyordu.
+
+Ölçüm üç ayrı küme gösterdi. Irkların `AddSpells` ile verdiği **24 benzersiz kayıttan**:
+
+- **15'i gerçek büyüdür** ve büyü koleksiyonunda zaten duruyordu — Karanlık, Peri Ateşi, Sis Sıçraması, Cehennem Mirası. Eksik olan tek şey ırk sayfasının onlara bağlanmasıydı; karar 57 vardı ama uygulanmamıştı.
+- **9'u hiçbir koleksiyonda yoktu.** Dokuzunun da `Level` ve `SpellSchool` alanı boş: büyü ölçütünü karşılamıyorlar (karar 61). Hiçbiri bir sınıfa da ait değil, yani sınıf hareketi tanımına da girmiyorlar (karar 63).
+- **0'ı sınıf hareketi.** İki koleksiyon gerçekten ayrışıyor.
+
+Dokuzu `ırkHareketleri` koleksiyonunu aldı. `sınıfHareketleri`'ni "hareketler" diye genişletmek de değerlendirildi ve reddedildi: kaynak türünün kayıt türünden okunabilmesi, tek koleksiyonda bir kaynak alanı taşımaktan daha sağlam — ve karar 63'ün "sınıf hareketi sınıfa aittir" tanımı bozulmadan kalıyor.
+
+**Sınıf hareketlerinin aksine kendi sayfaları var.** Karar 63'te 182 ince kayıt için tek liste sayfası seçilmişti; burada kayıt sayısı dokuz ve her biri kullanım süresi, tekrar kullanım kuralı, hasar türü ve veren ırklar taşıyor — sayfa dolu.
+
+### Aynı adı taşıyan iki kayıt ayrı tutuldu
+
+`Zone_BreathWeapon_Fire_Line` ile `_Cone`'un ikisi de "Ateş Nefesi" adını taşıyor. Kök birleştirme kuralı (aynı `using` kökü **ve** aynı gösterim adı) bunları tek kayda indirirdi; indirilmedi. Oyun ikisini kendi açıklamasında ayırıyor — biri ateş **sütunu** (Pirinç), diğeri ateş **konisi** (Altın, Kırmızı) — ve birleştirmek Pirinç Ejderdoğan seçen oyuncudan gerçek bir mekanik farkı saklardı.
+
+Ek **yalnızca çakışan kayda** uygulanır ve iki dile birden yazılır; İngilizce adres parçası da benzersiz olmak zorundadır, yoksa iki kayıt aynı `/en/…/fire-breath` adresine düşer.
+
+**Ek `Shape` alanından gelir, açıklama metninden değil.** Metin bu konuda güvenilir değil: Asit ve Yıldırım kayıtlarının `Shape` değeri de `Square` ama oyunun Türkçe açıklamaları onlara da "koni" diyor. Oyunun kendi metnindeki kusur, karar 65'in kapsamı.
+
+### `tazelenme` alanı eklendi
+
+Bölüm girişine "uzun dinlenmede tazelenirler" yazılacaktı; **veriye bakınca yanlış çıktı.** `Cooldown` alanı üç ayrı değer taşıyor: nefes silahları `OncePerShortRest`, Duergar'ın Büyüt'ü `OncePerRest`, Görünmezlik'i `OncePerCombat`, Astral Kültür'de ise alan yok. Cümle yerine alan eklendi ve künyede oyunun kendi terimleriyle gösteriliyor.
+
+### `hasarTürleri` ortak katmana taşındı
+
+Irk hareketleri hasar türüne ikinci okuyucu oldu. `büyüVerisi.mjs`'in sınırı "hasar üreticinin işidir" diyordu; sınır ikinci okuyucu doğunca değişti (5d'nin dersi). Taşıma şeffaf: 224 büyü kaydının hiçbiri değişmedi.
+
+---
+
 ## Açık kalan kararlar
 
 Aşağıdakiler henüz karara bağlanmadı ve ilgili faz başlamadan önce çözülmesi gerekir:

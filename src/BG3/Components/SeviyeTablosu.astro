@@ -1,7 +1,14 @@
 ---
 import { getCollection } from "astro:content";
 import type { Dil } from "../../i18n/çeviriAraçları";
-import { büyüYolu, marifetListesiYolu, sınıfHareketleriYolu } from "../adresHaritası";
+import {
+  altSınıfYolu,
+  büyüYolu,
+  marifetListesiYolu,
+  sınıfHareketleriYolu,
+  tanrıListesiYolu,
+  yetenekYolu,
+} from "../adresHaritası";
 import { rehberÇevirisi } from "../çeviri";
 
 /**
@@ -62,21 +69,151 @@ const hareketAdresleri = new Map(
   ]),
 );
 
+const yetenekAdresleri = new Map(
+  (await getCollection("yetenekler")).map((kayıt) => [
+    kayıt.id,
+    yetenekYolu(dil, rehberKimliği, { kimlik: kayıt.id, adresParçası: kayıt.data.adresParçası }),
+  ]),
+);
+
 type Seçenek = {
   metin: Record<Dil, string>;
+  açıklama: Record<Dil, string>;
   hedefBüyü: { id: string } | null;
   hedefHareket: { id: string } | null;
+  hedefYetenek: { id: string } | null;
 };
 
 function seçenekleriÇöz(seçenekler: Seçenek[]) {
   return seçenekler.map((seçenek) => ({
     metin: seçenek.metin[dil],
+    açıklama: seçenek.açıklama[dil],
     yol: seçenek.hedefBüyü
       ? (büyüAdresleri.get(seçenek.hedefBüyü.id) ?? null)
       : seçenek.hedefHareket
         ? (hareketAdresleri.get(seçenek.hedefHareket.id) ?? null)
-        : null,
+        : seçenek.hedefYetenek
+          ? (yetenekAdresleri.get(seçenek.hedefYetenek.id) ?? null)
+          : null,
   }));
+}
+
+/**
+ * Tanrı seçimi oyunun ilerleme verisinde **yoktur** — yaratım ekranında
+ * yapılır ve hiçbir progression onu bildirmez. Üreticinin veriden türetemediği
+ * bir adım olduğu için, Alt Sınıf Seçimi satırı gibi buradan gelir (karar 55).
+ * Ruhban'a özgüdür; başka hiçbir sınıf tanrı seçmez.
+ */
+const TANRI_SEÇEN_SINIF = "ruhban";
+const TANRI_SEÇİM_SEVİYESİ = 1;
+
+const tanrıSeçenekleri =
+  sınıfKimliği === TANRI_SEÇEN_SINIF
+    ? (await getCollection("tanrılar"))
+        .sort((önceki, sonraki) => önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil))
+        .map((kayıt) => ({
+          metin: kayıt.data.ad[dil],
+          açıklama: "",
+          yol: `${tanrıListesiYolu(dil, rehberKimliği)}#tanrı-${kayıt.id}`,
+        }))
+    : [];
+
+const sınıfKaydıAdresi = (await getCollection("sınıflar")).find(
+  (kayıt) => kayıt.id === sınıfKimliği,
+);
+if (!sınıfKaydıAdresi) throw new Error(`Sınıf kaydı bulunamadı: ${sınıfKimliği}`);
+const sınıfAdresi = sınıfKaydıAdresi.data.adresParçası;
+
+/**
+ * Alt sınıf seçimi satırı da veriden değil buradan gelir; seviye kaydı
+ * yalnızca "bu seviyede seçilir" bilgisini taşır. Seçenekler sınıfın alt
+ * sınıflarıdır ve hepsinin kendi sayfası vardır.
+ */
+const altSınıfSeçenekleri = (await getCollection("altSınıflar"))
+  .filter((kayıt) => kayıt.data.sınıf.id === sınıfKimliği)
+  .sort((önceki, sonraki) => önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil))
+  .map((kayıt) => ({
+    metin: kayıt.data.ad[dil],
+    açıklama: "",
+    yol: altSınıfYolu(
+      dil,
+      rehberKimliği,
+      { kimlik: sınıfKimliği, adresParçası: sınıfAdresi },
+      { kimlik: kayıt.id, adresParçası: kayıt.data.adresParçası },
+    ),
+  }));
+
+/**
+ * Tek paragrafta birden fazla seçeneği anlatan açıklamayı satırlara ayırır.
+ *
+ * Sehhar'ın Derin Pakt'ı üç paktı tek cümle dizisinde anlatıyor — "Kılıç
+ * Paktı: … Zincir Paktı: … Kadim Cilt Paktı: …" — oysa oyuncu yalnızca birini
+ * seçmiştir. **Bölme burada, gösterimde yapılır:** kayıt oyunun metnini
+ * bozulmadan taşır ve `metinDenetimi` onu tanımaya devam eder.
+ *
+ * Ölçüm: bu desen bütün içerikte tek bir kayıtta geçiyor.
+ */
+function paragraflaraAyır(metin: string): string[] {
+  const parçalar = metin.split(/(?<=\.)\s+(?=[A-ZÇĞİÖŞÜ][\wçğıöşüÇĞİÖŞÜ ]{2,30}: )/u);
+  return parçalar.length > 2 ? parçalar : [metin];
+}
+
+type AçıklamaBağı = { metin: Record<Dil, string>; büyü: { id: string } };
+
+/**
+ * Açıklamayı, içinde geçen büyü adlarının bağ olduğu parçalara böler.
+ *
+ * Hangi sözcüğün hangi büyü olduğunu üretici oyunun `LSTag` etiketinden
+ * çözmüştür (karar 57); burada yapılan iş yalnızca o sözcüğü metnin içinde
+ * bulup sarmaktır. Ada bakarak arama değildir — aranan sözcük etiketin
+ * kapsadığı metnin ta kendisidir.
+ */
+function bağlıParçalar(metin: string, bağlar: AçıklamaBağı[]) {
+  let parçalar: { metin: string; yol: string | null }[] = [{ metin, yol: null }];
+
+  for (const bağ of bağlar) {
+    const yol = büyüAdresleri.get(bağ.büyü.id);
+    const aranan = bağ.metin[dil];
+    if (!yol || aranan === "") continue;
+
+    parçalar = parçalar.flatMap((parça) => {
+      if (parça.yol !== null) return [parça];
+      const yer = parça.metin.indexOf(aranan);
+      if (yer === -1) return [parça];
+      return [
+        { metin: parça.metin.slice(0, yer), yol: null },
+        { metin: aranan, yol },
+        { metin: parça.metin.slice(yer + aranan.length), yol: null },
+      ].filter((yeni) => yeni.metin !== "");
+    });
+  }
+  return parçalar;
+}
+
+type KazanımÖzeti = { tür: string; hedefBüyü: unknown; hedefHareket: unknown };
+
+/**
+ * Ölçüt türle birlikte **hedefe** bakar: "4 büyü seç" satırı da büyü
+ * türündedir ama belirli bir kayda gitmez, bir seçimdir ve özelliklerle
+ * kalmalıdır. Doğrudan verilen büyünün hedefi vardır.
+ */
+function büyüKazanımıMı(kazanım: KazanımÖzeti) {
+  return kazanım.tür === "büyü" && (kazanım.hedefBüyü !== null || kazanım.hedefHareket !== null);
+}
+
+/**
+ * Kazanımları iki öbeğe ayırır.
+ *
+ * Ruhban 1. seviyede on iki kazanım alıyor ve on birinin **hepsi Âlem
+ * Büyüleri'nin getirdiği büyü**; düz listelenince sınıf on iki ayrı özellik
+ * kazanıyormuş gibi görünüyordu. Büyüler kendi katlanan bloğunda toplanır ve
+ * her biri kendi sayfasına bağlanır; özellikler üstte açık kalır.
+ */
+function kazanımlarıAyır<T extends KazanımÖzeti>(kazanımlar: T[]) {
+  return {
+    özellikler: kazanımlar.filter((kazanım) => !büyüKazanımıMı(kazanım)),
+    büyüler: kazanımlar.filter(büyüKazanımıMı),
+  };
 }
 
 const satırlar = Array.from({ length: EN_YÜKSEK_SEVİYE }, (_, sıra) => {
@@ -87,16 +224,21 @@ const satırlar = Array.from({ length: EN_YÜKSEK_SEVİYE }, (_, sıra) => {
   // Alt sınıf kendi hanesini veriyorsa (Mistik Şövalye gibi) o geçerlidir.
   const hamHaneler = altSınıfKaydı?.data.büyüHaneleri ?? sınıfKaydı?.data.büyüHaneleri ?? null;
 
+  const zenginleştir = (kazanımlar: (typeof tümKayıtlar)[number]["data"]["kazanımlar"]) =>
+    kazanımlar.map((kazanım) => ({
+      ...kazanım,
+      seçilebilirler: seçenekleriÇöz(kazanım.seçenekler),
+      yol: kazanım.hedefBüyü
+        ? (büyüAdresleri.get(kazanım.hedefBüyü.id) ?? null)
+        : kazanım.hedefHareket
+          ? (hareketAdresleri.get(kazanım.hedefHareket.id) ?? null)
+          : null,
+    }));
+
   return {
     seviye,
-    kazanımlar: (sınıfKaydı?.data.kazanımlar ?? []).map((kazanım) => ({
-      ...kazanım,
-      seçilebilirler: seçenekleriÇöz(kazanım.seçenekler),
-    })),
-    altSınıfKazanımları: (altSınıfKaydı?.data.kazanımlar ?? []).map((kazanım) => ({
-      ...kazanım,
-      seçilebilirler: seçenekleriÇöz(kazanım.seçenekler),
-    })),
+    kazanımlar: zenginleştir(sınıfKaydı?.data.kazanımlar ?? []),
+    altSınıfKazanımları: zenginleştir(altSınıfKaydı?.data.kazanımlar ?? []),
     /*
      * Dizideki konum büyü seviyesidir, bu yüzden sıfırlar veride anlamlıdır:
      * Warlock 9. seviyede yalnızca 5. seviye haneye sahiptir ve altındakiler
@@ -151,12 +293,41 @@ const kaynakSütunuVarMı = satırlar.some((satır) => satır.kaynaklar.length >
                 {satır.seviye === altSınıfSeviyesi && (
                   <div class="kazanım kazanım-dönüm">
                     <span class="kazanım-ad">{r.sınıflar.altSınıfSeçimi}</span>
+                    <details class="kazanım-seçenekler">
+                      <summary>
+                        {r.ilerleme.seçenek.replace("{sayı}", String(altSınıfSeçenekleri.length))}
+                      </summary>
+                      <ul class="seçenek-listesi">
+                        {altSınıfSeçenekleri.map((seçenek) => (
+                          <li>
+                            <a href={seçenek.yol}>{seçenek.metin}</a>
+                          </li>
+                        ))}
+                      </ul>
+                    </details>
+                  </div>
+                )}
+                {satır.seviye === TANRI_SEÇİM_SEVİYESİ && tanrıSeçenekleri.length > 0 && (
+                  <div class="kazanım kazanım-dönüm">
+                    <span class="kazanım-ad">{r.sınıflar.tanrıSeçimi}</span>
+                    <details class="kazanım-seçenekler">
+                      <summary>
+                        {r.ilerleme.seçenek.replace("{sayı}", String(tanrıSeçenekleri.length))}
+                      </summary>
+                      <ul class="seçenek-listesi">
+                        {tanrıSeçenekleri.map((seçenek) => (
+                          <li>
+                            <a href={seçenek.yol}>{seçenek.metin}</a>
+                          </li>
+                        ))}
+                      </ul>
+                    </details>
                   </div>
                 )}
                 {satır.kazanımlar.length === 0 && satır.seviye !== altSınıfSeviyesi && (
                   <span class="ilerleme-boş">{r.ilerleme.boş}</span>
                 )}
-                {satır.kazanımlar.map((kazanım) => (
+                {kazanımlarıAyır(satır.kazanımlar).özellikler.map((kazanım) => (
                   <div class="kazanım">
                     {/* Marifet kazanımı belirli bir marifeti göstermez; oyuncu
                         listeden seçer. Bu yüzden bağ liste sayfasına gider. */}
@@ -170,9 +341,14 @@ const kaynakSütunuVarMı = satırlar.some((satır) => satır.kaynaklar.length >
                     ) : (
                       <span class="kazanım-ad">{kazanım.ad[dil]}</span>
                     )}
-                    {kazanım.açıklama[dil] !== "" && (
-                      <span class="kazanım-açıklama">{kazanım.açıklama[dil]}</span>
-                    )}
+                    {kazanım.açıklama[dil] !== "" &&
+                      paragraflaraAyır(kazanım.açıklama[dil]).map((parça) => (
+                        <span class="kazanım-açıklama">
+                          {bağlıParçalar(parça, kazanım.açıklamaBağları).map((bölüm) =>
+                            bölüm.yol ? <a href={bölüm.yol}>{bölüm.metin}</a> : bölüm.metin,
+                          )}
+                        </span>
+                      ))}
                     {/* Seçim kazanımlarında liste uzun olabilir; katlanır durur. */}
                     {kazanım.seçilebilirler.length > 0 && (
                       <details class="kazanım-seçenekler">
@@ -182,34 +358,65 @@ const kaynakSütunuVarMı = satırlar.some((satır) => satır.kaynaklar.length >
                             String(kazanım.seçilebilirler.length),
                           )}
                         </summary>
-                        <span>
-                          {kazanım.seçilebilirler.map((seçenek, sıra) => (
-                            <>
-                              {sıra > 0 && ", "}
+                        <ul class="seçenek-listesi">
+                          {kazanım.seçilebilirler.map((seçenek) => (
+                            <li>
                               {seçenek.yol ? (
                                 <a href={seçenek.yol}>{seçenek.metin}</a>
                               ) : (
-                                seçenek.metin
+                                <span class="seçenek-ad">{seçenek.metin}</span>
                               )}
-                            </>
+                              {seçenek.açıklama !== "" && (
+                                <span class="seçenek-açıklama">{seçenek.açıklama}</span>
+                              )}
+                            </li>
                           ))}
-                        </span>
+                        </ul>
                       </details>
                     )}
                   </div>
                 ))}
+                {kazanımlarıAyır(satır.kazanımlar).büyüler.length > 0 && (
+                  <details class="kazanım kazanım-seçenekler">
+                    <summary>
+                      {r.ilerleme.kazanılanBüyü.replace(
+                        "{sayı}",
+                        String(kazanımlarıAyır(satır.kazanımlar).büyüler.length),
+                      )}
+                    </summary>
+                    <ul class="seçenek-listesi">
+                      {kazanımlarıAyır(satır.kazanımlar).büyüler.map((kazanım) => (
+                        <li>
+                          {kazanım.yol ? (
+                            <a href={kazanım.yol}>{kazanım.ad[dil]}</a>
+                          ) : (
+                            <span class="seçenek-ad">{kazanım.ad[dil]}</span>
+                          )}
+                          {kazanım.açıklama[dil] !== "" && (
+                            <span class="seçenek-açıklama">{kazanım.açıklama[dil]}</span>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
+                )}
               </td>
               {altSınıfSütunuVarMı && (
                 <td>
                   {satır.altSınıfKazanımları.length === 0 && (
                     <span class="ilerleme-boş">{r.ilerleme.boş}</span>
                   )}
-                  {satır.altSınıfKazanımları.map((kazanım) => (
+                  {kazanımlarıAyır(satır.altSınıfKazanımları).özellikler.map((kazanım) => (
                     <div class="kazanım">
                       <span class="kazanım-ad">{kazanım.ad[dil]}</span>
-                      {kazanım.açıklama[dil] !== "" && (
-                        <span class="kazanım-açıklama">{kazanım.açıklama[dil]}</span>
-                      )}
+                      {kazanım.açıklama[dil] !== "" &&
+                        paragraflaraAyır(kazanım.açıklama[dil]).map((parça) => (
+                          <span class="kazanım-açıklama">
+                            {bağlıParçalar(parça, kazanım.açıklamaBağları).map((bölüm) =>
+                              bölüm.yol ? <a href={bölüm.yol}>{bölüm.metin}</a> : bölüm.metin,
+                            )}
+                          </span>
+                        ))}
                       {kazanım.seçilebilirler.length > 0 && (
                         <details class="kazanım-seçenekler">
                           <summary>
@@ -218,22 +425,48 @@ const kaynakSütunuVarMı = satırlar.some((satır) => satır.kaynaklar.length >
                               String(kazanım.seçilebilirler.length),
                             )}
                           </summary>
-                          <span>
-                            {kazanım.seçilebilirler.map((seçenek, sıra) => (
-                              <>
-                                {sıra > 0 && ", "}
+                          <ul class="seçenek-listesi">
+                            {kazanım.seçilebilirler.map((seçenek) => (
+                              <li>
                                 {seçenek.yol ? (
                                   <a href={seçenek.yol}>{seçenek.metin}</a>
                                 ) : (
-                                  seçenek.metin
+                                  <span class="seçenek-ad">{seçenek.metin}</span>
                                 )}
-                              </>
+                                {seçenek.açıklama !== "" && (
+                                  <span class="seçenek-açıklama">{seçenek.açıklama}</span>
+                                )}
+                              </li>
                             ))}
-                          </span>
+                          </ul>
                         </details>
                       )}
                     </div>
                   ))}
+                  {kazanımlarıAyır(satır.altSınıfKazanımları).büyüler.length > 0 && (
+                    <details class="kazanım kazanım-seçenekler">
+                      <summary>
+                        {r.ilerleme.kazanılanBüyü.replace(
+                          "{sayı}",
+                          String(kazanımlarıAyır(satır.altSınıfKazanımları).büyüler.length),
+                        )}
+                      </summary>
+                      <ul class="seçenek-listesi">
+                        {kazanımlarıAyır(satır.altSınıfKazanımları).büyüler.map((kazanım) => (
+                          <li>
+                            {kazanım.yol ? (
+                              <a href={kazanım.yol}>{kazanım.ad[dil]}</a>
+                            ) : (
+                              <span class="seçenek-ad">{kazanım.ad[dil]}</span>
+                            )}
+                            {kazanım.açıklama[dil] !== "" && (
+                              <span class="seçenek-açıklama">{kazanım.açıklama[dil]}</span>
+                            )}
+                          </li>
+                        ))}
+                      </ul>
+                    </details>
+                  )}
                 </td>
               )}
               {kaynakSütunuVarMı && (

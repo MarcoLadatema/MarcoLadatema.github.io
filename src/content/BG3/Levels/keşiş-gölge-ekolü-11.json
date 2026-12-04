@@ -15,6 +15,9 @@
         "en": "Teleport to a foe from a hidden position, striking them with the creeping, psychic ferocity of the shadows themselves."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "gölge-vuruşu",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Teleport to a foe from a hidden position, striking them with the creeping, psychic ferocity of the shadows themselves."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "gölge-vuruşu-silahsız",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

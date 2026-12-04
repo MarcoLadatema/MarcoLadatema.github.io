@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "İnceleme",
+    "en": "Investigation"
+  },
+  "adresParçası": {
+    "tr": "inceleme",
+    "en": "investigation"
+  },
+  "özet": {
+    "tr": "İpuçlarını analiz et. Gizemleri çöz.",
+    "en": "Analyse clues. Solve mysteries."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/inceleme.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "zeka",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

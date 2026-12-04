@@ -4,6 +4,7 @@ import type { Dil } from "../../i18n/çeviriAraçları";
 import { büyüYolu, rehberAnaYolu } from "../adresHaritası";
 import { rehberÇevirisi } from "../çeviri";
 import RehberDüzeni from "./RehberDüzeni.astro";
+import Süzgeç from "./Süzgeç.astro";
 
 interface Props {
   dil: Dil;
@@ -33,17 +34,69 @@ const seviyeler = Array.from({ length: EN_YÜKSEK_BÜYÜ_SEVİYESİ + 1 }, (_, s
   kayıtlar: büyüler.filter((büyü) => büyü.data.seviye === seviye),
 })).filter((bölüm) => bölüm.kayıtlar.length > 0);
 
+const bazbüyüSayısı = büyüler.filter((büyü) => büyü.data.seviye === 0).length;
+const giriş = r.büyüler.giriş
+  .replaceAll("{bazbüyü}", String(bazbüyüSayısı))
+  .replaceAll("{seviyeli}", String(büyüler.length - bazbüyüSayısı));
+
 const okullar = Object.keys(r.büyüOkulları) as (keyof typeof r.büyüOkulları)[];
 const kullanılanHasarTürleri = [...new Set(büyüler.flatMap((büyü) => büyü.data.hasarTürleri))].sort(
   (önceki, sonraki) => r.hasarTürleri[önceki].localeCompare(r.hasarTürleri[sonraki], dil),
 );
+
+/**
+ * Süzgeç eksenleri. Bileşen genel; hangi eksenlerin süzeceğini sayfa bildirir.
+ *
+ * Hasar ekseninde **"Hasarsız"** ayrı bir değerdir: 131 büyü hiç hasar
+ * vermez ve "hasar türü seçilmemiş" ile "hasar vermiyor" aynı şey değildir.
+ */
+const HASARSIZ = "hasarsız";
+
+const eksenler = [
+  {
+    ad: "seviye",
+    başlık: r.büyüler.filtreSeviye,
+    seçenekler: seviyeler.map((bölüm) => ({
+      değer: String(bölüm.seviye),
+      etiket: bölüm.başlık,
+    })),
+  },
+  {
+    ad: "okul",
+    başlık: r.büyüler.filtreOkul,
+    seçenekler: okullar.map((okul) => ({ değer: okul, etiket: r.büyüOkulları[okul] })),
+  },
+  {
+    ad: "sure",
+    başlık: r.büyüler.kullanımSüresi,
+    seçenekler: (Object.keys(r.kullanımSüreleri) as (keyof typeof r.kullanımSüreleri)[]).map(
+      (süre) => ({ değer: süre, etiket: r.kullanımSüreleri[süre] }),
+    ),
+  },
+  {
+    ad: "hasar",
+    başlık: r.büyüler.filtreHasar,
+    seçenekler: [
+      ...kullanılanHasarTürleri.map((tür) => ({ değer: tür, etiket: r.hasarTürleri[tür] })),
+      { değer: HASARSIZ, etiket: r.süzgeç.hasarsız },
+    ],
+  },
+  {
+    ad: "ozellik",
+    başlık: r.büyüler.filtreÖzellik,
+    seçenekler: [
+      { değer: "konsantrasyon", etiket: r.büyüler.konsantrasyon },
+      { değer: "ritüel", etiket: r.büyüler.ritüel },
+    ],
+  },
+];
 ---
 
 <RehberDüzeni
   başlık={`${r.büyüler.başlık} — ${r.bg3.başlık}`}
   dil={dil}
   konum={{ tür: "büyüListesi", kimlik }}
-  açıklama={r.büyüler.giriş.replace("{sayı}", String(büyüler.length))}
+  açıklama={giriş}
 >
   <a class="rehber-üst-bağlantı" href={rehberAnaYolu(dil, kimlik)}>
     <i class="ti ti-arrow-left" aria-hidden="true"></i>
@@ -51,75 +104,9 @@ const kullanılanHasarTürleri = [...new Set(büyüler.flatMap((büyü) => büy�
   </a>
 
   <h1>{r.büyüler.başlık}</h1>
-  <p class="rehber-giriş">{r.büyüler.giriş.replace("{sayı}", String(büyüler.length))}</p>
+  <p class="rehber-giriş">{giriş}</p>
 
-  <form class="büyü-süzgeci" id="büyü-süzgeci" hidden>
-    <fieldset>
-      <legend>{r.büyüler.filtreSeviye}</legend>
-      <div class="süzgeç-düğmeleri">
-        {
-          seviyeler.map((bölüm) => (
-            <label class="süzgeç-etiketi">
-              <input type="checkbox" name="seviye" value={String(bölüm.seviye)} />
-              <span>{bölüm.başlık}</span>
-            </label>
-          ))
-        }
-      </div>
-    </fieldset>
-
-    <fieldset>
-      <legend>{r.büyüler.filtreOkul}</legend>
-      <div class="süzgeç-düğmeleri">
-        {
-          okullar.map((okul) => (
-            <label class="süzgeç-etiketi">
-              <input type="checkbox" name="okul" value={okul} />
-              <span>{r.büyüOkulları[okul]}</span>
-            </label>
-          ))
-        }
-      </div>
-    </fieldset>
-
-    <fieldset>
-      <legend>{r.büyüler.filtreHasar}</legend>
-      <div class="süzgeç-düğmeleri">
-        {
-          kullanılanHasarTürleri.map((tür) => (
-            <label class="süzgeç-etiketi">
-              <input type="checkbox" name="hasar" value={tür} />
-              <span>{r.hasarTürleri[tür]}</span>
-            </label>
-          ))
-        }
-      </div>
-    </fieldset>
-
-    <fieldset>
-      <legend>{r.büyüler.filtreÖzellik}</legend>
-      <div class="süzgeç-düğmeleri">
-        <label class="süzgeç-etiketi">
-          <input type="checkbox" name="özellik" value="konsantrasyon" />
-          <span>{r.büyüler.konsantrasyon}</span>
-        </label>
-        <label class="süzgeç-etiketi">
-          <input type="checkbox" name="özellik" value="ritüel" />
-          <span>{r.büyüler.ritüel}</span>
-        </label>
-      </div>
-    </fieldset>
-
-    <div class="süzgeç-alt">
-      {/* Sonuç kalıbı betiğe `data-` ile geçer; `define:vars` Türkçe adı taşımıyor. */}
-      <output id="süzgeç-sonucu" data-kalıp={r.büyüler.sonuç}></output>
-      <button type="reset" class="süzgeç-temizle">{r.büyüler.filtreTemizle}</button>
-    </div>
-  </form>
-
-  <p class="rehber-giriş süzgeç-sonuç-yok" id="süzgeç-sonuç-yok" hidden>
-    {r.büyüler.sonuçYok}
-  </p>
+  <Süzgeç dil={dil} eksenler={eksenler} öğeSeçicisi=".büyü-öğesi" bölümSeçicisi=".büyü-bölümü" />
 
   {
     seviyeler.map((bölüm) => (
@@ -129,10 +116,14 @@ const kullanılanHasarTürleri = [...new Set(büyüler.flatMap((büyü) => büy�
           {bölüm.kayıtlar.map((büyü) => (
             <li
               class="büyü-öğesi"
+              data-ara={büyü.data.ad[dil].toLocaleLowerCase(dil)}
               data-seviye={String(büyü.data.seviye)}
               data-okul={büyü.data.okul}
-              data-hasar={büyü.data.hasarTürleri.join(" ")}
-              data-özellik={[
+              data-sure={büyü.data.kullanımSüresi}
+              data-hasar={
+                büyü.data.hasarTürleri.length > 0 ? büyü.data.hasarTürleri.join(" ") : HASARSIZ
+              }
+              data-ozellik={[
                 büyü.data.konsantrasyon ? "konsantrasyon" : "",
                 büyü.data.ritüel ? "ritüel" : "",
               ]
@@ -164,91 +155,3 @@ const kullanılanHasarTürleri = [...new Set(büyüler.flatMap((büyü) => büy�
     ))
   }
 </RehberDüzeni>
-
-<script is:inline>
-  /*
-   * Süzgeç yalnızca sunucunun bastığı listeyi gizler; hiçbir kart burada
-   * üretilmez. Form `hidden` doğar ve bu betik onu açar — JavaScript
-   * çalışmazsa süzgeç hiç görünmez ve liste tam kalır (karar 59).
-   */
-  const form = document.getElementById("büyü-süzgeci");
-  const sonuç = document.getElementById("süzgeç-sonucu");
-  const sonuçYok = document.getElementById("süzgeç-sonuç-yok");
-  const öğeler = [...document.querySelectorAll(".büyü-öğesi")];
-  const bölümler = [...document.querySelectorAll(".büyü-bölümü")];
-
-  const EKSENLER = ["seviye", "okul", "hasar", "özellik"];
-
-  function seçilenler(eksen) {
-    return [...form.querySelectorAll(`input[name="${eksen}"]:checked`)].map((kutu) => kutu.value);
-  }
-
-  /** Bir eksende hiç seçim yoksa o eksen süzmez; seçim varsa OR ile eşleşir. */
-  function eşleşiyorMu(öğe, seçimler) {
-    for (const eksen of EKSENLER) {
-      const istenen = seçimler[eksen];
-      if (istenen.length === 0) continue;
-      const değerler = (öğe.dataset[eksen] ?? "").split(" ").filter(Boolean);
-      if (!istenen.some((değer) => değerler.includes(değer))) return false;
-    }
-    return true;
-  }
-
-  function adresiGüncelle(seçimler) {
-    const parametreler = new URLSearchParams();
-    for (const eksen of EKSENLER) {
-      if (seçimler[eksen].length > 0) parametreler.set(eksen, seçimler[eksen].join(","));
-    }
-    const sorgu = parametreler.toString();
-    history.replaceState(null, "", sorgu ? `?${sorgu}` : location.pathname);
-  }
-
-  function süz() {
-    const seçimler = Object.fromEntries(EKSENLER.map((eksen) => [eksen, seçilenler(eksen)]));
-
-    let görünen = 0;
-    for (const öğe of öğeler) {
-      const uyuyor = eşleşiyorMu(öğe, seçimler);
-      öğe.hidden = !uyuyor;
-      if (uyuyor) görünen += 1;
-    }
-
-    // Tek büyüsü kalmayan seviye başlığı boş bir bölüm olarak durmamalı.
-    for (const bölüm of bölümler) {
-      bölüm.hidden = !bölüm.querySelector(".büyü-öğesi:not([hidden])");
-    }
-
-    sonuç.textContent = sonuç.dataset.kalıp.replace("{sayı}", String(görünen));
-    sonuçYok.hidden = görünen > 0;
-    adresiGüncelle(seçimler);
-  }
-
-  /** Adres satırındaki süzgeç paylaşılabilir; sayfa onunla açılır. */
-  function adrestenKur() {
-    const parametreler = new URLSearchParams(location.search);
-    for (const eksen of EKSENLER) {
-      const değerler = (parametreler.get(eksen) ?? "").split(",").filter(Boolean);
-      for (const değer of değerler) {
-        const kutu = form.querySelector(`input[name="${eksen}"][value="${değer}"]`);
-        if (kutu) kutu.checked = true;
-      }
-    }
-  }
-
-  form.hidden = false;
-  adrestenKur();
-  süz();
-  form.addEventListener("change", süz);
-
-  /*
-   * Sıfırlama tarayıcıya bırakılmaz. `reset` olayı kutular temizlenmeden
-   * önce tetiklenir; sonrasına ertelemek için `requestAnimationFrame`
-   * kullanmak ise arka plan sekmesinde çalışmaz — kutular boşalır, liste
-   * süzülü kalır. Kutuları burada temizlemek zamanlamayı tümüyle kaldırır.
-   */
-  form.addEventListener("reset", (olay) => {
-    olay.preventDefault();
-    for (const kutu of form.querySelectorAll("input:checked")) kutu.checked = false;
-    süz();
-  });
-</script>

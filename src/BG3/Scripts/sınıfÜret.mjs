@@ -122,6 +122,13 @@ const SEÇİM_KALIPLARI = {
     tr: "{adet} yetenekte uzman ol",
     enTekil: "Gain expertise in {adet} skill",
     enÇoğul: "Gain expertise in {adet} skills",
+    /*
+     * Uzmanlığın ne yaptığı oyunda metin olarak yazmaz; kural motorda durur.
+     * Satır tek başına "uzman ol" dediğinde okuyucu ne kazandığını bilmiyor,
+     * bu yüzden doğrulanmış olgu olarak yazılır (karar 55'in yolu).
+     */
+    açıklamaTr: "Uzmanlık, o yetenekteki yeterlilik bonusunu iki katına çıkarır.",
+    açıklamaEn: "Expertise doubles your proficiency bonus for that skill.",
   },
   /*
    * Sürü Bekçisi ve Totem Savaşçısı 4. seviyeden itibaren her seviyede daha
@@ -168,7 +175,8 @@ const ÖZEL_SEÇİM_ETİKETLERİ = {
   ArcaneShot: { tr: "Mistik Atış", enTekil: "Arcane Shot", enÇoğul: "Arcane Shots" },
   MysticArcanum: { tr: "Mistik Muamma", enTekil: "Mystic Arcanum", enÇoğul: "Mystic Arcana" },
   Reaper: { tr: "Hasatçı", enTekil: "Reaper", enÇoğul: "Reapers" },
-  BardInstrument: { tr: "Enstrüman", enTekil: "Instrument", enÇoğul: "Instruments" },
+  /* Cins isim; cümlenin ortasında küçük harfle yazılır — diğerleri oyunun özel adlarıdır. */
+  BardInstrument: { tr: "enstrüman", enTekil: "instrument", enÇoğul: "instruments" },
 };
 
 // #endregion
@@ -274,6 +282,7 @@ const sınıfTanımları = birleşikLsxKayıtları(
     adTanıtıcısı: tanıtıcı(gövde, "DisplayName"),
     açıklamaTanıtıcısı: tanıtıcı(gövde, "Description"),
     canPuanı: Number(öznitelik(gövde, "BaseHp")),
+    seviyeBaşınaSağlık: Number(öznitelik(gövde, "HpPerLevel")),
     birincilKabiliyet: Number(öznitelik(gövde, "PrimaryAbility")),
     büyüKabiliyeti: Number(öznitelik(gövde, "SpellCastingAbility")),
   }),
@@ -555,6 +564,9 @@ function pasifMetni(pasifAdı) {
     ad: { tr: ad.tr, en: ad.en },
     açıklama: açıklama ?? { tr: "", en: "" },
     tür: "özellik",
+    hedefBüyü: null,
+    hedefHareket: null,
+    açıklamaBağları: açıklamaBağları(pasifTanımları.alan(pasifAdı, "Description")),
     seçenekler: [],
   };
 }
@@ -566,10 +578,16 @@ function büyüMetni(büyüAdı) {
   if (!ad) return null;
 
   const açıklama = tooltip.metin(büyüAlanı(büyüAdı, "Description"), büyüAdı, parametreler);
+
+  /* Doğrudan verilen büyü de kendi kaydına bağlanır (karar 57). */
+  const hedef = kimlikBul(büyüAdı);
   return {
     ad: { tr: ad.tr, en: ad.en },
     açıklama: açıklama ?? { tr: "", en: "" },
     tür: "büyü",
+    hedefBüyü: hedef?.koleksiyon === "büyüler" ? hedef.kimlik : null,
+    hedefHareket: hedef?.koleksiyon === "sınıfHareketleri" ? hedef.kimlik : null,
+    açıklamaBağları: açıklamaBağları(büyüAlanı(büyüAdı, "Description")),
     seçenekler: [],
   };
 }
@@ -672,6 +690,9 @@ function boostKazanımları(kayıt) {
       ad: { tr: ad.tr, en: ad.en },
       açıklama: kullanılır ? { tr: gövde.tr, en: gövde.en } : { tr: "", en: "" },
       tür: "özellik",
+      hedefBüyü: null,
+      hedefHareket: null,
+      açıklamaBağları: kullanılır ? açıklamaBağları(açıklama.açıklamaTanıtıcısı) : [],
       seçenekler: [],
     });
   }
@@ -732,6 +753,29 @@ const YETENEK_İNGİLİZCESİ = {
 
 const çözülemeyenSeçenekler = new Set();
 
+/**
+ * Açıklamanın içinde oyunun işaretlediği büyüleri kayda bağlar.
+ *
+ * İki dilin etiket sırası aynıdır — aynı metnin çevirisidir — ve kapsanan
+ * sözcük dile göre değişir; bu yüzden çiftler sırayla eşleştirilir. Kaydı
+ * bulunamayan etiket sessizce atlanır: sınıf hareketleri ve kesilmiş büyüler
+ * bu koleksiyonda yoktur.
+ */
+function açıklamaBağları(tanıtıcıAdı) {
+  const bağlar = çeviri.büyüBağları(tanıtıcıAdı);
+  const sonuç = [];
+
+  for (const [sıra, türkçe] of bağlar.tr.entries()) {
+    const hedef = kimlikBul(türkçe.statAdı);
+    if (hedef?.koleksiyon !== "büyüler") continue;
+    sonuç.push({
+      metin: { tr: türkçe.metin, en: bağlar.en[sıra]?.metin ?? türkçe.metin },
+      büyü: hedef.kimlik,
+    });
+  }
+  return sonuç;
+}
+
 function yetenekAdı(kimlik) {
   const ingilizce = YETENEK_İNGİLİZCESİ[kimlik];
   if (!ingilizce) return null;
@@ -740,9 +784,18 @@ function yetenekAdı(kimlik) {
   return ad ? { tr: ad.tr, en: ad.en } : null;
 }
 
-/** Hedefsiz seçenek; yetenek, marifet ve Büyüötesi adları böyledir. */
-function düzSeçenek(metin) {
-  return { metin, hedefBüyü: null, hedefHareket: null };
+/**
+ * Gidecek sayfası olmayan seçenek. Açıklama burada durur, çünkü okuyucu
+ * "Düello" ile "Koruma" arasında ada bakarak karar veremez.
+ */
+function düzSeçenek(metin, açıklama) {
+  return {
+    metin,
+    açıklama: açıklama ?? { tr: "", en: "" },
+    hedefBüyü: null,
+    hedefHareket: null,
+    hedefYetenek: null,
+  };
 }
 
 const bağlanamayanSeçenekler = new Set();
@@ -771,20 +824,28 @@ function seçenekler(yönergeAdı, listeKimliği) {
       if (!hedef) bağlanamayanSeçenekler.add(`${metin.ad.tr} (${büyü})`);
       sonuç.push({
         metin: metin.ad,
+        /* Büyünün kendi sayfası var; açıklaması orada okunur. */
+        açıklama: { tr: "", en: "" },
         hedefBüyü: hedef?.koleksiyon === "büyüler" ? hedef.kimlik : null,
         hedefHareket: hedef?.koleksiyon === "sınıfHareketleri" ? hedef.kimlik : null,
+        hedefYetenek: null,
       });
     }
   } else if (yönergeAdı === "SelectPassives" || yönergeAdı === "ReplacePassives") {
     for (const pasif of pasifListeleri.get(listeKimliği) ?? []) {
       const metin = pasifMetni(pasif);
-      if (metin) sonuç.push(düzSeçenek(metin.ad));
+      if (metin) sonuç.push(düzSeçenek(metin.ad, metin.açıklama));
     }
   } else if (yönergeAdı === "SelectSkills" || yönergeAdı === "SelectSkillsExpertise") {
     for (const yetenek of yetenekListeleri.get(listeKimliği) ?? []) {
       const ad = yetenekAdı(yetenek);
-      if (ad) sonuç.push(düzSeçenek(ad));
-      else çözülemeyenSeçenekler.add(yetenek);
+      if (!ad) {
+        çözülemeyenSeçenekler.add(yetenek);
+        continue;
+      }
+      /* Yetenek kaydının kimliği adından türer ve enum değeriyle aynıdır
+         (karar 70); bağ böylece ada bakan bir eşleştirme olmadan kurulur. */
+      sonuç.push({ ...düzSeçenek(ad), hedefYetenek: kimliğeÇevir(ad.tr) });
     }
   }
 
@@ -844,6 +905,9 @@ function seçimKazanımları(seçimler) {
         },
         açıklama: { tr: "", en: "" },
         tür: "özellik",
+        /* Seçim satırı belirli bir kayda gitmez; hedef seçeneklerin kendisindedir. */
+        hedefBüyü: null,
+        hedefHareket: null,
         seçenekler: seçilebilirler,
       });
       continue;
@@ -855,8 +919,11 @@ function seçimKazanımları(seçimler) {
         tr: kalıp.tr.replace("{adet}", String(adet)),
         en: ingilizce.replace("{adet}", String(adet)),
       },
-      açıklama: { tr: "", en: "" },
+      açıklama: { tr: kalıp.açıklamaTr ?? "", en: kalıp.açıklamaEn ?? "" },
       tür: kalıp.tür,
+      hedefBüyü: null,
+      hedefHareket: null,
+      açıklamaBağları: [],
       seçenekler: seçilebilirler,
     });
   }
@@ -959,6 +1026,9 @@ anaSınıflar.forEach((tanım, sıra) => {
     ikon: `/bg3/ikonlar/sınıflar/${kimlik}.png`,
     patchSürümü: PATCH_SÜRÜMÜ,
     hitZarı: CAN_ZARLARI[tanım.canPuanı] ?? "d8",
+    /* `BaseHp` 1. seviyenin sağlığı, `HpPerLevel` sonraki her seviyenin artışı. */
+    başlangıçSağlığı: tanım.canPuanı,
+    seviyeBaşınaSağlık: tanım.seviyeBaşınaSağlık,
     birincilKabiliyet: [KABİLİYET_SIRASI[tanım.birincilKabiliyet]].filter(Boolean),
     kurtarmaYeterlilikleri: kurtarmaAtışları(birinciSeviye?.boosts ?? ""),
     zırhYeterlilikleri: tümYeterlilikler.map((ad) => ZIRH_YETERLİLİKLERİ[ad]).filter(Boolean),
@@ -984,6 +1054,8 @@ anaSınıflar.forEach((tanım, sıra) => {
       "ikon",
       "patchSürümü",
       "hitZarı",
+      "başlangıçSağlığı",
+      "seviyeBaşınaSağlık",
       "birincilKabiliyet",
       "kurtarmaYeterlilikleri",
       "zırhYeterlilikleri",
@@ -1083,6 +1155,9 @@ function seviyeKayıtlarınıÜret(kayıtlar, sınıfKimliği, altSınıfKimliğ
           ad: { tr: marifet.tr, en: marifet.en },
           açıklama: { tr: "", en: "" },
           tür: "marifet",
+          /* Belirli bir marifet değil; bağ marifet liste sayfasına gider. */
+          hedefBüyü: null,
+          hedefHareket: null,
           seçenekler: [],
         });
       }

@@ -15,6 +15,9 @@
         "en": "When you are Prone, standing up uses only 1.5 m of your movement speed."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "When a creature misses you with a melee attack, you can spend 1 Ki Point as a reaction to use Unarmed Strike back at them."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

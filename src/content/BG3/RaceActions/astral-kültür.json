@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Astral Kültür",
+    "en": "Astral Knowledge"
+  },
+  "adresParçası": {
+    "tr": "astral-kültür",
+    "en": "astral-knowledge"
+  },
+  "özet": {
+    "tr": "Seçtiğin bir Kabiliyetin tüm Yetenekleriyle Yeterlilik kazanırsın.",
+    "en": "Gain Proficiency in all Skills of a chosen Ability."
+  },
+  "ikon": "/bg3/ikonlar/ırk-hareketleri/astral-kültür.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "tazelenme": null,
+  "hasarTürleri": [],
+  "ırklar": [
+    "githyanki"
+  ]
+}

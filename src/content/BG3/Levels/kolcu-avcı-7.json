@@ -15,30 +15,48 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Kalabalıktan Kaç",
             "en": "Escape the Horde"
           },
+          "açıklama": {
+            "tr": "Sana karşı yapılan Fırsat Saldırıları Dezavantajlıdır.",
+            "en": "Opportunity Attacks against you have Disadvantage."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Çelik İrade",
             "en": "Steel Will"
           },
+          "açıklama": {
+            "tr": "Sarsılmaz kararlılığın sana Korkutulmaya karşı yaptığın Kurtarma Atışlarında Avantaj veriyor.",
+            "en": "Your unshakeable resolve grants you Advantage on Saving Throws against being Frightened."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Çoklu Saldırı Savunması",
             "en": "Multiattack Defence"
           },
+          "açıklama": {
+            "tr": "Bir düşman sana saldırdığında düşmanın sonraki turuna kadar sana karşı attığı ekstra Saldırı Zarları -4 ceza alır.",
+            "en": "When an enemy attacks you, they have a -4 penalty to additional Attack Rolls against you until the start of their next turn."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

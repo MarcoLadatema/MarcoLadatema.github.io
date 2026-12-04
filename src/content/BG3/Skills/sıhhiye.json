@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Sıhhiye",
+    "en": "Medicine"
+  },
+  "adresParçası": {
+    "tr": "sıhhiye",
+    "en": "medicine"
+  },
+  "özet": {
+    "tr": "Semptomları tespit edersin. Hastalık teşhisi koyarsın.",
+    "en": "Recognise symptoms. Diagnose disease."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/sıhhiye.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "bilgelik",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

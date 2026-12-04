@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Hayvan İdaresi",
+    "en": "Animal Handling"
+  },
+  "adresParçası": {
+    "tr": "hayvan-idaresi",
+    "en": "animal-handling"
+  },
+  "özet": {
+    "tr": "Hayvanlara nüfuz edersin. Tüm köpekleri seversin.",
+    "en": "Influence animals. Pet all of the dogs."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/hayvan-idaresi.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "bilgelik",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

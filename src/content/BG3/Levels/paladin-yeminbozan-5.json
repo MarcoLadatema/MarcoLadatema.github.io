@@ -15,6 +15,9 @@
         "en": "Instil madness in a humanoid enemy, making them attack the creature closest to them (other than you), even if it's allied."
       },
       "tür": "büyü",
+      "hedefBüyü": "delilik-tacı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Create a dark shroud that Heavily Obscures and Blinds creatures within. Creatures cannot make ranged attacks into or out of it."
       },
       "tür": "büyü",
+      "hedefBüyü": "karanlık",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

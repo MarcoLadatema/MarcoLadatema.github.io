@@ -15,6 +15,9 @@
         "en": "You and any nearby allies gain a +Charisma Modifier (minimum 1) bonus to Saving Throws. The aura disappears if you fall Unconscious."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "koruma-aurası",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

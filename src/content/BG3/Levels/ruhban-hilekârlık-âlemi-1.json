@@ -15,6 +15,9 @@
         "en": "Grant another creature Advantage on Stealth Checks."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "düzenbazın-lütfu",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Charm a humanoid to prevent it from attacking you. You gain Advantage on Charisma Checks in dialogue."
       },
       "tür": "büyü",
+      "hedefBüyü": "kişi-cezbet",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Magically change all aspects of your appearance."
       },
       "tür": "büyü",
+      "hedefBüyü": "kılık-değiştir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

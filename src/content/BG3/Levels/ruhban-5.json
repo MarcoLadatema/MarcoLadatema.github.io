@@ -15,6 +15,9 @@
         "en": "When you successfully Turn an undead creature, it also takes 4d6 Radiant damage."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Create an undead servant from a corpse."
       },
       "tür": "büyü",
+      "hedefBüyü": "ölü-hareketlendir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Your allies will regain the maximum hit points possible when healed. They also gain Advantage on Wisdom Saving Throws and Death Saving Throws."
       },
       "tür": "büyü",
+      "hedefBüyü": "umut-ışığı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Curse a creature with your touch. The curse either bestows Disadvantage on checks and Saving Throws or attacks, lets you deal additional damage to the target, or robs it of its actions."
       },
       "tür": "büyü",
+      "hedefBüyü": "lanet-bahşet",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "Enchant an item to shine like the sun or summon a sphere of sunlight that dispels all darkness around it."
       },
       "tür": "büyü",
+      "hedefBüyü": "gün-ışığı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -75,6 +90,9 @@
         "en": "Put an ally in a protective coma. They become Resistant to all damage except Psychic damage. Disease and poison have no effect."
       },
       "tür": "büyü",
+      "hedefBüyü": "ölü-taklidi",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -87,6 +105,9 @@
         "en": "Inscribe a circle of arcane glyphs on the ground. When stepped on by an enemy, the selected magical effect will trigger."
       },
       "tür": "büyü",
+      "hedefBüyü": "muhafaza-glifi",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -99,6 +120,9 @@
         "en": "Heal your nearby allies."
       },
       "tür": "büyü",
+      "hedefBüyü": "kitle-iyileştirici-söz",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -111,6 +135,9 @@
         "en": "Touch a creature to grant it Resistance to Acid, Cold, Fire, Lightning, or Thunder damage."
       },
       "tür": "büyü",
+      "hedefBüyü": "enerjiden-korun",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -123,6 +150,9 @@
         "en": "Touch a creature or object to remove all Curses and Hexes affecting it."
       },
       "tür": "büyü",
+      "hedefBüyü": "lanet-kaldır",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -135,6 +165,9 @@
         "en": "Revive a companion. They return to life with 1 hit point."
       },
       "tür": "büyü",
+      "hedefBüyü": "diriltme",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -147,6 +180,9 @@
         "en": "Grant a semblance of life to a humanoid corpse, allowing it to answer up to 5 questions."
       },
       "tür": "büyü",
+      "hedefBüyü": "ölülerle-konuş",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -159,6 +195,9 @@
         "en": "Call forth spirits to protect you. Nearby enemies take 3d8 Radiant damage or 3d8 Necrotic damage per turn, and their movement speed is halved."
       },
       "tür": "büyü",
+      "hedefBüyü": "ruh-muhafızlar",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

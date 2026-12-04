@@ -15,6 +15,9 @@
         "en": "You specialise in taking out foes swiftly and ruthlessly. You gain a +3 bonus to Initiative. On the first turn of combat, your movement speed increases by 3 m, and you can make an attack that deals an additional 1d8 damage."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "You can see in the dark up to 24 m."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Hide from enemies by succeeding Stealth checks. Stick to the dark and avoid enemy sightlines. Attacking or casting a spell will reveal your location."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "dehşetli-pusucu-saklan",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Wrap yourself in shadows to become Invisible if you are obscured."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "gölge-örtü",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "Magically change all aspects of your appearance."
       },
       "tür": "büyü",
+      "hedefBüyü": "kılık-değiştir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

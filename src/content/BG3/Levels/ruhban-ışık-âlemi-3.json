@@ -15,6 +15,9 @@
         "en": "Summon a flaming sphere that damages nearby enemies and objects. You can move the sphere. It emits a bright light."
       },
       "tür": "büyü",
+      "hedefBüyü": "alev-küresi",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Hurl 3 rays of fire. Each ray deals 2d6 Fire damage."
       },
       "tür": "büyü",
+      "hedefBüyü": "kavurucu-ışın",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

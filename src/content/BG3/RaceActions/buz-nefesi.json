@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Buz Nefesi",
+    "en": "Frost Breath"
+  },
+  "adresParçası": {
+    "tr": "buz-nefesi",
+    "en": "frost-breath"
+  },
+  "özet": {
+    "tr": "Bir buz konisi püskürtürsün.",
+    "en": "Spew forth a cone of ice."
+  },
+  "ikon": "/bg3/ikonlar/ırk-hareketleri/buz-nefesi.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "tazelenme": "kısa-dinlenme",
+  "hasarTürleri": [
+    "soğuk"
+  ],
+  "ırklar": [
+    "ejderdoğan-beyaz-ejderdoğan",
+    "ejderdoğan-gümüş-ejderdoğan"
+  ]
+}

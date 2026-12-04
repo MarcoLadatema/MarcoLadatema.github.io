@@ -15,6 +15,9 @@
         "en": "Fire a cascade of magical broadheads and bodkin arrows upon nearby foes."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "yaylım-ateşi",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Strike out at all nearby foes, making separate attack rolls against each target."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "kasırga-saldırısı",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

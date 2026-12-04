@@ -16,6 +16,7 @@
   "üstIrk": "gnom",
   "hız": 7.5,
   "boyut": "küçük",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": 12,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Karanlıkta 12 m uzaklığa kadar görebilirsin.",
         "en": "You can see in the dark up to 12 m."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -38,7 +42,10 @@
         "tr": "Tarih Denemelerine Yeterlilik Bonusunun iki katını eklersin.",
         "en": "Add twice your Proficiency Bonus to History Checks."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

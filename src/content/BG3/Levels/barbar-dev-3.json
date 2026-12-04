@@ -15,6 +15,9 @@
         "en": "While Raging, you increase in size. Your Rage damage bonus is doubled on Throw attacks."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Your carrying capacity is increased by a quarter."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Gain Advantage on Intimidation and Performance Checks."
       },
       "tür": "büyü",
+      "hedefBüyü": "gözbağı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

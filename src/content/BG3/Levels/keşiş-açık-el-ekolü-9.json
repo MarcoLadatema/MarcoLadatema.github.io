@@ -15,6 +15,9 @@
         "en": "Hit a creature with your bare fists, making the ki in its body Resonate with yours."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "ki-yankısı-yumruk",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Hit a creature with your bare fists, making the ki in its body Resonate with yours."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "ki-yankısı-yumruk-bonus-aksiyon",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Detonate the ki of a creature Resonating with you, hitting the creature and anyone within 5 m of it."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "ki-yankısı-patlama",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

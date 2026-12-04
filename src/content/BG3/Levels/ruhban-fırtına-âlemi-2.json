@@ -15,6 +15,9 @@
         "en": "When you roll Thunder or Lightning damage, you can use your Channel Divinity to deal maximum damage instead."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

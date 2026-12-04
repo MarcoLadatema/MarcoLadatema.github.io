@@ -15,6 +15,9 @@
         "en": "Restrain an enemy. They cannot move. Attack Rolls against them have Advantage. Their Attack Rolls and Dexterity saves have Disadvantage."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "tabiatın-gazabı",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Turn nearby fey and fiends. They are forced to flee and cannot come close to you."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "inançsızları-defet",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Gain the ability to comprehend and communicate with beasts."
       },
       "tür": "büyü",
+      "hedefBüyü": "hayvanlarla-konuş",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Your attack summons thorny vines that possibly Ensnare your target."
       },
       "tür": "büyü",
+      "hedefBüyü": "tuzaklı-saldırı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

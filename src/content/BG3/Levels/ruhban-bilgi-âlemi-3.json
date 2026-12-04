@@ -15,6 +15,9 @@
         "en": "Humanoids can't be Charmed, Frightened, or become enraged."
       },
       "tür": "büyü",
+      "hedefBüyü": "sakin-duygular",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Hold a humanoid enemy still. They can't move, act or react. Attacks from within 3 m are always Critical Hits."
       },
       "tür": "büyü",
+      "hedefBüyü": "kişi-sabitle",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

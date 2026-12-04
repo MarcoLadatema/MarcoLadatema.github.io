@@ -15,6 +15,9 @@
         "en": "Damages all nearby creatures and objects. Creatures made of inorganic material such as stone have Disadvantage on their Saving Throw."
       },
       "tür": "büyü",
+      "hedefBüyü": "parçala",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Summon a strong wind that clears all clouds and pushes creatures back 5 m, forcing them Off Balance."
       },
       "tür": "büyü",
+      "hedefBüyü": "ani-rüzgâr",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Atletizm",
+    "en": "Athletics"
+  },
+  "adresParçası": {
+    "tr": "atletizm",
+    "en": "athletics"
+  },
+  "özet": {
+    "tr": "Fit kal. Fiziksel marifetler gerçekleştir.\n\nİtmene ve itilmeye karşı direnmene yardımcı olur.",
+    "en": "Stay fit. Perform physical stunts.\n\nHelps you shove and resist being shoved."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/atletizm.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "güç",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

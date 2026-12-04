@@ -15,6 +15,9 @@
         "en": "Your hands sap the ki from your enemies' bodies. Your unarmed attacks deal an additional 1d4 + Wisdom Modifier Necrotic damage."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Your strikes interrupt the ki flow to your enemies' minds. Your unarmed attacks deal an additional 1d4 + Wisdom Modifier Psychic damage."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Infuse your strikes with ki from outside your body. Your unarmed attacks deal an additional 1d4 + Wisdom Modifier Radiant damage."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Regain half your Ki Points and enter a temporary state of Wholeness where you regain ki points and have an extra bonus action."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "beden-bütünlüğü",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

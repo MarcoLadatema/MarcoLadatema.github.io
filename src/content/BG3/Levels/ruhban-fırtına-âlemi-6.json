@@ -15,6 +15,9 @@
         "en": "When you deal Lightning or Thunder damage to a creature that is Large or smaller, you can also push it up to 3 m."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

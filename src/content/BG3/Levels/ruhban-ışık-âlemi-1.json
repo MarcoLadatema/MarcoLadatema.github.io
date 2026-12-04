@@ -15,6 +15,9 @@
         "en": "Shield yourself with divine light. Use your reaction to impose Disadvantage on an attacker, possibly causing their attack to miss."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Each flammable target is hit with 3d6 Fire damage."
       },
       "tür": "büyü",
+      "hedefBüyü": "yakan-eller",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "All targets within the light turn visible, and Attack Rolls against them have Advantage."
       },
       "tür": "büyü",
+      "hedefBüyü": "peri-ateşi",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Infuse an object with an aura of light."
       },
       "tür": "büyü",
+      "hedefBüyü": "ışık",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

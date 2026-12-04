@@ -15,6 +15,9 @@
         "en": "Your devotion empowers your healing spells. When casting a healing spell, the target regains additional hit points equal to 2 + the spell's level."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Heal a creature you can touch."
       },
       "tür": "büyü",
+      "hedefBüyü": "yaraları-iyileştir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Bless up to 3 creatures. They gain a +1d4 bonus to Attack Rolls and Saving Throws."
       },
       "tür": "büyü",
+      "hedefBüyü": "kutsama",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

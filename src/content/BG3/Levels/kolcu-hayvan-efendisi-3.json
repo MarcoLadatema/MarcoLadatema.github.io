@@ -15,6 +15,9 @@
         "en": "Gain a beast companion that accompanies you on your adventures and fights alongside you."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "kolcunun-yoldaşı",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

@@ -15,6 +15,9 @@
         "en": "Foes may suffer a Wild Magic Surge while casting spells near your fluctuating magic."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

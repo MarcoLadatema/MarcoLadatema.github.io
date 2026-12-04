@@ -15,6 +15,9 @@
         "en": "You can use the Rage feature."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Your body is as resilient as any armour. While not wearing armour, you add your Constitution Modifier to your Armour Class."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,54 +45,87 @@
         "en": ""
       },
       "tür": "yeterlilik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Hayvan İdaresi",
             "en": "Animal Handling"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "hayvan-idaresi"
         },
         {
           "metin": {
             "tr": "Atletizm",
             "en": "Athletics"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "atletizm"
         },
         {
           "metin": {
             "tr": "Gözdağı",
             "en": "Intimidation"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "gözdağı"
         },
         {
           "metin": {
             "tr": "Tabiat",
             "en": "Nature"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "tabiat"
         },
         {
           "metin": {
             "tr": "Tespit",
             "en": "Perception"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "tespit"
         },
         {
           "metin": {
             "tr": "Yaban İrfanı",
             "en": "Survival"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "yaban-irfanı"
         }
       ]
     }

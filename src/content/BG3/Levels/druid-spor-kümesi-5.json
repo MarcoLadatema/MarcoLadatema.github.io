@@ -15,6 +15,9 @@
         "en": "Create an undead servant from a corpse."
       },
       "tür": "büyü",
+      "hedefBüyü": "ölü-hareketlendir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Transform yourself or an ally into a tiny gas cloud. It can't fall, and fits through small openings. It is very hard to damage."
       },
       "tür": "büyü",
+      "hedefBüyü": "gaz-formu",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

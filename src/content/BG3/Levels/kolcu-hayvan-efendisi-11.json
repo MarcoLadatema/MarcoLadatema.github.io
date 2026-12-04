@@ -15,6 +15,9 @@
         "en": "Your bond with your companion has deepened, unlocking their inner strength and giving them an Extra Attack."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

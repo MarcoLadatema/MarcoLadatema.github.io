@@ -15,6 +15,9 @@
         "en": "Turn your weapon into a Sacred Weapon. It has a higher chance of hitting, and emits a bright light."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "kutsal-silah",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Turn nearby undead and fiends. They are forced to flee and cannot come close to you."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "melun-defet",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Protect an ally against the attacks and powers of aberrations, celestials, elementals, fey, fiends, and undead."
       },
       "tür": "büyü",
+      "hedefBüyü": "iyiden-ve-kötüden-koruma",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "You or an ally cannot be targeted until you attack or harm a creature. You can still take damage from area spells."
       },
       "tür": "büyü",
+      "hedefBüyü": "barınak",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

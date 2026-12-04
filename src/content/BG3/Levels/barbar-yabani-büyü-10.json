@@ -15,6 +15,9 @@
         "en": "While enraged, when you take damage or fail a Saving Throw, you trigger another Wild Magic effect that replaces the current one."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

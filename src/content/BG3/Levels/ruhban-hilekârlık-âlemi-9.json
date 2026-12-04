@@ -15,6 +15,9 @@
         "en": "Make a humanoid fight alongside you. Every time the creature takes damage, it makes a Wisdom Saving Throw against your domination. Allies cannot be dominated."
       },
       "tür": "büyü",
+      "hedefBüyü": "kişiye-hükmet",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Disguise up to 4 members of your adventuring party."
       },
       "tür": "büyü",
+      "hedefBüyü": "görünüş",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

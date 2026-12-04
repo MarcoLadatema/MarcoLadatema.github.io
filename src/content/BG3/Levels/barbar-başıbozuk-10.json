@@ -15,6 +15,9 @@
         "en": "Menace an enemy and instil a terrible Fear within them."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "göz-korkutucu-varlık",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

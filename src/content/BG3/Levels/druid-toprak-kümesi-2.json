@@ -15,6 +15,9 @@
         "en": "Magically assume the shape of a beast."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Assume the shape of a giant badger that can Burrow into the ground. The badger has a starting health of 13 hit points that increases every two druid levels."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-porsuk",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Assume the shape of a giant spider that can Enweb enemies. The giant spider has a starting health of 20 hit points that increases every two druid levels."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-örümcek",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Assume the shape of a dire wolf that can Incite allies and Distract enemies. The dire wolf has a starting health of 18 hit points that increases every two druid levels."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-kurt",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "Take the shape of a cat that can avoid attention and Meow to distract enemies. It has 2 hit points."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-kedi",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -75,6 +90,9 @@
         "en": "Replenish expended spell slots while out of combat."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "doğal-toparlanma",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -87,54 +105,87 @@
         "en": ""
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Rehberlik",
             "en": "Guidance"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "rehberlik",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Asit Püskürt",
             "en": "Poison Spray"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "asit-püskürt",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Alev Yarat",
             "en": "Produce Flame"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "alev-yarat",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Direnç",
             "en": "Resistance"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "direnç",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Şilelag",
             "en": "Shillelagh"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "şilelag",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Dikenli Kamçı",
             "en": "Thorn Whip"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": "dikenli-kamçı",
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

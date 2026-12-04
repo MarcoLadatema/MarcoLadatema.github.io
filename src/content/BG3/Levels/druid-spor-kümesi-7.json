@@ -15,6 +15,9 @@
         "en": "Plants take maximum damage from this spell, and have Disadvantage on the Saving Throw against it."
       },
       "tür": "büyü",
+      "hedefBüyü": "viran",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Confuse a group of creatures, causing them to attack at random, wander around aimlessly, and occasionally skip turns in the stupor."
       },
       "tür": "büyü",
+      "hedefBüyü": "afallama",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

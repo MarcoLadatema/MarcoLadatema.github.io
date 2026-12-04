@@ -15,6 +15,9 @@
         "en": "Summon forth a creature of darkness."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "uğursuz-tazı",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

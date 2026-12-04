@@ -15,6 +15,9 @@
         "en": "Protect a creature from attacks: increase its Armour Class up to 16."
       },
       "tür": "büyü",
+      "hedefBüyü": "kabukpost",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Grant a creature the ability to see in the dark out to a range of 12 m."
       },
       "tür": "büyü",
+      "hedefBüyü": "karagörü",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Bestow a magical enhancement upon an ally. They gain Advantage on Ability Checks with a chosen Ability."
       },
       "tür": "büyü",
+      "hedefBüyü": "kabiliyet-geliştir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Conjure a flaming scimitar in your hand that deals 3d6 Fire damage and sheds bright light in a 3 m radius and dim light in a 6 m radius."
       },
       "tür": "büyü",
+      "hedefBüyü": "alev-kılıcı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "Summon a flaming sphere that damages nearby enemies and objects. You can move the sphere. It emits a bright light."
       },
       "tür": "büyü",
+      "hedefBüyü": "alev-küresi",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -75,6 +90,9 @@
         "en": "Summon a strong wind that clears all clouds and pushes creatures back 5 m, forcing them Off Balance."
       },
       "tür": "büyü",
+      "hedefBüyü": "ani-rüzgâr",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -87,6 +105,9 @@
         "en": "Cause a metal weapon or armour to glow red-hot and force the wearer to let go or receive Disadvantage on Attack Rolls and Ability Checks."
       },
       "tür": "büyü",
+      "hedefBüyü": "metal-ısıt",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -99,6 +120,9 @@
         "en": "Hold a humanoid enemy still. They can't move, act or react. Attacks from within 3 m are always Critical Hits."
       },
       "tür": "büyü",
+      "hedefBüyü": "kişi-sabitle",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -111,6 +135,9 @@
         "en": "Cure a creature from disease, poison, paralysis or blindness."
       },
       "tür": "büyü",
+      "hedefBüyü": "zayıf-onarım",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -123,6 +150,9 @@
         "en": "Call down a beam of light that damages any creature that enters the beam or starts its turn in the light. You can use an action to move the beam 18 m."
       },
       "tür": "büyü",
+      "hedefBüyü": "ay-ışını",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -135,6 +165,9 @@
         "en": "Call forth a veil of shadows and silence that gives you and all nearby companions a +10 bonus to Stealth Checks."
       },
       "tür": "büyü",
+      "hedefBüyü": "iz-bırakmadan-geç",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -147,6 +180,9 @@
         "en": "Touch a creature to neutralise all poisons affecting it, and grant it protection against poisonous influences."
       },
       "tür": "büyü",
+      "hedefBüyü": "zehir-koruması",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -159,6 +195,9 @@
         "en": "Shape a piece of ground into hard spikes. Movement is halved. A creature walking on the spikes takes 2d4 Piercing damage for every 1.5 m it moves."
       },
       "tür": "büyü",
+      "hedefBüyü": "kazık-çıkar",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

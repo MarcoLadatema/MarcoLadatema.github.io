@@ -15,6 +15,9 @@
         "en": "You've trained to strike swift and true. When you land a Critical Hit, you roll an extra damage die as well as the normal additional critical dice."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

@@ -15,70 +15,113 @@
         "en": ""
       },
       "tür": "yeterlilik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Hayvan İdaresi",
             "en": "Animal Handling"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "hayvan-idaresi"
         },
         {
           "metin": {
             "tr": "Atletizm",
             "en": "Athletics"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "atletizm"
         },
         {
           "metin": {
             "tr": "Sezgi",
             "en": "Insight"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "sezgi"
         },
         {
           "metin": {
             "tr": "İnceleme",
             "en": "Investigation"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "inceleme"
         },
         {
           "metin": {
             "tr": "Tabiat",
             "en": "Nature"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "tabiat"
         },
         {
           "metin": {
             "tr": "Tespit",
             "en": "Perception"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "tespit"
         },
         {
           "metin": {
             "tr": "Gizlilik",
             "en": "Stealth"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "gizlilik"
         },
         {
           "metin": {
             "tr": "Yaban İrfanı",
             "en": "Survival"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "yaban-irfanı"
         }
       ]
     },
@@ -92,46 +135,74 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Kelle Avcısı",
             "en": "Bounty Hunter"
           },
+          "açıklama": {
+            "tr": "İnceleme yeteneğinde Yeterlilik kazanırsın. Tuzaklı Saldırıyla (Menzilli ya da Yakın Dövüş) vurduğun yaratıklar Kurtarma Atışlarına Dezavantaj alır.",
+            "en": "You gain Proficiency in Investigation. Creatures you hit with Ensnaring Strike (either ranged or melee) have Disadvantage on their Saving Throw."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Perdenin Koruyucusu",
             "en": "Keeper of the Veil"
           },
+          "açıklama": {
+            "tr": "Diğer varoluş düzlemlerinden gelen yaratıkları avlamakta uzmansın. Mistik Kültür yeteneğinde Yeterlilik kazanırsın ve İyiden ve Kötüden Koruma büyüsünü yapabilirsin.",
+            "en": "You specialise in hunting creatures from other planes of existence. You gain Proficiency in Arcana, and can cast Protection from Evil and Good."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Büyü Kıran",
             "en": "Mage Breaker"
           },
+          "açıklama": {
+            "tr": "Büyü kullanıcılarıyla yapılan savaşlarla dolu bir mazin var. Mistik Kültür alanında Yeterlilik sahibi olursun ve İsabetli Vuruş büyüsü yapabilirsin.",
+            "en": "You have a history of battling spellcasters. You gain Proficiency in Arcana and can cast True Strike."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kolcu Şövalye",
             "en": "Ranger Knight"
           },
+          "açıklama": {
+            "tr": "Bir tahta ya da ulusa hizmet etmek ve düşmanlarını yerle bir etmek için yemin ettin. Tarih Bilgisi ve Ağır Zırh Yeterliliği kazanırsın.",
+            "en": "You have sworn to serve a crown or nation and seek to bring its foes to ruin. Gain Skill Proficiency in History and Armour Proficiency with Heavy Armour."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kutsal Avcı",
             "en": "Sanctified Stalker"
           },
+          "açıklama": {
+            "tr": "Bir kutsal tarikatın veya druid tarikatının düşmanlarını avlamaya yemin ettin. Din Kültürü alanında Yeterlilik sahibi olursun ve Kutsal Ateş büyüsü yapabilirsin.",
+            "en": "You swore to hunt the enemies of a holy or druidic order. You gain Proficiency in Religion and can cast Sacred Flame."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

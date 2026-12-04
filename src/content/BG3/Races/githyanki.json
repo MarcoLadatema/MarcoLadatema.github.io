@@ -16,6 +16,7 @@
   "üstIrk": null,
   "hız": 9,
   "boyut": "orta",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": null,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Bir ömür boyunca durmaksızın yaptığın idmanlar sana Hafif ve Orta Zırhlarda Zırh Yeterliliği verirken kısa-kılıç, uzun-kılıç ve dev-kılıçlarla Yeterlilik sağlar.",
         "en": "A lifetime of relentless training gave you Armour Proficiency with Light and Medium Armour, as well as Proficiency with the Shortsword, Longsword, and Greatsword."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -38,7 +42,10 @@
         "tr": "Seçtiğin bir Kabiliyetin tüm Yetenekleriyle Yeterlilik kazanırsın.",
         "en": "Gain Proficiency in all Skills of a chosen Ability."
       },
-      "seviye": 1
+      "hedefBüyü": null,
+      "hedefIrkHareketi": "astral-kültür",
+      "seviye": 1,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -49,7 +56,10 @@
         "tr": "Nesneleri manipüle edebilen ve nesnelerle etkileşime girebilen görünmez bir el oluşturursun.",
         "en": "Create an invisible spectral hand that can manipulate and interact with objects."
       },
-      "seviye": 1
+      "hedefBüyü": "githyanki-psionikleri-büyücü-eli",
+      "hedefIrkHareketi": null,
+      "seviye": 1,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -60,7 +70,10 @@
         "tr": "Bir yaratığın sıçrama mesafesini üç katına çıkarırsın.",
         "en": "Triple a creature's jumping distance."
       },
-      "seviye": 3
+      "hedefBüyü": "githyanki-psionikleri-sıçrama",
+      "hedefIrkHareketi": null,
+      "seviye": 3,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -71,7 +84,10 @@
         "tr": "Siyah bir sisle çevrelenerek, görebildiğin boş bir alana ışınlanırsın.",
         "en": "Surrounded by silver mist, you teleport to an unoccupied space you can see."
       },
-      "seviye": 5
+      "hedefBüyü": "sis-sıçraması",
+      "hedefIrkHareketi": null,
+      "seviye": 5,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

@@ -15,6 +15,9 @@
         "en": "Use your blessed touch to heal a creature or cure it of all diseases and poisons."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "kutsal-eller",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Gain Advantage on Attack Rolls against celestials, fiends, and undead."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "ilahi-his",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,54 +45,87 @@
         "en": ""
       },
       "tür": "yeterlilik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Atletizm",
             "en": "Athletics"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "atletizm"
         },
         {
           "metin": {
             "tr": "Sezgi",
             "en": "Insight"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "sezgi"
         },
         {
           "metin": {
             "tr": "Gözdağı",
             "en": "Intimidation"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "gözdağı"
         },
         {
           "metin": {
             "tr": "Sıhhiye",
             "en": "Medicine"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "sıhhiye"
         },
         {
           "metin": {
             "tr": "İkna",
             "en": "Persuasion"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "ikna"
         },
         {
           "metin": {
             "tr": "Din Kültürü",
             "en": "Religion"
           },
+          "açıklama": {
+            "tr": "",
+            "en": ""
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": "din-kültürü"
         }
       ]
     }

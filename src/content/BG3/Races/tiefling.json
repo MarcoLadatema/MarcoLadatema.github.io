@@ -16,6 +16,7 @@
   "üstIrk": null,
   "hız": 9,
   "boyut": "orta",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": 12,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Karanlıkta 12 m uzaklığa kadar görebilirsin.",
         "en": "You can see in the dark up to 12 m."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -38,7 +42,10 @@
         "tr": "Ateş hasarına karşı dirençlisin, yalnızca yarı hasar alırsın.",
         "en": "You have resistance to Fire damage, taking only half damage from it."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

@@ -15,6 +15,9 @@
         "en": "Attack up to 2 enemies at once."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "kesici-jest-yakın-dövüş",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Attack defensively, increasing your Armour Class by 4 if you hit."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "defansif-jest-yakın-dövüş",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Attack defensively, increasing your Armour Class by 4 if you hit."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "defansif-jest-menzilli",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Thrust your weapon with enough force to push your target back 6 m. Afterwards, you can Teleport to the target."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "hareketli-jest-yakın-dövüş",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "Shoot a target with enough force to push it back 6 m. Afterwards, you can Teleport to the target."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "hareketli-jest-menzilli",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -75,6 +90,9 @@
         "en": "Attack up to 2 enemies at once."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "kesici-jest-menzilli",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -87,22 +105,35 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Düello",
             "en": "Duelling"
           },
+          "açıklama": {
+            "tr": "Çift-Elli olmayan bir yakın dövüş silahını tek elinle kuşandığında ve diğer elin boş kaldığında o silahla ekstra 2 hasar verirsin.",
+            "en": "When you are wielding a melee weapon that is not Two-Handed in one hand, and no weapon in the other, you deal an additional 2 damage with that weapon."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Çifte Silahlı Dövüş",
             "en": "Two-Weapon Fighting"
           },
+          "açıklama": {
+            "tr": "Ters elindeki silahla saldırı yaptığında, saldırı hasarına Kabiliyet Etkenini ekleyebilirsin.",
+            "en": "When you make an attack with your off-hand weapon, you can add your Ability Modifier to the damage of the attack."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

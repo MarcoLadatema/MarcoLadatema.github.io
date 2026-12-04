@@ -15,6 +15,9 @@
         "en": "When you hit a creature with a melee attack, you can use your Channel Divinity to deal extra Necrotic damage."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

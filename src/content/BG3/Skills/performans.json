@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Performans",
+    "en": "Performance"
+  },
+  "adresParçası": {
+    "tr": "performans",
+    "en": "performance"
+  },
+  "özet": {
+    "tr": "Seyircileri eğlendir. Sahneye hâkim ol.",
+    "en": "Entertain audiences. Command the stage."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/performans.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "karizma",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

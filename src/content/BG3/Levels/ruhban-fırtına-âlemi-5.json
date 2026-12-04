@@ -15,6 +15,9 @@
         "en": "Lightning strikes all targets within range. Then for 10 turns, you can call down lightning again without expending a spell slot."
       },
       "tür": "büyü",
+      "hedefBüyü": "yıldırım-çağır",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Call forth a storm that disrupts the Concentration of spellcasters, douses fires, and creates an ice surface."
       },
       "tür": "büyü",
+      "hedefBüyü": "sulusepken-fırtınası",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

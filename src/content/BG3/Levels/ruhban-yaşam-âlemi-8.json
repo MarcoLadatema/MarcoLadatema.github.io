@@ -15,6 +15,9 @@
         "en": "Strike a foe with your weapon as it becomes wreathed in gleaming radiance."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "ilahi-darbe-ışıltı",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

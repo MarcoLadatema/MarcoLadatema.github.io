@@ -16,6 +16,7 @@
   "üstIrk": null,
   "hız": 7.5,
   "boyut": "orta",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": 12,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Savaş Baltası, El Baltası, Hafif Balta ve Savaş Çekici silahlarında Yeterliliğe sahipsin.",
         "en": "You have Proficiency with the Battleaxe, Handaxe, Light Hammer, and Warhammer."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -38,7 +42,10 @@
         "tr": "Karanlıkta 12 m uzaklığa kadar görebilirsin.",
         "en": "You can see in the dark up to 12 m."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -49,7 +56,10 @@
         "tr": "Zehirlenmeye karşı Kurtarma Atışlarında Avantaj sahibi ve Zehir hasarına karşı dirençli olursun.",
         "en": "You have Advantage on Saving Throws against Poison, and you have Resistance against Poison damage."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

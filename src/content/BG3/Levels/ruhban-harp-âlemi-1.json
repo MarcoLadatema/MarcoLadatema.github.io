@@ -15,6 +15,9 @@
         "en": "When you make an unarmed or weapon attack, you can spend a War Priest Charge to make an additional attack as a bonus action."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Your weapon attacks deal an additional 1d4 Radiant damage."
       },
       "tür": "büyü",
+      "hedefBüyü": "ilahi-lütuf",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Protect a creature from attacks: increase its Armour Class by 2."
       },
       "tür": "büyü",
+      "hedefBüyü": "inanç-kalkanı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

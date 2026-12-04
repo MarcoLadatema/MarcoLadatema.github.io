@@ -15,6 +15,9 @@
         "en": "Surrounded by silver mist, you teleport to an unoccupied space you can see."
       },
       "tür": "büyü",
+      "hedefBüyü": "sis-sıçraması",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

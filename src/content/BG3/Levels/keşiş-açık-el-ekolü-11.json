@@ -15,6 +15,9 @@
         "en": "Long Rests surround you with an aura of peace, granting you Sanctuary."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

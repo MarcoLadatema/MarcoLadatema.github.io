@@ -15,6 +15,9 @@
         "en": "Curse a creature with your touch. The curse either bestows Disadvantage on checks and Saving Throws or attacks, lets you deal additional damage to the target, or robs it of its actions."
       },
       "tür": "büyü",
+      "hedefBüyü": "lanet-bahşet",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Create an undead servant from a corpse."
       },
       "tür": "büyü",
+      "hedefBüyü": "ölü-hareketlendir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

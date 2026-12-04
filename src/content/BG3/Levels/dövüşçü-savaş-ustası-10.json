@@ -15,6 +15,9 @@
         "en": "The size of your Superiority Dice increases to 1d10."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,118 +30,191 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Komutan Darbesi",
             "en": "Commander's Strike"
           },
+          "açıklama": {
+            "tr": "Bir müttefiki düşmana saldırması için yönlendirirsin. Müttefik, bir sonraki turunda silah saldırısı yapmak için bir reaksiyon kullanır.",
+            "en": "Direct an ally to strike a foe. The ally uses a reaction on their next turn to make a weapon attack."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Silahsızlandırma Saldırısı",
             "en": "Disarming Attack"
           },
+          "açıklama": {
+            "tr": "Bir üstünlük zarı harcayıp bir saldırı yaparsın; ekstra 1d8 (10. seviyeden 1d10) hasar verirsin ve hedefini tuttuğu silahı bırakmaya zorlarsın.",
+            "en": "Spend a superiority die to make an attack that deals an additional 1d8 (1d10 from level 10) damage and possibly forces the target to drop the weapons they are holding."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Dikkat Dağıtan Darbe",
             "en": "Distracting Strike"
           },
+          "açıklama": {
+            "tr": "Hedefinin Dikkatini Dağıtırsın, müttefiklerin hedefe karşı attıkları bir sonraki Saldırı Zarlarına Avantaj kazanır.",
+            "en": "Distract your target, giving your allies Advantage on their next Attack Roll against the target."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kaçınma Ayak Hareketleri",
             "en": "Evasive Footwork"
           },
+          "açıklama": {
+            "tr": "Bir raunt boyunca sana yapılacak yakın dövüş saldırılarına Dezavantaj uygulayarak saldırılardan kaçınabilirsin.",
+            "en": "You can evade attacks by imposing Disadvantage on melee attacks against you for a round."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Yanıltıcı Saldırı",
             "en": "Feinting Attack"
           },
+          "açıklama": {
+            "tr": "Hem aksiyonunu hem de bonus aksiyonunu bir tur içinde harcayarak bir hedefe Avantaj ile saldırırsın ve ekstra 1d8 (10. seviyeden 1d10) hasar verirsin.",
+            "en": "You can use both your action and bonus action on a turn to attack a target with Advantage and deal an additional 1d8 (1d10 from level 10) damage."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kışkırtıcı Saldırı",
             "en": "Goading Attack"
           },
+          "açıklama": {
+            "tr": "Ekstra 1d8 (10. seviyeden 1d10) verirsin ve hedefi sana saldırması için kışkırtırsın. Hedef başka birine saldırırken Dezavantajlıdır.",
+            "en": "Deal an additional 1d8 (1d10 from level 10) and attempt to goad the target into attacking you. Target receives Disadvantage on attacking any other creature."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Manevra Saldırısı",
             "en": "Manoeuvring Attack"
           },
+          "açıklama": {
+            "tr": "Bir üstünlük zarı harcayıp bir saldırı yaparak ekstra 1d8 (10. seviyeden 1d10) hasar verirsin. Vurduğunda dost bir yaratık seçersin, hareket hızının yarısını geri kazanır. Fırsat saldırısı tetiklemez.",
+            "en": "Spend a superiority die to make an attack that deals an additional 1d8 (1d10 from level 10) damage. On hit, select which friendly creature will gain half its movement speed. It will not provoke attacks of opportunity."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Tehditkâr Saldırı",
             "en": "Menacing Attack"
           },
+          "açıklama": {
+            "tr": "Bir üstünlük zarı harcayıp bir saldırı yaparak ekstra 1d8 (10. seviyeden 1d10) hasar verirsin ve hedefini ihtimale bağlı olarak Korkutursun.",
+            "en": "Spend a superiority die to make an attack that deals an additional 1d8 (1d10 from level 10) damage and possibly Frightens the target."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Hassas Saldırı",
             "en": "Precision Attack"
           },
+          "açıklama": {
+            "tr": "Bir Üstünlük Zarı harcayıp bir Saldırı Zarının sonucuna ekleyebilirsin.",
+            "en": "You can spend a Superiority Die to add it to the result to an Attack Roll."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "İtici Saldırı",
             "en": "Pushing Attack"
           },
+          "açıklama": {
+            "tr": "Bir üstünlük zarı harcayıp bir saldırı yaparak ekstra 1d8 (10. seviyeden 1d10) hasar verirsin ve hedefini ihtimale bağlı olarak 4.5 m geri itersin.",
+            "en": "Spend a superiority die to make an attack that deals an additional 1d8 (1d10 from level 10) damage and possibly pushes the target back 4.5 m."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Toparlanma",
             "en": "Rally"
           },
+          "açıklama": {
+            "tr": "Bir müttefike 8 geçici can puanı kazandırıp kararlılıklarını pekiştirmek için bir Üstünlük Zarı harcarsın.",
+            "en": "Expend a superiority die to grant an ally 8 temporary hit points, bolstering their resolve."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Hazırcevap",
             "en": "Riposte"
           },
+          "açıklama": {
+            "tr": "Düşman bir yaratık yakın dövüş saldırısıyla seni ıskaladığında bir üstünlük zarı kullanarak güçlü bir saldırıyla misilleme yaparsın ve ekstra 1d8 (10. seviyeden 1d10) hasar verirsin.",
+            "en": "When a hostile creature misses you with a melee attack, expend a superiority die to retaliate with a powerful strike that deals an additional 1d8 (1d10 from level 10) damage."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Süpürücü Saldırı",
             "en": "Sweeping Attack"
           },
+          "açıklama": {
+            "tr": "Tek seferde birden fazla düşmana saldırmak için silahını hızlıca geniş bir yay şeklinde savurursun. Hasar için üstünlük zarı atarsın.",
+            "en": "Swing your weapon in a rapid, sweeping arc to attack multiple enemies at once. Roll your superiority die for damage."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Sendeleten Saldırı",
             "en": "Trip Attack"
           },
+          "açıklama": {
+            "tr": "Bir üstünlük zarı harcayıp bir saldırı yaparak ekstra 1d8 (10. seviyeden 1d10) hasar verirsin ve hedefini ihtimale bağlı olarak Düşürürsün.",
+            "en": "Spend a superiority die to make an attack that deals an additional 1d8 (1d10 from level 10) damage and possibly knocks the target Prone."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

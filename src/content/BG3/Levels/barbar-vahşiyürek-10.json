@@ -15,46 +15,74 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Ayı Kalbi",
             "en": "Bear Heart"
           },
+          "açıklama": {
+            "tr": "Hiddet durumundayken Amansız Gaddarlığı, kullanabilir ve psişik hasar dışındaki tüm hasarlara karşı bağışık olabilirsin.",
+            "en": "While Raging, you can use Unrelenting Ferocity, and have Resistance to all damage except Psychic damage."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kartal Kalbi",
             "en": "Eagle Heart"
           },
+          "açıklama": {
+            "tr": "Hiddet durumundayken Dalma Saldırısını kullanabilirsin. Düşmanların ayrıca sana karşı olan Fırsat Saldırılarında Dezavantaj elde ederler ve bonus aksiyon olarak Depar kullanabilirsin.",
+            "en": "While Raging, you can use Diving Strike. Foes also have Disadvantage on Opportunity Attacks against you, and you can use Dash as a bonus action."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Geyik Kalbi",
             "en": "Elk Heart"
           },
+          "açıklama": {
+            "tr": "Hiddet durumundayken İlkel İzdiham kullanarak hareket hızını 4.5 m artırabilirsin.",
+            "en": "While Raging, you can use Primal Stampede, and your movement speed increases by 4.5 m."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kaplan Kalbi",
             "en": "Tiger Heart"
           },
+          "açıklama": {
+            "tr": "Hiddet durumundayken Kaplan Kana Susamışlığını kullanarak atlama mesafeni 4.5 m artırabilirsin.",
+            "en": "While Raging, you can use Tiger's Bloodlust, and your jump distance increases by 4.5 m."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kurt Kalbi",
             "en": "Wolf Heart"
           },
+          "açıklama": {
+            "tr": "Hiddet durumundayken Kışkırtıcı Ulumayı kullanarak müttefiklerinin 2 m çevrendeki düşmanlara karşı yakın saldırı Saldırı Zarlarında Avantaj elde etmesini sağlayabilirsin.",
+            "en": "While Raging, you can use Inciting Howl, and your allies have Advantage on melee Attack Rolls against enemies within 2 m of you."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     },
@@ -68,86 +96,139 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Yaratık Tezahürü: Ayı",
             "en": "Aspect of the Beast: Bear"
           },
+          "açıklama": {
+            "tr": "Ayı Tezahürü sana güç kuvvet veriyor. Taşıma kapasiten iki katına çıkar ve Kuvvet Denemelerine Avantaj kazanırsın.",
+            "en": "The Aspect of the Bear infuses you with strength. Your carrying capacity is doubled, and you have Advantage on Strength Checks."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Yaratık Tezahürü: Şempanze",
             "en": "Aspect of the Beast: Chimpanzee"
           },
+          "açıklama": {
+            "tr": "Şempanze Tezahürü sana çevik bir muzırlık verir. Düşme hasarına Direnç kazanırsın ve kamp malzemelerini fırlatmak hedefleri Kör Eder.",
+            "en": "The Aspect of the Chimpanzee grants you a nimble mischievousness. You gain Resistance to Falling damage, and throwing camp supplies Blinds targets."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Yaratık Tezahürü: Timsah",
             "en": "Aspect of the Beast: Crocodile"
           },
+          "açıklama": {
+            "tr": "Timsah Tezahürü, su içinde çevikliğini artırır. Su temelli yüzeylerde dururken hareket hızın 3 m artar. Kaygan yüzeylerde de yere düşmeye karşın Düşme Kurtarma Atışlarında Avantajın olur.",
+            "en": "The Aspect of the Crocodile increases your agility in the water. Your movement speed increases by 3 m while standing in water-based surfaces. On slippery surfaces, you also have Advantage on Saving Throws against being knocked Prone."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Yaratık Tezahürü: Kartal",
             "en": "Aspect of the Beast: Eagle"
           },
+          "açıklama": {
+            "tr": "Kartal Tezahürü, görüş yeteneğini artırır. Karanlıkta 12 m'e kadar görebilirsin ve Tespit'te Deneme Avantaj elde edersin.",
+            "en": "The Aspect of the Eagle enhances your eyesight. You can see in the dark up to 12 m, and gain Advantage on Perception Checks."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Yaratık Tezahürü: Geyik",
             "en": "Aspect of the Beast: Elk"
           },
+          "açıklama": {
+            "tr": "Geyik Tezahürü inanılmaz hız kazandırır. Geyik Tezahürünü kullanarak kendine ve yakınındaki müttefiklerine hareket hızı kazandırabilirsin.",
+            "en": "The Aspect of the Elk grants you astounding swiftness. You can use Aspect of the Elk, giving yourself and nearby allies extra movement speed."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Yaratık Tezahürü: Bal Porsuğu",
             "en": "Aspect of the Beast: Honey Badger"
           },
+          "açıklama": {
+            "tr": "Turunun başında Zehirlenmiş, Korkmuş veya Cezbedilmiş durumdaysan bir Hiddet Şarjı harcamadan Hiddetlenmek için %50 şansın olur.",
+            "en": "If you're Poisoned, Frightened, or Charmed at the start of your turn, you have a 50% chance to begin Raging without expending a Rage Charge."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Yaratık Tezahürü: Aygır",
             "en": "Aspect of the Beast: Stallion"
           },
+          "açıklama": {
+            "tr": "Aygır Tezahürü, hareket ederken koruma sağlar. Depar, geçici olarak Barbar seviyenin iki katı sağlık puanı verir.",
+            "en": "The Aspect of the Stallion creates safety in movement. Dashing grants you temporary hit points equal to twice your Barbarian level."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Yaratık Tezahürü: Kaplan",
             "en": "Aspect of the Beast: Tiger"
           },
+          "açıklama": {
+            "tr": "Kaplan Tezahürü, amansız vahşilik verir. Kan Kaybeden veya Zehirlenmiş hedeflere karşı Saldırı Zarına ek kuvvet Etkeni eklersin ve Yaban İrfanında yeterlilik kazanırsın.",
+            "en": "The Aspect of the Tiger infuses you with an unrelenting ferocity. You add an additional Strength Modifier to Attack Rolls against Bleeding or Poisoned targets, and gain Proficiency in Survival."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Yaratık Tezahürü: Kurt",
             "en": "Aspect of the Beast: Wolf"
           },
+          "açıklama": {
+            "tr": "Kurt Tezahürü gizliliğini artırır. Gizlilikte Yeterlilik kazanırsın ve Kurt Tezahürünü kullanabilirsin.",
+            "en": "The Aspect of the Wolf boosts your stealthiness. You gain Proficiency in Stealth, and can use Aspect of the Wolf."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Yaratık Tezahürü: Kutup Porsuğu",
             "en": "Aspect of the Beast: Wolverine"
           },
+          "açıklama": {
+            "tr": "Kutup Porsuğu Tezahürü, avını amansızca kovalamak için gerekenleri verir. Kan Kaybeden veya Zehirlenmiş bir hedefe saldırdığında 1 tur için Sakatlarsın da.",
+            "en": "The Aspect of the Wolverine grants you the tools to relentlessly pursue your prey. When you attack a Bleeding or Poisoned target, you also Maim it for 1 turn."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

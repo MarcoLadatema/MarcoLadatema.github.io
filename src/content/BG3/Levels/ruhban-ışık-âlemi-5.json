@@ -15,6 +15,9 @@
         "en": "Enchant an item to shine like the sun or summon a sphere of sunlight that dispels all darkness around it."
       },
       "tür": "büyü",
+      "hedefBüyü": "gün-ışığı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Shoot a bright flame from your fingers that explodes upon contact, torching everything in the vicinity."
       },
       "tür": "büyü",
+      "hedefBüyü": "ateş-topu",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

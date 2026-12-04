@@ -15,6 +15,9 @@
         "en": "Every time Intoxicating Strike hits, the monk gains Life of the Party, which increases Armour Class and Attack Rolls against Drunk targets."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Hit a creature with your bare fists and possibly get them Drunk."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "sarhoş-eden-darbe",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

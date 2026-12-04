@@ -14,6 +14,8 @@
   "ikon": "/bg3/ikonlar/sınıflar/keşiş.png",
   "patchSürümü": "patch-8",
   "hitZarı": "d8",
+  "başlangıçSağlığı": 8,
+  "seviyeBaşınaSağlık": 5,
   "birincilKabiliyet": [
     "çeviklik"
   ],

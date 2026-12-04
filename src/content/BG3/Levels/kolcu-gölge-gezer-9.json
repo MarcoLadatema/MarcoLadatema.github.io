@@ -15,6 +15,9 @@
         "en": "Hostile targets drop everything and become Fearful: they have Disadvantage on Ability Checks and Attack Rolls."
       },
       "tür": "büyü",
+      "hedefBüyü": "korku",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

@@ -15,6 +15,9 @@
         "en": "Temporarily Banish your target to another plane of existence."
       },
       "tür": "büyü",
+      "hedefBüyü": "kovuştur",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Protect a creature from death. The next time damage would reduce it to 0 hit points, it remains conscious with 1 hit point left."
       },
       "tür": "büyü",
+      "hedefBüyü": "ölüm-muhafazası",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Snap an ally out of any Stun. Difficult Terrain can't slow them down, and they can't be magically Paralysed or Restrained."
       },
       "tür": "büyü",
+      "hedefBüyü": "hareket-serbestliği",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Call forth a divine guardian that attacks nearby enemies. Every time it deals damage, the guardian loses an equal amount of hit points."
       },
       "tür": "büyü",
+      "hedefBüyü": "inanç-muhafızı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

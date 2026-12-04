@@ -15,6 +15,9 @@
         "en": "Oath of Vengeance paladins abide by the following tenets: Fight the Greater Evil. Exerting your wisdom, identify the higher morality in any given instance, and fight for it. No Mercy for the Wicked. Chasten those who dole out their villainy by wiping their blight from the world forever."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "You or an ally's weapon attacks deal an additional Charisma Modifier (minimum 1) Radiant damage and can Daze enemies for 1 turn."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "engizitörün-kudreti",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

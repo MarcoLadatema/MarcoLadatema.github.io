@@ -16,6 +16,7 @@
   "üstIrk": null,
   "hız": 9,
   "boyut": "orta",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": null,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Mızraklarla, kargılarla, teberlerle ve sırıklı kılıçlarla Silah Yeterliliği; Hafif Zırhlarla ve Kalkanlarla Zırh Yeterliliği sahibisin.",
         "en": "You have Weapon Proficiency with spears, pikes, halberds, and glaives, and Armour Proficiency with Light Armour and Shields."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -38,7 +42,10 @@
         "tr": "Yeterli olacağın ekstra bir Yetenek seçersin. Taşıma kapasiten %25 kadar artar.",
         "en": "Select an additional Skill to be Proficient in. Your carrying capacity is increased by a quarter."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

@@ -15,6 +15,9 @@
         "en": "If you make a melee attack against a target, that target can't make Opportunity Attacks against you for the rest of your turn."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "You gain a +2 (3 from level 5, 4 from level 10) bonus to Initiative rolls. This scales with your rogue level. You no longer need Advantage to trigger Sneak Attack as long as you are within 1.5 m of the target and don't have Disadvantage."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

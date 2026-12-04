@@ -1,0 +1,24 @@
+{
+  "ad": {
+    "tr": "Zehir Nefesi",
+    "en": "Poison Breath"
+  },
+  "adresParçası": {
+    "tr": "zehir-nefesi",
+    "en": "poison-breath"
+  },
+  "özet": {
+    "tr": "Bir zehir konisi püskürtürsün.",
+    "en": "Spew forth a cone of poison."
+  },
+  "ikon": "/bg3/ikonlar/ırk-hareketleri/zehir-nefesi.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "tazelenme": "kısa-dinlenme",
+  "hasarTürleri": [
+    "zehir"
+  ],
+  "ırklar": [
+    "ejderdoğan-yeşil-ejderdoğan"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Gizlilik",
+    "en": "Stealth"
+  },
+  "adresParçası": {
+    "tr": "gizlilik",
+    "en": "stealth"
+  },
+  "özet": {
+    "tr": "Gözlerden uzak dur. Gölgelere karış.\n\nGizlenmene yardım eder.",
+    "en": "Stay out of sight. Melt into the shadows.\n\nHelps you with hiding."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/gizlilik.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "çeviklik",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

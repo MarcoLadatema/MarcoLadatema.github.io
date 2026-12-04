@@ -1,0 +1,205 @@
+---
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { rehberÇevirisi } from "../çeviri";
+
+/**
+ * Liste sayfaları için ortak süzgeç.
+ *
+ * Süzgeç önce yalnızca büyülere yazılmıştı; marifet ve tanrı sayfalarına da
+ * gerektiğinde kopyalanacaktı. Faz 2'nin dersi bunu yasaklıyor — aynı mantığın
+ * her kopyasında ayrı bir hata doğdu — bu yüzden eksenler **veri olarak**
+ * verilir ve bileşen tek kalır.
+ *
+ * Sözleşme iki taraflıdır:
+ *
+ *   1. Sayfa her süzülebilir öğeye `data-süzgeç` sınıfını ve her eksen için
+ *      `data-<eksen>` özniteliğini koyar; çok değerli eksenler boşlukla ayrılır.
+ *   2. Sayfa aranabilir metni `data-ara` özniteliğine küçük harfle yazar.
+ *
+ * Süzgeç sunucuda `hidden` doğar ve betik onu açar: JavaScript çalışmazsa
+ * liste tam hâliyle okunur, yalnızca süzme yeteneği kaybolur (karar 59).
+ */
+
+export interface SüzgeçEkseni {
+  /** `data-<ad>` özniteliğinin adı; ASCII olmak zorunda değildir. */
+  ad: string;
+  başlık: string;
+  seçenekler: { değer: string; etiket: string }[];
+}
+
+interface Props {
+  dil: Dil;
+  eksenler: SüzgeçEkseni[];
+  /** Süzülen öğelerin CSS seçicisi; sayfa kendi kartını bildirir. */
+  öğeSeçicisi: string;
+  /** Tek öğesi kalmayan başlığın gizlenmesi için bölüm seçicisi. */
+  bölümSeçicisi?: string;
+}
+
+const { dil, eksenler, öğeSeçicisi, bölümSeçicisi } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const eksenAdları = eksenler.map((eksen) => eksen.ad);
+---
+
+<form
+  class="süzgeç"
+  data-süzgeç-formu
+  data-eksenler={eksenAdları.join(",")}
+  data-öğe={öğeSeçicisi}
+  data-bölüm={bölümSeçicisi ?? ""}
+  hidden
+>
+  <div class="süzgeç-arama">
+    <label>
+      <span class="süzgeç-arama-etiketi">{r.süzgeç.ara}</span>
+      <input type="search" name="ara" placeholder={r.süzgeç.araYer} autocomplete="off" />
+    </label>
+    <button type="button" class="süzgeç-katla" data-süzgeç-katla aria-expanded="true">
+      {r.süzgeç.katla}
+    </button>
+  </div>
+
+  <div class="süzgeç-gövde" data-süzgeç-gövde>
+    {
+      eksenler.map((eksen) => (
+        <fieldset>
+          <legend>{eksen.başlık}</legend>
+          <div class="süzgeç-düğmeleri">
+            {eksen.seçenekler.map((seçenek) => (
+              <label class="süzgeç-etiketi">
+                <input type="checkbox" name={eksen.ad} value={seçenek.değer} />
+                <span>{seçenek.etiket}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      ))
+    }
+  </div>
+
+  <div class="süzgeç-alt">
+    <output data-süzgeç-sonucu data-kalıp={r.süzgeç.sonuç}></output>
+    <button type="reset" class="süzgeç-temizle">{r.süzgeç.temizle}</button>
+  </div>
+</form>
+
+<p class="rehber-giriş" data-süzgeç-boş hidden>{r.süzgeç.sonuçYok}</p>
+
+<script is:inline>
+  /*
+   * Süzgeç yalnızca sunucunun bastığı listeyi gizler; hiçbir kart burada
+   * üretilmez. Sayfa başına tek form beklenir.
+   *
+   * **Kurulum DOM hazır olmadan yapılamaz.** Bu betik bileşenin durduğu yerde,
+   * yani listenin ÜSTÜNDE çalışır; o anda `querySelectorAll` hiçbir kart
+   * bulamaz ve süzgeç sessizce "0 sonuç" der. Süzgeç eskiden sayfanın sonunda
+   * duran tek parça bir betikti ve bu sorun yoktu; ortak bileşene taşınınca
+   * doğdu (Faz 5f).
+   */
+  function süzgeciKur() {
+    const form = document.querySelector("[data-süzgeç-formu]");
+    if (!form) return;
+    const sonuç = form.querySelector("[data-süzgeç-sonucu]");
+    const boşUyarı = document.querySelector("[data-süzgeç-boş]");
+    const gövde = form.querySelector("[data-süzgeç-gövde]");
+    const katlaDüğmesi = form.querySelector("[data-süzgeç-katla]");
+    const arama = form.querySelector('input[name="ara"]');
+
+    const eksenler = form.dataset.eksenler.split(",").filter(Boolean);
+    const öğeler = [...document.querySelectorAll(form.dataset.öğe)];
+    const bölümler = form.dataset.bölüm ? [...document.querySelectorAll(form.dataset.bölüm)] : [];
+
+    function seçilenler(eksen) {
+      return [...form.querySelectorAll(`input[name="${eksen}"]:checked`)].map((kutu) => kutu.value);
+    }
+
+    /** Bir eksende hiç seçim yoksa o eksen süzmez; seçim varsa VEYA ile eşleşir. */
+    function eşleşiyorMu(öğe, seçimler, aranan) {
+      if (aranan !== "" && !(öğe.dataset.ara ?? "").includes(aranan)) return false;
+
+      for (const eksen of eksenler) {
+        const istenen = seçimler[eksen];
+        if (istenen.length === 0) continue;
+        const değerler = (öğe.dataset[eksen] ?? "").split(" ").filter(Boolean);
+        if (!istenen.some((değer) => değerler.includes(değer))) return false;
+      }
+      return true;
+    }
+
+    /** Süzgeç durumu adres satırına yazılır; filtrelenmiş görünüm paylaşılabilir. */
+    function adresiGüncelle(seçimler, aranan) {
+      const parametreler = new URLSearchParams();
+      for (const eksen of eksenler) {
+        if (seçimler[eksen].length > 0) parametreler.set(eksen, seçimler[eksen].join(","));
+      }
+      if (aranan !== "") parametreler.set("ara", aranan);
+      const sorgu = parametreler.toString();
+      history.replaceState(null, "", sorgu ? `?${sorgu}` : location.pathname);
+    }
+
+    function süz() {
+      const seçimler = Object.fromEntries(eksenler.map((eksen) => [eksen, seçilenler(eksen)]));
+      const aranan = arama.value.trim().toLocaleLowerCase("tr");
+
+      let görünen = 0;
+      for (const öğe of öğeler) {
+        const uyuyor = eşleşiyorMu(öğe, seçimler, aranan);
+        öğe.hidden = !uyuyor;
+        if (uyuyor) görünen += 1;
+      }
+
+      // Tek öğesi kalmayan bölüm başlığı boş bir başlık olarak durmamalı.
+      for (const bölüm of bölümler) {
+        bölüm.hidden = !bölüm.querySelector(`${form.dataset.öğe}:not([hidden])`);
+      }
+
+      sonuç.textContent = sonuç.dataset.kalıp.replace("{sayı}", String(görünen));
+      boşUyarı.hidden = görünen > 0;
+      adresiGüncelle(seçimler, aranan);
+    }
+
+    function adrestenKur() {
+      const parametreler = new URLSearchParams(location.search);
+      for (const eksen of eksenler) {
+        for (const değer of (parametreler.get(eksen) ?? "").split(",").filter(Boolean)) {
+          const kutu = form.querySelector(`input[name="${eksen}"][value="${değer}"]`);
+          if (kutu) kutu.checked = true;
+        }
+      }
+      arama.value = parametreler.get("ara") ?? "";
+    }
+
+    form.hidden = false;
+    adrestenKur();
+    süz();
+    form.addEventListener("change", süz);
+    form.addEventListener("input", süz);
+
+    /*
+     * Sıfırlama tarayıcıya bırakılmaz. `reset` olayı kutular temizlenmeden
+     * önce tetiklenir; sonrasına ertelemek için `requestAnimationFrame`
+     * kullanmak ise arka plan sekmesinde çalışmaz — kutular boşalır, liste
+     * süzülü kalır. Alanları burada temizlemek zamanlamayı tümüyle kaldırır.
+     */
+    form.addEventListener("reset", (olay) => {
+      olay.preventDefault();
+      for (const kutu of form.querySelectorAll("input:checked")) kutu.checked = false;
+      arama.value = "";
+      süz();
+    });
+
+    /* Eksenler uzun listelerde sayfanın yarısını kaplıyordu; katlanabilir. */
+    katlaDüğmesi.addEventListener("click", () => {
+      const açık = katlaDüğmesi.getAttribute("aria-expanded") === "true";
+      katlaDüğmesi.setAttribute("aria-expanded", String(!açık));
+      gövde.hidden = açık;
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", süzgeciKur);
+  } else {
+    süzgeciKur();
+  }
+</script>

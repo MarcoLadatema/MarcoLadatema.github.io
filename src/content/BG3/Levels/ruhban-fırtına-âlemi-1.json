@@ -15,6 +15,9 @@
         "en": "As a reaction strike back at an attacking creature, dealing 2d8 Lightning damage or 2d8 Thunder damage. The target takes half damage on a successful Saving Throw."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Release a wave of thunderous force that pushes away all creatures and objects."
       },
       "tür": "büyü",
+      "hedefBüyü": "gök-gürültüsü-patlaması",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "The cloud Blinds and Heavily Obscures creatures within it."
       },
       "tür": "büyü",
+      "hedefBüyü": "sis-bulutu",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

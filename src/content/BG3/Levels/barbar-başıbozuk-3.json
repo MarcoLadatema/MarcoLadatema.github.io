@@ -15,6 +15,9 @@
         "en": "Your bloodthirst transforms your rage, making it stronger."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "As a bonus action, make a melee attack with your equipped weapon."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "çılgın-saldırı",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Pick up an item or creature and throw it at a target, dealing additional damage and knocking it Prone."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "öfkeli-atış",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

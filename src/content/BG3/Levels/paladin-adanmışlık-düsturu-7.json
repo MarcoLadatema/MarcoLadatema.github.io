@@ -15,6 +15,9 @@
         "en": "You and any nearby allies can't be Charmed. The aura disappears if you fall Unconscious."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "adanmışlık-aurası",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

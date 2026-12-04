@@ -15,6 +15,9 @@
         "en": "When you are hit by a melee attack, you deal your Sorcerer level Lightning damage to the attacker and potentially push them away."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

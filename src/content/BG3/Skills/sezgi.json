@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "Sezgi",
+    "en": "Insight"
+  },
+  "adresParçası": {
+    "tr": "sezgi",
+    "en": "insight"
+  },
+  "özet": {
+    "tr": "Karşındaki kişileri ve durumları analiz edersin. Yalanları tespit edersin.",
+    "en": "Read people and situations. Detect lies."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/sezgi.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "bilgelik",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

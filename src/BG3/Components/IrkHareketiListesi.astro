@@ -1,0 +1,97 @@
+---
+import { getCollection } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { rehberAnaYolu, ırkHareketiYolu } from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+import Süzgeç from "./Süzgeç.astro";
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+}
+
+const { dil, kimlik } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const hareketler = (await getCollection("ırkHareketleri")).sort((önceki, sonraki) =>
+  önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil),
+);
+
+const giriş = r.ırkHareketleri.giriş.replace("{sayı}", String(hareketler.length));
+
+/* Büyü listesiyle aynı değer; hasar vermeyen kayıt kendi ekseninde toplanır. */
+const HASARSIZ = "hasarsız";
+
+/* Süzgecin tek ekseni hasar türüdür; hasar vermeyen üç harekete de eksen gerek. */
+const kullanılanHasarlar = [
+  ...new Set(hareketler.flatMap((hareket) => hareket.data.hasarTürleri)),
+].sort((önceki, sonraki) => r.hasarTürleri[önceki].localeCompare(r.hasarTürleri[sonraki], dil));
+
+const süzgeçEksenleri = [
+  {
+    ad: "hasar",
+    başlık: r.büyüler.hasarTürü,
+    seçenekler: [
+      ...kullanılanHasarlar.map((tür) => ({ değer: tür, etiket: r.hasarTürleri[tür] })),
+      { değer: HASARSIZ, etiket: r.süzgeç.hasarsız },
+    ],
+  },
+];
+
+/** Süzgeç ekseninin okuduğu değer; hasar vermeyen hareket kendi değerini alır. */
+function hasarEkseni(türler: string[]): string {
+  return türler.length > 0 ? türler.join(" ") : HASARSIZ;
+}
+---
+
+<RehberDüzeni
+  başlık={`${r.ırkHareketleri.başlık} — ${r.bg3.başlık}`}
+  dil={dil}
+  konum={{ tür: "ırkHareketiListesi", kimlik }}
+  açıklama={giriş}
+>
+  <a class="rehber-üst-bağlantı" href={rehberAnaYolu(dil, kimlik)}>
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {r.bg3.başlık}
+  </a>
+
+  <h1>{r.ırkHareketleri.başlık}</h1>
+  <p class="rehber-giriş">{giriş}</p>
+
+  <Süzgeç dil={dil} eksenler={süzgeçEksenleri} öğeSeçicisi=".ırk-hareketi-öğesi" />
+
+  <ul class="kart-kılavuzu">
+    {
+      hareketler.map((hareket) => (
+        <li
+          class="ırk-hareketi-öğesi"
+          data-ara={hareket.data.ad[dil].toLocaleLowerCase(dil)}
+          data-hasar={hasarEkseni(hareket.data.hasarTürleri)}
+        >
+          <a
+            class="içerik-kartı"
+            href={ırkHareketiYolu(dil, kimlik, {
+              kimlik: hareket.id,
+              adresParçası: hareket.data.adresParçası,
+            })}
+          >
+            <span class="içerik-kartı-ad">{hareket.data.ad[dil]}</span>
+            <span class="içerik-kartı-özet">{hareket.data.özet[dil]}</span>
+            <span class="içerik-kartı-künye">
+              {hareket.data.kullanımSüresi && (
+                <span class="künye-öğe">{r.kullanımSüreleri[hareket.data.kullanımSüresi]}</span>
+              )}
+              {hareket.data.tazelenme && (
+                <span class="künye-öğe">{r.tazelenmeler[hareket.data.tazelenme]}</span>
+              )}
+              {hareket.data.hasarTürleri.map((tür) => (
+                <span class="künye-öğe">{r.hasarTürleri[tür]}</span>
+              ))}
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</RehberDüzeni>

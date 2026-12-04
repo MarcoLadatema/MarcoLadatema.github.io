@@ -15,6 +15,9 @@
         "en": "Revive a companion. They return to life with 1 hit point."
       },
       "tür": "büyü",
+      "hedefBüyü": "diriltme",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Your allies will regain the maximum hit points possible when healed. They also gain Advantage on Wisdom Saving Throws and Death Saving Throws."
       },
       "tür": "büyü",
+      "hedefBüyü": "umut-ışığı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

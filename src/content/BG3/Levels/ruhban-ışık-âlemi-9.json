@@ -15,6 +15,9 @@
         "en": "Make a pillar of divine fire roar down from the heavens like the wrath of affronted angels."
       },
       "tür": "büyü",
+      "hedefBüyü": "alev-sütunu",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Create a shockwave of either divine or malevolent thunder that damages nearby creatures and possibly knocks them Prone."
       },
       "tür": "büyü",
+      "hedefBüyü": "yıkıcı-dalga",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

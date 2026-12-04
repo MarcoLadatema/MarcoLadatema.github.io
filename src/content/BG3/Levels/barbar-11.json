@@ -15,6 +15,9 @@
         "en": "Once per Short Rest, if you drop to 0 hit points while Enraged, you regain 1 hit points instead of being Downed."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

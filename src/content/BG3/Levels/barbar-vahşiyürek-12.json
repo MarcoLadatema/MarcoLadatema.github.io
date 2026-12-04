@@ -15,46 +15,74 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Ayı Kalbi",
             "en": "Bear Heart"
           },
+          "açıklama": {
+            "tr": "Hiddet durumundayken Amansız Gaddarlığı, kullanabilir ve psişik hasar dışındaki tüm hasarlara karşı bağışık olabilirsin.",
+            "en": "While Raging, you can use Unrelenting Ferocity, and have Resistance to all damage except Psychic damage."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kartal Kalbi",
             "en": "Eagle Heart"
           },
+          "açıklama": {
+            "tr": "Hiddet durumundayken Dalma Saldırısını kullanabilirsin. Düşmanların ayrıca sana karşı olan Fırsat Saldırılarında Dezavantaj elde ederler ve bonus aksiyon olarak Depar kullanabilirsin.",
+            "en": "While Raging, you can use Diving Strike. Foes also have Disadvantage on Opportunity Attacks against you, and you can use Dash as a bonus action."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Geyik Kalbi",
             "en": "Elk Heart"
           },
+          "açıklama": {
+            "tr": "Hiddet durumundayken İlkel İzdiham kullanarak hareket hızını 4.5 m artırabilirsin.",
+            "en": "While Raging, you can use Primal Stampede, and your movement speed increases by 4.5 m."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kaplan Kalbi",
             "en": "Tiger Heart"
           },
+          "açıklama": {
+            "tr": "Hiddet durumundayken Kaplan Kana Susamışlığını kullanarak atlama mesafeni 4.5 m artırabilirsin.",
+            "en": "While Raging, you can use Tiger's Bloodlust, and your jump distance increases by 4.5 m."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Kurt Kalbi",
             "en": "Wolf Heart"
           },
+          "açıklama": {
+            "tr": "Hiddet durumundayken Kışkırtıcı Ulumayı kullanarak müttefiklerinin 2 m çevrendeki düşmanlara karşı yakın saldırı Saldırı Zarlarında Avantaj elde etmesini sağlayabilirsin.",
+            "en": "While Raging, you can use Inciting Howl, and your allies have Advantage on melee Attack Rolls against enemies within 2 m of you."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

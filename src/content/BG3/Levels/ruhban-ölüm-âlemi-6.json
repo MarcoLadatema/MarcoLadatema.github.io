@@ -15,6 +15,9 @@
         "en": "Spells you cast ignore Resistance to Necrotic damage."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

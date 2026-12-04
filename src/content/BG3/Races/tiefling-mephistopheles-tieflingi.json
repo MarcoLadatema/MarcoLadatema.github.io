@@ -16,6 +16,7 @@
   "üstIrk": "tiefling",
   "hız": 9,
   "boyut": "orta",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": 12,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Nesneleri manipüle edebilen ve nesnelerle etkileşime girebilen hayalet bir el oluşturursun.",
         "en": "Create a spectral hand that can manipulate and interact with objects."
       },
-      "seviye": 1
+      "hedefBüyü": "büyücü-eli",
+      "hedefIrkHareketi": null,
+      "seviye": 1,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -38,7 +42,10 @@
         "tr": "Her yanıcı hedef 3d6 Ateş hasarı alır.",
         "en": "Each flammable target is hit with 3d6 Fire damage."
       },
-      "seviye": 3
+      "hedefBüyü": "canianın-mirası-yakan-eller",
+      "hedefIrkHareketi": null,
+      "seviye": 3,
+      "seçenekler": []
     },
     {
       "ad": {
@@ -49,7 +56,10 @@
         "tr": "Eline 3d6 Ateş hasarı veren ve 3 m yarıçapına parlak ışık, 6 m yarıçapına loş ışık saçan ateşten bir eğri kılıç çağırırsın.",
         "en": "Conjure a flaming scimitar in your hand that deals 3d6 Fire damage and sheds bright light in a 3 m radius and dim light in a 6 m radius."
       },
-      "seviye": 5
+      "hedefBüyü": "canianın-mirası-alevli-kılıç",
+      "hedefIrkHareketi": null,
+      "seviye": 5,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

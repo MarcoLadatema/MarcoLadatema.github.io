@@ -16,6 +16,7 @@
   "üstIrk": null,
   "hız": 7.5,
   "boyut": "küçük",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": null,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Zekâ, İrfan ve Karizma Kurtarma Atışlarında Avantaj kazanırsın.",
         "en": "You have Advantage on Intelligence, Wisdom, and Charisma Saving Throws."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

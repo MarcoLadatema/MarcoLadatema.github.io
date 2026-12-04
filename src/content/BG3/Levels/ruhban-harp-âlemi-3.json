@@ -15,6 +15,9 @@
         "en": "Infuse a weapon with arcane energy. The weapon becomes magical, receiving a +1 bonus to Attack and Damage Rolls."
       },
       "tür": "büyü",
+      "hedefBüyü": "büyülü-silah",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Summon a floating, spectral weapon that attacks your enemies alongside you."
       },
       "tür": "büyü",
+      "hedefBüyü": "ruhani-silah",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

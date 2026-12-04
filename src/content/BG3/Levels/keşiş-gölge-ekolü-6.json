@@ -15,6 +15,9 @@
         "en": "Teleport from shadow to shadow. Afterwards, you have Advantage on your next melee Attack Roll."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "gölge-adım",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

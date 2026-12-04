@@ -15,6 +15,9 @@
         "en": "You can't be Charmed or Frightened by elementals and fey. Disease and poison also no longer affect you."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Take the shape of a dilophosaurus whose Corrosive Spit can dissolve a target's Armour Class."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-dilophosaurus",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

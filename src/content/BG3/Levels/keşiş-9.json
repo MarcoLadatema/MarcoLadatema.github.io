@@ -15,6 +15,9 @@
         "en": "Difficult Terrain doesn't slow you down and you can Jump an additional 6 m while you are not wearing armour or using a shield."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

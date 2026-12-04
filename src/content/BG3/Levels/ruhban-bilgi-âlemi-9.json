@@ -15,6 +15,9 @@
         "en": "Make a humanoid fight alongside you. Every time the creature takes damage, it makes a Wisdom Saving Throw against your domination. Allies cannot be dominated."
       },
       "tür": "büyü",
+      "hedefBüyü": "kişiye-hükmet",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Throw a creature or object up to 18 m with a thought. Once per turn, you can use Telekinesis again without expending a spell slot."
       },
       "tür": "büyü",
+      "hedefBüyü": "telekinezi",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

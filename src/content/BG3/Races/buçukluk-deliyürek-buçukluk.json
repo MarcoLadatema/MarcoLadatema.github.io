@@ -16,6 +16,7 @@
   "üstIrk": "buçukluk",
   "hız": 7.5,
   "boyut": "küçük",
+  "yaratıkTürü": "insansı",
   "karanlıkGörüş": null,
   "özellikler": [
     {
@@ -27,7 +28,10 @@
         "tr": "Zehirlenmeye karşı Kurtarma Atışlarında Avantaj sahibisin ve Zehir hasarına karşı dirençlisin.",
         "en": "You have Advantage on Saving Throws against Poison and Resistance to Poison damage."
       },
-      "seviye": 1
+      "seviye": 1,
+      "hedefBüyü": null,
+      "hedefIrkHareketi": null,
+      "seçenekler": []
     }
   ],
   "hikâyeyeÖzgü": false,

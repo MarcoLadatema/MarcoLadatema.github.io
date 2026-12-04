@@ -15,6 +15,9 @@
         "en": "While in beast form, your attacks count as magical for the purpose of overcoming Resistance and Immunity to non-magical damage."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Take the shape of a panther that can Prowl around invisibly."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-panter",
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Take the shape of an owlbear that can Rupture the ground and become Enraged."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-puhuayı",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

@@ -15,6 +15,9 @@
         "en": "Healing others heals you as well. When you cast a healing spell of Level 1 or higher on another creature, you regain hit points equal to 2 + the spell's level."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

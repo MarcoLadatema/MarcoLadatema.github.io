@@ -15,6 +15,9 @@
         "en": "When you cast a spell of Level 1 or higher that deals Lightning or Thunder damage, you cause a small, local storm. All enemies within 6 m take half your Sorcerer level Lightning damage or half your Sorcerer level Thunder damage."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "You are Resistant to Lightning and Thunder damage."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -39,6 +45,9 @@
         "en": "Lightning strikes all targets within range. Then for 10 turns, you can call down lightning again without expending a spell slot."
       },
       "tür": "büyü",
+      "hedefBüyü": "yıldırım-çağır",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -51,6 +60,9 @@
         "en": "Call forth a storm that disrupts the Concentration of spellcasters, douses fires, and creates an ice surface."
       },
       "tür": "büyü",
+      "hedefBüyü": "sulusepken-fırtınası",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -63,6 +75,9 @@
         "en": "Summon a strong wind that clears all clouds and pushes creatures back 5 m, forcing them Off Balance."
       },
       "tür": "büyü",
+      "hedefBüyü": "ani-rüzgâr",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -75,6 +90,9 @@
         "en": "Call forth rain or destroy a water-based surface."
       },
       "tür": "büyü",
+      "hedefBüyü": "su-yarat-veya-yok-et",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -87,6 +105,9 @@
         "en": "Release a wave of thunderous force that pushes away all creatures and objects."
       },
       "tür": "büyü",
+      "hedefBüyü": "gök-gürültüsü-patlaması",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

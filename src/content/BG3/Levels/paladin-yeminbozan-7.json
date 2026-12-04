@@ -15,6 +15,9 @@
         "en": "You and any nearby fiends and undead gain an additional Charisma Modifier (minimum 1) Melee Weapon damage to damage dealt with melee weapons."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "nefret-aurası",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

@@ -15,6 +15,9 @@
         "en": "Endow a nearby ally with the glory of your god to grant them a +10 bonus to their Attack Roll."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

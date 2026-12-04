@@ -15,6 +15,9 @@
         "en": "Shape a piece of ground into hard spikes. Movement is halved. A creature walking on the spikes takes 2d4 Piercing damage for every 1.5 m it moves."
       },
       "tür": "büyü",
+      "hedefBüyü": "kazık-çıkar",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Protect a creature from attacks: increase its Armour Class up to 16."
       },
       "tür": "büyü",
+      "hedefBüyü": "kabukpost",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

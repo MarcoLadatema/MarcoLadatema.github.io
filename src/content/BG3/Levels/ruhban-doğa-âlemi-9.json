@@ -15,6 +15,9 @@
         "en": "Locusts attack everyone within range, make the area Difficult Terrain, and impose Disadvantage on Perception Checks."
       },
       "tür": "büyü",
+      "hedefBüyü": "böcek-sürüsü",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Raise a wall of non-magical, solid stone."
       },
       "tür": "büyü",
+      "hedefBüyü": "taş-duvarı",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

@@ -1,0 +1,22 @@
+{
+  "ad": {
+    "tr": "Görünmezlik",
+    "en": "Invisibility"
+  },
+  "adresParçası": {
+    "tr": "görünmezlik",
+    "en": "invisibility"
+  },
+  "özet": {
+    "tr": "Görünmez olursun.",
+    "en": "Become Invisible."
+  },
+  "ikon": "/bg3/ikonlar/ırk-hareketleri/görünmezlik.png",
+  "patchSürümü": "patch-8",
+  "kullanımSüresi": "aksiyon",
+  "tazelenme": "savaş-başına",
+  "hasarTürleri": [],
+  "ırklar": [
+    "cüce-duergar"
+  ]
+}

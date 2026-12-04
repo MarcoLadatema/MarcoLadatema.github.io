@@ -9,26 +9,33 @@
   },
   "bg3": {
     "başlık": "Baldur's Gate 3 Rehberi",
-    "giriş": "Bu rehber oyunun sınıflarını, büyülerini, eşyalarını ve kalıcı güçlendirmelerini tek yerde toplar. Mekanik veri oyunun kendi dosyalarından üretilir; metinler oyunun resmî terminolojisini kullanır.",
+    "giriş": "Karakterini kuran her şey bir arada: sınıflar ve alt sınıflar, büyüler, sınıf hareketleri, marifetler. Hangi seviyede ne kazandığını ve önüne hangi seçeneklerin çıkacağını buradan görebilirsin.",
     "karakterOluşturma": "Karakter Yaratımı",
     "karakterOluşturmaGiriş": "Karakteri ilk yaratırken seçtiklerin.",
-    "seviyeİlerlemesi": "Seviye İlerlemesi",
-    "seviyeİlerlemesiGiriş": "Karakter seviye atladıkça seçtiklerin.",
+    "seviyeİlerlemesi": "Karakter Kazanımları",
+    "seviyeİlerlemesiGiriş": "Sınıfının ve seviye atlamalarının sana kazandırdıkları.",
+    "oyunEvreni": "Oyun Evreni",
+    "oyunEvreniGiriş": "Karakterinin içinde yaşadığı dünya.",
     "hazırlanıyorBaşlık": "Rehber büyüyor",
-    "hazırlanıyorMetin": "Karakter yaratımının tamamı ve marifetler yayında. Büyüler, eşyalar ve kalıcı güçlendirmeler sırayla eklenecek.",
-    "sürüm": "Baz sürüm: Patch 8 / Hotfix #36"
+    "hazırlanıyorMetin": "Rehber hâlâ yazılıyor: yeni bölümler ekleniyor, var olanlar genişliyor."
   },
   "sınıflar": {
     "başlık": "Sınıflar",
-    "giriş": "Oyundaki 12 sınıf ve 58 alt sınıf. Her sayfa seviye seviye ilerlemeyi gösterir.",
+    "kartÖzeti": "Oyundaki 12 sınıf ve 58 alt sınıf. Sınıf karakterinin ne yaptığını, alt sınıf ise o işi nasıl yaptığını belirler.",
+    "giriş": "Oyundaki 12 sınıf ve 58 alt sınıf. Sınıf karakterinin ne yaptığını, alt sınıf ise o işi nasıl yaptığını belirler; ikisi de 12. seviyeye kadar seviye seviye açılır.",
     "altSınıfSayısı": "alt sınıf",
     "hitZarı": "Sağlık Zarı",
+    "başlangıçSağlığı": "1. Seviyede Sağlık Puanı",
+    "seviyeBaşınaSağlık": "Seviye Başına Maksimum Sağlık Puanı",
+    "sağlıkZarıNotu": "Sağlık zarı kısa dinlenmede iyileşmek için harcanır; seviye atlarken zar atılmaz.",
+    "kartSağlık": "{başlangıç} / +{seviye} sağlık",
     "birincilKabiliyet": "Ana Kabiliyet",
     "kurtarma": "Kurtarma Atışları",
     "zırh": "Zırh Yeterliliği",
     "silah": "Silah Yeterliliği",
     "büyüKabiliyeti": "Büyü Kullanma Kabiliyeti",
     "altSınıfSeçimi": "Alt Sınıf Seçimi",
+    "tanrıSeçimi": "Tanrı Seçimi",
     "altSınıfSeçimiDeğer": "{seviye}. seviye",
     "altSınıflar": "Alt sınıflar",
     "büyüYok": "Büyü yapmaz",
@@ -43,6 +50,7 @@
     "büyüHaneleri": "Büyü Haneleri",
     "kaynaklar": "Kaynaklar",
     "seçenek": "{sayı} seçenek",
+    "kazanılanBüyü": "{sayı} büyü kazanılır",
     "boş": "—",
     "birleşikNot": "Tablo hem sınıfın hem alt sınıfın kazanımlarını gösterir."
   },
@@ -66,10 +74,12 @@
   },
   "ırklar": {
     "başlık": "Irklar",
-    "giriş": "Karakter yaratımında seçebileceğin 11 ırk ve 28 alt ırk. Her sayfa ırkın hızını, boyutunu ve kendi özelliklerini gösterir.",
+    "kartÖzeti": "Karakter yaratımında seçebileceğin 11 ırk ve 28 alt ırk. Irk karakterinin hızını, boyutunu ve doğuştan gelen özelliklerini belirler.",
+    "giriş": "Karakter yaratımında seçebileceğin 11 ırk ve 28 alt ırk. Irk karakterinin hızını, boyutunu ve doğuştan gelen özelliklerini belirler; Patch 5'ten beri hiçbiri kabiliyet puanı vermez.",
     "altIrkSayısı": "alt ırk",
     "hız": "Hareket Hızı",
     "boyut": "Boyut",
+    "yaratıkTürü": "Tür",
     "karanlıkGörüş": "Karagörü",
     "karanlıkGörüşYok": "Yok",
     "metre": "m",
@@ -80,11 +90,16 @@
     "özellikYok": "Bu alt ırk kendi özelliği eklemez; kök ırkın özellikleri geçerlidir.",
     "seviyede": "{seviye}. seviye",
     "hikâyeBaşlık": "Hikâyeye özgü ırklar",
-    "hikâyeGiriş": "Karakter yaratımında seçilemezler; hikâye karakterlerine aittirler."
+    "hikâyeGiriş": "Karakter yaratımında seçilemezler; hikâye karakterlerine aittirler.",
+    "hikâyeNotu": "Bu ırk karakter yaratımında seçilemez; bir hikâye karakterine aittir."
   },
   "boyutlar": {
     "küçük": "Küçük",
     "orta": "Orta"
+  },
+  "yaratıkTürleri": {
+    "insansı": "İnsansı",
+    "hortlak": "Hortlak"
   },
   "geçmişler": {
     "başlık": "Geçmişler",
@@ -101,14 +116,15 @@
       "genel": "Act'tan bağımsız",
       "uygulanmamış": "Oyunda tetiklenmiyor"
     },
-    "uygulanmamışNot": "Bu hedefler oyunun dosyalarında tanımlı ama hiçbir betikte kaydı yok; listede görünseler de tamamlanamazlar.",
+    "uygulanmamışNot": "Bu hedefler oyunda hiçbir zaman tetiklenmiyor; listede görünseler de tamamlanamazlar.",
     "hedefYok": "Bu geçmişin ilham hedefi yok.",
     "hikâyeBaşlık": "Hikâyeye özgü geçmişler",
     "hikâyeGiriş": "Karakter yaratımında seçilemezler; hikâye karakterlerine aittirler."
   },
   "marifetler": {
     "başlık": "Marifetler",
-    "giriş": "Oyundaki 41 marifet. Her sınıf 4., 8. ve 12. seviyede bir marifet ya da kabiliyet puanı seçer; Dövüşçü ayrıca 6., Düzenbaz ayrıca 10. seviyede bir tane daha alır.",
+    "kartÖzeti": "Oyundaki {sayı} marifet. Kabiliyet puanı artışı yerine seçebileceğin kalıcı güçler.",
+    "giriş": "Marifet, kabiliyet puanı artışı yerine seçebileceğin kalıcı bir güçtür: yeni bir hareket, bir yeterlilik ya da belirgin bir mekanik üstünlük. Her sınıf 4., 8. ve 12. seviyede birini seçer; oyunda {sayı} marifet var.",
     "kabiliyetPuanıVerir": "Kabiliyet puanı verir",
     "tekrarlanabilir": "Birden fazla kez alınabilir",
     "gereklilikler": "Gereklilikler",
@@ -120,6 +136,15 @@
     "seçimler": "Seçimler",
     "aileGiriş": "Bu marifetler birbirine bağlıdır: biri diğerinin önkoşuludur ya da aynı marifetin sınıfa göre değişen biçimleridir.",
     "diğerBaşlık": "Diğer Marifetler"
+  },
+  "süzgeç": {
+    "ara": "Ara",
+    "araYer": "Ada göre ara",
+    "katla": "Süzgeci gizle",
+    "temizle": "Süzgeci temizle",
+    "sonuç": "{sayı} sonuç",
+    "sonuçYok": "Bu süzgeçle eşleşen kayıt yok.",
+    "hasarsız": "Hasar yok"
   },
   "büyüOkulları": {
     "sakınma": "Sakınma",
@@ -157,7 +182,8 @@
   },
   "büyüler": {
     "başlık": "Büyüler",
-    "giriş": "Oyundaki {sayı} büyü ve bazbüyü. Filtreler seviyeye, okula, hasar türüne, konsantrasyona ve ritüele göre süzer.",
+    "kartÖzeti": "Oyundaki {seviyeli} seviyeli büyü ve {bazbüyü} bazbüyü. Bazbüyüler sınırsız kullanılır, seviyeli büyüler büyü hanesi harcar.",
+    "giriş": "Oyundaki {seviyeli} seviyeli büyü ve {bazbüyü} bazbüyü. Bazbüyüler büyü hanesi harcamaz ve sınırsız kullanılır; seviyeli büyülerin çoğu daha yüksek bir hanede kullanıldığında güçlenir.",
     "bazbüyü": "Bazbüyü",
     "seviyeBaşlığı": "{seviye}. Seviye",
     "seviye": "Seviye",
@@ -189,35 +215,60 @@
   },
   "sınıfHareketleri": {
     "başlık": "Sınıf Hareketleri",
-    "giriş": "Sınıfların ve alt sınıfların aksiyon olarak kullandığı {sayı} hareket. Büyü değildirler; büyü hanesi yerine Ki puanı, Vahşi Suret hakkı, Düstur Gücü gibi kendi kaynaklarını harcarlar.",
+    "kartÖzeti": "Sınıfların ve alt sınıfların savaşta kullandığı {sayı} hareket. Büyü değildirler; büyü hanesi yerine sınıfın kendi kaynağını harcarlar.",
+    "giriş": "Sınıfların ve alt sınıfların kullandığı {sayı} hareket. Büyü değildirler: büyü hanesi yerine Ki puanı, Vahşi Suret hakkı ya da Düstur Gücü gibi sınıfın kendi kaynağını harcarlar. Çoğu bir aksiyon ister, bir kısmı bonus aksiyonla ya da reaksiyonla kullanılır.",
     "kaynakYok": "Kaynak harcamaz",
     "bedeli": "Bedeli",
     "sınıfDüzeyi": "Sınıfın tamamına açık",
-    "kapsamNotu": "Liste yalnızca sınıftan gelen hareketleri gösterir. Ejderdoğan nefesi ırktan, Hücum marifetten gelir ve buraya girmez."
+    "kapsamNotu": "Irktan ve marifetten gelen hareketler bu listede yer almaz."
   },
   "yetenekler": {
     "akrobasi": "Akrobasi",
     "hayvan-idaresi": "Hayvan İdaresi",
-    "gizemler": "Mistik Kültür",
+    "mistik-kültür": "Mistik Kültür",
     "atletizm": "Atletizm",
     "aldatma": "Aldatma",
-    "tarih": "Tarih Bilgisi",
+    "tarih-bilgisi": "Tarih Bilgisi",
     "sezgi": "Sezgi",
-    "sindirme": "Gözdağı",
-    "araştırma": "İnceleme",
-    "tıp": "Sıhhiye",
-    "doğa": "Tabiat",
-    "algı": "Tespit",
-    "gösteri": "Performans",
+    "gözdağı": "Gözdağı",
+    "inceleme": "İnceleme",
+    "sıhhiye": "Sıhhiye",
+    "tabiat": "Tabiat",
+    "tespit": "Tespit",
+    "performans": "Performans",
     "ikna": "İkna",
-    "din": "Din Kültürü",
-    "el-çabukluğu": "El Becerisi",
-    "gizlenme": "Gizlilik",
-    "hayatta-kalma": "Yaban İrfanı"
+    "din-kültürü": "Din Kültürü",
+    "el-becerisi": "El Becerisi",
+    "gizlilik": "Gizlilik",
+    "yaban-irfanı": "Yaban İrfanı"
   },
   "tanrılar": {
     "başlık": "Tanrılar",
-    "giriş": "Ruhban karakter yaratımında 1. seviyede bir tanrı seçer. Seçim mekanik bir üstünlük vermez; diyalogları ve bazı karakterlerin sana bakışını değiştirir."
+    "kartÖzeti": "Faerûn'un panteonundan {sayı} tanrı; her birinin kendi alanı, öğretisi ve inananları var.",
+    "giriş": "Faerûn'un tanrıları dünyanın işleyişinin bir parçasıdır: her birinin kendi alanı, öğretisi ve inananları vardır. Oyunda {sayı} tanrı karşına çıkar ve bazıları yoldaşlarının inancıdır, bazıları ise hikâyenin merkezindedir.",
+    "ruhbanNotu": "Ruhban sınıfı 1. seviyesinde bir Tanrı seçer. Seçim mekanik bir üstünlük vermez ama bazı diyalogları ve karakterlerin sana bakışını değiştirir."
+  },
+  "ırkHareketleri": {
+    "başlık": "Irk Hareketleri",
+    "kartÖzeti": "Irkından gelen {sayı} hareket; büyü değildirler ve büyü hanesi harcamazlar.",
+    "giriş": "Bazı ırklar savaşta kullanabileceğin bir hareket verir: ejderdoğanın nefes silahı, githyanki'nin Astral Kültür'ü, duergarın Büyüt ve Görünmezlik'i. {sayı} tanedir ve büyü değildirler — büyü hanesi harcamazlar, kendi tekrar kullanım kuralları vardır.",
+    "verenIrklar": "Bu hareketi veren ırklar",
+    "tazelenme": "Tekrar Kullanım"
+  },
+  "tazelenmeler": {
+    "kısa-dinlenme": "Kısa Dinlenme",
+    "uzun-dinlenme": "Uzun Dinlenme",
+    "savaş-başına": "Savaş başına"
+  },
+  "yeteneklerSayfası": {
+    "başlık": "Yetenekler",
+    "kartÖzeti": "{sayı} yetenek; her biri bir kabiliyete bağlıdır ve dünyayla nasıl etkileşime girdiğini belirler.",
+    "giriş": "Yetenekler dünyayla nasıl etkileşime girdiğini belirler: kilit açmaktan ikna etmeye, iz sürmekten yalan yakalamaya. Her yetenek bir kabiliyete bağlıdır ve o kabiliyetin etkeni denemelerine eklenir. {sayı} yetenek vardır; sınıfın ve geçmişin hangilerinde yeterlilik kazandığını belirler.",
+    "kabiliyet": "Kabiliyet",
+    "seçenSınıflar": "Bu yeteneği seçebilen sınıflar",
+    "sınıfYok": "Hiçbir sınıf bu yeteneği kendi listesinden seçemez.",
+    "verenGeçmişler": "Bu yeteneği veren geçmişler",
+    "geçmişYok": "Hiçbir geçmiş bu yeteneğin yeterliliğini vermez."
   },
   "kabiliyetlerSayfası": {
     "başlık": "Kabiliyet Puanları",

@@ -15,6 +15,9 @@
         "en": "Take the shape of a sabre-toothed tiger that can Shred Armour and regenerate hit points."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "vahşi-suret-kılıç-dişli-kaplan",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

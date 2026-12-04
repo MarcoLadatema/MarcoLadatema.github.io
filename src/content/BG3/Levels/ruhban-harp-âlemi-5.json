@@ -15,6 +15,9 @@
         "en": "Call forth spirits to protect you. Nearby enemies take 3d8 Radiant damage or 3d8 Necrotic damage per turn, and their movement speed is halved."
       },
       "tür": "büyü",
+      "hedefBüyü": "ruh-muhafızlar",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Radiate a holy power that emboldens you and nearby allies. You and your allies' weapon attacks deal an additional 1d4 Radiant damage."
       },
       "tür": "büyü",
+      "hedefBüyü": "seferci-gömleği",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

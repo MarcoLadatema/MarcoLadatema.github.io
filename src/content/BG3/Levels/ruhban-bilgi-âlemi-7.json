@@ -15,6 +15,9 @@
         "en": "Confuse a group of creatures, causing them to attack at random, wander around aimlessly, and occasionally skip turns in the stupor."
       },
       "tür": "büyü",
+      "hedefBüyü": "afallama",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Enclose a target in a sphere of shimmering force, blocking all incoming damage and spell effects."
       },
       "tür": "büyü",
+      "hedefBüyü": "otilukeun-dirençli-küresi",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

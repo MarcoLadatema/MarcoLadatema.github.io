@@ -1,0 +1,25 @@
+{
+  "ad": {
+    "tr": "İkna",
+    "en": "Persuasion"
+  },
+  "adresParçası": {
+    "tr": "ikna",
+    "en": "persuasion"
+  },
+  "özet": {
+    "tr": "Cazibeni kullanırsın. Tatlı sözle karşındakini tavlarsın.",
+    "en": "Turn on the charm. Coax and cajole."
+  },
+  "ikon": "/bg3/ikonlar/yetenekler/ikna.png",
+  "patchSürümü": "patch-8",
+  "kabiliyet": "karizma",
+  "avantaj": {
+    "tr": [],
+    "en": []
+  },
+  "dezavantaj": {
+    "tr": [],
+    "en": []
+  }
+}

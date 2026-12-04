@@ -15,70 +15,113 @@
         "en": ""
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": [
         {
           "metin": {
             "tr": "Arktik",
             "en": "Arctic"
           },
+          "açıklama": {
+            "tr": "Küçük Elemental Çağır ve Buz Fırtınası büyülerini yapabilirsin.",
+            "en": "You can cast Conjure Minor Elemental and Ice Storm."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Sahil",
             "en": "Coast"
           },
+          "açıklama": {
+            "tr": "Hareket Serbestliği ve Afallat büyülerini yapabilirsin.",
+            "en": "You can cast Freedom of Movement and Confusion."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Çöl",
             "en": "Desert"
           },
+          "açıklama": {
+            "tr": "Viran ve Ateş Duvarı büyülerini yapabilirsin.",
+            "en": "You can cast Blight and Wall of Fire."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Orman",
             "en": "Forest"
           },
+          "açıklama": {
+            "tr": "Küçük Elemental Çağır ve Kavrayan Sarmaşık büyülerini yapabilirsin.",
+            "en": "You can cast Conjure Minor Elemental and Grasping Vine."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Çayır",
             "en": "Grassland"
           },
+          "açıklama": {
+            "tr": "Hareket Serbestliği ve Biçim Değiştir büyülerini yapabilirsin.",
+            "en": "You can cast Freedom of Movement and Polymorph."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Dağ",
             "en": "Mountain"
           },
+          "açıklama": {
+            "tr": "Taşten ve Hayvana Hükmet büyülerini yapabilirsin.",
+            "en": "You can cast Stoneskin and Dominate Beast."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Bataklık",
             "en": "Swamp"
           },
+          "açıklama": {
+            "tr": "Viran ve Kavrayan Sarmaşık büyülerini yapabilirsin.",
+            "en": "You can cast Blight and Grasping Vine."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         },
         {
           "metin": {
             "tr": "Karanlıkaltı",
             "en": "Underdark"
           },
+          "açıklama": {
+            "tr": "Güçlü Görünmezlik ve Hayvana Hükmet büyülerini yapabilirsin.",
+            "en": "You can cast Greater Invisibility and Dominate Beast."
+          },
           "hedefBüyü": null,
-          "hedefHareket": null
+          "hedefHareket": null,
+          "hedefYetenek": null
         }
       ]
     }

@@ -3,14 +3,16 @@ import { birleşikLsxKayıtları, kimliğeÇevir, statKayıtları, öznitelik } 
 /**
  * Oyunun büyü verisini okuyan ortak katman.
  *
- * `büyüÜret.mjs` ile `sınıfHareketiÜret.mjs` aynı kaynağı okur: dokuz stats
- * dosyası, büyü listeleri, varyant birleştirmesi ve sahiplik eşlemesi. Faz
- * 2'de tooltip mantığı iki üreticide kopyalanmıştı ve **her kopyada ayrı bir
- * hata** doğdu — biri geliştirici notunu sayfaya bastı, diğeri yer tutucuyu
- * çözmedi. O ders bu modülün varlık sebebidir.
+ * Dört üretici aynı kaynağı okur: dokuz stats dosyası, büyü listeleri,
+ * varyant birleştirmesi ve sahiplik eşlemesi. Faz 2'de tooltip mantığı iki
+ * üreticide kopyalanmıştı ve **her kopyada ayrı bir hata** doğdu — biri
+ * geliştirici notunu sayfaya bastı, diğeri yer tutucuyu çözmedi. O ders bu
+ * modülün varlık sebebidir.
  *
- * Burada büyüye özgü hiçbir alan yorumlanmaz; okul, hasar ve menzil
- * `büyüÜret.mjs`'in, kaynak `sınıfHareketiÜret.mjs`'in işidir.
+ * Burada büyüye özgü alanların yalnızca **birden fazla üreticinin okuduğu**
+ * olanları yorumlanır. `hasarTürleri` ırk hareketleri gelince ikinci
+ * okuyucusunu buldu ve buraya taşındı; okul ve menzil hâlâ `büyüÜret.mjs`'in,
+ * kaynak `sınıfHareketiÜret.mjs`'in işidir.
  */
 
 const EN_YÜKSEK_BÜYÜ_SEVİYESİ = 6;
@@ -50,6 +52,23 @@ const KULLANIM_SÜRELERİ = [
   ["BonusActionPoint", "bonus-aksiyon"],
   ["ActionPoint", "aksiyon"],
 ];
+
+/** Karşılıklar oyunun resmî çevirisinden doğrulanmıştır (karar 56). */
+const HASAR_TÜRLERİ = {
+  Slashing: "kesme",
+  Piercing: "delme",
+  Bludgeoning: "ezme",
+  Fire: "ateş",
+  Cold: "soğuk",
+  Lightning: "yıldırım",
+  Acid: "asit",
+  Poison: "zehir",
+  Radiant: "ışıltı",
+  Necrotic: "çürüme",
+  Force: "güç",
+  Thunder: "ses",
+  Psychic: "psişik",
+};
 
 /**
  * @param çeviri `çeviriDeposu()` örneği
@@ -120,6 +139,30 @@ export function büyüVerisi(çeviri, metin) {
       if (maliyet.includes(anahtar)) return karşılık;
     }
     return null;
+  }
+
+  /**
+   * Kaydın verdiği hasar türleri. `DamageType` **birincil** türü tutar;
+   * ikincil tür yalnızca hasar ifadelerinde görünür — Buz Hançeri delme, Buz
+   * Fırtınası ezme, Böcek Sürüsü delme hasarını böyle ekler. Bu yüzden alan
+   * doluyken de metne bakılır.
+   */
+  function hasarTürleri(büyüAdı) {
+    const bulunan = [];
+    const ekle = (karşılık) => {
+      if (karşılık && !bulunan.includes(karşılık)) bulunan.push(karşılık);
+    };
+
+    ekle(HASAR_TÜRLERİ[(büyüAlanı(büyüAdı, "DamageType") ?? "").trim()]);
+
+    for (const alanAdı of ["TooltipDamageList", "DescriptionParams"]) {
+      const öncekiSayı = bulunan.length;
+      for (const eş of (büyüAlanı(büyüAdı, alanAdı) ?? "").matchAll(/DealDamage\(([^)]*)\)/g)) {
+        for (const parça of eş[1].split(",")) ekle(HASAR_TÜRLERİ[parça.trim()]);
+      }
+      if (bulunan.length > öncekiSayı) break;
+    }
+    return bulunan;
   }
 
   // #endregion
@@ -367,6 +410,7 @@ export function büyüVerisi(çeviri, metin) {
     bayraklar,
     gösterimAdı,
     kullanımSüresi,
+    hasarTürleri,
     kökler,
     büyüListeleri: büyüListesiHaritası,
     sahiplerini,

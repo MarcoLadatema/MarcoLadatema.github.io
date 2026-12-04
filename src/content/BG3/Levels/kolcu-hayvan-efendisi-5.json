@@ -15,6 +15,9 @@
         "en": "The bond between you and your animal companion grows stronger. Your Proficiency Bonus is added to its Armour Class and damage rolls."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

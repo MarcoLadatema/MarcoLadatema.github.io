@@ -15,6 +15,9 @@
         "en": "The sun's divine power dispels any magical darkness."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "şafak-ışıkları",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

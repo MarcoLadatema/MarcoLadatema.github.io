@@ -1,0 +1,108 @@
+---
+import { getCollection, getEntry } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { ırkHareketiListesiYolu, ırkYolu, type KayıtAdresi } from "../adresHaritası";
+import { rehberÇevirisi } from "../çeviri";
+import RehberDüzeni from "./RehberDüzeni.astro";
+
+interface Props {
+  dil: Dil;
+  kimlik: string;
+  hareket: KayıtAdresi;
+}
+
+const { dil, kimlik, hareket } = Astro.props;
+const r = rehberÇevirisi(dil);
+
+const kayıt = await getEntry("ırkHareketleri", hareket.kimlik);
+if (!kayıt) throw new Error(`Irk hareketi kaydı bulunamadı: ${hareket.kimlik}`);
+const veri = kayıt.data;
+
+const künye = [
+  veri.kullanımSüresi
+    ? { etiket: r.büyüler.kullanımSüresi, değer: r.kullanımSüreleri[veri.kullanımSüresi] }
+    : null,
+  veri.tazelenme
+    ? { etiket: r.ırkHareketleri.tazelenme, değer: r.tazelenmeler[veri.tazelenme] }
+    : null,
+  veri.hasarTürleri.length > 0
+    ? {
+        etiket: r.büyüler.hasarTürü,
+        değer: veri.hasarTürleri.map((tür) => r.hasarTürleri[tür]).join(" · "),
+      }
+    : null,
+].filter((satır) => satır !== null);
+
+/**
+ * Hareketi veren ırkların adres zinciri kayıttan kurulamaz: `ırklar` alanı
+ * kimlik tutar, adres ise kökten yaprağa bütün halkaları ister. Zincir
+ * koleksiyondan çözülür — `IrkListesi` ile aynı kural.
+ */
+const ırklar = await getCollection("ırklar");
+const adresler = new Map(
+  ırklar.map((ırk) => [ırk.id, { kimlik: ırk.id, adresParçası: ırk.data.adresParçası }]),
+);
+const üstler = new Map(ırklar.map((ırk) => [ırk.id, ırk.data.üstIrk?.id ?? null]));
+
+function zincir(ırkKimliği: string): KayıtAdresi[] {
+  const halkalar: KayıtAdresi[] = [];
+  let aday: string | null = ırkKimliği;
+  while (aday) {
+    const adres = adresler.get(aday);
+    if (!adres) throw new Error(`Irk zincirinde eksik halka: ${aday}`);
+    halkalar.unshift(adres);
+    const üst: string | null = üstler.get(aday) ?? null;
+    aday = üst === aday ? null : üst;
+  }
+  return halkalar;
+}
+
+const verenler = veri.ırklar
+  .map((atıf) => ırklar.find((ırk) => ırk.id === atıf.id))
+  .filter((ırk) => ırk !== undefined)
+  .sort((önceki, sonraki) => önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil));
+---
+
+<RehberDüzeni
+  başlık={`${veri.ad[dil]} — ${r.bg3.başlık}`}
+  dil={dil}
+  konum={{ tür: "ırkHareketi", kimlik, hareket }}
+  açıklama={veri.özet[dil]}
+>
+  <a class="rehber-üst-bağlantı" href={ırkHareketiListesiYolu(dil, kimlik)}>
+    <i class="ti ti-arrow-left" aria-hidden="true"></i>
+    {r.ırkHareketleri.başlık}
+  </a>
+
+  <h1>{veri.ad[dil]}</h1>
+  <p class="rehber-giriş">{veri.özet[dil]}</p>
+
+  {
+    künye.length > 0 && (
+      <dl class="künye">
+        {künye.map((satır) => (
+          <div class="künye-satır">
+            <dt>{satır!.etiket}</dt>
+            <dd>{satır!.değer}</dd>
+          </div>
+        ))}
+      </dl>
+    )
+  }
+
+  <section class="alt-kayıt-bölümü">
+    <h2>{r.ırkHareketleri.verenIrklar}</h2>
+    <ul class="kart-kılavuzu">
+      {
+        verenler.map((ırk) => (
+          <li>
+            <a class="içerik-kartı" href={ırkYolu(dil, kimlik, zincir(ırk.id))}>
+              <span class="içerik-kartı-ad">{ırk.data.ad[dil]}</span>
+              <span class="içerik-kartı-özet">{ırk.data.özet[dil]}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</RehberDüzeni>

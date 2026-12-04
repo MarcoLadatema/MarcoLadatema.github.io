@@ -25,6 +25,14 @@ const altSınıflar = (await getCollection("altSınıflar"))
   .sort((önceki, sonraki) => önceki.data.ad[dil].localeCompare(sonraki.data.ad[dil], dil));
 
 const künye = [
+  /*
+   * Sağlık zarı tek başına oyuncunun sorusunu cevaplamıyordu: BG3'te seviye
+   * atlarken zar atılmaz, sabit değer gelir. Zar yalnızca kısa dinlenmede
+   * harcanan iyileşme kaynağıdır ve oyunun terimi olduğu için kalır, ama
+   * asıl merak edilen iki sayı onun önüne konur.
+   */
+  { etiket: r.sınıflar.başlangıçSağlığı, değer: String(veri.başlangıçSağlığı) },
+  { etiket: r.sınıflar.seviyeBaşınaSağlık, değer: `+${veri.seviyeBaşınaSağlık}` },
   { etiket: r.sınıflar.hitZarı, değer: veri.hitZarı },
   {
     etiket: r.sınıflar.birincilKabiliyet,
@@ -80,6 +88,8 @@ const künye = [
       ))
     }
   </dl>
+
+  <p class="künye-notu">{r.sınıflar.sağlıkZarıNotu}</p>
 
   <YorumBloğu dil={dil} avantaj={veri.avantaj} dezavantaj={veri.dezavantaj} />
 

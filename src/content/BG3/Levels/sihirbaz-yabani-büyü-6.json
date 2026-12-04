@@ -15,6 +15,9 @@
         "en": "When a creature you can see makes an Attack Roll, Ability Check, or a Saving Throws, you can use your reaction and spend 2 Sorcery Point to roll 1d4, applying the number rolled as a bonus or penalty (your choice) to the creature's roll."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

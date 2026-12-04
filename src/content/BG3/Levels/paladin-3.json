@@ -15,6 +15,9 @@
         "en": "The divine magic flowing within you prevents disease from affecting you."
       },
       "tür": "özellik",
+      "hedefBüyü": null,
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

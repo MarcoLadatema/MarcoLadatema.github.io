@@ -15,6 +15,9 @@
         "en": "Create an undead servant from a corpse."
       },
       "tür": "büyü",
+      "hedefBüyü": "ölü-hareketlendir",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     },
     {
@@ -27,6 +30,9 @@
         "en": "Touch an enemy to siphon their life force and regain half as many hit points."
       },
       "tür": "büyü",
+      "hedefBüyü": "vampir-dokunuşu",
+      "hedefHareket": null,
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

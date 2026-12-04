@@ -34,22 +34,6 @@ const İÇERİK_KÖKÜ = "src/content/BG3";
 const PATCH_SÜRÜMÜ = "patch-8";
 
 /** Karşılıklar oyunun resmî çevirisinden doğrulanmıştır (karar 56). */
-const HASAR_TÜRLERİ = {
-  Slashing: "kesme",
-  Piercing: "delme",
-  Bludgeoning: "ezme",
-  Fire: "ateş",
-  Cold: "soğuk",
-  Lightning: "yıldırım",
-  Acid: "asit",
-  Poison: "zehir",
-  Radiant: "ışıltı",
-  Necrotic: "çürüme",
-  Force: "güç",
-  Thunder: "ses",
-  Psychic: "psişik",
-};
-
 const YETENEKLER = {
   Strength: "güç",
   Dexterity: "çeviklik",
@@ -85,6 +69,7 @@ const {
   büyününÜstü,
   bayraklar,
   kullanımSüresi,
+  hasarTürleri,
   kökler,
   sahiplerini,
   eşleşmeyenListeler,
@@ -173,29 +158,6 @@ function kurtarmaAtışı(büyüAdı) {
  * İkincisi, çift hasarlı büyüler alana sığmaz: Hadar'ın Açlığı soğuk ve asit
  * verir. `DealDamage(...)` ifadeleri türlerin hepsini sırayla listeler.
  */
-function hasarTürleri(büyüAdı) {
-  const bulunan = [];
-  const ekle = (karşılık) => {
-    if (karşılık && !bulunan.includes(karşılık)) bulunan.push(karşılık);
-  };
-
-  ekle(HASAR_TÜRLERİ[(büyüAlanı(büyüAdı, "DamageType") ?? "").trim()]);
-
-  /*
-   * Alan doluyken de metne bakılır: `DamageType` **birincil** türü tutar,
-   * ikincil tür yalnızca hasar ifadelerinde görünür. Buz Hançeri delme,
-   * Buz Fırtınası ezme, Böcek Sürüsü delme hasarını böyle ekler.
-   */
-  for (const alanAdı of ["TooltipDamageList", "DescriptionParams"]) {
-    const öncekiSayı = bulunan.length;
-    for (const eş of (büyüAlanı(büyüAdı, alanAdı) ?? "").matchAll(/DealDamage\(([^)]*)\)/g)) {
-      for (const parça of eş[1].split(",")) ekle(HASAR_TÜRLERİ[parça.trim()]);
-    }
-    if (bulunan.length > öncekiSayı) break;
-  }
-  return bulunan;
-}
-
 // #endregion
 
 // #region Üretim

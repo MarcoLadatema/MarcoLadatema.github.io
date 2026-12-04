@@ -15,6 +15,9 @@
         "en": "You and any nearby allies take only half the damage from spells. The aura disappears if you fall Unconscious."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "muhafaza-aurası",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],

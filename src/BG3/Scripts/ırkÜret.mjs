@@ -8,6 +8,7 @@ import {
   yerTutucuVarMı,
   çeviriDeposu,
 } from "./oyunVerisi.mjs";
+import { büyüVerisi } from "./büyüVerisi.mjs";
 import { tooltipÇözücüsü } from "./tooltipMetni.mjs";
 import {
   boşSayaç,
@@ -62,33 +63,20 @@ const KÜÇÜK_BOYUT_ETİKETİ = "50e7beca-4e90-43cd-b7c5-c235e236077f";
 
 // #region Kaynak okuma
 
-/** Büyü tanımları dokuz dosyaya bölünmüştür; hepsi taranır. */
-const BÜYÜ_DOSYALARI = [
-  "Spell_Target.txt",
-  "Spell_Projectile.txt",
-  "Spell_ProjectileStrike.txt",
-  "Spell_Shout.txt",
-  "Spell_Zone.txt",
-  "Spell_Throw.txt",
-  "Spell_Teleportation.txt",
-  "Spell_Rush.txt",
-  "Spell_Wall.txt",
-];
-
 const çeviri = çeviriDeposu();
 const pasifTanımları = statKayıtları("Passive.txt");
-const büyüOkuyucuları = BÜYÜ_DOSYALARI.map((dosya) => statKayıtları(dosya));
 const tooltip = tooltipÇözücüsü(çeviri);
 
-/** Büyü adı dokuz dosyanın herhangi birinde olabilir; hepsine sırayla sorulur. */
-function büyüAlanı(büyüAdı, alanAdı) {
-  for (const okuyucu of büyüOkuyucuları) {
-    if (!okuyucu.varMı(büyüAdı)) continue;
-    const değer = okuyucu.alan(büyüAdı, alanAdı);
-    if (değer !== null) return değer;
-  }
-  return null;
-}
+/*
+ * Büyü dosyalarının okunması, büyü listeleri ve kayıt kimlikleri
+ * `büyüVerisi.mjs`'te durur. Bu üretici de oraya bağlanır: ırk özelliğindeki
+ * "1 bazbüyü seç" seçimini kayıtlara bağlamak kimliği bilmeyi gerektiriyor
+ * (karar 57) ve dokuz dosyayı burada yeniden okumak beşinci kopya olurdu.
+ */
+const { büyüAlanı, büyüListeleri, kimlikBul, kullanımSüresi, hasarTürleri } = büyüVerisi(
+  çeviri,
+  (tanıtıcıAdı, kaynak, parametreler) => tooltip.metin(tanıtıcıAdı, kaynak, parametreler),
+);
 
 /**
  * `Tags` çocukları `kendiGövdesi` sınırının dışında kalır — o sınır ilk
@@ -107,6 +95,7 @@ const tümIrklar = birleşikLsxKayıtları("Races/Races.lsx", "Race", ({ gövde,
   kimlik: öznitelik(kendiGövdesi, "UUID"),
   oyunAdı: öznitelik(kendiGövdesi, "Name"),
   üstKimlik: öznitelik(kendiGövdesi, "ParentGuid"),
+  görünümTürü: öznitelik(kendiGövdesi, "DisplayTypeUUID"),
   ilerlemeTablosu: öznitelik(kendiGövdesi, "ProgressionTableUUID"),
   adTanıtıcısı: tanıtıcı(kendiGövdesi, "DisplayName"),
   açıklamaTanıtıcısı: tanıtıcı(kendiGövdesi, "Description"),
@@ -124,6 +113,9 @@ const GİZLENME_KAYDI = "UndeadHighElfHidden";
 
 const ırklar = tümIrklar.filter((ırk) => ırk.ilerlemeTablosu && ırk.oyunAdı !== GİZLENME_KAYDI);
 const kimliğeGöre = new Map(ırklar.map((ırk) => [ırk.kimlik, ırk]));
+
+/* Yaratık türü düğümlerinin ilerleme tablosu yoktur; süzülmemiş liste gerekir. */
+const türDüğümleri = new Map(tümIrklar.map((ırk) => [ırk.kimlik, ırk]));
 
 const ilerlemeler = birleşikLsxKayıtları(
   "Progressions/Progressions.lsx",
@@ -210,14 +202,6 @@ function açıklamaBul(kayıt, boost) {
   );
 }
 
-/** Büyü listesi kimliği → içindeki büyü adları. */
-const büyüListeleri = new Map(
-  birleşikLsxKayıtları("Lists/SpellLists.lsx", "SpellList", ({ gövde }) => ({
-    kimlik: öznitelik(gövde, "UUID"),
-    büyüler: (öznitelik(gövde, "Spells") ?? "").split(";").filter(Boolean),
-  })).map((liste) => [liste.kimlik, liste.büyüler]),
-);
-
 const tablonunKayıtları = new Map();
 for (const kayıt of ilerlemeler) {
   if (!tablonunKayıtları.has(kayıt.tablo)) tablonunKayıtları.set(kayıt.tablo, []);
@@ -300,6 +284,22 @@ function boyut(ırk) {
 
   const küçük = zincir.some((ata) => ata.etiketler.includes(KÜÇÜK_BOYUT_ETİKETİ));
   return küçük ? "küçük" : "orta";
+}
+
+/**
+ * Oyunun yaratık türü sınıflandırması. `DisplayTypeUUID` başka bir `Race`
+ * düğümüne işaret eder ve o düğümün adı türdür; ilerleme tablosu olan 41
+ * kaydın 40'ı `Humanoid`, yalnızca `UndeadHighElfRevealed` `Undead`'dir.
+ * Maskeli hâli (`UndeadHighElfHidden`) insansı görünür — Astarion
+ * vampirliğini gizlediği için, ve bu ayrım oyunun kendi verisindedir.
+ */
+const YARATIK_TÜRLERİ = { Humanoid: "insansı", Undead: "hortlak" };
+
+function yaratıkTürü(ırk) {
+  const tür = türDüğümleri.get(ırk.görünümTürü);
+  const değer = tür ? YARATIK_TÜRLERİ[tür.oyunAdı] : undefined;
+  if (!değer) throw new Error(`Yaratık türü çözülemedi: ${ırk.oyunAdı} → ${ırk.görünümTürü}`);
+  return değer;
 }
 
 /** Irkın ve atalarının eklediği tüm pasiflerin adları. */
@@ -386,7 +386,8 @@ function seçimÖzelliği(argümanlar) {
   const adet = Number((argümanlar[1] ?? "").trim());
   if (!Number.isFinite(adet) || adet < 1) return null;
 
-  const bazbüyü = bazbüyüListesiMi((argümanlar[0] ?? "").trim());
+  const listeKimliği = (argümanlar[0] ?? "").trim();
+  const bazbüyü = bazbüyüListesiMi(listeKimliği);
   const tekil = bazbüyü ? "cantrip" : "spell";
   return {
     ad: {
@@ -394,8 +395,37 @@ function seçimÖzelliği(argümanlar) {
       en: `Choose ${adet} ${adet === 1 ? tekil : `${tekil}s`}`,
     },
     açıklama: { tr: "", en: "" },
+    seçenekler: seçimSeçenekleri(listeKimliği),
   };
 }
+
+/**
+ * Seçimin önüne koyduğu büyüler kayıtlara bağlanır (karar 57). Oyunun bu
+ * özellik için açıklaması yok; "1 bazbüyü seç" satırı hangi on altıdan
+ * seçileceğini söylemeden okuyucuya hiçbir şey vermiyordu.
+ */
+function seçimSeçenekleri(listeKimliği) {
+  const sonuç = [];
+  for (const büyü of büyüListeleri.get(listeKimliği) ?? []) {
+    const metin = büyüMetni(büyü);
+    if (!metin) continue;
+
+    const hedef = kimlikBul(büyü);
+    if (!hedef) bağlanamayanSeçenekler.add(`${metin.ad.tr} (${büyü})`);
+    sonuç.push({
+      metin: metin.ad,
+      /* Büyünün kendi sayfası var; açıklaması orada okunur. */
+      açıklama: { tr: "", en: "" },
+      hedefBüyü: hedef?.koleksiyon === "büyüler" ? hedef.kimlik : null,
+      hedefHareket: hedef?.koleksiyon === "sınıfHareketleri" ? hedef.kimlik : null,
+      hedefYetenek: null,
+    });
+  }
+  return sonuç.sort((önceki, sonraki) => önceki.metin.tr.localeCompare(sonraki.metin.tr, "tr"));
+}
+
+/** Kayda bağlanamayan seçenekler rapor edilir; sessizce düz metne düşmezler. */
+const bağlanamayanSeçenekler = new Set();
 
 /** Çözülemeyen seçiciler rapor edilir; sessizce düşürülmezler. */
 const çözülemeyenSeçiciler = new Set();
@@ -416,8 +446,17 @@ const çözülemeyenSeçiciler = new Set();
  */
 function özellikler(ırk) {
   const toplanan = [];
+  /* Seçim olmayan özellik de alanı boş dizi olarak taşır; seviye kazanımları
+     da öyle yazılıyor ve iki tür kayıt aynı şekli göstermeli. */
   const ekle = (özellik, seviye) => {
-    if (özellik) toplanan.push({ ...özellik, seviye });
+    if (!özellik) return;
+    toplanan.push({
+      ...özellik,
+      seviye,
+      hedefBüyü: özellik.hedefBüyü ?? null,
+      hedefIrkHareketi: özellik.hedefIrkHareketi ?? null,
+      seçenekler: özellik.seçenekler ?? [],
+    });
   };
 
   for (const kayıt of tablonunKayıtları.get(ırk.ilerlemeTablosu) ?? []) {
@@ -427,8 +466,27 @@ function özellikler(ırk) {
       .filter(Boolean))
       ekle(özellikMetni(ad), kayıt.seviye);
 
-    for (const eş of kayıt.seçimler.matchAll(/AddSpells\(([0-9a-f-]{36})/g))
-      for (const ad of büyüListeleri.get(eş[1]) ?? []) ekle(büyüMetni(ad), kayıt.seviye);
+    /*
+     * Kazanılan kayıt ya gerçek bir büyüdür ya bir ırk hareketidir; ikisinin
+     * de kendi sayfası var ve özellik oraya bağlanır (karar 71). Hangisi
+     * olduğunu `kimlikBul` söyler — ada bakan bir eşleştirme yok (karar 57).
+     */
+    for (const eş of kayıt.seçimler.matchAll(/AddSpells\(([0-9a-f-]{36})/g)) {
+      for (const statAdı of büyüListeleri.get(eş[1]) ?? []) {
+        const metin = büyüMetni(statAdı);
+        if (!metin) continue;
+
+        const hedef = kimlikBul(statAdı);
+        ekle(
+          {
+            ...metin,
+            hedefBüyü: hedef?.koleksiyon === "büyüler" ? hedef.kimlik : null,
+            hedefIrkHareketi: hareketKimlikleri.get(statAdı) ?? null,
+          },
+          kayıt.seviye,
+        );
+      }
+    }
 
     for (const eş of kayıt.seçimler.matchAll(
       /(SelectSpells|SelectSkills|SelectPassives)\(([^)]*)\)/g,
@@ -564,7 +622,7 @@ function açıklamaÖzellikleri(ırk) {
 
 // #endregion
 
-// #region Üretim
+// #region Kimlik atama
 
 const kayıtKimlikleri = new Map();
 
@@ -598,6 +656,131 @@ for (const ırk of sıralı) {
   kimliğiKaydet(ırk.kimlik, üstKimlik ? `${üstKimlik}-${kendi}` : kendi, ırk.oyunAdı);
 }
 
+// #endregion
+
+// #region Irk hareketleri
+
+/**
+ * Irkların `AddSpells` ile verdiği kayıtlar toplanır. 24 benzersiz kayıt
+ * çıkar; **15'i gerçek büyüdür** ve büyü koleksiyonunda durur, 9'u hiçbir
+ * koleksiyona girmez — `Level` ve `SpellSchool` alanları boş olduğu için
+ * büyü ölçütünü karşılamazlar (karar 61) ve bir sınıfa ait olmadıkları için
+ * sınıf hareketi de değildirler (karar 63). Üçüncü tür budur (karar 71).
+ */
+const ırkKazanımları = new Map();
+for (const ırk of sıralı) {
+  const ırkKimliği = kayıtKimlikleri.get(ırk.kimlik);
+  if (!ırkKimliği) continue;
+
+  for (const kayıt of tablonunKayıtları.get(ırk.ilerlemeTablosu) ?? []) {
+    for (const eş of kayıt.seçimler.matchAll(/AddSpells\(([0-9a-f-]{36})/g)) {
+      for (const statAdı of büyüListeleri.get(eş[1]) ?? []) {
+        if (kimlikBul(statAdı)) continue;
+
+        if (!ırkKazanımları.has(statAdı)) ırkKazanımları.set(statAdı, new Set());
+        ırkKazanımları.get(statAdı).add(ırkKimliği);
+      }
+    }
+  }
+}
+
+/**
+ * İki kayıt aynı adı taşıyor: `Zone_BreathWeapon_Fire_Line` ile `_Cone`,
+ * ikisi de "Ateş Nefesi". Oyun ikisini kendi açıklamasında ayırıyor — biri
+ * ateş **sütunu**, diğeri ateş **konisi** — ve mekanik olarak gerçekten
+ * farklılar; birleştirmek Pirinç Ejderdoğan'ın nefesinin şeklini saklardı.
+ *
+ * Ek YALNIZCA çakışan kayda uygulanır; diğer yedi kaydın adı tektir.
+ * Kaynak `Shape` alanıdır. **Şekli açıklama metninden okumak yanlış olurdu:**
+ * Asit ve Yıldırım kayıtlarının `Shape` değeri de `Square` ama oyunun Türkçe
+ * açıklamaları onlara da "koni" diyor — metin bu konuda güvenilir değil
+ * (karar 65'in kapsamı).
+ */
+/** Oyunun `Cooldown` değerleri; adlar sözlükten doğrulanmıştır. */
+const TAZELENMELER = {
+  OncePerShortRest: "kısa-dinlenme",
+  OncePerRest: "uzun-dinlenme",
+  OncePerCombat: "savaş-başına",
+};
+
+const ŞEKİL_EKLERİ = {
+  Cone: { tr: "koni", en: "cone" },
+  Square: { tr: "sütun", en: "column" },
+};
+
+/**
+ * Ek iki dile de uygulanır: İngilizce adres parçası da kayıt başına
+ * benzersiz olmak zorundadır, yoksa iki kayıt aynı `/en/…/fire-breath`
+ * adresine düşer ve biri diğerini ezer.
+ */
+function hareketAdresleri(statAdı, ad, çakışanlar) {
+  const tr = kimliğeÇevir(ad.tr);
+  const en = ingilizceAdresParçası(ad.en);
+  if (çakışanlar.get(ad.tr) === 1) return { tr, en };
+
+  const ek = ŞEKİL_EKLERİ[(büyüAlanı(statAdı, "Shape") ?? "").trim()];
+  if (!ek) throw new Error(`Ad çakıştı ama şekil eki çözülemedi: ${statAdı} ("${ad.tr}")`);
+  return { tr: `${tr}-${ek.tr}`, en: `${en}-${ek.en}` };
+}
+
+const hareketKimlikleri = new Map();
+const hareketSayacı = boşSayaç();
+const adsızHareketler = [];
+
+const adSayısı = new Map();
+for (const statAdı of ırkKazanımları.keys()) {
+  const ad = büyüMetni(statAdı)?.ad;
+  if (!ad) continue;
+  adSayısı.set(ad.tr, (adSayısı.get(ad.tr) ?? 0) + 1);
+}
+
+for (const [statAdı, sahipler] of ırkKazanımları) {
+  const metin = büyüMetni(statAdı);
+  if (!metin) {
+    adsızHareketler.push(statAdı);
+    continue;
+  }
+
+  const adres = hareketAdresleri(statAdı, metin.ad, adSayısı);
+  const kimlik = adres.tr;
+  if (hareketKimlikleri.has(statAdı)) continue;
+  hareketKimlikleri.set(statAdı, kimlik);
+
+  const üretilen = {
+    ad: metin.ad,
+    adresParçası: adres,
+    ikon: `/bg3/ikonlar/ırk-hareketleri/${kimlik}.png`,
+    patchSürümü: PATCH_SÜRÜMÜ,
+    kullanımSüresi: kullanımSüresi(statAdı, [statAdı]),
+    tazelenme: TAZELENMELER[(büyüAlanı(statAdı, "Cooldown") ?? "").trim()] ?? null,
+    hasarTürleri: hasarTürleri(statAdı),
+    ırklar: [...sahipler].sort(),
+  };
+
+  const durum = kaydıBirleştir({
+    yol: `${İÇERİK_KÖKÜ}/RaceActions/${kimlik}.json`,
+    üretilen,
+    betiğinAlanları: Object.keys(üretilen),
+    yeniKayıtEki: { özet: metin.açıklama },
+    alanSırası: [
+      "ad",
+      "adresParçası",
+      "özet",
+      "ikon",
+      "patchSürümü",
+      "kullanımSüresi",
+      "tazelenme",
+      "hasarTürleri",
+      "ırklar",
+    ],
+  });
+  hareketSayacı[durum] += 1;
+}
+
+// #endregion
+
+// #region Üretim
+
 const sayaç = boşSayaç();
 
 for (const ırk of sıralı) {
@@ -607,18 +790,27 @@ for (const ırk of sıralı) {
   const ad = çeviri.metin(ırk.adTanıtıcısı);
   const açıklama = çeviri.metin(ırk.açıklamaTanıtıcısı);
   const üst = üstIrkı(ırk);
+  const hikâyeye = hikâyeyeÖzgüMü(ırk);
 
   const üretilen = {
     ad: { tr: ad.tr, en: ad.en },
     adresParçası: { tr: kimliğeÇevir(ad.tr), en: ingilizceAdresParçası(ad.en) },
     ikon: `/bg3/ikonlar/${üst ? "alt-ırklar" : "ırklar"}/${kimlik}.png`,
     patchSürümü: PATCH_SÜRÜMÜ,
-    üstIrk: üst ? kayıtKimlikleri.get(üst.kimlik) : null,
+    /*
+     * Hikâyeye özgü kayıt zincirden çıkarılır (karar 68). Vampir oyunun
+     * verisinde Yüce Elf'in çocuğudur çünkü Astarion vampir olmadan önce
+     * Yüce Elf'ti; rehberde alt ırk olarak durması "her vampir Yüce Elf'tir"
+     * demek olurdu. Zincir yalnızca çıktıda kopar — `üst` ham veriden
+     * okunmaya devam eder ve ikon yolu ile `hikâyeyeÖzgüMü` ondan hesaplanır.
+     */
+    üstIrk: üst && !hikâyeye ? kayıtKimlikleri.get(üst.kimlik) : null,
     hız: hız(ırk),
     boyut: boyut(ırk),
+    yaratıkTürü: yaratıkTürü(ırk),
     karanlıkGörüş: karanlıkGörüş(ırk),
     özellikler: özellikler(ırk),
-    hikâyeyeÖzgü: hikâyeyeÖzgüMü(ırk),
+    hikâyeyeÖzgü: hikâyeye,
   };
 
   const durum = kaydıBirleştir({
@@ -639,6 +831,7 @@ for (const ırk of sıralı) {
       "üstIrk",
       "hız",
       "boyut",
+      "yaratıkTürü",
       "karanlıkGörüş",
       "özellikler",
       "hikâyeyeÖzgü",
@@ -657,7 +850,13 @@ for (const ırk of sıralı) {
 const kökSayısı = ırklar.filter((ırk) => !üstIrkı(ırk)).length;
 const hikâyeSayısı = ırklar.filter(hikâyeyeÖzgüMü).length;
 
-console.log(`Irk: ${özet(sayaç)}`);
+console.log(`Irk hareketleri: ${özet(hareketSayacı)}`);
+console.log(`  ${hareketKimlikleri.size} kayıt`);
+if (adsızHareketler.length > 0) {
+  console.log(`  adı çözülemediği için alınmayan: ${adsızHareketler.join(", ")}`);
+}
+
+console.log(`\nIrk: ${özet(sayaç)}`);
 console.log(
   `  ${ırklar.length} kayıt — ${kökSayısı} kök, ` +
     `${ırklar.length - kökSayısı - hikâyeSayısı} alt ırk, ${hikâyeSayısı} hikâyeye özgü`,
@@ -694,6 +893,12 @@ if (yerTutuculuAçıklamalar.size > 0) {
 if (çözülemeyenSeçiciler.size > 0) {
   console.log(`\nÇözülemeyen seçici: ${çözülemeyenSeçiciler.size}`);
   console.log(`  ${[...çözülemeyenSeçiciler].join(", ")}`);
+}
+
+if (bağlanamayanSeçenekler.size > 0) {
+  console.log(`\nKayda bağlanamayan seçenek: ${bağlanamayanSeçenekler.size}`);
+  console.log(`  ${[...bağlanamayanSeçenekler].join(", ")}`);
+  console.log("  Bağsız düz metin olarak görünürler; büyü kapsamı denetlenmeli.");
 }
 
 const budamaRaporu = budamaRaporuMetni();

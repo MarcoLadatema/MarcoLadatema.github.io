@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join, resolve } from "node:path";
 
 /**
@@ -152,6 +152,27 @@ for (const { dosya, modlar } of KAYNAK_PAKETLER) {
     join(HAM_VERİ_KÖKÜ, "Shared"),
     `^Public/${modlar}/${İSTENEN_KLASÖRLER}/.*`,
   );
+}
+
+/**
+ * Arayüz sözlüğü. Yeteneklerin ve kabiliyetlerin açıklamaları **stats
+ * verisinde değil**, karakter sayfasının XAML'ında durur: her yetenek için
+ * bir `DataTrigger` vardır ve açıklama metnini bir `.loca` tanıtıcısıyla
+ * bağlar. Metin oyunun resmî Türkçesidir; okunmazsa 24 açıklamayı elle
+ * yazmak gerekirdi ve hiçbiri doğrulanamazdı (karar 70).
+ *
+ * Dosya iki yerde bulunur: `Game.pak` temel sürümü, yama paketi ise
+ * `Override/` altında üstyazar. İkisi de çıkarılır; okuyucu varsa
+ * üstyazanı tercih eder — katman kuralının XAML'daki karşılığı.
+ */
+const ARAYÜZ_DESENİ = "^Public/Game/GUI/(Override/[^/]+/)?Library/Tooltips\\.xaml$";
+
+/** Yama paketinin adı sürümle değişir; hangisi varsa okunur. */
+const yamaPaketleri = readdirSync(veriKökü).filter((ad) => /^Patch\d+_HotFix\d+\.pak$/.test(ad));
+
+for (const dosya of ["Game.pak", ...yamaPaketleri]) {
+  console.log(`${dosya} arayüz sözlüğü çıkarılıyor...`);
+  paketiÇıkar(join(veriKökü, dosya), join(HAM_VERİ_KÖKÜ, "UI"), ARAYÜZ_DESENİ);
 }
 
 /**

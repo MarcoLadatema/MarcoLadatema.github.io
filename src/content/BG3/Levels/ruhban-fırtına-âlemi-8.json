@@ -15,6 +15,9 @@
         "en": "Once per turn deal 1d8 Thunder damage in addition to your weapon's Melee Weapon damage when you make a melee attack."
       },
       "tür": "büyü",
+      "hedefBüyü": null,
+      "hedefHareket": "ilahi-darbe-ses",
+      "açıklamaBağları": [],
       "seçenekler": []
     }
   ],
