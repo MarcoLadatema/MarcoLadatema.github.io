@@ -39,7 +39,10 @@
 
   "projeler": {
     "başlık": "Projects",
-    "projelereDön": "← Back to Projects"
+    "projelereDön": "← Back to Projects",
+    "oyunÇerçevesi": "{ad} game",
+    "yeniSekmedeAç": "Open in new tab",
+    "oyunİpucu": "Left click selects, right click gives orders. Touch controls turn on on phones."
   },
 
   "başarılar": {

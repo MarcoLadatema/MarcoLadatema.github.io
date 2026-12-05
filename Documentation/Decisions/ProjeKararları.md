@@ -1056,6 +1056,16 @@ Aynı geçişte iki terim düzeltildi: `kurtarmaZarı` alanı **`kurtarmaAtış�
 
 ---
 
+## 63. Proje kaydı tarayıcı oyununu gömebilir
+
+Obakent, aynı alan adında ayrı bir GitHub Pages proje sitesi olarak `/obakent/` altında yayınlanır. Proje sayfası oyunu bir çerçevede gösterir; ziyaretçi siteden ayrılmadan oynar.
+
+Şemaya isteğe bağlı **`gömülüOyun`** alanı eklendi. Değeri oyunun kök-göreli yoludur (`"/obakent/"`). `ProjeDetayı.astro` alan doluysa yola sayfanın dilini `?dil=tr|en` olarak ekler ve oyunu galeriden önce, 16:9 (dar ekranda 3:4), `loading="lazy"` bir çerçevede gösterir. Çerçeve, oyunun tam ekran düğmesi çalışsın diye `allow="fullscreen"` taşır. Altında kısa bir kontrol ipucu ve "Yeni sekmede aç" bağlantısı durur; metinler `tr.json`/`en.json` içindedir.
+
+`?dil=` parametresi ve `/obakent/` yolu iki depo arasındaki tek sözleşmedir. Oyun siteye, site oyunun koduna bağımlı değildir. Biri değişirse bu kayıt da güncellenir. Yerel önizlemede çerçeve 404 verir; oyun yalnızca yayında vardır.
+
+---
+
 ## Açık kalan kararlar
 
 Aşağıdakiler henüz karara bağlanmadı ve ilgili faz başlamadan önce çözülmesi gerekir:
