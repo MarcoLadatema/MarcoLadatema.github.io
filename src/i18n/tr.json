@@ -96,10 +96,11 @@
   },
 
   "durumlar": {
-    "gelistiriliyor": "Geliştiriliyor",
-    "tamamlandi": "Tamamlandı",
-    "rafaKaldirildi": "Rafa Kaldırıldı",
-    "prototip": "Prototip"
+    "aktif": "Aktif Geliştiriliyor",
+    "bakimda": "Bakımda",
+    "ara-verildi": "Ara Verildi",
+    "fikir": "Fikir Aşamasında",
+    "rafa-kaldirildi": "Rafa Kaldırıldı"
   },
 
   "ogAçıklamalar": {
@@ -114,7 +115,7 @@
   "kategoriler": {
     "oyun": "Oyun",
     "uygulama": "Uygulama",
-    "eklenti": "Eklenti",
+    "eklenti": "Unity Paketi",
     "cihaz": "Cihaz"
   }
 }

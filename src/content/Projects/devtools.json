@@ -1,0 +1,14 @@
+{
+  "ad": {
+    "tr": "DevTools",
+    "en": "DevTools"
+  },
+  "açıklama": {
+    "tr": "Core paketinin üstüne oturan, Unity editöründe geliştirici deneyimini iyileştiren araç paketi.",
+    "en": "A package built on Core with tools that improve the developer experience in the Unity editor."
+  },
+  "kategori": "eklenti",
+  "durum": "aktif",
+  "ikon": "ti-tool",
+  "sıra": 4
+}

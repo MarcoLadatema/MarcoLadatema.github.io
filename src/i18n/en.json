@@ -96,10 +96,11 @@
   },
 
   "durumlar": {
-    "gelistiriliyor": "In Development",
-    "tamamlandi": "Completed",
-    "rafaKaldirildi": "Shelved",
-    "prototip": "Prototype"
+    "aktif": "In Active Development",
+    "bakimda": "Maintained",
+    "ara-verildi": "On Hold",
+    "fikir": "Concept Stage",
+    "rafa-kaldirildi": "Shelved"
   },
 
   "ogAçıklamalar": {
@@ -114,7 +115,7 @@
   "kategoriler": {
     "oyun": "Game",
     "uygulama": "App",
-    "eklenti": "Plugin",
+    "eklenti": "Unity Package",
     "cihaz": "Device"
   }
 }

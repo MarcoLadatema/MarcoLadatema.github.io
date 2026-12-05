@@ -1,0 +1,14 @@
+{
+  "ad": {
+    "tr": "Game Systems",
+    "en": "Game Systems"
+  },
+  "açıklama": {
+    "tr": "Core paketinin üstüne oturan, Unity'de oyun geliştirmek için oyun sistemleri sunan paket.",
+    "en": "A package built on Core that provides game systems for making games in Unity."
+  },
+  "kategori": "eklenti",
+  "durum": "aktif",
+  "ikon": "ti-package",
+  "sıra": 3
+}
