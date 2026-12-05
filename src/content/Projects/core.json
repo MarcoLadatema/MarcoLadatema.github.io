@@ -1,0 +1,14 @@
+{
+  "ad": {
+    "tr": "Core",
+    "en": "Core"
+  },
+  "açıklama": {
+    "tr": "Diğer Unity paketlerimin üstüne kurulduğu çekirdek kütüphane.",
+    "en": "The core library my other Unity packages are built on."
+  },
+  "kategori": "eklenti",
+  "durum": "aktif",
+  "ikon": "ti-settings-automation",
+  "sıra": 2
+}
