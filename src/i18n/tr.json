@@ -39,7 +39,10 @@
 
   "projeler": {
     "başlık": "Projeler",
-    "projelereDön": "← Projelere dön"
+    "projelereDön": "← Projelere dön",
+    "oyunÇerçevesi": "{ad} oyunu",
+    "yeniSekmedeAç": "Yeni sekmede aç",
+    "oyunİpucu": "Fareyle sol tık seçer, sağ tık emir verir. Telefonda dokunmatik kontroller açılır."
   },
 
   "başarılar": {
