@@ -30,6 +30,7 @@ const projeler = defineCollection({
       .optional(),
     bağlıBaşarılar: z.array(z.string()).optional(),
     detaylıAçıklama: çokDilliMetin.optional(),
+    gömülüOyun: z.string().optional(),
     sıra: z.number().optional(),
   }),
 });
