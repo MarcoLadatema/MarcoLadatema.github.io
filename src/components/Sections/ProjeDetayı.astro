@@ -26,6 +26,8 @@ const renk = kategorirenkler[veri.kategori];
 
 const detayGörseller = veri.görseller?.filter((g) => g.detaydaGöster !== false) ?? [];
 
+const oyunAdresi = veri.gömülüOyun ? `${veri.gömülüOyun}?dil=${dil}` : undefined;
+
 const bağlıBaşarılar = veri.bağlıBaşarılar
   ? await Promise.all(veri.bağlıBaşarılar.map((id) => getEntry("başarılar", id))).then((sonuçlar) =>
       sonuçlar.filter((b) => b !== undefined && b.data.tür === "ödül"),
@@ -65,6 +67,32 @@ const bağlıBaşarılar = veri.bağlıBaşarılar
               </div>
             ))}
           </div>
+        )
+      }
+
+      {
+        oyunAdresi && (
+          <>
+            <hr class="proje-ayraç" />
+            <div class="proje-oyun">
+              <div class="proje-oyun-çerçeve">
+                <iframe
+                  src={oyunAdresi}
+                  title={t.projeler.oyunÇerçevesi.replace("{ad}", veri.ad[dil])}
+                  loading="lazy"
+                  allow="fullscreen"
+                  allowfullscreen
+                />
+              </div>
+              <div class="proje-oyun-alt">
+                <p class="proje-oyun-ipucu">{t.projeler.oyunİpucu}</p>
+                <a href={oyunAdresi} target="_blank" rel="noopener" class="proje-oyun-bağlantı">
+                  {t.projeler.yeniSekmedeAç}
+                  <i class="ti ti-external-link" aria-hidden="true" />
+                </a>
+              </div>
+            </div>
+          </>
         )
       }
 
