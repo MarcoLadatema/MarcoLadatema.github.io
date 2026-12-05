@@ -121,7 +121,7 @@ a.proje-karti {
 }
 
 .etiket-uygulama,
-.etiket-tamamlandi {
+.etiket-bakimda {
   border-color: var(--renk-etiket-uygulama);
   color: var(--renk-etiket-uygulama);
 }
@@ -132,17 +132,18 @@ a.proje-karti {
 }
 
 .etiket-cihaz,
-.etiket-prototip {
+.etiket-fikir {
   border-color: var(--renk-etiket-cihaz);
   color: var(--renk-etiket-cihaz);
 }
 
-.etiket-gelistiriliyor {
+.etiket-aktif {
   border-color: var(--renk-vurgu);
   color: var(--renk-vurgu);
 }
 
-.etiket-rafa {
+.etiket-ara-verildi,
+.etiket-rafa-kaldirildi {
   border-color: var(--renk-kenar);
   color: var(--renk-metin-ikincil);
 }

@@ -73,11 +73,7 @@ const öneCıkanProjeler = tümProjeler
                   {t.kategoriler[proje.data.kategori]}
                 </span>
                 <span class={`etiket etiket-${proje.data.durum}`}>
-                  {
-                    t.durumlar[
-                      proje.data.durum === "rafa-kaldirildi" ? "rafaKaldirildi" : proje.data.durum
-                    ]
-                  }
+                  {t.durumlar[proje.data.durum]}
                 </span>
               </div>
             </div>
