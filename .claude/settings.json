@@ -1,3 +1,8 @@
 {
-  "autoMemoryDirectory": "C:/MarcoLadatema/Website/.claude/Memory"
+  "autoMemoryDirectory": "C:/MarcoLadatema/Website/.claude/Memory",
+  "hooks": {
+    "PostToolUse": [
+      { "matcher": "Write|Edit", "hooks": [ { "type": "command", "command": "node", "args": ["C:/MarcoLadatema/.claude/hooks/StandartDenetimi.js"], "timeout": 15 } ] }
+    ]
+  }
 }
