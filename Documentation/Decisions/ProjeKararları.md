@@ -13,9 +13,9 @@ Bu belgenin amacı, ileride "bunu neden böyle seçmiştik" sorusunun cevapsız 
 | #   | Konu                       | Karar                                                                                |
 | --- | -------------------------- | ------------------------------------------------------------------------------------ |
 | 1   | Çıktı formatı              | Astro (statik site üreteci)                                                          |
-| 2   | Yerleşim                   | Website projesine entegre, tek yönlü ayrılabilir                                     |
+| 2   | Yerleşim                   | Ayrı depo, yayında tek site; tek yönlü bağımlılık                                    |
 | 3   | Adres                      | `/tr/oyun-rehberleri/bg3` ve `/en/game-guides/bg3`                                   |
-| 4   | Depo                       | Ayrı depo açılmaz — Website deposu kullanılır                                        |
+| 4   | Depo                       | Rehberin kendi deposu olur (taşıma S5 ile planlanır)                                 |
 | 5   | Diller                     | Türkçe + İngilizce, varsayılan Türkçe                                                |
 | 6   | Terminoloji                | Oyunun resmî Türkçe yerelleştirmesi                                                  |
 | 7   | Adres kimliği              | Her dil kendi dilinde slug                                                           |
@@ -84,13 +84,13 @@ Bu belgenin amacı, ileride "bunu neden böyle seçmiştik" sorusunun cevapsız 
 
 ---
 
-## 2. Yerleşim: Website projesine entegre, tek yönlü ayrılabilir
+## 2. Yerleşim: ayrı depo, yayında tek site; tek yönlü bağımlılık
 
-**Karar:** Rehber, mevcut biyografi sitesinin deposuna entegre edilecek. Ayrı bir depo ve ayrı bir Astro projesi kurulmayacak.
+**Karar (4 ve 25 Aralık 2026, kullanıcı):** Rehber kendi deposuna taşınır. Ana site yayınlanırken rehberin deposu çekilir ve ikisi tek site olarak derlenir; ziyaretçi tek site görür, adresler değişmez. Sonraki rehberler de ana site deposuna eklenmez. Taşımanın ayrıntısı (iki deponun derlemede nasıl bağlanacağı dahil) Site Yeniden Tasarımı S5 ile birlikte planlanır; o güne kadar rehber Website deposunda kalır.
 
-**Gerekçe:** Karar 3'teki adres yapısı bunu zorunlu kılıyor. GitHub Pages, proje sitelerini **zorunlu olarak** depo adının altına yerleştirir — ayrı bir depo `marcoladatema.com/BaldursGate3Guide/...` üretir. İstenen `/tr/oyun-rehberleri/bg3` yolu, ancak rehber ana sitenin deposunda yaşarsa mümkündür.
+**Gerekçe:** Kullanıcı depo kalabalığından, sitede ve rehberde ayrı çalışamamaktan ve yeni rehberlerin aynı depoya yığılmasından kurtulmak istiyor. GitHub Pages ayrı yayınlanan depoyu kendi adının altına yerleştirdiği için istenen adres yalnız tek derlemeyle korunur. Bütün sitenin her güncellemede yeniden derlenmesi bugün sorun değildir: son dokuz yayın 61-75 saniye sürdü, 822 sayfanın 792'si zaten rehberdi (25 Aralık 2026 ölçümü).
 
-**Ayrılabilirlik kuralı:** Bağımlılık tek yönlüdür — **rehber ana siteye bağımlı olabilir, ana site rehbere ASLA bağımlı olmaz.** Bu kural, ileride ayrılma ihtiyacı doğarsa taşımayı mekanik bir işe indirger:
+**Ayrılabilirlik kuralı:** Bağımlılık tek yönlüdür — **rehber ana siteye bağımlı olabilir, ana site rehbere ASLA bağımlı olmaz.** Bu kural taşımayı mekanik bir işe indirger ve ayrı depoda da geçerlidir:
 
 - Rehberin kendi kök klasörü vardır ve kod dosyalarının tamamı orada toplanır (karar 23)
 - Ortak klasörlerde yalnızca kaçınılmaz iki iz bulunur: içerik klasörü ve tek rota dosyası
@@ -99,9 +99,9 @@ Bu belgenin amacı, ileride "bunu neden böyle seçmiştik" sorusunun cevapsız 
 
 Klasör yerleşiminin ayrıntısı ve gerekçesi karar 23'tedir; bu maddeler yalnızca ilkeyi belirtir.
 
-**Bedeli:** İki projenin yaşam döngüsü ortaklaşır. Rehberdeki bir şema hatası derlemeyi kırarsa biyografi sitesinin yayını da durur. Bu bilinçli olarak kabul edildi; karşılığı, push öncesi `npm run build` çalıştırma zorunluluğudur. Ayrıca ~2600 ikon ve 2000+ sayfa deponun boyutunu ve geliştirme sunucusunun hızını etkileyecek.
+**Bedeli:** Rehberdeki bir şema hatası ortak derlemeyi kırarsa sitenin yayını da durur; push öncesi `npm run build` zorunluluğu sürer. Rehber sitenin düzenini ve ortak bileşenlerini kullandığı için ayrı depoda tek başına çalışabilmesi ayrıca kurulmalıdır.
 
-**Geçersiz kılan karar:** Başlangıçta "ayrı depo, ayrı proje" seçilmişti; gerekçesi tam da yukarıda bedel olarak yazılan şeydi — yaşam döngülerinin ayrılması ve depo boyutunun izole edilmesi. Bu gerekçe geçerliliğini korumaktadır, ama GitHub Pages'in yol kısıtı karşısında uygulanabilir değildir: adres yapısından vazgeçmeden ayrı depoda kalmanın yolu yok. Ayrılabilirlik kuralı, kaybedilen izolasyonun yerine geçen telafidir.
+**Geçersiz kılan karar:** Ağustos 2026'da rehberin Website deposunda kalması seçilmişti, çünkü ayrı depo yalnız ayrı yayınla birlikte düşünülmüş ve istenen adresi bozduğu görülmüştü. İki deponun tek derlemede buluşması bu kısıtı kaldırır.
 
 ---
 
@@ -120,13 +120,11 @@ Klasör yerleşiminin ayrıntısı ve gerekçesi karar 23'tedir; bu maddeler yal
 
 ---
 
-## 4. Depo: Ayrı depo açılmaz — Website deposu kullanılır
+## 4. Depo: rehberin kendi deposu olur
 
-**Karar:** Rehber için ayrı bir GitHub deposu açılmayacak; mevcut `Website` deposunda yaşayacak.
+**Karar:** Karar 2'nin sonucudur. Depo adı taşıma sırasında seçilir; daha önce kararlaştırılan `BaldursGate3Guide` (Standart §12'deki İngilizce `PascalCase` kuralı) ilk adaydır.
 
-**Gerekçe:** Karar 2'nin doğrudan sonucu. Ayrı depo yoksa depo adı sorusu da yoktur.
-
-**Geçersiz kılan karar:** Depoya `BaldursGate3Guide` adı verilmesi kararlaştırılmıştı; gerekçesi Standart §12'deki İngilizce `PascalCase` bitişik yazım kuralıydı. Ad seçimi doğruydu, ama depo hiç açılmayacağı için konusuz kaldı. Adlandırma kuralının kendisi geçerliliğini korur ve rehberin klasörlerine uygulanır (`src/content/BG3/`).
+**Geçersiz kılan karar:** Ağustos 2026'daki "ayrı depo açılmaz" kararı 25 Aralık 2026'da kalktı.
 
 ---
 
