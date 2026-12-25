@@ -1,4 +1,4 @@
-# Marco La'datema — Kişisel Site
+# Marco La'datema: Kişisel Site
 
 [marcoladatema.com](https://marcoladatema.com) adresinde yayınlanan iki dilli (Türkçe / İngilizce) kişisel site ve oyun rehberleri.
 
