@@ -2,7 +2,7 @@
 import "../styles/genel.css";
 import "../styles/gezinti.css";
 import { çeviriAl, type Dil } from "../i18n/çeviriAraçları";
-import { diğerDilYolu } from "../i18n/adresHaritası";
+import { bölümÇöz, bölümYolu, diğerDilYolu } from "../i18n/adresHaritası";
 // Yazı tipleri sayfa çizildikten sonra yüklenince metin yeniden boyutlanıp içeriği aşağı itiyordu
 // (Lighthouse CLS). Önden yükleme bunu önler. Türkçe karakterler (ğ, ş, ı, İ, ü) latin-ext
 // alt kümesindedir; İngilizce sayfada gereksiz yere indirilmesin diye yalnızca "tr" için eklenir.
@@ -33,7 +33,6 @@ interface Props {
 
 const { başlık, dil, açıklama, ogGörsel, diğerDilAdresi } = Astro.props;
 const ogGörselUrl = new URL(ogGörsel ?? "/assets/og-varsayılan.png", Astro.site).toString();
-const sayfaUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const ogBaşlık =
   başlık === "Ana Sayfa" || başlık === "Home"
     ? `Marco La'datema | Geliştirici, Yapıcı, Oyuncu`
@@ -52,9 +51,21 @@ function dizinBiçimine(yol: string): string {
 
 const diğerDil: Dil = dil === "tr" ? "en" : "tr";
 const diğerYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil));
+const bölüm = bölümÇöz(sayfaYolu);
+const çevirisizBlogYazısıMı =
+  diğerDilAdresi === undefined &&
+  bölüm?.anahtar === "blog" &&
+  Boolean(bölüm.kayıtSlugu) &&
+  diğerYol === bölümYolu(diğerDil, "blog");
 
-const türkçeYol = dizinBiçimine(dil === "tr" ? sayfaYolu : diğerYol);
-const ingilizceYol = dizinBiçimine(dil === "en" ? sayfaYolu : diğerYol);
+const kendiYolu = dizinBiçimine(Astro.url.pathname);
+const sayfaUrl = new URL(
+  diğerDilAdresi === undefined ? kendiYolu : Astro.url.pathname,
+  Astro.site,
+).toString();
+const eşYol = çevirisizBlogYazısıMı ? undefined : dizinBiçimine(diğerYol);
+const türkçeYol = dil === "tr" ? sayfaUrl : eşYol && new URL(eşYol, Astro.site).toString();
+const ingilizceYol = dil === "en" ? sayfaUrl : eşYol && new URL(eşYol, Astro.site).toString();
 ---
 
 <!doctype html>
@@ -87,9 +98,9 @@ const ingilizceYol = dizinBiçimine(dil === "en" ? sayfaYolu : diğerYol);
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="canonical" href={sayfaUrl} />
-    <link rel="alternate" hreflang="tr" href={new URL(türkçeYol, Astro.site).toString()} />
-    <link rel="alternate" hreflang="en" href={new URL(ingilizceYol, Astro.site).toString()} />
-    <link rel="alternate" hreflang="x-default" href={new URL(türkçeYol, Astro.site).toString()} />
+    {türkçeYol && <link rel="alternate" hreflang="tr" href={türkçeYol} />}
+    {ingilizceYol && <link rel="alternate" hreflang="en" href={ingilizceYol} />}
+    {türkçeYol && <link rel="alternate" hreflang="x-default" href={türkçeYol} />}
 
     {
       [fraunces, inter, mono, ...(dil === "tr" ? [frauncesExt, interExt, monoExt] : [])].map(

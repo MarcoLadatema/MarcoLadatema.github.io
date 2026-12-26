@@ -29,11 +29,11 @@ export function bölümSlugu(dil: Dil, anahtar: BölümAnahtarı): string {
 }
 
 export function bölümYolu(dil: Dil, anahtar: BölümAnahtarı): string {
-  return `/${dil}/${bölümSlugu(dil, anahtar)}`;
+  return `/${dil}/${bölümSlugu(dil, anahtar)}/`;
 }
 
 export function kayıtYolu(dil: Dil, anahtar: BölümAnahtarı, kayıtSlugu: string): string {
-  return `${bölümYolu(dil, anahtar)}/${kayıtSlugu}`;
+  return `${bölümYolu(dil, anahtar)}${kayıtSlugu}/`;
 }
 
 export function detaylıBölümMü(anahtar: BölümAnahtarı): boolean {

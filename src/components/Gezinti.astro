@@ -14,8 +14,9 @@ interface Props {
 
 const { dil, t, diğerDilAdresi } = Astro.props;
 const sayfaYolu = decodeURIComponent(Astro.url.pathname);
-const normalleştirilmişYol =
-  sayfaYolu.endsWith("/") && sayfaYolu !== `/${dil}/` ? sayfaYolu.slice(0, -1) : sayfaYolu;
+const normalleştirilmişYol = sayfaYolu.replace(/\/$/, "");
+const geçerliDilYolu =
+  diğerDilAdresi === undefined ? `${Astro.url.pathname.replace(/\/$/, "")}/` : Astro.url.pathname;
 
 const bağlantılar = [
   { ad: t.gezinti.anaSayfa, yol: `/${dil}/` },
@@ -41,7 +42,10 @@ const mevcutYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil))
     {
       bağlantılar.map((bağlantı) => (
         <li>
-          <a href={bağlantı.yol} class={normalleştirilmişYol === bağlantı.yol ? "aktif" : ""}>
+          <a
+            href={bağlantı.yol}
+            class={normalleştirilmişYol === bağlantı.yol.replace(/\/$/, "") ? "aktif" : ""}
+          >
             {bağlantı.ad}
           </a>
         </li>
@@ -86,11 +90,11 @@ const mevcutYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil))
     <div class="ayarlar-etiket">{t.ayarlar.dil}</div>
     <div class="dil-toggle">
       <a
-        href={dil === "en" ? mevcutYol : Astro.url.pathname}
+        href={dil === "en" ? mevcutYol : geçerliDilYolu}
         class={`dil-seçenek${dil === "tr" ? " aktif" : ""}`}>TR</a
       >
       <a
-        href={dil === "tr" ? mevcutYol : Astro.url.pathname}
+        href={dil === "tr" ? mevcutYol : geçerliDilYolu}
         class={`dil-seçenek${dil === "en" ? " aktif" : ""}`}>EN</a
       >
     </div>
@@ -122,7 +126,10 @@ const mevcutYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil))
     {
       bağlantılar.map((bağlantı) => (
         <li>
-          <a href={bağlantı.yol} class={normalleştirilmişYol === bağlantı.yol ? "aktif" : ""}>
+          <a
+            href={bağlantı.yol}
+            class={normalleştirilmişYol === bağlantı.yol.replace(/\/$/, "") ? "aktif" : ""}
+          >
             {bağlantı.ad}
           </a>
         </li>
