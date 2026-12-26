@@ -2,7 +2,7 @@
 import TemelDüzen from "../../layouts/TemelDüzen.astro";
 import { getEntry, type CollectionEntry } from "astro:content";
 import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
-import { bölümYolu } from "../../i18n/adresHaritası";
+import { bölümYolu, diğerDilYolu, kayıtYolu } from "../../i18n/adresHaritası";
 import "../../styles/projeler.css";
 
 interface Props {
@@ -31,6 +31,31 @@ const bağlıBaşarılar = veri.bağlıBaşarılar
       sonuçlar.filter((b) => b !== undefined && b.data.tür === "ödül"),
     )
   : [];
+
+const sayfaHiyerarşisi = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: t.gezinti.anaSayfa,
+      item: new URL(await diğerDilYolu("/", dil), Astro.site).href,
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: t.gezinti.projeler,
+      item: new URL(bölümYolu(dil, "projeler"), Astro.site).href,
+    },
+    {
+      "@type": "ListItem",
+      position: 3,
+      name: veri.ad[dil],
+      item: new URL(kayıtYolu(dil, "projeler", proje.id), Astro.site).href,
+    },
+  ],
+}).replaceAll("<", "\\u003c");
 ---
 
 <TemelDüzen
@@ -39,6 +64,9 @@ const bağlıBaşarılar = veri.bağlıBaşarılar
   açıklama={veri.açıklama[dil]}
   ogGörsel={veri.görseller?.find((g) => g.kapak)?.yol}
 >
+  <Fragment slot="sayfaHiyerarşisi">
+    <script type="application/ld+json" set:html={sayfaHiyerarşisi}></script>
+  </Fragment>
   <div class="proje-detay">
     <a href={bölümYolu(dil, "projeler")} class="geri-bağlantı">{t.projeler.projelereDön}</a>
 

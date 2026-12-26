@@ -3,7 +3,7 @@ import TemelDüzen from "../../layouts/TemelDüzen.astro";
 import "../../styles/blog.css";
 import { render, type CollectionEntry } from "astro:content";
 import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
-import { bölümYolu } from "../../i18n/adresHaritası";
+import { bölümYolu, diğerDilYolu, kayıtYolu } from "../../i18n/adresHaritası";
 
 interface Props {
   dil: Dil;
@@ -16,9 +16,37 @@ const t = çeviriAl(dil);
 const { Content } = await render(yazı);
 const veri = yazı.data;
 const tarihDili = dil === "tr" ? "tr-TR" : "en-US";
+
+const sayfaHiyerarşisi = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: t.gezinti.anaSayfa,
+      item: new URL(await diğerDilYolu("/", dil), Astro.site).href,
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: t.gezinti.blog,
+      item: new URL(bölümYolu(dil, "blog"), Astro.site).href,
+    },
+    {
+      "@type": "ListItem",
+      position: 3,
+      name: veri.başlık,
+      item: new URL(kayıtYolu(dil, "blog", veri.slug), Astro.site).href,
+    },
+  ],
+}).replaceAll("<", "\\u003c");
 ---
 
 <TemelDüzen başlık={veri.başlık} dil={dil} açıklama={veri.açıklama}>
+  <Fragment slot="sayfaHiyerarşisi">
+    <script type="application/ld+json" set:html={sayfaHiyerarşisi}></script>
+  </Fragment>
   <div class="blog-yazı">
     <a href={bölümYolu(dil, "blog")} class="geri-bağlantı">
       {t.blog["blogaDön"]}

@@ -101,6 +101,7 @@ const ingilizceYol = dil === "en" ? sayfaUrl : eşYol && new URL(eşYol, Astro.s
     {türkçeYol && <link rel="alternate" hreflang="tr" href={türkçeYol} />}
     {ingilizceYol && <link rel="alternate" hreflang="en" href={ingilizceYol} />}
     {türkçeYol && <link rel="alternate" hreflang="x-default" href={türkçeYol} />}
+    <slot name="sayfaHiyerarşisi" />
 
     {
       [fraunces, inter, mono, ...(dil === "tr" ? [frauncesExt, interExt, monoExt] : [])].map(
