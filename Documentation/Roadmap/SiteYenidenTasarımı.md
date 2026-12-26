@@ -29,9 +29,17 @@ Kararlar 4–5 Aralık 2026’da kullanıcı tarafından verildi. Doğrulanacak 
 
 ---
 
+## Durum (26 Aralık 2026)
+
+- **S0:** Durum değerleri PR #10 ile yenilendi ve Türkçe karakterle yazılıyor: `aktif`, `bakımda`, `ara-verildi`, `fikir`, `rafa-kaldırıldı`. Şemanın yeni alanları ve kategori adresleri ad seçimini bekliyor.
+- **S3:** Ana sayfa için altı görsel yön çizildi, seçim kullanıcıda. S1 ve S2’nin görünümü seçilen yöne uyar.
+- **S4:** Obakent’in proje kaydı ve gömülü oyunu PR #9 ile açıldı (karar 63). Kalanlar: oyunun **Oyna** ile yüklenmesi, tam ekran düğmesi, yeni kategori adresi, **Hemen dene** bağlantısı ve mobil denemenin kaydı.
+
+---
+
 ## Adres düzeni
 
-- Türkçe karakterler adreste kalır. Kök adres dile göre `/tr/` veya `/en/` adresine yönlendirir. İç adresler eğik çizgiyle biter. Ana sitedeki değişiklik 4 Aralık’ta çalışma ağacında yapıldı ve henüz commit edilmedi. Rehberde bu iş S5’e kalır.
+- Türkçe karakterler adreste kalır. Kök adres dile göre `/tr/` veya `/en/` adresine yönlendirir. İç adresler eğik çizgiyle biter. Ana sitede bu düzen kuruldu; rehberde S5’e kalır.
 - Ana menüdeki **Oyun Rehberleri** başlığı S5’te kalkar. Oyun rehberleri, Projeler altında bir kategoridir. Kategori ve proje adresleri `/tr/projeler/<kategori>/` ve `/tr/projeler/<kategori>/<proje>/` biçimindedir.
 - BG3’ün `/tr/projeler/oyun-rehberleri/bg3/` adresi standart proje tanıtım sayfasıdır. Rehber içeriği doğrudan bu adresin altına gelir. Örneğin büyüler `/tr/projeler/oyun-rehberleri/bg3/büyüler/` adresindedir. Ayrı bir `/rehber/` kademesi yoktur.
 - Hakkımda sayfasının adresleri `/tr/hakkımda/` ve `/en/about/` olur.
@@ -104,7 +112,6 @@ Rehber içeriği şeritte tek toplam olarak görünür. Türe göre döküm Oyun
 Yeniden tasarımda `../.claude/rules/web.md` kapsamındaki şu ihlaller giderilir.
 
 - `ProjelerBölümü.astro` ve `ProjeDetayı.astro` kategori rengini satır içi `style` ile veriyor. İlgili sayfa fazları renk uygulamasını web kuralına uygun hâle getirir.
-- Proje şemasında `durum` değerleri `gelistiriliyor`, `tamamlandi` ve `rafa-kaldirildi` olarak ASCII’ye çevrilmiş. Değerler S0’da Türkçe karakterlerle yazılır ve kayıtlar güncellenir.
 
 ---
 
@@ -115,13 +122,13 @@ Yeniden tasarımda `../.claude/rules/web.md` kapsamındaki şu ihlaller giderili
 **Kapsam**
 
 - Uygulamaya başlamadan önce yeni alan adları için kullanıcıya aday listesi sunulur.
-- Şema yeni kategori listesine ve Türkçe karakterli durum değerlerine geçer. Platformlar, teknolojiler, başlangıç ve son güncelleme tarihleri (ad seçilecek), öne çıkma sırası (ad seçilecek), eylem bağlantıları, video ve rol için alanlar eklenir. Blog–proje bağı şemaya girer.
-- Mevcut altı proje kaydı yeni şemaya taşınır.
+- Şema yeni kategori listesine geçer. Platformlar, teknolojiler, başlangıç ve son güncelleme tarihleri (ad seçilecek), öne çıkma sırası (ad seçilecek), eylem bağlantıları, video ve rol için alanlar eklenir. Blog–proje bağı şemaya girer.
+- Mevcut dokuz proje kaydı yeni şemaya taşınır.
 - Adres haritasına kategori segmentleri eklenir. Yeni proje rotaları, kategori sayfası iskeleti ve iki dilde Hakkımda adresi kurulur.
 
 **Bağımlılık.** Yok.
 
-**Tamamlanma koşulu.** Derleme geçer. Altı proje yeni kategori adreslerinde üretilir ve eski düz proje adresleri üretilmez. Her projenin canonical, `hreflang` ve sitemap adresleri yeni adres düzeniyle tutarlıdır.
+**Tamamlanma koşulu.** Derleme geçer. Dokuz proje yeni kategori adreslerinde üretilir ve eski düz proje adresleri üretilmez. Her projenin canonical, `hreflang` ve sitemap adresleri yeni adres düzeniyle tutarlıdır.
 
 ## S1 — Projeler ve kategori sayfaları
 
@@ -202,7 +209,7 @@ Yeniden tasarımda `../.claude/rules/web.md` kapsamındaki şu ihlaller giderili
 - Yeni şema alanlarının ve bileşenlerin kod adlarını kullanıcı seçecek.
 - İngilizce `unity-packages` adresi (geçici ad) kullanıcı tarafından doğrulanacak.
 - Ana sayfadaki iki dilli Hakkımda paragrafını Claude yazacak ve kullanıcı onaylayacak. Hakkımda sayfasının tam metni de açık.
-- Statik sitedeki arama kutusunun yöntemi araştırılacak.
+- Arama kutusu için öneri: proje kartları zaten sayfada olduğundan ad, açıklama ve etiketler tarayıcıda süzülür; rehberin büyü listesi de böyle çalışıyor (karar 59). Pagefind gibi ayrı dizin üreten bir araç on kadar proje için gereksiz; blog ve rehber içinde tam metin araması istenirse yeniden bakılır.
 - Gömülü oyunun mobilde ve küçük alandaki davranışı denenecek.
 - Ziyaretçi davranışı ve adres derinliğinin arama motorlarına etkisi araştırılmadı. Ana sayfadaki sıralama kararı görüşe dayanıyor.
 - View Transitions, Speculation Rules, Navigation API ve URLPattern ayrı bir konu olarak sonraya bırakıldı.
