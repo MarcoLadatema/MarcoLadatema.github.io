@@ -8,7 +8,7 @@
     "en": "A small real-time strategy game played in the browser."
   },
   "kategori": "oyun",
-  "durum": "gelistiriliyor",
+  "durum": "bakimda",
   "ikon": "ti-tent",
   "görseller": [
     {
@@ -22,5 +22,5 @@
     "en": "Obakent is a top-down, low poly real-time strategy game. You start with a nomad camp and compete with an AI rival on the far side of the map for regions. The map is generated anew for every match, and a match lasts 15 to 25 minutes.\n\nVillagers gather food, wood, stone and gold. Moving from the Stone Age to the Bronze, Iron and Middle Ages unlocks new buildings and upgrades. The map is split into regions; the side that builds a camp in a region can build there.\n\nEach side has a chief. The chief fights, grows stronger with each age and picks one of three traits in every age. When enemies come, the bell rings, villagers shelter in the camp and the camp shoots arrows. You can surround your land with walls, gates and towers.\n\nThe map also has neutral villages. They can be taken with soldiers or won with gifts, and caravans trade with them. The rival plays at three difficulties: Easy, Normal and Hard.\n\nThe game is built with Vite, TypeScript and Three.js. It is played with mouse and keyboard on desktop and with touch controls on phones. It supports Turkish and English."
   },
   "gömülüOyun": "/obakent/",
-  "sıra": 0
+  "sıra": 1
 }
