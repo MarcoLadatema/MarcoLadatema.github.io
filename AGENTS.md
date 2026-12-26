@@ -2,6 +2,8 @@
 
 Marka yönergesi (`../AGENTS.md`) ve web kuralları (`../.claude/rules/web.md`) burada da geçerlidir. Aşağıdakiler yalnızca bu projeye özgü eklerdir.
 
+Oturum başında `C:/MarcoLadatema/AGENTS.md` bağlamda yoksa oku.
+
 ## Ne olduğu
 
 Astro tabanlı kişisel site ve oyun rehberleri. GitHub Pages üzerinden `marcoladatema.com` adresinde yayınlanır.
@@ -22,7 +24,7 @@ Denetim CI'a bağlı **değildir**; bozuk biçim yayını durdurmaz.
 
 **Push öncesi `npm run build` çalıştır.** Site tek bir derlemeden çıkar; rehberdeki bozuk bir içerik kaydı şema doğrulamasına takılırsa tüm sitenin yayını durur. Hatayı yerelde yakalamak, GitHub Actions'ta yakalamaktan ucuzdur.
 
-`main` dalına push, GitHub Actions ile otomatik yayınlar.
+`main` dalına push, GitHub Actions ile otomatik yayınlar. Depo da herkese açıktır; bu yüzden push'tan önce kullanıcıya sorulur.
 
 ## Yapı
 
@@ -35,7 +37,7 @@ Denetim CI'a bağlı **değildir**; bozuk biçim yayını durdurmaz.
 
 ## Oyun rehberleri — ayrılabilirlik kuralı
 
-Rehberler bu projeye entegre edilir ama ileride temiz ayrılabilmelidir. Tek yönlü bağımlılık: **rehber ana siteye bağımlı olabilir, ana site rehbere ASLA bağımlı olmaz.**
+Rehber kendi deposuna taşınacak, site yayınlanırken ikisi tek derlemede birleşecektir (karar 2 ve 4); taşınana kadar bu projede yaşar. Yeni rehber bu depoya eklenmez. Tek yönlü bağımlılık: **rehber ana siteye bağımlı olabilir, ana site rehbere ASLA bağımlı olmaz.**
 
 - Rehberin **kendi kök klasörü** vardır: `src/BG3/` — şema, adres haritası, çeviriler, bileşenler ve stiller buradadır. Bileşenler `src/components/` altında DEĞİLDİR; bu bilinçli bir sapmadır (karar 23).
 - Ortak klasörlerde yalnızca kaçınılmaz iki iz bulunur: `src/content/BG3/` (Astro şartı) ve `src/pages/[dil]/[rehberler]/[...yol].astro` (tek rota dosyası, karar 21)
