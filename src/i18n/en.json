@@ -97,10 +97,10 @@
 
   "durumlar": {
     "aktif": "In Active Development",
-    "bakimda": "Maintained",
+    "bakımda": "Maintained",
     "ara-verildi": "On Hold",
     "fikir": "Concept Stage",
-    "rafa-kaldirildi": "Shelved"
+    "rafa-kaldırıldı": "Shelved"
   },
 
   "ogAçıklamalar": {

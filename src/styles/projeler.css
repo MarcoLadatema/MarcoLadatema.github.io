@@ -121,7 +121,7 @@ a.proje-karti {
 }
 
 .etiket-uygulama,
-.etiket-bakimda {
+.etiket-bakımda {
   border-color: var(--renk-etiket-uygulama);
   color: var(--renk-etiket-uygulama);
 }
@@ -143,7 +143,7 @@ a.proje-karti {
 }
 
 .etiket-ara-verildi,
-.etiket-rafa-kaldirildi {
+.etiket-rafa-kaldırıldı {
   border-color: var(--renk-kenar);
   color: var(--renk-metin-ikincil);
 }

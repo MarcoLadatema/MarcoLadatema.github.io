@@ -25,7 +25,7 @@ const öneCıkanProjeler = tümProjeler
     const sıraA = a.data.sıra ?? Infinity;
     const sıraB = b.data.sıra ?? Infinity;
     if (sıraA !== sıraB) return sıraA - sıraB;
-    return a.data.tr.ad.localeCompare(b.data.tr.ad, "tr");
+    return a.data.ad.tr.localeCompare(b.data.ad.tr, "tr");
   });
 ---
 
