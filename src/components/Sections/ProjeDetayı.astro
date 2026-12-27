@@ -1,4 +1,5 @@
 ---
+import { Image } from "astro:assets";
 import "../../styles/dünya.css";
 import "../../styles/proje-detayı.css";
 import { getCollection, getEntry, render, type CollectionEntry } from "astro:content";
@@ -137,13 +138,11 @@ const sayfaHiyerarşisi = await sayfaHiyerarşisiVerisi(dil, Astro.site, [
         {
           resim && (
             <figure class="broşür-resmi">
-              <img
-                src={resim.src}
-                width={resim.width}
-                height={resim.height}
+              <Image
+                src={resim}
                 alt=""
-                loading="lazy"
-                decoding="async"
+                widths={[480, 800, resim.width]}
+                sizes="(max-width: 960px) 94vw, 30vw"
               />
               <figcaption>{t.proje.illüstrasyon}</figcaption>
             </figure>
