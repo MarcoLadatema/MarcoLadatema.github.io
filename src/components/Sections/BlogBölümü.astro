@@ -1,9 +1,9 @@
 ---
 import TemelDüzen from "../../layouts/TemelDüzen.astro";
+import YazıKartı from "../Blog/YazıKartı.astro";
 import "../../styles/dünya.css";
 import "../../styles/blog.css";
 import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
-import { kayıtYolu } from "../../i18n/adresHaritası";
 import { yayındakiYazılar } from "../../blogYazıları";
 
 interface Props {
@@ -14,34 +14,13 @@ const { dil } = Astro.props;
 const t = çeviriAl(dil);
 
 const yazılar = await yayındakiYazılar(dil);
-
-const tarihDili = dil === "tr" ? "tr-TR" : "en-US";
 ---
 
 <TemelDüzen başlık={t.blog.başlık} dil={dil} açıklama={t.ogAçıklamalar.blog} dünya="gece">
   <h1>{t.blog.başlık}</h1>
   {yazılar.length === 0 && <p>{t.blog.yazıYok}</p>}
 
-  <div class="blog-listesi">
-    {
-      yazılar.map((yazı) => (
-        <a href={kayıtYolu(dil, "blog", yazı.data.slug)} class="blog-karti">
-          <div class="blog-karti-tarih">
-            {yazı.data.tarih.toLocaleDateString(tarihDili, {
-              year: "numeric",
-              month: "long",
-              day: "numeric",
-            })}
-          </div>
-          <div class="blog-karti-başlık">{yazı.data.başlık}</div>
-          <div class="blog-karti-açıklama">{yazı.data.açıklama}</div>
-          <div class="blog-karti-etiketler">
-            {yazı.data.etiketler.map((etiket) => (
-              <span class="blog-etiket">{etiket}</span>
-            ))}
-          </div>
-        </a>
-      ))
-    }
+  <div class="yazı-listesi">
+    {yazılar.map((yazı, konum) => <YazıKartı yazı={yazı} ilkMi={konum === 0} />)}
   </div>
 </TemelDüzen>

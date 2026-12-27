@@ -335,7 +335,7 @@ html :where([data-dünya]:not([data-dünya="gece"]) main) :is(p, a, dl, dd, figu
   font-size: clamp(2.9rem, 5vw, 4.6rem);
 }
 
-[data-dünya="gece"] :is(.zaman-ad, .blog-karti-başlık, .iletisim-sol-baslik) {
+[data-dünya="gece"] :is(.zaman-ad, .iletisim-sol-baslik) {
   font-size: 1.65rem;
   font-weight: 800;
   line-height: 1.1;

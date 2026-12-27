@@ -51,6 +51,7 @@ Ana sayfa kesit bina, Projeler binanın cephesi, proje sayfası eşya çantasıd
 - Site “açık kaynak” demez ve kaynak kodu düğmesi koymaz. Kodu görebilmek kullanma izni değildir. `kaynak-kodu` eylemi şemadan kalktı.
 - Üretilen görsel yalnız kapak ya da illüstrasyondur; oyundan kareler bölümüne yalnız gerçek oyun görüntüsü girer.
 - Yayımlanmış yazı yokken blogun sayfası üretilmez ve menüde yeri olmaz; `taslak` alanı kalkan ilk yazıyla geri gelir. Açılmamış sosyal medya hesabı `hazır: false` ile kayıtta bekler, sayfada görünmez.
+- Blog yazısının kapağı `kapak` alanındadır ve açıklaması sayfada görünür. Yazıdaki resim paragrafının hemen altındaki italik paragraf resim altı yazısıdır; aynı paragraftaki iki resim yan yana, telefonda alt alta durur. Üretilmiş resmin altında öyle olduğu yazar.
 
 ### Açık kalanlar
 

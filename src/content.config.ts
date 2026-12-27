@@ -108,16 +108,19 @@ const blog = defineCollection({
     base: "./src/content/Blog",
     generateId: ({ entry }) => entry,
   }),
-  schema: z.object({
-    başlık: z.string(),
-    tarih: z.date(),
-    açıklama: z.string(),
-    etiketler: z.array(z.string()),
-    dil: z.enum(["tr", "en"]),
-    slug: z.string(),
-    bağlıProjeler: z.array(reference("projeler")).optional(),
-    taslak: z.boolean().optional(),
-  }),
+  schema: ({ image }) =>
+    z.object({
+      başlık: z.string(),
+      tarih: z.date(),
+      açıklama: z.string(),
+      etiketler: z.array(z.string()),
+      dil: z.enum(["tr", "en"]),
+      slug: z.string(),
+      bağlıProjeler: z.array(reference("projeler")).optional(),
+      taslak: z.boolean().optional(),
+      /** Yazının dosyasına göre yol. Açıklama sayfada görünür; üretilmiş görselde öyle olduğu yazar. */
+      kapak: z.object({ görsel: image(), açıklama: z.string() }).optional(),
+    }),
 });
 
 const sosyalMedya = defineCollection({

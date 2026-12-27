@@ -1,11 +1,17 @@
 ---
+import { getImage, Image } from "astro:assets";
+import { getEntries, render, type CollectionEntry } from "astro:content";
 import TemelDüzen from "../../layouts/TemelDüzen.astro";
+import SahneGörseli from "../World/SahneGörseli.astro";
+import YazıKartı from "../Blog/YazıKartı.astro";
 import "../../styles/dünya.css";
 import "../../styles/blog.css";
-import { render, type CollectionEntry } from "astro:content";
 import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
-import { bölümYolu, kayıtYolu } from "../../i18n/adresHaritası";
+import { bölümYolu, kayıtYolu, projeYolu } from "../../i18n/adresHaritası";
 import { sayfaHiyerarşisiVerisi } from "../../i18n/sayfaHiyerarşisi";
+import { günYaz, tarihYaz } from "../../i18n/tarihBiçimi";
+import { yayındakiYazılar } from "../../blogYazıları";
+import { görselBul } from "../../projeGörselleri";
 
 interface Props {
   dil: Dil;
@@ -17,7 +23,20 @@ const t = çeviriAl(dil);
 
 const { Content } = await render(yazı);
 const veri = yazı.data;
-const tarihDili = dil === "tr" ? "tr-TR" : "en-US";
+const projeler = await getEntries(veri.bağlıProjeler ?? []);
+const diğerYazılar = (await yayındakiYazılar(dil))
+  .filter((diğer) => diğer.id !== yazı.id)
+  .slice(0, 3);
+
+const paylaşımGörseli =
+  veri.kapak &&
+  (await getImage({
+    src: veri.kapak.görsel,
+    width: 1200,
+    height: 630,
+    fit: "cover",
+    format: "jpg",
+  }));
 
 const sayfaHiyerarşisi = await sayfaHiyerarşisiVerisi(dil, Astro.site, [
   { ad: t.gezinti.blog, yol: bölümYolu(dil, "blog") },
@@ -25,34 +44,79 @@ const sayfaHiyerarşisi = await sayfaHiyerarşisiVerisi(dil, Astro.site, [
 ]);
 ---
 
-<TemelDüzen başlık={veri.başlık} dil={dil} açıklama={veri.açıklama} dünya="gece">
+<TemelDüzen
+  başlık={veri.başlık}
+  dil={dil}
+  açıklama={veri.açıklama}
+  ogGörsel={paylaşımGörseli?.src}
+  dünya="gece"
+>
   <Fragment slot="sayfaHiyerarşisi">
     <script type="application/ld+json" set:html={sayfaHiyerarşisi} />
   </Fragment>
-  <div class="blog-yazı">
-    <a href={bölümYolu(dil, "blog")} class="geri-bağlantı">
-      {t.blog["blogaDön"]}
-    </a>
 
-    <div class="blog-yazı-üst">
-      <div class="blog-yazı-tarih">
-        {
-          veri.tarih.toLocaleDateString(tarihDili, {
-            year: "numeric",
-            month: "long",
-            day: "numeric",
-          })
-        }
-      </div>
+  <article class="yazı">
+    <header class="yazı-üst">
+      <a href={bölümYolu(dil, "blog")} class="geri-bağlantı">{t.blog["blogaDön"]}</a>
       <h1>{veri.başlık}</h1>
-      <p class="blog-yazı-açıklama">{veri.açıklama}</p>
-      <div class="blog-karti-etiketler">
-        {veri.etiketler.map((etiket) => <span class="blog-etiket">{etiket}</span>)}
-      </div>
-    </div>
+      <p class="yazı-özeti">{veri.açıklama}</p>
+      <p class="yazı-künyesi">
+        <time datetime={günYaz(veri.tarih)}>{tarihYaz(dil, veri.tarih)}</time>
+        <span>{veri.etiketler.join(", ")}</span>
+      </p>
+    </header>
 
-    <div class="blog-yazı-içerik">
+    {
+      veri.kapak && (
+        <figure class="yazı-kapağı">
+          <Image
+            src={veri.kapak.görsel}
+            alt=""
+            widths={[480, 800, 1200, 1600]}
+            sizes="(max-width: 960px) 94vw, 900px"
+            loading="eager"
+            fetchpriority="high"
+          />
+          <figcaption>{veri.kapak.açıklama}</figcaption>
+        </figure>
+      )
+    }
+
+    <div class="yazı-gövdesi">
       <Content />
     </div>
-  </div>
+  </article>
+
+  {
+    projeler.length > 0 && (
+      <section class="yazı-sonu">
+        <h2>{t.blog.bağlıProje}</h2>
+        {projeler.map((proje) => {
+          const pencere = görselBul("Facade", `pencere-${proje.id}`);
+          return (
+            <a href={projeYolu(dil, proje)} class="yazı-projesi">
+              {pencere && <SahneGörseli görsel={pencere} darGörsel={pencere} />}
+              <span>
+                <strong>{proje.data.ad[dil]}</strong>
+                {proje.data.açıklama[dil]}
+              </span>
+            </a>
+          );
+        })}
+      </section>
+    )
+  }
+
+  {
+    diğerYazılar.length > 0 && (
+      <section class="yazı-sonu">
+        <h2>{t.blog.diğerYazılar}</h2>
+        <div class="yazı-listesi">
+          {diğerYazılar.map((diğer) => (
+            <YazıKartı yazı={diğer} başlıkEtiketi="h3" />
+          ))}
+        </div>
+      </section>
+    )
+  }
 </TemelDüzen>

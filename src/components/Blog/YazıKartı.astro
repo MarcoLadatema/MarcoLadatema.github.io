@@ -1,0 +1,37 @@
+---
+import { Image } from "astro:assets";
+import type { CollectionEntry } from "astro:content";
+import { kayıtYolu } from "../../i18n/adresHaritası";
+import { günYaz, tarihYaz } from "../../i18n/tarihBiçimi";
+
+interface Props {
+  yazı: CollectionEntry<"blog">;
+  /** Listenin başındaki yazı geniş durur ve kapağı beklemeden iner. */
+  ilkMi?: boolean;
+  /** Kartın bulunduğu yere göre başlık düzeyi. */
+  başlıkEtiketi?: "h2" | "h3";
+}
+
+const { yazı, ilkMi = false, başlıkEtiketi: Başlık = "h2" } = Astro.props;
+const { başlık, açıklama, tarih, dil, slug, kapak } = yazı.data;
+---
+
+<a href={kayıtYolu(dil, "blog", slug)} class:list={["yazı-kartı", { ilk: ilkMi }]}>
+  {
+    kapak && (
+      <Image
+        src={kapak.görsel}
+        alt=""
+        widths={[420, 720, 1080]}
+        sizes={ilkMi ? "(max-width: 768px) 92vw, 620px" : "(max-width: 768px) 92vw, 360px"}
+        loading={ilkMi ? "eager" : "lazy"}
+        fetchpriority={ilkMi ? "high" : "auto"}
+      />
+    )
+  }
+  <div>
+    <time datetime={günYaz(tarih)}>{tarihYaz(dil, tarih)}</time>
+    <Başlık>{başlık}</Başlık>
+    <p>{açıklama}</p>
+  </div>
+</a>

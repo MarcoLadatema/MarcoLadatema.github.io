@@ -141,7 +141,9 @@
   "blog": {
     "başlık": "Blog",
     "blogaDön": "← Blog'a dön",
-    "yazıYok": "Henüz yayımlanmış bir yazı yok."
+    "yazıYok": "Henüz yayımlanmış bir yazı yok.",
+    "bağlıProje": "Yazının projesi",
+    "diğerYazılar": "Diğer yazılar"
   },
   "sosyalMedya": {
     "başlık": "Sosyal Medya",

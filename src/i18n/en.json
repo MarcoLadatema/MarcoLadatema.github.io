@@ -141,7 +141,9 @@
   "blog": {
     "başlık": "Blog",
     "blogaDön": "← Back to Blog",
-    "yazıYok": "No posts have been published yet."
+    "yazıYok": "No posts have been published yet.",
+    "bağlıProje": "The project in this post",
+    "diğerYazılar": "More posts"
   },
   "sosyalMedya": {
     "başlık": "Social Media",
