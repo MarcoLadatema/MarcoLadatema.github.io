@@ -1,8 +1,10 @@
 ---
 import TemelDüzen from "../../layouts/TemelDüzen.astro";
+import "../../styles/dünya.css";
 import "../../styles/başarılar.css";
 import { getCollection } from "astro:content";
 import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
+import { tarihYaz } from "../../i18n/tarihBiçimi";
 
 interface Props {
   dil: Dil;
@@ -13,7 +15,7 @@ const t = çeviriAl(dil);
 
 const başarılar = await getCollection("başarılar");
 
-const sıralıBaşarılar = başarılar.sort((a, b) => parseInt(b.data.tarih) - parseInt(a.data.tarih));
+const sıralıBaşarılar = başarılar.toSorted((a, b) => +b.data.tarih - +a.data.tarih);
 
 const türikonu: Record<string, string> = {
   ödül: "ti-trophy",
@@ -34,7 +36,7 @@ const türetiketi: Record<string, string> = {
 };
 ---
 
-<TemelDüzen başlık={t.başarılar.başlık} dil={dil} açıklama={t.ogAçıklamalar.başarılar}>
+<TemelDüzen başlık={t.başarılar.başlık} dil={dil} açıklama={t.ogAçıklamalar.başarılar} dünya="gece">
   <h1>{t.başarılar.başlık}</h1>
 
   <div class="zaman-cizelgesi">
@@ -48,7 +50,7 @@ const türetiketi: Record<string, string> = {
           <div class="zaman-ogesi">
             <div class="zaman-nokta" style={`background: ${renk};`} />
             <div class="zaman-tarih" style={`color: ${renk};`}>
-              {veri.tarih}
+              {tarihYaz(dil, veri.tarih)}
             </div>
             <div class="zaman-ad">{veri.ad[dil]}</div>
             <div class="zaman-aciklama">{veri.açıklama[dil]}</div>

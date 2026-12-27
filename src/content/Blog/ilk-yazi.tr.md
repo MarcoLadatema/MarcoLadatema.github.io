@@ -4,6 +4,7 @@ tarih: 2026-05-23
 açıklama: "Bu sitenin ilk blog yazısı."
 etiketler: ["Genel"]
 dil: "tr"
+taslak: true
 slug: "ilk-yazi"
 ---
 

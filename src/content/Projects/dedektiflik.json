@@ -4,11 +4,36 @@
     "en": "Dedektiflik"
   },
   "açıklama": {
-    "tr": "Dedektiflik türünde Unity oyunu.",
-    "en": "A detective genre Unity game."
+    "tr": "Ulujam'de ekipçe yaptığımız dedektiflik türünde bir oyun.",
+    "en": "A detective game we made as a team at Ulujam."
   },
   "kategori": "oyun",
   "durum": "rafa-kaldırıldı",
   "ikon": "ti-search",
-  "sıra": 7
+  "platformlar": [],
+  "teknolojiler": [
+    "Unity"
+  ],
+  "projedekiRol": {
+    "tr": "Ekip işi",
+    "en": "Team project"
+  },
+  "çantaBölmeleri": [
+    {
+      "etiket": {
+        "tr": "Nerede yapıldı",
+        "en": "Made at"
+      },
+      "değer": {
+        "tr": "Ulujam",
+        "en": "Ulujam"
+      }
+    },
+    {
+      "bilgi": "teknolojiler"
+    },
+    {
+      "bilgi": "rol"
+    }
+  ]
 }

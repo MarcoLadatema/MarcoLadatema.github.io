@@ -1,8 +1,10 @@
 ---
 import TemelDüzen from "../../layouts/TemelDüzen.astro";
+import "../../styles/dünya.css";
 import "../../styles/iletişim.css";
 import { getCollection } from "astro:content";
 import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
+import { yayındakiYazılar } from "../../blogYazıları";
 
 interface Props {
   dil: Dil;
@@ -13,11 +15,10 @@ const t = çeviriAl(dil);
 
 const projeler = await getCollection("projeler");
 const başarılar = await getCollection("başarılar");
-const blogYazıları = await getCollection("blog");
 
 const dilProjeler = projeler;
 const dilBaşarılar = başarılar;
-const dilBlog = blogYazıları.filter((y) => y.data.dil === dil);
+const dilBlog = await yayındakiYazılar(dil);
 
 const bağlamSeçenekleri = [
   ...dilProjeler.map((p) => ({
@@ -37,10 +38,12 @@ const bağlamSeçenekleri = [
   })),
 ];
 
-const gruplar = [t.iletişim.projeler, t.iletişim.başarılar, t.iletişim.blog];
+const gruplar = [t.iletişim.projeler, t.iletişim.başarılar, t.iletişim.blog].filter((grup) =>
+  bağlamSeçenekleri.some((seçenek) => seçenek.grup === grup),
+);
 ---
 
-<TemelDüzen başlık={t.iletişim.başlık} dil={dil} açıklama={t.ogAçıklamalar.iletişim}>
+<TemelDüzen başlık={t.iletişim.başlık} dil={dil} açıklama={t.ogAçıklamalar.iletişim} dünya="gece">
   <h1>{t.iletişim.başlık}</h1>
 
   <div class="iletisim-duzen">

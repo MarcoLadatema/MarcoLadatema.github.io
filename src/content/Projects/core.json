@@ -4,11 +4,53 @@
     "en": "Core"
   },
   "açıklama": {
-    "tr": "Diğer Unity paketlerimin üstüne kurulduğu çekirdek kütüphane.",
-    "en": "The core library my other Unity packages are built on."
+    "tr": "Oyunlarımın ve diğer Unity paketlerimin ortak temeli.",
+    "en": "The shared base of my games and my other Unity packages."
   },
-  "kategori": "eklenti",
+  "kategori": "unity-paketi",
   "durum": "aktif",
   "ikon": "ti-settings-automation",
-  "sıra": 2
+  "platformlar": [
+    "bilgisayar"
+  ],
+  "teknolojiler": [
+    "Unity",
+    "C#"
+  ],
+  "sonGüncellemeTarihi": "2026-12-26",
+  "projedekiRol": {
+    "tr": "Tek başıma geliştiriyorum",
+    "en": "Solo developer"
+  },
+  "çantaBölmeleri": [
+    {
+      "etiket": {
+        "tr": "Görevi",
+        "en": "Its job"
+      },
+      "değer": {
+        "tr": "Ortak çekirdek",
+        "en": "The shared core"
+      }
+    },
+    {
+      "bilgi": "durum"
+    },
+    {
+      "bilgi": "platformlar"
+    },
+    {
+      "bilgi": "teknolojiler"
+    },
+    {
+      "bilgi": "son-güncelleme"
+    },
+    {
+      "bilgi": "üstüne-kurulanlar"
+    }
+  ],
+  "edinmeNotu": {
+    "tr": "Dağıtılmıyor, şimdilik yalnız kendi oyunlarımda kullanıyorum.",
+    "en": "Not distributed. For now I only use it in my own games."
+  }
 }

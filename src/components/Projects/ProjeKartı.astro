@@ -1,0 +1,69 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
+import { projeYolu } from "../../i18n/adresHaritası";
+import { görselBul } from "../../projeGörselleri";
+import ProjeEylemleri from "./ProjeEylemleri.astro";
+
+/**
+ * Bir projenin penceresi ve altındaki yazı. Kartın tamamı proje sayfasını açar: başlıktaki bağlantı
+ * kartın üstüne yayılır, eylem bağlantıları onun üstünde kalır. Cephede pencere zaten sahnededir;
+ * kartın kendi görseli dar ekranda, süzgeç sonucunda ve kategori sayfasında görünür.
+ */
+interface Props {
+  dil: Dil;
+  proje: CollectionEntry<"projeler">;
+  başlıkDüzeyi?: "h2" | "h3";
+}
+
+const { dil, proje, başlıkDüzeyi: Başlık = "h3" } = Astro.props;
+const t = çeviriAl(dil);
+const veri = proje.data;
+const pencere = görselBul("Facade", `pencere-${proje.id}`);
+const GENİŞ_PENCERE_ORANI = 1.2;
+const genişMi = pencere !== undefined && pencere.width / pencere.height > GENİŞ_PENCERE_ORANI;
+const platformlar = veri.platformlar.map((platform) => t.proje.platformlar[platform]);
+const aramaMetni = [
+  veri.ad[dil],
+  veri.açıklama[dil],
+  t.kategoriler[veri.kategori],
+  ...platformlar,
+  ...veri.teknolojiler,
+].join(" ");
+---
+
+<article
+  class:list={["proje-kartı", { "geniş-pencere": genişMi }]}
+  data-kart
+  data-ad={veri.ad[dil]}
+  data-tür={veri.kategori}
+  data-durum={veri.durum}
+  data-platformlar={veri.platformlar.join(" ")}
+  data-güncelleme={veri.sonGüncellemeTarihi?.getTime() ?? 0}
+  data-metin={aramaMetni}
+>
+  {
+    pencere && (
+      <img
+        class="kart-penceresi"
+        src={pencere.src}
+        width={pencere.width}
+        height={pencere.height}
+        alt=""
+        loading="lazy"
+        decoding="async"
+      />
+    )
+  }
+  <div class="kart-yazısı">
+    <Başlık class="kart-adı"><a href={projeYolu(dil, proje)}>{veri.ad[dil]}</a></Başlık>
+    <p>{veri.açıklama[dil]}</p>
+    <p class="durum-ışığı" data-durum={veri.durum}>{t.durumlar[veri.durum]}</p>
+    {
+      platformlar.length + veri.teknolojiler.length > 0 && (
+        <p class="kart-etiketleri">{[...platformlar, ...veri.teknolojiler].join(" · ")}</p>
+      )
+    }
+    <ProjeEylemleri dil={dil} proje={proje} biçim="bağlantı" />
+  </div>
+</article>

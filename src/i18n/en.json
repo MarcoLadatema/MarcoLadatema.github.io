@@ -7,7 +7,6 @@
     "sosyalMedya": "Social Media",
     "iletişim": "Contact"
   },
-
   "ayarlar": {
     "başlık": "Settings",
     "tema": "Theme",
@@ -15,61 +14,144 @@
     "otomatik": "Auto",
     "koyu": "Dark",
     "dil": "Language",
-    "boyut": "Size",
+    "boyut": "Text size",
     "küçük": "Small",
     "normal": "Normal",
-    "büyük": "Large"
+    "büyük": "Large",
+    "menüyüAç": "Open menu",
+    "menüyüKapat": "Close menu",
+    "açıkTema": "Light theme",
+    "otomatikTema": "Automatic theme",
+    "koyuTema": "Dark theme",
+    "küçükBoyut": "Small text",
+    "normalBoyut": "Normal text",
+    "büyükBoyut": "Large text"
   },
-
   "anaSayfa": {
-    "slogan1": "Turning dreams into systems,",
-    "slogan2": "systems into {vurgu}.",
-    "sloganVurgu": "game",
-    "altBaşlık": "Developer. Builder. Gamer.",
-    "hakkımda": "About",
-    "hakkımdaMetin1": "I've always had games, systems, and ideas in my mind. While trying to mod games in middle and high school, I realized something: creating is more enjoyable than playing.",
-    "hakkımdaMetin2": "In 2023, I started game development with Unity. Over time, I grew eager to expand beyond games into apps, developer tools, and tech devices.",
-    "hakkımdaMetin3": "My current focus is publishing games under my own brand, building useful apps and game development plugins, and creating fun devices.",
-    "öneCıkanProjeler": "Featured Projects",
-    "tümProjeleriGör": "View all projects →",
-    "iletişimeGeç": "Get in Touch",
+    "slogan": "Turning dreams into systems, systems into games.",
+    "altBaşlık": "I make games with Unity and for the browser.",
+    "öneÇıkanlar": "Featured",
+    "tümProjeler": "All projects",
+    "projeSayısı": "projects",
+    "başarıSayısı": "achievements",
+    "hemenDene": "Try Obakent right now",
+    "hemenDeneMetin": "The TV is on. Play in your browser, no download.",
+    "hemenDeneDüğme": "Open Obakent",
+    "şuAnÇalıştıklarım": "What I'm working on",
+    "sonGüncelleme": "Last updated: {tarih}",
+    "türeGöre": "Pick a door by type",
+    "kapıSayısı": "{sayı} projects",
+    "kapıSayısıTek": "{sayı} project",
+    "sonGelişmeler": "Latest news",
+    "hakkımda": "About me",
+    "hakkımdaKısa": "Games, systems and ideas have been on my mind since childhood. While trying to make mods for games, I noticed that making is more fun than playing. I started developing games with Unity in 2023. Now I make games, apps and Unity packages under my own brand, and design devices.",
+    "ilerisi": "Read more",
     "iletişimMetin": "Ideas take shape when discussed.",
-    "iletişimButon": "Get in Touch →"
+    "iletişimeGeç": "Get in touch",
+    "katlar": "Floors",
+    "kat": "Floor",
+    "çatı": "R",
+    "hakkımdaMetin1": "I've always had games, systems, and ideas in my mind. While trying to mod games in middle and high school, I realized something: creating is more enjoyable than playing.",
+    "hakkımdaMetin2": "I started developing games with Unity in 2023. Over time I also got curious about making apps, developer tools and devices.",
+    "hakkımdaMetin3": "My current focus is publishing games under my own brand, building useful apps and game development plugins, and creating fun devices.",
+    "doğrudanOyna": "Play right away",
+    "çatıAdı": "Roof",
+    "sokakAdı": "Street",
+    "karşılamaOyna": "Play Obakent in your browser"
   },
-
   "projeler": {
     "başlık": "Projects",
-    "projelereDön": "← Back to Projects",
-    "oyunÇerçevesi": "{ad} game",
-    "yeniSekmedeAç": "Open in new tab",
-    "oyunİpucu": "Left click selects, right click gives orders. Touch controls turn on on phones."
+    "projelereDön": "All projects",
+    "ara": "Search projects",
+    "sırala": "Sort by",
+    "sıraGüncellik": "Last updated",
+    "sıraAd": "By name",
+    "türSüzgeci": "Type",
+    "platformSüzgeci": "Platform",
+    "durumSüzgeci": "Status",
+    "sonuçSayısı": "Projects found: {sayı}",
+    "sonuçYok": "No project matches these filters.",
+    "temizle": "Clear filters",
+    "raftakiOyunlar": "Shelved games",
+    "diğerProjeler": "Other projects",
+    "anaSayfayaGir": "Go to the home page",
+    "kategoriBoş": "There are no published projects of this type yet.",
+    "ilgiliBaşarılar": "Achievements of this type",
+    "ilgiliYazılar": "Related posts",
+    "ışıklar": {
+      "aktif": "Light on: in active development",
+      "bakımda": "Dim light: maintained",
+      "ara-verildi": "Curtain half drawn: on hold",
+      "fikir": "Light not lit yet: just an idea",
+      "rafa-kaldırıldı": "Blind down: shelved"
+    },
+    "süz": "Filter"
   },
-
+  "proje": {
+    "eylemler": {
+      "oyna": "Play",
+      "indir": "Download",
+      "mağaza": "Store",
+      "rehberi-aç": "Open the guide"
+    },
+    "bilgiler": {
+      "durum": "Status",
+      "platformlar": "Platform",
+      "teknolojiler": "Technologies",
+      "başlangıç": "Started",
+      "son-güncelleme": "Last updated",
+      "rol": "My role",
+      "temel-proje": "Built on",
+      "üstüne-kurulanlar": "Used by"
+    },
+    "platformlar": {
+      "tarayıcı": "Browser",
+      "bilgisayar": "PC",
+      "telefon": "Phone"
+    },
+    "çantadakiler": "In the case",
+    "oyunuOyna": "Play the game",
+    "oyunMetni": "In your browser, no download.",
+    "başlat": "Start",
+    "oyunÇerçevesi": "{ad} game",
+    "yeniSekmedeAç": "Open in a new tab",
+    "tamEkran": "Full screen",
+    "oyundanKareler": "Screenshots",
+    "yakınlaştır": "Enlarge image",
+    "önceki": "Previous",
+    "sonraki": "Next",
+    "kapat": "Close",
+    "karşılaştırma": "The same place, before and after",
+    "karşılaştırmaKolu": "Slide between before and after",
+    "video": "Trailer",
+    "üstüneTakılanlar": "What plugs into it",
+    "çizim": "The {ad} symbol drawn from four sides",
+    "defterden": "From the notebook",
+    "diğerProjeler": "Other projects",
+    "görseller": "Images",
+    "kapakNotu": "The cover art is an illustration, not a screenshot.",
+    "kapakNotuGenel": "The cover art is an illustration.",
+    "illüstrasyon": "Illustration",
+    "oyunİpucuFare": "Left click selects, right click gives orders.",
+    "oyunİpucuDokunma": "Played with touch controls."
+  },
   "başarılar": {
     "başlık": "Achievements"
   },
-
   "blog": {
     "başlık": "Blog",
-    "blogaDön": "← Back to Blog"
+    "blogaDön": "← Back to Blog",
+    "yazıYok": "No posts have been published yet."
   },
-
   "sosyalMedya": {
     "başlık": "Social Media",
     "platformYok": "No platforms have been added yet."
   },
-
-  "henüzHazırDeğil": {
-    "başlık": "Not Ready Yet",
-    "açıklama": "This content isn't ready yet. It'll be here soon!",
-    "kapat": "Close"
-  },
-
   "iletişim": {
     "başlık": "Contact",
     "merhabaMetin": "Hello.",
     "açıklamaMetin": "Have an idea, suggestion, or question? Use this form to reach me directly. I'll get back to you as soon as possible.",
-    "gizlilikNotu": "Your message is only delivered to me.",
+    "gizlilikNotu": "Your message goes only to me.",
     "ad": "First Name",
     "soyad": "Last Name",
     "eposta": "Email",
@@ -84,17 +166,14 @@
     "başarılar": "Achievements",
     "blog": "Blog"
   },
-
   "altBilgi": {
     "haklar": "All rights reserved."
   },
-
   "hata404": {
     "başlık": "Page Not Found",
     "açıklama": "The page you're looking for doesn't exist or may have been moved.",
     "anaSayfaButon": "Back to Home"
   },
-
   "durumlar": {
     "aktif": "In Active Development",
     "bakımda": "Maintained",
@@ -102,20 +181,47 @@
     "fikir": "Concept Stage",
     "rafa-kaldırıldı": "Shelved"
   },
-
   "ogAçıklamalar": {
-    "anaSayfa": "Developer, builder, and gamer. Making games, apps, plugins, and devices with Unity. Turning dreams into systems, and systems into games.",
+    "anaSayfa": "I make games, apps and Unity packages, and design devices. Turning dreams into systems, systems into games.",
     "projeler": "Games, apps, plugins, and devices developed by Marco La'datema.",
     "başarılar": "Awards and milestones achieved by Marco La'datema.",
     "blog": "Developer notes, ideas, and experiences.",
     "sosyalMedya": "Social media platforms where Marco La'datema is present.",
+    "hakkımda": "How Marco La'datema started making games and what he builds now.",
     "iletişim": "Reach out directly with ideas, suggestions, or questions."
   },
-
   "kategoriler": {
     "oyun": "Game",
+    "oyun-rehberi": "Game Guide",
     "uygulama": "App",
-    "eklenti": "Unity Package",
+    "unity-paketi": "Unity Package",
+    "mod": "Mod",
     "cihaz": "Device"
+  },
+  "kategoriSayfaları": {
+    "oyun": {
+      "başlık": "Games",
+      "tanıtım": "Games I build with Unity or for the browser."
+    },
+    "oyun-rehberi": {
+      "başlık": "Game Guides",
+      "tanıtım": "Guides I write for games I play."
+    },
+    "uygulama": {
+      "başlık": "Apps",
+      "tanıtım": "Apps I write to make an everyday task easier."
+    },
+    "unity-paketi": {
+      "başlık": "Unity Packages",
+      "tanıtım": "Packages I write for Unity and use in my own games."
+    },
+    "mod": {
+      "başlık": "Mods",
+      "tanıtım": "Mods I make for existing games."
+    },
+    "cihaz": {
+      "başlık": "Devices",
+      "tanıtım": "Devices whose electronics and software are designed together."
+    }
   }
 }

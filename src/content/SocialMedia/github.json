@@ -3,7 +3,10 @@
   "kullanıcıAdı": "MarcoLadatema",
   "url": "https://github.com/MarcoLadatema",
   "ikon": "ti-brand-github",
-  "açıklama": "Açık kaynak projeler ve kod depoları.",
+  "açıklama": {
+    "tr": "Projelerimin kod depoları.",
+    "en": "Code repositories of my projects."
+  },
   "sıra": 1,
   "renk": "#ffffff"
 }

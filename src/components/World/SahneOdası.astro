@@ -1,0 +1,39 @@
+---
+import type { CollectionEntry } from "astro:content";
+import type { Dil } from "../../i18n/çeviriAraçları";
+import { projeYolu } from "../../i18n/adresHaritası";
+import { görselBul } from "../../projeGörselleri";
+
+/** Binadaki bir odanın altındaki yazı. Odanın görüntüsü geniş ekranda katta, dar ekranda buradadır. */
+interface Props {
+  dil: Dil;
+  proje: CollectionEntry<"projeler">;
+  altYazı: string;
+}
+
+const { dil, proje, altYazı } = Astro.props;
+const oda = görselBul("Building", `oda-${proje.id}`);
+---
+
+<article class="oda-yazısı">
+  {
+    oda && (
+      <img
+        class="yalnız-dar"
+        src={oda.src}
+        width={oda.width}
+        height={oda.height}
+        alt=""
+        loading="lazy"
+        decoding="async"
+      />
+    )
+  }
+  <div>
+    <h3>
+      <a href={projeYolu(dil, proje)}>{proje.data.ad[dil]} <span aria-hidden="true">→</span></a>
+    </h3>
+    <p>{proje.data.açıklama[dil]}</p>
+    <p class="oda-alt-yazısı">{altYazı}</p>
+  </div>
+</article>

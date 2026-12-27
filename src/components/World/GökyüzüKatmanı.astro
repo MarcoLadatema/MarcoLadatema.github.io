@@ -1,0 +1,45 @@
+---
+import { görselAl } from "../../projeGörselleri";
+
+/** Bulut, ay, balon ve mahalle. Yerleri sayfa boyunun yüzdesidir; bina uzayınca gökyüzü de yayılır. */
+interface Props {
+  sahne: "bina" | "cephe";
+}
+
+const { sahne } = Astro.props;
+
+const SÜSLER = {
+  bina: [
+    "bulut-a",
+    "bulut-b",
+    "balon",
+    "bulut-b",
+    "bulut-a",
+    "ay",
+    "bulut-c",
+    "bulut-c",
+    "mahalle",
+  ],
+  cephe: ["bulut-b", "bulut-a", "bulut-b", "ay", "bulut-c", "mahalle"],
+};
+---
+
+<div class="gökyüzü" data-sahne={sahne} aria-hidden="true">
+  <div class="yıldızlar"></div>
+  {
+    SÜSLER[sahne].map((ad, sıra) => {
+      const görsel = görselAl("Sky", ad);
+      return (
+        <img
+          src={görsel.src}
+          width={görsel.width}
+          height={görsel.height}
+          class:list={[ad, `süs-${sıra + 1}`]}
+          alt=""
+          loading="lazy"
+          decoding="async"
+        />
+      );
+    })
+  }
+</div>

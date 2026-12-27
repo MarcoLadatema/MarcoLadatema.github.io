@@ -42,7 +42,7 @@
   /* Kategori ve durum etiketleri */
   --renk-etiket-oyun: #e0917a;
   --renk-etiket-uygulama: #9ab88a;
-  --renk-etiket-eklenti: #b49cc4;
+  --renk-etiket-unity-paketi: #b49cc4;
   --renk-etiket-cihaz: #dcb674;
 
   --font-başlık: "Fraunces", Georgia, serif;
@@ -67,7 +67,7 @@
 
   --renk-etiket-oyun: #a8452d;
   --renk-etiket-uygulama: #4f7a3d;
-  --renk-etiket-eklenti: #7a5a96;
+  --renk-etiket-unity-paketi: #7a5a96;
   --renk-etiket-cihaz: #8a6416;
 }
 
@@ -85,7 +85,7 @@
 
     --renk-etiket-oyun: #a8452d;
     --renk-etiket-uygulama: #4f7a3d;
-    --renk-etiket-eklenti: #7a5a96;
+    --renk-etiket-unity-paketi: #7a5a96;
     --renk-etiket-cihaz: #8a6416;
   }
 

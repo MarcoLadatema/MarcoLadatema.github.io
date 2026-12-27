@@ -4,11 +4,54 @@
     "en": "DevTools"
   },
   "açıklama": {
-    "tr": "Core paketinin üstüne oturan, Unity editöründe geliştirici deneyimini iyileştiren araç paketi.",
-    "en": "A package built on Core with tools that improve the developer experience in the Unity editor."
+    "tr": "Unity'de sık yaptığım işleri kısaltan araçlar.",
+    "en": "Tools that shorten the things I do often in Unity."
   },
-  "kategori": "eklenti",
+  "kategori": "unity-paketi",
   "durum": "aktif",
   "ikon": "ti-tool",
-  "sıra": 4
+  "platformlar": [
+    "bilgisayar"
+  ],
+  "teknolojiler": [
+    "Unity",
+    "C#"
+  ],
+  "sonGüncellemeTarihi": "2026-12-25",
+  "projedekiRol": {
+    "tr": "Tek başıma geliştiriyorum",
+    "en": "Solo developer"
+  },
+  "temelProje": "core",
+  "çantaBölmeleri": [
+    {
+      "etiket": {
+        "tr": "Görevi",
+        "en": "Its job"
+      },
+      "değer": {
+        "tr": "Unity editörü araçları",
+        "en": "Tools for the Unity editor"
+      }
+    },
+    {
+      "bilgi": "platformlar"
+    },
+    {
+      "bilgi": "teknolojiler"
+    },
+    {
+      "bilgi": "son-güncelleme"
+    },
+    {
+      "bilgi": "temel-proje"
+    },
+    {
+      "bilgi": "rol"
+    }
+  ],
+  "edinmeNotu": {
+    "tr": "Dağıtılmıyor, şimdilik yalnız kendi oyunlarımda kullanıyorum.",
+    "en": "Not distributed. For now I only use it in my own games."
+  }
 }

@@ -5,7 +5,9 @@
 ---
 
 <script is:inline>
-  const tema = localStorage.getItem("tema") ?? "otomatik";
+  // Çizilmiş dünyanın sayfaları tek ışıkta durur; ziyaretçinin seçimi öbür sayfalarda geçerlidir.
+  const sabitTema = document.documentElement.dataset.sabitTema;
+  const tema = sabitTema ?? localStorage.getItem("tema") ?? "otomatik";
   const koyuMu =
     tema === "koyu" ||
     (tema === "otomatik" && window.matchMedia("(prefers-color-scheme: dark)").matches);
@@ -18,7 +20,7 @@
     temaRengi.name = "theme-color";
     document.head.appendChild(temaRengi);
   }
-  temaRengi.content = koyuMu ? "#1a1714" : "#f6f1e9";
+  temaRengi.content = sabitTema ? "#262338" : koyuMu ? "#1a1714" : "#f6f1e9";
 
   const yazıBoyutu = localStorage.getItem("yazıBoyutu") ?? "1";
   document.documentElement.style.fontSize = Number(yazıBoyutu) * 100 + "%";

@@ -3,7 +3,10 @@
   "kullanıcıAdı": "@marcoladatema",
   "url": "https://x.com/marcoladatema",
   "ikon": "ti-brand-x",
-  "açıklama": "Düşünceler ve güncellemeler.",
+  "açıklama": {
+    "tr": "Düşünceler ve güncellemeler.",
+    "en": "Thoughts and updates."
+  },
   "sıra": 4,
   "renk": "#000000",
   "hazır": false

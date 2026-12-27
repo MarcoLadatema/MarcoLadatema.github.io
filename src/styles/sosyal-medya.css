@@ -106,22 +106,6 @@
   transform: translateY(-2px);
 }
 
-.mini-platform-kart[data-hazır="false"]::after {
-  content: "Henüz Hazır Değil";
-  position: absolute;
-  top: -8px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: var(--renk-kenar);
-  color: var(--renk-metin-ikincil);
-  font-size: 0.6rem;
-  font-family: var(--font-mono);
-  white-space: nowrap;
-  padding: 2px 6px;
-  border-radius: 4px;
-  pointer-events: none;
-}
-
 .mini-platform-kart.aktif {
   border-color: var(--renk-vurgu);
 }

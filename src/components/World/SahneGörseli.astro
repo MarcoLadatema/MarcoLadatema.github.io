@@ -1,0 +1,40 @@
+---
+import type { ImageMetadata } from "astro";
+
+/**
+ * Sahnenin süs olan görüntüsü; anlattığı her şey yanındaki yazıda vardır, bu yüzden alt metni boştur.
+ * Boyutlar kayıttan gelir, görüntü inmeden önce yeri ayrılır.
+ */
+interface Props {
+  görsel: ImageMetadata;
+  /** Dar ekranda inen kadraj. Verilmezse görüntü orada hiç inmez. */
+  darGörsel?: ImageMetadata;
+  /** Sayfa açılır açılmaz görünen görüntü beklemeden iner. */
+  ilkMi?: boolean;
+  class?: string;
+}
+
+const { görsel, darGörsel, ilkMi = false, class: sınıf } = Astro.props;
+---
+
+<picture class:list={[sınıf, { "yalnız-geniş": !darGörsel }]}>
+  {
+    darGörsel && (
+      <source
+        media="(max-width: 960px)"
+        srcset={darGörsel.src}
+        width={darGörsel.width}
+        height={darGörsel.height}
+      />
+    )
+  }
+  <img
+    src={görsel.src}
+    width={görsel.width}
+    height={görsel.height}
+    alt=""
+    loading={ilkMi ? "eager" : "lazy"}
+    fetchpriority={ilkMi ? "high" : "auto"}
+    decoding="async"
+  />
+</picture>

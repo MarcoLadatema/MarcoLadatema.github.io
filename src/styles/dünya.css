@@ -1,0 +1,376 @@
+/*
+  Çizilmiş dünyanın ortak stili: kesit bina (ana sayfa), cephe (Projeler) ve eşya çantası (proje).
+  Sahne görüntüdür, bütün yazılar HTML'dir. Yazı uzayınca aradaki döşeme bantları uzar.
+*/
+
+/* #region Yazı Tipleri */
+
+@import "@fontsource/big-shoulders-display/latin-800.css";
+@import "@fontsource/big-shoulders-display/latin-ext-800.css";
+@import "@fontsource/instrument-sans/latin-400.css";
+@import "@fontsource/instrument-sans/latin-ext-400.css";
+@import "@fontsource/instrument-sans/latin-700.css";
+@import "@fontsource/instrument-sans/latin-ext-700.css";
+
+/* #endregion */
+/* #region Değişkenler */
+
+[data-dünya] {
+  --font-başlık: "Big Shoulders Display", "Arial Narrow", sans-serif;
+  --font-gövde: "Instrument Sans", sans-serif;
+  --font-arayüz: var(--font-gövde);
+
+  --gece: #262338;
+  --kâğıt: #f6efe0;
+  --lamba: #ffcf7d;
+  --döşeme: #221d35b8;
+  --sıva: #b9b2ac;
+
+  /* Menü, ayarlar paneli ve odak halkası da sahnenin gecesinden renk alır. */
+  --renk-arkaplan: #262338;
+  --renk-yüzey: #322d49;
+  --renk-kenar: #575072;
+  --renk-vurgu: var(--lamba);
+  --renk-metin: var(--kâğıt);
+  --renk-metin-ikincil: #d8cfdc;
+}
+
+/* #endregion */
+/* #region Sayfa */
+
+[data-dünya] {
+  position: relative;
+  overflow-x: clip;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+/* Sıfırlamaların önceliği bilerek düşüktür (iki öğe): genel.css'i yener, bileşen sınıflarına yenilir.
+   Derleme stil dosyalarının sırasını değiştirebildiği için sıraya güvenilmez. */
+html :where([data-dünya]:not([data-dünya="gece"])) main {
+  position: relative;
+  max-width: none;
+  padding: 0;
+}
+
+[data-dünya] :is(h1, h2, h3) {
+  font-weight: 800;
+  line-height: 0.98;
+  text-wrap: balance;
+  color: inherit;
+}
+
+[data-dünya] h1 {
+  font-size: clamp(2.9rem, 6.3vw, 6.5rem);
+  letter-spacing: -0.01em;
+}
+
+[data-dünya] h2 {
+  font-size: clamp(2.3rem, 3.5vw, 3.6rem);
+}
+
+[data-dünya] h3 {
+  font-size: clamp(1.7rem, 2.3vw, 2.4rem);
+}
+
+html :where([data-dünya]:not([data-dünya="gece"]) main) :is(p, a, dl, dd, figure) {
+  color: inherit;
+  margin: 0;
+}
+
+/* Kâğıdın üstündeki bağlantı, üstüne gelinince temanın açık rengine dönmesin. */
+[data-dünya]:where(:not([data-dünya="gece"])) main a:hover {
+  color: inherit;
+}
+
+[data-dünya] main ul {
+  list-style: none;
+}
+
+[data-dünya] :focus-visible {
+  /* Çift halka: koyu zeminde açığı, açık zeminde koyusu görünür. */
+  outline: 3px solid #1a1726;
+  outline-offset: 2px;
+  box-shadow:
+    0 0 0 2px var(--lamba),
+    0 0 0 8px var(--lamba);
+}
+
+[data-dünya] footer {
+  position: relative;
+  border: 0;
+  background: #3b3745;
+}
+
+[data-dünya] footer p {
+  color: #d9d2dc;
+}
+
+.gizli-metin {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* #endregion */
+/* #region Menü */
+
+[data-dünya] .gezinti {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 5rem;
+  padding: 0 4vw;
+  background: none;
+  backdrop-filter: none;
+  border: 0;
+}
+
+[data-dünya] .gezinti-logo span {
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+[data-dünya] .gezinti-logo img {
+  filter: brightness(1.8);
+}
+
+[data-dünya] .gezinti-menü {
+  gap: 1.6rem;
+  margin-right: 0;
+}
+
+[data-dünya] .gezinti-menü a,
+[data-dünya] .ayarlar-butonu {
+  color: var(--kâğıt);
+}
+
+[data-dünya] .gezinti-menü a.aktif {
+  color: #ffe3b0;
+}
+
+/* Sahnenin ışığı sabit olduğundan tema seçimi bu sayfalarda bir şey değiştirmez. */
+[data-dünya] .ayarlar-tema {
+  display: none;
+}
+
+/* #endregion */
+/* #region Kat ve Döşeme */
+
+/* Kat: görüntü ve üstündeki yazı. Yazının yeri görüntünün yüzdesidir, ölçüsü katın genişliğine (cqw) bağlıdır. */
+.kat {
+  position: relative;
+  container-type: inline-size;
+}
+
+.kat > picture,
+.kat > picture img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.kat-yazısı {
+  position: absolute;
+}
+
+/* Bant: iki kat arasındaki döşeme. Yüzeyi binanın kendi dilimidir ve yazı uzadıkça tekrarlanır. */
+.bant {
+  position: relative;
+  margin-block: -1px;
+  background-position: 50% 0;
+  background-size: 100% auto;
+  background-repeat: repeat-y;
+}
+
+.bant > div {
+  margin-inline: 15.4%;
+  padding-block: clamp(1rem, 1.6vw, 1.75rem);
+}
+
+.bant .ayrık {
+  margin: clamp(1.25rem, 2vw, 2.1rem) -2.6% 0;
+  padding: clamp(1.1rem, 1.7vw, 1.75rem) 2.6% 0;
+  border-top: 9px solid #0000002e;
+  box-shadow: inset 0 1px #ffffff1f;
+}
+
+/* Görüntüdeki oda, kapı ya da pencerenin üstündeki tıklanan alan. Aynı bağlantı yazıda da vardır. */
+.sahne-alanı {
+  position: absolute;
+  border-radius: 6px;
+  transition:
+    box-shadow var(--geçiş),
+    background-color var(--geçiş);
+}
+
+.sahne-alanı:hover {
+  box-shadow: 0 0 0 4px var(--lamba);
+  background-color: #ffcf7d1f;
+}
+
+[data-dünya] .yalnız-dar {
+  display: none;
+}
+
+/* #endregion */
+/* #region Düğme ve Bağlantı */
+
+.sahne-düğmesi {
+  display: inline-block;
+  padding: 0.55em 1.35em 0.5em;
+  border: 0;
+  border-radius: 0.22em;
+  background: var(--lamba);
+  color: var(--gece);
+  font: 800 clamp(1.45rem, 1.75vw, 1.9rem) / 1 var(--font-başlık);
+  cursor: pointer;
+  transition: background-color var(--geçiş);
+}
+
+[data-dünya] main a.sahne-düğmesi {
+  color: var(--gece);
+}
+
+.sahne-düğmesi:hover {
+  background: #ffe0a8;
+}
+
+.vurgulu-bağlantı {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.3em;
+}
+
+.vurgulu-bağlantı:hover {
+  text-decoration-thickness: 3px;
+}
+
+/* Sokak kapısındaki kâğıt: iki binada da kapının camına asılıdır. */
+.kapı-kâğıdı {
+  position: absolute;
+  translate: -50% -50%;
+  text-align: center;
+  font: 800 max(1.85cqw, 1.25rem) / 1.02 var(--font-başlık);
+}
+
+[data-dünya] main .kapı-kâğıdı {
+  color: #6d2230;
+}
+
+.kapı-kâğıdı:hover {
+  text-decoration: underline;
+}
+
+/* #endregion */
+/* #region Gökyüzü */
+
+.gökyüzü {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.gökyüzü img {
+  position: absolute;
+  max-width: none;
+  height: auto;
+}
+
+.gökyüzü .yıldızlar {
+  position: absolute;
+  background-image:
+    radial-gradient(#fff 1.1px, transparent 1.8px), radial-gradient(#fffb 0.9px, transparent 1.5px),
+    radial-gradient(#ffe9c8 1.4px, transparent 2px), radial-gradient(#fff9 0.8px, transparent 1.4px);
+  background-size:
+    283px 307px,
+    163px 239px,
+    391px 433px,
+    119px 177px;
+  background-position:
+    33px 71px,
+    90px 23px,
+    210px 140px,
+    57px 9px;
+}
+
+.gökyüzü .mahalle {
+  left: -7%;
+  bottom: 3.3vw;
+  width: 114vw;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gökyüzü .balon {
+    animation: salın 9s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes salın {
+  to {
+    transform: translateY(-14px);
+  }
+}
+
+/* #endregion */
+/* #region Gece Sayfaları */
+
+/* Çizimi olmayan sayfalar (başarılar, blog, iletişim) aynı gecenin altında, düz bir düzende durur. */
+[data-dünya="gece"] {
+  background: linear-gradient(#3b3163 0, #262338 26rem);
+}
+
+[data-dünya="gece"] main {
+  padding-top: 8rem;
+  padding-bottom: 6rem;
+}
+
+[data-dünya="gece"] h1 {
+  font-size: clamp(2.9rem, 5vw, 4.6rem);
+}
+
+[data-dünya="gece"] :is(.zaman-ad, .blog-karti-başlık, .iletisim-sol-baslik) {
+  font-size: 1.65rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+/* #endregion */
+/* #region Dar Ekran */
+
+/* Yazılar üç dar sütuna sığmadığında bina tek sütuna iner: her oda kendi yazısıyla alt alta durur. */
+@media (max-width: 960px) {
+  [data-dünya] .gezinti {
+    height: 4.5rem;
+    padding: 0 1rem;
+  }
+
+  .kat {
+    container-type: normal;
+  }
+
+  .kat-yazısı {
+    position: static;
+  }
+
+  .sahne-alanı:not(.dar-alan),
+  [data-dünya] .yalnız-geniş {
+    display: none;
+  }
+
+  [data-dünya] .yalnız-dar {
+    display: block;
+  }
+
+  .sahne-düğmesi.yalnız-dar {
+    width: fit-content;
+  }
+}
+
+/* #endregion */

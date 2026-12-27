@@ -2,6 +2,7 @@
 import type { Dil } from "../i18n/çeviriAraçları";
 import type { çeviriAl } from "../i18n/çeviriAraçları";
 import { bölümYolu, diğerDilYolu } from "../i18n/adresHaritası";
+import { blogAçıkMı } from "../blogYazıları";
 // Ana sitenin rehbere tek yönlü bağlantısı; ayırma anında bu satır silinir.
 import { rehberBağlantısı } from "../BG3/anaSiteBağlantısı";
 
@@ -18,11 +19,21 @@ const normalleştirilmişYol = sayfaYolu.replace(/\/$/, "");
 const geçerliDilYolu =
   diğerDilAdresi === undefined ? `${Astro.url.pathname.replace(/\/$/, "")}/` : Astro.url.pathname;
 
+// Bir projenin ya da yazının sayfasında, ait olduğu bölüm seçili görünür.
+function seçiliMi(yol: string): boolean {
+  const bölümYolu = yol.replace(/\/$/, "");
+  const anaSayfaMı = bölümYolu === `/${dil}`;
+  return (
+    normalleştirilmişYol === bölümYolu ||
+    (!anaSayfaMı && normalleştirilmişYol.startsWith(`${bölümYolu}/`))
+  );
+}
+
 const bağlantılar = [
   { ad: t.gezinti.anaSayfa, yol: `/${dil}/` },
   { ad: t.gezinti.projeler, yol: bölümYolu(dil, "projeler") },
   { ad: t.gezinti.başarılar, yol: bölümYolu(dil, "başarılar") },
-  { ad: t.gezinti.blog, yol: bölümYolu(dil, "blog") },
+  ...((await blogAçıkMı()) ? [{ ad: t.gezinti.blog, yol: bölümYolu(dil, "blog") }] : []),
   { ad: t.gezinti.sosyalMedya, yol: bölümYolu(dil, "sosyalMedya") },
   rehberBağlantısı(dil),
   { ad: t.gezinti.iletişim, yol: bölümYolu(dil, "iletişim") },
@@ -44,7 +55,8 @@ const mevcutYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil))
         <li>
           <a
             href={bağlantı.yol}
-            class={normalleştirilmişYol === bağlantı.yol.replace(/\/$/, "") ? "aktif" : ""}
+            class={seçiliMi(bağlantı.yol) ? "aktif" : ""}
+            aria-current={seçiliMi(bağlantı.yol) ? "page" : undefined}
           >
             {bağlantı.ad}
           </a>
@@ -54,37 +66,47 @@ const mevcutYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil))
   </ul>
 
   <div class="gezinti-sağ">
-    <button class="hamburger" aria-label="Menüyü aç" aria-expanded="false">
+    <button
+      class="hamburger"
+      aria-label={t.ayarlar.menüyüAç}
+      data-kapat={t.ayarlar.menüyüKapat}
+      aria-expanded="false"
+    >
       <i class="ti ti-menu-2" aria-hidden="true"></i>
     </button>
-    <button class="ayarlar-butonu" id="ayarlar-butonu" aria-label="Ayarlar">
+    <button
+      class="ayarlar-butonu"
+      id="ayarlar-butonu"
+      aria-label={t.ayarlar.başlık}
+      aria-expanded="false"
+    >
       <i class="ti ti-settings" aria-hidden="true"></i>
     </button>
   </div>
 </nav>
 
 <div class="ayarlar-paneli" id="ayarlar-paneli" aria-hidden="true">
-  <div class="ayarlar-bölüm">
+  <div class="ayarlar-bölüm ayarlar-tema">
     <div class="ayarlar-etiket">{t.ayarlar.tema}</div>
     <div class="tema-toggle" id="tema-toggle">
-      <button class="tema-seçenek" data-tema="açık" aria-label="Açık tema">
+      <button class="tema-seçenek" data-tema="açık" aria-label={t.ayarlar.açıkTema}>
         <i class="ti ti-sun" aria-hidden="true"></i>
         <span>{t.ayarlar.açık}</span>
       </button>
 
-      <button class="tema-seçenek" data-tema="otomatik" aria-label="Otomatik tema">
+      <button class="tema-seçenek" data-tema="otomatik" aria-label={t.ayarlar.otomatikTema}>
         <i class="ti ti-settings-automation" aria-hidden="true"></i>
         <span>{t.ayarlar.otomatik}</span>
       </button>
 
-      <button class="tema-seçenek" data-tema="koyu" aria-label="Koyu tema">
+      <button class="tema-seçenek" data-tema="koyu" aria-label={t.ayarlar.koyuTema}>
         <i class="ti ti-moon" aria-hidden="true"></i>
         <span>{t.ayarlar.koyu}</span>
       </button>
     </div>
   </div>
 
-  <div class="ayarlar-ayraç"></div>
+  <div class="ayarlar-ayraç ayarlar-tema"></div>
 
   <div class="ayarlar-bölüm">
     <div class="ayarlar-etiket">{t.ayarlar.dil}</div>
@@ -105,15 +127,15 @@ const mevcutYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil))
   <div class="ayarlar-bölüm">
     <div class="ayarlar-etiket">{t.ayarlar.boyut}</div>
     <div class="boyut-toggle" id="boyut-toggle">
-      <button class="boyut-seçenek" data-boyut="0.85" aria-label="Küçük boyut">
+      <button class="boyut-seçenek" data-boyut="0.85" aria-label={t.ayarlar.küçükBoyut}>
         <span class="boyut-harf">A</span>
         <span>{t.ayarlar.küçük}</span>
       </button>
-      <button class="boyut-seçenek" data-boyut="1" aria-label="Normal boyut">
+      <button class="boyut-seçenek" data-boyut="1" aria-label={t.ayarlar.normalBoyut}>
         <span class="boyut-harf">A</span>
         <span>{t.ayarlar.normal}</span>
       </button>
-      <button class="boyut-seçenek" data-boyut="1.15" aria-label="Büyük boyut">
+      <button class="boyut-seçenek" data-boyut="1.15" aria-label={t.ayarlar.büyükBoyut}>
         <span class="boyut-harf">A</span>
         <span>{t.ayarlar.büyük}</span>
       </button>
@@ -128,7 +150,8 @@ const mevcutYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil))
         <li>
           <a
             href={bağlantı.yol}
-            class={normalleştirilmişYol === bağlantı.yol.replace(/\/$/, "") ? "aktif" : ""}
+            class={seçiliMi(bağlantı.yol) ? "aktif" : ""}
+            aria-current={seçiliMi(bağlantı.yol) ? "page" : undefined}
           >
             {bağlantı.ad}
           </a>
@@ -147,10 +170,13 @@ const mevcutYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil))
     if (ikon) ikon.className = açıkMı ? "ti ti-x" : "ti ti-menu-2";
   }
 
+  const menüyüAçAdı = hamburger?.getAttribute("aria-label") ?? "";
+
   function mobilMenüyüAyarla(açıkMı: boolean) {
     mobilMenü?.classList.toggle("açık", açıkMı);
     mobilMenü?.setAttribute("aria-hidden", (!açıkMı).toString());
     hamburger?.setAttribute("aria-expanded", açıkMı.toString());
+    hamburger?.setAttribute("aria-label", açıkMı ? hamburger.dataset.kapat! : menüyüAçAdı);
     hamburgerİkonunuGüncelle(açıkMı);
   }
 
@@ -179,13 +205,18 @@ const mevcutYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil))
   const ayarlarButonu = document.getElementById("ayarlar-butonu");
   const ayarlarPaneli = document.getElementById("ayarlar-paneli");
 
+  function ayarlarıAyarla(açıkMı: boolean) {
+    ayarlarPaneli?.classList.toggle("açık", açıkMı);
+    ayarlarPaneli?.setAttribute("aria-hidden", (!açıkMı).toString());
+    ayarlarButonu?.setAttribute("aria-expanded", açıkMı.toString());
+  }
+
   if (ayarlarButonu && ayarlarPaneli) {
     // Tıklama BİLEREK durdurulmaz: aşağıdaki `contains` kontrolü panelin
     // kendi kendini kapatmasını zaten engelliyor, olayın belgeye ulaşması ise
     // açık mobil menünün kapanmasını sağlıyor. İki menü aynı anda açılmaz.
     ayarlarButonu.addEventListener("click", () => {
-      const açıkMı = ayarlarPaneli.classList.toggle("açık");
-      ayarlarPaneli.setAttribute("aria-hidden", (!açıkMı).toString());
+      ayarlarıAyarla(!ayarlarPaneli.classList.contains("açık"));
     });
 
     document.addEventListener("click", (olay) => {
@@ -193,11 +224,23 @@ const mevcutYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil))
         !ayarlarPaneli.contains(olay.target as Node) &&
         !ayarlarButonu.contains(olay.target as Node)
       ) {
-        ayarlarPaneli.classList.remove("açık");
-        ayarlarPaneli.setAttribute("aria-hidden", "true");
+        ayarlarıAyarla(false);
       }
     });
   }
+
+  // Escape açık olanı kapatır ve odağı onu açan düğmeye geri verir.
+  document.addEventListener("keydown", (olay) => {
+    if (olay.key !== "Escape") return;
+    if (mobilMenü?.classList.contains("açık")) {
+      mobilMenüyüKapat();
+      hamburger?.focus();
+    }
+    if (ayarlarPaneli?.classList.contains("açık")) {
+      ayarlarıAyarla(false);
+      ayarlarButonu?.focus();
+    }
+  });
 
   type TemaSeçimi = "açık" | "otomatik" | "koyu";
 
@@ -207,6 +250,8 @@ const mevcutYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil))
 
   function temayıUygula(seçim: TemaSeçimi) {
     const köklü = document.documentElement;
+    if (köklü.dataset.sabitTema) return;
+
     const koyuMu = seçim === "koyu" || (seçim === "otomatik" && sistemTemasıKoyu());
     köklü.setAttribute("data-tema", koyuMu ? "koyu" : "açık");
 
@@ -243,8 +288,7 @@ const mevcutYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil))
 
   // Ayarlar paneli sayfa geçişi sonrası
   if (ayarlarPaneli && localStorage.getItem("ayarlar-paneli-açık") === "true") {
-    ayarlarPaneli.classList.add("açık");
-    ayarlarPaneli.setAttribute("aria-hidden", "false");
+    ayarlarıAyarla(true);
     localStorage.removeItem("ayarlar-paneli-açık");
   }
 

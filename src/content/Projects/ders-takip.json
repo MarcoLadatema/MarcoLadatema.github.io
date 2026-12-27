@@ -10,5 +10,47 @@
   "kategori": "uygulama",
   "durum": "ara-verildi",
   "ikon": "ti-device-mobile",
-  "sıra": 5
+  "platformlar": [
+    "telefon"
+  ],
+  "teknolojiler": [
+    "Unity",
+    "C#"
+  ],
+  "sonGüncellemeTarihi": "2026-04-13",
+  "projedekiRol": {
+    "tr": "Tek başıma geliştiriyorum",
+    "en": "Solo developer"
+  },
+  "çantaBölmeleri": [
+    {
+      "etiket": {
+        "tr": "Takip ettiği",
+        "en": "It tracks"
+      },
+      "değer": {
+        "tr": "Dersler ve devamsızlık",
+        "en": "Courses and attendance"
+      }
+    },
+    {
+      "bilgi": "platformlar"
+    },
+    {
+      "bilgi": "teknolojiler"
+    },
+    {
+      "bilgi": "son-güncelleme"
+    },
+    {
+      "bilgi": "durum"
+    },
+    {
+      "bilgi": "rol"
+    }
+  ],
+  "edinmeNotu": {
+    "tr": "Şimdilik indirilemiyor. Yenilenecek, sonra Play Store'da yayımlanacak.",
+    "en": "Not available to download for now. It will be refreshed, then published on the Play Store."
+  }
 }

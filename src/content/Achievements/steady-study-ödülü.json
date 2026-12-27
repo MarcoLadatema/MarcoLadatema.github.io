@@ -1,13 +1,13 @@
 {
   "ad": {
-    "tr": "Jüri Özel Ödülü - SteadyStudy",
-    "en": "Jury Special Award - SteadyStudy"
+    "tr": "SteadyStudy jüri özel ödülü aldı",
+    "en": "SteadyStudy won a special jury award"
   },
   "açıklama": {
-    "tr": "Boardoza ideatech yarışmasında 3 kişilik ekiple geliştirilen SteadyStudy projesiyle jüri özel ödülü kazanıldı.",
-    "en": "Received a jury special award at the Boardoza ideatech competition with the SteadyStudy project developed by a 3-person team."
+    "tr": "Boardoza Sense-Tech Challenge yarışmasında üç kişilik ekiple geliştirdiğimiz SteadyStudy jüri özel ödülü aldı.",
+    "en": "SteadyStudy, which we developed as a team of three, won a special jury award at the Boardoza Sense-Tech Challenge."
   },
-  "tarih": "16.05.2026",
+  "tarih": "2026-05-16",
   "tür": "ödül",
   "ikon": "ti-trophy"
 }

@@ -1,16 +1,20 @@
 ---
 import type { Dil } from "../../i18n/çeviriAraçları";
 import { bölümAnahtarları, bölümSlugu, type BölümAnahtarı } from "../../i18n/adresHaritası";
+import { blogAçıkMı } from "../../blogYazıları";
 import ProjelerBölümü from "../../components/Sections/ProjelerBölümü.astro";
 import BaşarılarBölümü from "../../components/Sections/BaşarılarBölümü.astro";
 import BlogBölümü from "../../components/Sections/BlogBölümü.astro";
 import SosyalMedyaBölümü from "../../components/Sections/SosyalMedyaBölümü.astro";
+import HakkımdaBölümü from "../../components/Sections/HakkımdaBölümü.astro";
 import İletişimBölümü from "../../components/Sections/İletişimBölümü.astro";
 
-export function getStaticPaths() {
+export async function getStaticPaths() {
   const diller: Dil[] = ["tr", "en"];
+  const blogVarMı = await blogAçıkMı();
+  const bölümler = bölümAnahtarları().filter((anahtar) => anahtar !== "blog" || blogVarMı);
   return diller.flatMap((dil) =>
-    bölümAnahtarları().map((anahtar) => ({
+    bölümler.map((anahtar) => ({
       params: { dil, sayfa: bölümSlugu(dil, anahtar) },
       props: { dil, anahtar },
     })),
@@ -29,6 +33,7 @@ const bölümBileşenleri = {
   başarılar: BaşarılarBölümü,
   blog: BlogBölümü,
   sosyalMedya: SosyalMedyaBölümü,
+  hakkımda: HakkımdaBölümü,
   iletişim: İletişimBölümü,
 };
 

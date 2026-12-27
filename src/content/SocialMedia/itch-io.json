@@ -3,7 +3,10 @@
   "kullanıcıAdı": "marcoladatema",
   "url": "https://marcoladatema.itch.io",
   "ikon": "ti-brand-itch",
-  "açıklama": "Oyun yayınları ve demolar.",
+  "açıklama": {
+    "tr": "Oyun yayınları ve demolar.",
+    "en": "Game releases and demos."
+  },
   "sıra": 9,
   "renk": "#fa5c5c",
   "hazır": false

@@ -12,11 +12,14 @@ import inter from "@fontsource/inter/files/inter-latin-400-normal.woff2?url";
 import interExt from "@fontsource/inter/files/inter-latin-ext-400-normal.woff2?url";
 import mono from "@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2?url";
 import monoExt from "@fontsource/jetbrains-mono/files/jetbrains-mono-latin-ext-400-normal.woff2?url";
+import büyükBaşlık from "@fontsource/big-shoulders-display/files/big-shoulders-display-latin-800-normal.woff2?url";
+import büyükBaşlıkExt from "@fontsource/big-shoulders-display/files/big-shoulders-display-latin-ext-800-normal.woff2?url";
+import dünyaMetni from "@fontsource/instrument-sans/files/instrument-sans-latin-400-normal.woff2?url";
+import dünyaMetniExt from "@fontsource/instrument-sans/files/instrument-sans-latin-ext-400-normal.woff2?url";
 import TemaBaşlatıcı from "../components/TemaBaşlatıcı.astro";
 import YükleniyorAnimasyon from "../components/YükleniyorAnimasyon.astro";
 import Gezinti from "../components/Gezinti.astro";
 import AltBilgi from "../components/AltBilgi.astro";
-import HenüzHazırDeğilPopup from "../components/HenüzHazırDeğilPopup.astro";
 
 interface Props {
   başlık: string;
@@ -29,15 +32,23 @@ interface Props {
    * sayfalar kendi karşılığını buradan bildirir (karar 20).
    */
   diğerDilAdresi?: string;
+  /**
+   * Çizilmiş dünyanın sayfaları: kesit bina, cephe, eşya çantası ve çizimsiz gece gökyüzü. Sahnenin
+   * ışığı sabittir, bu yüzden renkler temadan değil `dünya.css` dosyasından gelir.
+   */
+  dünya?: "bina" | "cephe" | "çanta" | "gece";
 }
 
-const { başlık, dil, açıklama, ogGörsel, diğerDilAdresi } = Astro.props;
+const { başlık, dil, açıklama, ogGörsel, diğerDilAdresi, dünya } = Astro.props;
 const ogGörselUrl = new URL(ogGörsel ?? "/assets/og-varsayılan.png", Astro.site).toString();
 const ogBaşlık =
   başlık === "Ana Sayfa" || başlık === "Home"
     ? `Marco La'datema | Geliştirici, Yapıcı, Oyuncu`
     : `${başlık} | Marco La'datema`;
 const t = çeviriAl(dil);
+const yazıTipleri = dünya
+  ? [büyükBaşlık, dünyaMetni, ...(dil === "tr" ? [büyükBaşlıkExt, dünyaMetniExt] : [])]
+  : [fraunces, inter, mono, ...(dil === "tr" ? [frauncesExt, interExt, monoExt] : [])];
 
 // Diller arası eşleşme adres haritasından gelir; bölüm slug'ları dile göre
 // ayrıştığı için dil önekini değiştirmek yeterli değildir.
@@ -69,7 +80,7 @@ const ingilizceYol = dil === "en" ? sayfaUrl : eşYol && new URL(eşYol, Astro.s
 ---
 
 <!doctype html>
-<html lang={dil}>
+<html lang={dil} data-sabit-tema={dünya && "koyu"}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -104,14 +115,14 @@ const ingilizceYol = dil === "en" ? sayfaUrl : eşYol && new URL(eşYol, Astro.s
     <slot name="sayfaHiyerarşisi" />
 
     {
-      [fraunces, inter, mono, ...(dil === "tr" ? [frauncesExt, interExt, monoExt] : [])].map(
-        (yol) => <link rel="preload" href={yol} as="font" type="font/woff2" crossorigin />,
-      )
+      yazıTipleri.map((yol) => (
+        <link rel="preload" href={yol} as="font" type="font/woff2" crossorigin />
+      ))
     }
 
     <TemaBaşlatıcı />
   </head>
-  <body>
+  <body data-dünya={dünya}>
     <YükleniyorAnimasyon />
     <Gezinti dil={dil} t={t} diğerDilAdresi={diğerDilAdresi} />
     <main>
@@ -120,6 +131,5 @@ const ingilizceYol = dil === "en" ? sayfaUrl : eşYol && new URL(eşYol, Astro.s
     <AltBilgi dil={dil} t={t}>
       <slot name="altBilgiEki" slot="altBilgiEki" />
     </AltBilgi>
-    <HenüzHazırDeğilPopup dil={dil} />
   </body>
 </html>

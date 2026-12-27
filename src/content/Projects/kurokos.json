@@ -1,0 +1,107 @@
+{
+  "ad": {
+    "tr": "Kurokos",
+    "en": "Kurokos"
+  },
+  "açıklama": {
+    "tr": "Küçük, yuvarlak bir gezegenden kaynak topladığın, topladıkça gezegeni bozduğun ortaklaşa bir keşif oyunu.",
+    "en": "A co-op exploration game about gathering resources on a small round planet and watching it fall apart as you do."
+  },
+  "kategori": "oyun",
+  "durum": "aktif",
+  "ikon": "ti-planet",
+  "görseller": [
+    {
+      "yol": "/assets/images/kurokos-kristal.webp",
+      "kapak": true,
+      "açıklama": {
+        "tr": "Mor kristaller, arkada mekik",
+        "en": "Purple crystals with the shuttle behind them"
+      }
+    },
+    {
+      "yol": "/assets/images/kurokos-altın-kaz.webp",
+      "kapak": false,
+      "açıklama": {
+        "tr": "Süzülen taşıt Altın Kaz, solda karakol",
+        "en": "The Golden Goose hover vehicle, with the outpost on the left"
+      }
+    },
+    {
+      "yol": "/assets/images/kurokos-market.webp",
+      "kapak": false,
+      "açıklama": {
+        "tr": "Karakoldaki market: çanta, aletler ve inşa paketleri",
+        "en": "The outpost market: backpacks, tools and building kits"
+      }
+    }
+  ],
+  "karşılaştırma": {
+    "önce": "/assets/images/kurokos-gezegen-önce.webp",
+    "sonra": "/assets/images/kurokos-gezegen-sonra.webp",
+    "önceAçıklaması": {
+      "tr": "İlk hâli",
+      "en": "At the start"
+    },
+    "sonraAçıklaması": {
+      "tr": "Kotanın %83'ü toplanınca",
+      "en": "With 83% of the quota gathered"
+    }
+  },
+  "bağlıBaşarılar": [
+    "kurokos-bursa-game-jam"
+  ],
+  "platformlar": [
+    "bilgisayar"
+  ],
+  "teknolojiler": [
+    "Unity",
+    "C#",
+    "Netcode for GameObjects"
+  ],
+  "başlangıçTarihi": "2026-12-08",
+  "sonGüncellemeTarihi": "2026-12-26",
+  "öneÇıkanlarSırası": 3,
+  "projedekiRol": {
+    "tr": "Jam'de ekip işiydi, şimdi tek başıma geliştiriyorum",
+    "en": "Team project at the jam, now developed by me alone"
+  },
+  "çantaBölmeleri": [
+    {
+      "etiket": {
+        "tr": "Oyunun dünyası",
+        "en": "The world"
+      },
+      "değer": {
+        "tr": "Topladıkça solan bir gezegen",
+        "en": "A planet that fades as you gather"
+      }
+    },
+    {
+      "bilgi": "platformlar"
+    },
+    {
+      "bilgi": "teknolojiler"
+    },
+    {
+      "bilgi": "başlangıç"
+    },
+    {
+      "etiket": {
+        "tr": "Oyuncu",
+        "en": "Players"
+      },
+      "değer": {
+        "tr": "1-5 kişi, birlikte",
+        "en": "1-5 players, co-op"
+      }
+    },
+    {
+      "bilgi": "rol"
+    }
+  ],
+  "edinmeNotu": {
+    "tr": "Henüz indirilemiyor, geliştirmesi sürüyor.",
+    "en": "Not available to download yet, still in development."
+  }
+}

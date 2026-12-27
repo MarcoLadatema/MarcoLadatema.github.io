@@ -4,11 +4,36 @@
     "en": "LimanKorku"
   },
   "açıklama": {
-    "tr": "Korku türünde Unity oyunu.",
-    "en": "A horror genre Unity game."
+    "tr": "Üniversitedeki oyun geliştirme topluluğuyla denediğimiz bir korku oyunu.",
+    "en": "A horror game we tried to make with my university's game development society."
   },
   "kategori": "oyun",
   "durum": "rafa-kaldırıldı",
   "ikon": "ti-ghost",
-  "sıra": 8
+  "platformlar": [],
+  "teknolojiler": [
+    "Unity"
+  ],
+  "projedekiRol": {
+    "tr": "Ekip işi, kodun çoğu benim",
+    "en": "Team project, most of the code is mine"
+  },
+  "çantaBölmeleri": [
+    {
+      "etiket": {
+        "tr": "Tür",
+        "en": "Genre"
+      },
+      "değer": {
+        "tr": "Korku",
+        "en": "Horror"
+      }
+    },
+    {
+      "bilgi": "teknolojiler"
+    },
+    {
+      "bilgi": "rol"
+    }
+  ]
 }

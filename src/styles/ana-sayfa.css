@@ -1,134 +1,734 @@
-/* #region Karşılama */
+/* Ana sayfa: kesit bina. Katlar yukarıdan aşağı okunur, gökyüzü günbatımından şafağa döner. */
 
-.karşılama {
-  padding: clamp(3.5rem, 10vw, 7rem) 0 clamp(3rem, 8vw, 5rem);
+/* #region Gökyüzü */
+
+[data-dünya="bina"] {
+  color: var(--kâğıt);
+  background: linear-gradient(
+    #3b3163 0,
+    #6b4482 5%,
+    #8f5190 8.2%,
+    #dd8391 10.8%,
+    #f7b78f 13.4%,
+    #c97f93 21%,
+    #7b5488 29%,
+    #3d3468 38%,
+    #1d1c40 49%,
+    #121530 61%,
+    #171f3c 72%,
+    #33406a 81%,
+    #7f6d9a 88%,
+    #dc9aa6 94%,
+    #f8c9a4 100%
+  );
 }
 
-.karşılama-başlık {
-  font-family: var(--font-başlık);
-  font-size: clamp(2.3rem, 8.5vw, 4.2rem);
-  font-weight: 500;
-  color: var(--renk-metin);
-  line-height: 1.06;
-  letter-spacing: -0.02em;
-  overflow-wrap: break-word;
-  margin-bottom: 1.25rem;
+[data-sahne="bina"] .yıldızlar {
+  inset: 34% 0 20%;
+  mask: linear-gradient(transparent, #000 18%, #000 78%, transparent);
 }
 
-.karşılama-başlık span {
-  color: var(--renk-vurgu);
-  font-style: italic;
+[data-sahne="bina"] .süs-1 {
+  left: -11%;
+  top: 8.2%;
+  width: 24vw;
 }
-
-.karşılama-alt-başlık {
-  font-family: var(--font-mono);
-  font-size: 0.9rem;
-  letter-spacing: 0.02em;
-  color: var(--renk-metin-ikincil);
-  margin-bottom: 2rem;
+[data-sahne="bina"] .süs-2 {
+  left: 80%;
+  top: 9.5%;
+  width: 25vw;
 }
-
-.karşılama-buton {
-  display: inline-block;
-  font-family: var(--font-arayüz);
-  font-size: 0.95rem;
-  font-weight: 500;
-  padding: 0.7rem 1.5rem;
-  border: 1px solid var(--renk-vurgu);
-  background-color: var(--renk-vurgu);
-  color: var(--renk-arkaplan);
-  border-radius: 2px;
-  transition:
-    background-color var(--geçiş),
-    border-color var(--geçiş);
+[data-sahne="bina"] .süs-3 {
+  left: 89.4%;
+  top: 13.5%;
+  width: 8.6vw;
 }
-
-.karşılama-buton:hover {
-  background-color: var(--renk-metin);
-  border-color: var(--renk-metin);
-  color: var(--renk-arkaplan);
+[data-sahne="bina"] .süs-4 {
+  left: -9%;
+  top: 19%;
+  width: 22vw;
+}
+[data-sahne="bina"] .süs-5 {
+  left: 87%;
+  top: 27%;
+  width: 20vw;
+}
+[data-sahne="bina"] .süs-6 {
+  left: 1.6%;
+  top: 44%;
+  width: 9.4vw;
+}
+[data-sahne="bina"] .süs-7 {
+  left: 86%;
+  top: 52%;
+  width: 21vw;
+}
+[data-sahne="bina"] .süs-8 {
+  left: -8%;
+  top: 63%;
+  width: 22vw;
 }
 
 /* #endregion */
-/* #region Bölümler */
+/* #region Karşılama ve Kat Düğmeleri */
 
-.ana-bölüm {
-  margin-top: 6rem;
+.karşılama {
+  position: relative;
+  margin-bottom: -9vw;
+  padding: 7rem 15.4% 0;
 }
 
-.bölüm-başlık {
-  font-size: clamp(1.5rem, 4vw, 2rem);
-  font-weight: 500;
-  color: var(--renk-metin);
-  margin-bottom: 1.5rem;
-  padding-bottom: 0.75rem;
-  border-bottom: 1px solid var(--renk-kenar);
+.karşılama p {
+  margin-top: 0.5em;
+  font-size: clamp(1.15rem, 1.45vw, 1.5rem);
 }
 
-.hakkımda-içerik {
-  max-width: 680px;
+.karşılama a {
+  display: inline-block;
+  margin-top: 1.1rem;
+  font-size: 1.25rem;
+}
+
+.asansör {
+  position: fixed;
+  z-index: 40;
+  right: 0.6rem;
+  top: 50%;
+  translate: 0 -50%;
+  display: grid;
+  gap: 0.45rem;
+  padding: 0.55rem 0.45rem 0.7rem;
+  border-radius: 9px;
+  background: linear-gradient(100deg, #c3c8c2, #7f8986 60%, #a7afab);
+  box-shadow:
+    0 8px 22px #0009,
+    inset 0 1px #fff6;
+  color: var(--gece);
+  text-align: center;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.asansör a {
+  display: grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 28%, #fff, #d2d5cc);
+  box-shadow: 0 2px 4px #0007;
+  font: 800 1.06rem var(--font-başlık);
+}
+
+/* Katın adı, düğmenin üstüne gelince ya da odaklanınca yanında yazar. */
+.asansör a {
+  position: relative;
+}
+
+.asansör a::before {
+  content: attr(data-ad);
+  position: absolute;
+  right: calc(100% + 0.9rem);
+  padding: 0.35rem 0.7rem;
+  border-radius: 5px;
+  background: var(--gece);
+  color: var(--kâğıt);
+  font: 700 0.95rem var(--font-gövde);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--geçiş);
+}
+
+.asansör a:is(:hover, :focus-visible)::before {
+  opacity: 1;
+}
+
+.asansör a:hover {
+  background: radial-gradient(circle at 40% 35%, #fff3c4, #f0a63c);
+  box-shadow: 0 0 14px #ffc35c;
+}
+
+[data-dünya="bina"] main [id] {
+  scroll-margin-top: 1.5rem;
+}
+
+/* #endregion */
+/* #region Döşemeler */
+
+.bant-k1 {
+  background-image: url("../assets/Building/bant-k1.webp");
+}
+.bant-k2 {
+  background-image: url("../assets/Building/bant-k2.webp");
+}
+.bant-k3 {
+  background-image: url("../assets/Building/bant-k3.webp");
+}
+.bant-k4 {
+  background-image: url("../assets/Building/bant-k4.webp");
+}
+.bant-k5 {
+  background-image: url("../assets/Building/bant-k5.webp");
+}
+.bant-k6 {
+  background-image: url("../assets/Building/bant-k6.webp");
+}
+.bant-sokak {
+  background-image: url("../assets/Building/bant-sokak.webp");
+}
+
+.döşeme-başlığı {
   display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem 2.4em;
 }
 
-.hakkımda-içerik p {
-  font-size: 1rem;
-  line-height: 1.8;
-  color: var(--renk-metin-ikincil);
-  margin-bottom: 0;
+.döşeme-başlığı h2 {
+  margin-right: auto;
 }
 
-.one-cikan-projeler-izgara {
-  grid-template-columns: repeat(2, 1fr);
+.özet-rakamı strong {
+  margin-right: 0.15em;
+  color: var(--lamba);
+  font: 800 2.1rem/1 var(--font-başlık);
 }
 
-.tüm-projeler-link {
-  margin-top: 1.25rem;
+/* Önceki odanın yazısıyla sonraki katın başlığı aynı döşemede durur, araları ince bir kirişle ayrılır. */
+.bant.bant-eki > .ayrık {
+  margin: 0 13.6%;
+  padding: clamp(1.1rem, 1.7vw, 1.75rem) 1.8%;
 }
 
-.tüm-projeler-link a {
-  font-family: var(--font-arayüz);
-  font-size: 0.9rem;
-  color: var(--renk-metin-ikincil);
-  transition: color var(--geçiş);
+/* #endregion */
+/* #region Odalar */
+
+.oda-yazıları {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5.4%;
 }
 
-.tüm-projeler-link a:hover {
-  color: var(--renk-vurgu);
+.oda-yazıları .oda-alt-yazısı {
+  color: var(--lamba);
+  font-size: 0.97rem;
+  font-weight: 700;
 }
 
-.iletisime-gec-bolumu {
-  padding: 3rem 2rem;
-  background: var(--renk-yüzey);
-  border: 1px solid var(--renk-kenar);
-  border-radius: 6px;
+/* Yazının ve dar ekrandaki oda görüntüsünün tamamı projeyi açar. */
+.oda-yazısı {
+  position: relative;
+}
+
+.oda-yazısı h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.oda-yazısı p {
+  margin-top: 0.35em;
+}
+
+.bant > .tüm-projeler {
+  margin: 0 15.4%;
+  padding-bottom: clamp(1rem, 1.6vw, 1.75rem);
+}
+
+.oda-yazısı h3 span {
+  color: var(--lamba);
+}
+
+.oda-yazısı h3 a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.16em;
+}
+
+/* Sütunlar odaların genişliğini izler: ilk oda ötekilerin iki katıdır. */
+.seçki-yazıları {
+  grid-template-columns: 49.5fr 22.8fr 22.2fr;
+  gap: 3.4%;
+}
+
+.seçki-yazıları .oda-yazısı:first-child p {
+  max-width: 44ch;
+}
+
+.oda-alanı {
+  top: 2%;
+  height: 96%;
+}
+
+.oda-voxel-backrooms-survival {
+  left: 13.9%;
+  width: 35.7%;
+}
+.oda-steady-study {
+  left: 51.6%;
+  width: 16.6%;
+}
+.oda-kurokos {
+  left: 70.2%;
+  width: 15.9%;
+}
+
+.oda-core,
+.oda-game-systems,
+.oda-devtools {
+  top: 38%;
+  width: 18%;
+  height: 48%;
+}
+.oda-core {
+  left: 18%;
+}
+.oda-game-systems {
+  left: 41%;
+}
+.oda-devtools {
+  left: 63%;
+}
+
+.televizyon-yazısı {
+  left: 46%;
+  top: 9%;
+  width: 30%;
+}
+
+.televizyon-alanı {
+  left: 23.3%;
+  top: 17%;
+  width: 19.5%;
+  height: 62%;
+}
+
+.doğrudan-oyna {
+  display: inline-block;
+  margin-left: 1.4rem;
+}
+
+.televizyon-yazısı p {
+  margin: 0.55em 0 1.1em;
+  font-size: max(1.3cqw, 1rem);
+}
+
+/* #endregion */
+/* #region Kapılar */
+
+.kapı-alanı {
+  top: 24%;
+  width: 7.8%;
+  height: 74%;
+  translate: -50% 0;
+}
+
+.kapı-numarası {
+  position: absolute;
+  top: 45.6%;
+  translate: -50% -50%;
+  color: #3b2430;
+  font: 800 2.9cqw / 0.95 var(--font-başlık);
+  pointer-events: none;
+}
+
+.kapı-1 {
+  left: 23.7%;
+}
+.kapı-2 {
+  left: 36.9%;
+}
+.kapı-3 {
+  left: 50%;
+}
+.kapı-4 {
+  left: 63.1%;
+}
+.kapı-5 {
+  left: 76.3%;
+}
+
+.bant > .kapı-adları {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  margin-inline: 17.2%;
+  padding-block: clamp(1rem, 1.6vw, 1.75rem);
+  text-align: center;
+}
+
+.kapı-adları a {
+  display: block;
+}
+
+.kapı-adları strong {
+  display: block;
+  margin-bottom: 0.2em;
+  font: 800 clamp(1.4rem, 1.95vw, 2rem) / 1 var(--font-başlık);
+}
+
+.kapı-adları a:hover strong {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.16em;
+}
+
+/* #endregion */
+/* #region Son Gelişmeler */
+
+.ilan {
+  top: 30.5%;
+  width: 15%;
+  padding: 0 1.3cqw;
+  translate: -50% 0;
+  color: #2b2536;
+}
+
+.ilan-1 {
+  left: 34.8%;
+}
+.ilan-2 {
+  left: 52.1%;
+}
+.ilan-3 {
+  left: 69.4%;
+}
+
+.ilan a {
+  display: block;
+}
+
+.ilan time {
+  color: #9b2f3c;
+  font-size: max(1.12cqw, 0.94rem);
+  font-weight: 700;
+}
+
+.ilan strong {
+  display: block;
+  margin-top: 0.3em;
+  font: 800 clamp(1.35rem, 1.9cqw, 2rem) / 1.05 var(--font-başlık);
+}
+
+.ilan a:hover strong {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+/* #endregion */
+/* #region Hakkımda ve Sokak */
+
+.pano-yazısı {
+  left: 58.1%;
+  top: 42.4%;
+  width: 41.5%;
+  padding: 0 2.4cqw;
+  translate: -50% -50%;
+  color: #2b2536;
+}
+
+[data-dünya] .pano-yazısı h2 {
+  font-size: max(3cqw, 2.1rem);
+}
+
+.pano-yazısı p {
+  margin: 0.4em 0 0.35em;
+  font-size: max(1.24cqw, 0.94rem);
+  line-height: 1.45;
+}
+
+.pano-yazısı a {
+  color: #7e1c2b;
+  font-size: max(1.2cqw, 0.97rem);
+}
+
+.sokak-çağrısı {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 1rem;
-  margin-bottom: 2rem;
-  max-width: 480px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
 }
 
-/* Kutunun içindeki başlıkta çizgi olmaz: kutu zaten bölümü ayırır. */
-.iletisime-gec-bolumu .bölüm-başlık {
-  border-bottom: none;
-  padding-bottom: 0;
-  margin-bottom: 0;
+.sokak-kapısı {
+  left: 30.2%;
+  top: 47.6%;
+  width: 8.4%;
 }
 
-.iletisime-gec-bolumu p {
-  margin-bottom: 0;
+/* #endregion */
+/* #region Çantaya Geçiş */
+
+.çanta-geçişi {
+  position: fixed;
+  z-index: 300;
+  inset: 0;
+  background: #1d1c40;
 }
 
-@media (max-width: 768px) {
-  .one-cikan-projeler-izgara {
-    grid-template-columns: 1fr;
+.çanta-geçişi video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* #endregion */
+/* #region Hakkımda Sayfası */
+
+.hakkımda-kâğıdı {
+  position: relative;
+  max-width: 62rem;
+  margin: 8rem auto 5rem;
+  padding: clamp(1.75rem, 5vw, 4.5rem);
+  border: 0.9rem solid #4b4038;
+  background: #f3ecdc;
+  color: #2b2536;
+  box-shadow: 0 20px 50px #0007;
+}
+
+.hakkımda-kâğıdı p {
+  max-width: 60ch;
+  margin-top: 1.1em;
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.hakkımda-kâğıdı .sahne-düğmesi {
+  margin-top: 2rem;
+}
+
+/* #endregion */
+/* #region Dar Ekran */
+
+@media (max-width: 960px) {
+  [data-dünya="bina"] main {
+    max-width: 40rem;
+    margin-inline: auto;
+    padding-inline: 0.75rem;
   }
 
-  .iletisime-gec-bolumu {
-    padding: 2rem 1.25rem;
+  [data-dünya="bina"] .gökyüzü {
+    left: calc(50% - 50vw);
+    width: 100vw;
+  }
+
+  [data-sahne="bina"] :is(.süs-3, .süs-4, .süs-5, .süs-7, .süs-8) {
+    display: none;
+  }
+
+  .asansör {
+    display: none;
+  }
+
+  .karşılama {
+    margin-bottom: -1.5rem;
+    padding: 6rem 0.5rem 0;
+  }
+
+  [data-dünya="bina"] .bant,
+  .televizyon-yazısı,
+  .ilan,
+  .pano-yazısı {
+    border-inline: 7px solid var(--sıva);
+    background: var(--döşeme);
+  }
+
+  [data-dünya="bina"] .bant > div {
+    margin-inline: 1.1rem;
+    padding-block: 1.35rem;
+  }
+
+  .bant > .tüm-projeler {
+    margin-inline: 1.1rem;
+    padding-bottom: 1.35rem;
+  }
+
+  .döşeme-başlığı {
+    gap: 0.4rem 1.4rem;
+  }
+
+  .döşeme-başlığı h2 {
+    width: 100%;
+  }
+
+  .bant.bant-eki > .ayrık {
+    margin: 0;
+    padding: 1.35rem 1.1rem;
+  }
+
+  .oda-yazıları {
+    display: block;
+  }
+
+  .oda-yazısı {
+    margin-inline: -1.1rem;
+  }
+
+  .oda-yazısı + .oda-yazısı {
+    margin-top: 1.75rem;
+  }
+
+  .oda-yazısı img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Üç paket aynı tezgâhta durur; dar ekranda küçük resim ve yanında yazı yeter. */
+  .atölye-yazıları .oda-yazısı {
+    display: grid;
+    grid-template-columns: 40% 1fr;
+    align-items: center;
+  }
+
+  .atölye-yazıları .oda-yazısı + .oda-yazısı {
+    margin-top: 0.75rem;
+  }
+
+  .atölye-yazıları .oda-yazısı h3 {
+    padding-top: 0;
+  }
+
+  /* Boş pano kadrajın dışında kalsın; yazısı görüntünün altındadır. */
+  .pano-görseli {
+    position: relative;
+    aspect-ratio: 1 / 0.86;
+    overflow: hidden;
+  }
+
+  .kat > .pano-görseli img {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 132%;
+    max-width: none;
+  }
+
+  .seçki-yazıları .oda-yazısı:not(:first-child) img {
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: 50% 100%;
+  }
+
+  .oda-yazısı > :not(img) {
+    margin-inline: 1.1rem;
+  }
+
+  .oda-yazısı h3 {
+    padding-top: 0.9rem;
+  }
+
+  .televizyon-yazısı {
+    width: auto;
+    padding: 1.1rem 1.1rem 1.5rem;
+  }
+
+  .kapı-numarası {
+    font-size: min(4vw, 1.6rem);
+    line-height: 0.8;
+  }
+
+  .kapı-alanı {
+    width: 16%;
+  }
+
+  .televizyon-alanı {
+    inset: 0 0 auto;
+    width: auto;
+    height: auto;
+    aspect-ratio: 11.8 / 7.6;
+  }
+
+  .kapı-1 {
+    left: 14.4%;
+  }
+  .kapı-2 {
+    left: 32.2%;
+  }
+  .kapı-4 {
+    left: 67.8%;
+  }
+  .kapı-5 {
+    left: 85.6%;
+  }
+
+  .bant > .kapı-adları {
+    display: block;
+    margin: 0;
+    padding: 0.5rem 1.1rem 1.35rem;
+    text-align: left;
+  }
+
+  .kapı-adları a {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 0.6rem 0 0.5rem;
+    border-top: 2px solid #ffcf7d55;
+  }
+
+  .kapı-adları strong {
+    margin: 0;
+    font-size: 1.8rem;
+  }
+
+  .ilan:nth-child(n) {
+    position: relative;
+    left: 0;
+    top: 0;
+    width: auto;
+    padding: 0;
+    translate: none;
+  }
+
+  .ilan img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 0.74;
+    object-fit: cover;
+    object-position: 50% 8%;
+  }
+
+  .ilan a {
+    position: absolute;
+    left: 18%;
+    right: 27%;
+    top: 42%;
+  }
+
+  .ilan a::after {
+    content: "";
+    position: absolute;
+    inset: -2.5rem -2rem -3rem;
+  }
+
+  .ilan-3 a {
+    left: 26%;
+    right: 12%;
+  }
+
+  .ilan strong {
+    font-size: clamp(1.35rem, 7vw, 2.4rem);
+  }
+
+  .pano-yazısı {
+    width: auto;
+    padding: 1.25rem 1.1rem 1.6rem;
+    translate: none;
+    color: inherit;
+  }
+
+  .pano-yazısı p {
+    font-size: 1.06rem;
+  }
+
+  .pano-yazısı a {
+    color: var(--lamba);
+  }
+
+  .hakkımda-kâğıdı {
+    margin: 6rem 0 3rem;
+    border-width: 0.6rem;
   }
 }
 

@@ -1,22 +1,21 @@
 ---
-import { getCollection } from "astro:content";
 import type { Dil } from "../../../i18n/çeviriAraçları";
-import { bölümSlugu } from "../../../i18n/adresHaritası";
-import ProjeDetayı from "../../../components/Sections/ProjeDetayı.astro";
+import { bölümSlugu, kategoriler, kategoriSlugu } from "../../../i18n/adresHaritası";
+import { yayındakiYazılar } from "../../../blogYazıları";
+import KategoriBölümü from "../../../components/Sections/KategoriBölümü.astro";
 import BlogYazısı from "../../../components/Sections/BlogYazısı.astro";
 
 export async function getStaticPaths() {
   const diller: Dil[] = ["tr", "en"];
 
-  const projeler = await getCollection("projeler");
-  const projeYolları = diller.flatMap((dil) =>
-    projeler.map((proje) => ({
-      params: { dil, sayfa: bölümSlugu(dil, "projeler"), kimlik: proje.id },
-      props: { dil, tür: "proje" as const, proje },
+  const kategoriYolları = diller.flatMap((dil) =>
+    kategoriler().map((kategori) => ({
+      params: { dil, sayfa: bölümSlugu(dil, "projeler"), kimlik: kategoriSlugu(dil, kategori) },
+      props: { dil, tür: "kategori" as const, kategori },
     })),
   );
 
-  const yazılar = await getCollection("blog");
+  const yazılar = await yayındakiYazılar();
   const yazıYolları = yazılar.map((yazı) => ({
     params: {
       dil: yazı.data.dil,
@@ -26,15 +25,15 @@ export async function getStaticPaths() {
     props: { dil: yazı.data.dil, tür: "yazı" as const, yazı },
   }));
 
-  return [...projeYolları, ...yazıYolları];
+  return [...kategoriYolları, ...yazıYolları];
 }
 
 const detay = Astro.props;
 ---
 
 {
-  detay.tür === "proje" ? (
-    <ProjeDetayı dil={detay.dil} proje={detay.proje} />
+  detay.tür === "kategori" ? (
+    <KategoriBölümü dil={detay.dil} kategori={detay.kategori} />
   ) : (
     <BlogYazısı dil={detay.dil} yazı={detay.yazı} />
   )

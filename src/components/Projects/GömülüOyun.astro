@@ -1,0 +1,90 @@
+---
+import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
+import { görselAl } from "../../projeGörselleri";
+import SahneGörseli from "../World/SahneGörseli.astro";
+
+interface Props {
+  dil: Dil;
+  ad: string;
+  /** Oyunun kök-göreli yolu; sayfanın dili adrese eklenir (karar 63). */
+  yol: string;
+}
+
+const { dil, ad, yol } = Astro.props;
+const t = çeviriAl(dil);
+const adres = `${yol}?dil=${dil}`;
+---
+
+<section class="oyun-bölümü" id="oyun">
+  <div class="oyun-cihazı kat" id="oyun-cihazı">
+    <SahneGörseli
+      görsel={görselAl("Case", "konsol")}
+      darGörsel={görselAl("Case", "konsol")}
+      class="cihaz-görseli"
+    />
+    <div class="cihaz-ekranı" id="cihaz-ekranı">
+      <h2>{t.proje.oyunuOyna}</h2>
+      <p>{t.proje.oyunMetni}</p>
+      <button
+        type="button"
+        class="sahne-düğmesi"
+        id="oyun-başlat"
+        data-adres={adres}
+        data-başlık={t.proje.oyunÇerçevesi.replace("{ad}", ad)}
+      >
+        {t.proje.başlat}
+      </button>
+    </div>
+  </div>
+  <div class="oyun-altı">
+    <p class="fare-ipucu">{t.proje.oyunİpucuFare}</p>
+    <p class="dokunma-ipucu">{t.proje.oyunİpucuDokunma}</p>
+    <button type="button" class="vurgulu-bağlantı" id="oyun-tam-ekran" hidden>
+      {t.proje.tamEkran}
+    </button>
+    <a href={adres} target="_blank" rel="noopener" class="vurgulu-bağlantı">
+      {t.proje.yeniSekmedeAç}
+    </a>
+  </div>
+</section>
+
+<script>
+  // Oyun yalnızca Başlat'a basılınca yüklenir; sayfayı yalnızca okuyan ziyaretçi oyunu indirmez.
+  const cihaz = document.querySelector<HTMLElement>("#oyun-cihazı");
+  const ekran = document.querySelector<HTMLElement>("#cihaz-ekranı");
+  const başlat = document.querySelector<HTMLButtonElement>("#oyun-başlat");
+  const tamEkran = document.querySelector<HTMLButtonElement>("#oyun-tam-ekran");
+
+  function oyunuAç() {
+    if (!başlat || cihaz!.classList.contains("oynuyor")) return;
+
+    const oyun = document.createElement("iframe");
+    oyun.src = başlat.dataset.adres!;
+    oyun.title = başlat.dataset.başlık!;
+    oyun.allow = "fullscreen";
+    cihaz!.classList.add("oynuyor");
+    ekran!.replaceChildren(oyun);
+    cihaz!.scrollIntoView({ block: "center" });
+    oyun.focus();
+
+    // iPhone yalnızca videoyu tam ekran yapabilir; orada "Yeni sekmede aç" kalır.
+    if (tamEkran && document.fullscreenEnabled) tamEkran.hidden = false;
+  }
+
+  başlat?.addEventListener("click", oyunuAç);
+
+  // Kapaktaki Oyna da aynı işi yapar; ziyaretçi ikinci bir düğme aramaz.
+  document.querySelectorAll<HTMLAnchorElement>('a[href$="#oyun"]').forEach((oyna) =>
+    oyna.addEventListener("click", (olay) => {
+      if (olay.ctrlKey || olay.metaKey || olay.shiftKey) return;
+      olay.preventDefault();
+      oyunuAç();
+    }),
+  );
+
+  tamEkran?.addEventListener("click", async () => {
+    const oyun = ekran!.querySelector("iframe")!;
+    await oyun.requestFullscreen();
+    oyun.focus();
+  });
+</script>

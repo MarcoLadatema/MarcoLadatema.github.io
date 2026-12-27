@@ -1,0 +1,32 @@
+---
+import { getCollection, type CollectionEntry } from "astro:content";
+import type { Dil } from "../../../../i18n/çeviriAraçları";
+import { bölümSlugu, kategoriSlugu } from "../../../../i18n/adresHaritası";
+import ProjeDetayı from "../../../../components/Sections/ProjeDetayı.astro";
+
+export async function getStaticPaths() {
+  const diller: Dil[] = ["tr", "en"];
+  const projeler = await getCollection("projeler");
+
+  return diller.flatMap((dil) =>
+    projeler.map((proje) => ({
+      params: {
+        dil,
+        sayfa: bölümSlugu(dil, "projeler"),
+        kategori: kategoriSlugu(dil, proje.data.kategori),
+        kimlik: proje.id,
+      },
+      props: { dil, proje },
+    })),
+  );
+}
+
+interface Props {
+  dil: Dil;
+  proje: CollectionEntry<"projeler">;
+}
+
+const { dil, proje } = Astro.props;
+---
+
+<ProjeDetayı dil={dil} proje={proje} />

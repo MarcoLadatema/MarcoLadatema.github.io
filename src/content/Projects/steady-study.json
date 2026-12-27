@@ -4,8 +4,8 @@
     "en": "SteadyStudy"
   },
   "açıklama": {
-    "tr": "Giyilebilir sağlık ve ders çalışma destek cihazı. Jüri özel ödülü aldı.",
-    "en": "A wearable health and study support device. Received a jury special award."
+    "tr": "Giyilebilir sağlık ve ders çalışma destek cihazı tasarımı. Jüri özel ödülü aldı.",
+    "en": "Design for a wearable health and study support device. Won a special jury award."
   },
   "kategori": "cihaz",
   "durum": "ara-verildi",
@@ -19,25 +19,84 @@
     {
       "yol": "/assets/images/steadystudy-sunum.webp",
       "kapak": false,
-      "detaydaGöster": true
+      "detaydaGöster": true,
+      "açıklama": {
+        "tr": "Boardoza Sense-Tech Challenge sunumunun kapağı",
+        "en": "Title slide from the Boardoza Sense-Tech Challenge"
+      }
     },
     {
       "yol": "/assets/images/steadystudy-simülasyon-devresi.webp",
       "kapak": false,
-      "detaydaGöster": true
+      "detaydaGöster": true,
+      "açıklama": {
+        "tr": "Bileklik devresinin simülasyonu: ortada ESP32, çevresinde sensörler",
+        "en": "Simulation of the wristband circuit: an ESP32 surrounded by sensors"
+      }
     },
     {
       "yol": "/assets/images/steadystudy-ödül.webp",
       "kapak": false,
-      "detaydaGöster": true
+      "detaydaGöster": true,
+      "açıklama": {
+        "tr": "Jüri özel ödülü töreni",
+        "en": "The special jury award ceremony"
+      }
     }
   ],
   "bağlıBaşarılar": [
     "steady-study-ödülü"
   ],
-  "detaylıAçıklama": {
-    "tr": "SteadyStudy, ortaokul ve lise öğrencilerinin ders çalışma süreçlerinde karşılaştığı stres, odak kaybı ve motivasyon düşüklüğü sorunlarına proaktif ve biyometrik veri odaklı bir çözüm sunmak amacıyla tasarlanmış giyilebilir bir ekosistemdir.\n\nSistem üç katmandan oluşur: ESP32 tabanlı bileklik HRV ve GSR sensörleri aracılığıyla kullanıcının stres seviyesini arka planda sürekli izler; kişiselleştirilmiş eşik aşıldığında haptic geri bildirim tetiklenir ve sistem otomatik olarak devreye girer; mobil uygulama nefes egzersizi, lofi müzik veya mikro-görev gibi müdahale seçenekleri sunar.\n\nMevcut uygulamalardan temel farkı şudur: rakip çözümler kullanıcının harekete geçmesini beklerken SteadyStudy stres eşiği aşıldığında kendisi devreye girer. Sistem ayrıca XP kazanma, streak serisi ve maskot gelişimi gibi oyunsal katmanlar içererek uzun vadeli kullanım alışkanlığı oluşturmayı hedefler.\n\niOS, Android ve masaüstü platformlarını destekleyen uygulama; ebeveyn arayüzü, kurumsal lisans ve donanımsız lite mod seçenekleri sunar. Proje, Boardoza Sense-Tech Challenge yarışmasında 3 kişilik ekiple sunulmuş ve jüri özel ödülüne layık görülmüştür.",
-    "en": "SteadyStudy is a wearable ecosystem designed to proactively address stress, loss of focus, and motivation challenges that middle and high school students face during study sessions through biometric data.\n\nThe system consists of three layers: an ESP32-based wristband continuously monitors the user's stress level in the background via HRV and GSR sensors; when a personalized threshold is exceeded, haptic feedback is triggered and the system automatically intervenes; the mobile app offers intervention options such as breathing exercises, lofi music, or micro-tasks.\n\nIts key distinction from existing solutions is that while competitors wait for the user to take action, SteadyStudy intervenes automatically when the stress threshold is crossed. The system also includes gamification layers such as XP rewards, streak series, and mascot progression to build long-term usage habits.\n\nThe app supports iOS, Android, and desktop platforms, and offers a parent interface, corporate licensing, and a hardware-free lite mode. The project was presented by a 3-person team at the Boardoza Sense-Tech Challenge and received the jury special award."
+  "platformlar": [
+    "telefon"
+  ],
+  "teknolojiler": [
+    "ESP32"
+  ],
+  "öneÇıkanlarSırası": 2,
+  "projedekiRol": {
+    "tr": "Üç kişilik ekipte yazılım ve sunum",
+    "en": "Software and presentation in a team of three"
   },
-  "sıra": 6
+  "çantaBölmeleri": [
+    {
+      "etiket": {
+        "tr": "Cihaz",
+        "en": "Device"
+      },
+      "değer": {
+        "tr": "Stresi izleyecek bileklik",
+        "en": "Wristband to track stress"
+      }
+    },
+    {
+      "bilgi": "platformlar"
+    },
+    {
+      "bilgi": "teknolojiler"
+    },
+    {
+      "etiket": {
+        "tr": "Ödül",
+        "en": "Award"
+      },
+      "değer": {
+        "tr": "Jüri özel ödülü",
+        "en": "Special jury award"
+      }
+    },
+    {
+      "etiket": {
+        "tr": "Ödül tarihi",
+        "en": "Awarded on"
+      },
+      "değer": {
+        "tr": "16 Mayıs 2026",
+        "en": "May 16, 2026"
+      }
+    },
+    {
+      "bilgi": "rol"
+    }
+  ]
 }

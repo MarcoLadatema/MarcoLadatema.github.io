@@ -4,11 +4,54 @@
     "en": "Game Systems"
   },
   "açıklama": {
-    "tr": "Core paketinin üstüne oturan, Unity'de oyun geliştirmek için oyun sistemleri sunan paket.",
-    "en": "A package built on Core that provides game systems for making games in Unity."
+    "tr": "Kayıt, girdi ve arayüz gibi her oyunda gereken sistemleri hazır sunan paket.",
+    "en": "A package with the systems every game needs, such as saving, input and UI."
   },
-  "kategori": "eklenti",
+  "kategori": "unity-paketi",
   "durum": "aktif",
   "ikon": "ti-package",
-  "sıra": 3
+  "platformlar": [
+    "bilgisayar"
+  ],
+  "teknolojiler": [
+    "Unity",
+    "C#"
+  ],
+  "sonGüncellemeTarihi": "2026-12-26",
+  "projedekiRol": {
+    "tr": "Tek başıma geliştiriyorum",
+    "en": "Solo developer"
+  },
+  "temelProje": "core",
+  "çantaBölmeleri": [
+    {
+      "etiket": {
+        "tr": "Görevi",
+        "en": "Its job"
+      },
+      "değer": {
+        "tr": "Hazır oyun sistemleri",
+        "en": "Ready-made game systems"
+      }
+    },
+    {
+      "bilgi": "platformlar"
+    },
+    {
+      "bilgi": "teknolojiler"
+    },
+    {
+      "bilgi": "son-güncelleme"
+    },
+    {
+      "bilgi": "temel-proje"
+    },
+    {
+      "bilgi": "rol"
+    }
+  ],
+  "edinmeNotu": {
+    "tr": "Dağıtılmıyor, şimdilik yalnız kendi oyunlarımda kullanıyorum.",
+    "en": "Not distributed. For now I only use it in my own games."
+  }
 }

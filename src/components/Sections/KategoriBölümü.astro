@@ -1,0 +1,127 @@
+---
+import "../../styles/dünya.css";
+import "../../styles/projeler.css";
+import { getCollection } from "astro:content";
+import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
+import { bölümYolu, kategoriYolu, kayıtYolu, type Kategori } from "../../i18n/adresHaritası";
+import { sayfaHiyerarşisiVerisi } from "../../i18n/sayfaHiyerarşisi";
+import { günYaz, tarihYaz } from "../../i18n/tarihBiçimi";
+import { görselAl, görselBul } from "../../projeGörselleri";
+import { projeYazıları } from "../../blogYazıları";
+import { güncelliğeGöreSırala } from "../../projeSıralaması";
+import TemelDüzen from "../../layouts/TemelDüzen.astro";
+import GökyüzüKatmanı from "../World/GökyüzüKatmanı.astro";
+import SahneGörseli from "../World/SahneGörseli.astro";
+import ProjeKartı from "../Projects/ProjeKartı.astro";
+import RehberKartı from "../Projects/RehberKartı.astro";
+
+interface Props {
+  dil: Dil;
+  kategori: Kategori;
+}
+
+const { dil, kategori } = Astro.props;
+const t = çeviriAl(dil);
+const { başlık, tanıtım } = t.kategoriSayfaları[kategori];
+const kapı = görselBul("Building", `kapı-${kategori}`);
+
+const projeler = güncelliğeGöreSırala(
+  await getCollection("projeler", (proje) => proje.data.kategori === kategori),
+);
+// TODO: S5'te rehber bir proje kaydı olunca bu ek kalkar.
+const rehberVarMı = kategori === "oyun-rehberi";
+const projeSayısı = projeler.length + (rehberVarMı ? 1 : 0);
+const projeKimlikleri = projeler.map((proje) => proje.id);
+
+const başarıKimlikleri = projeler.flatMap((proje) => proje.data.bağlıBaşarılar ?? []);
+const başarılar = (
+  await getCollection("başarılar", (başarı) => başarıKimlikleri.includes(başarı.id))
+).toSorted((a, b) => +b.data.tarih - +a.data.tarih);
+
+const yazılar = await projeYazıları(dil, projeKimlikleri);
+
+const sayfaHiyerarşisi = await sayfaHiyerarşisiVerisi(dil, Astro.site, [
+  { ad: t.gezinti.projeler, yol: bölümYolu(dil, "projeler") },
+  { ad: başlık, yol: kategoriYolu(dil, kategori) },
+]);
+---
+
+<TemelDüzen başlık={başlık} dil={dil} açıklama={tanıtım} dünya="cephe">
+  <Fragment slot="sayfaHiyerarşisi">
+    <script is:inline type="application/ld+json" set:html={sayfaHiyerarşisi} />
+  </Fragment>
+  <GökyüzüKatmanı sahne="cephe" />
+
+  <div class="kategori-duvarı">
+    <header class:list={["kategori-girişi", { kapısız: !kapı }]}>
+      {
+        kapı && (
+          <div class="kategori-kapısı" aria-hidden="true">
+            <img src={kapı.src} width={kapı.width} height={kapı.height} alt="" />
+            {projeSayısı > 0 && <span>{projeSayısı}</span>}
+          </div>
+        )
+      }
+      <div>
+        <a href={bölümYolu(dil, "projeler")} class="vurgulu-bağlantı">
+          ← {t.projeler.projelereDön}
+        </a>
+        <h1>{başlık}</h1>
+        <p>{projeSayısı > 0 ? tanıtım : t.projeler.kategoriBoş}</p>
+      </div>
+    </header>
+
+    <div class="kart-ızgarası">
+      {rehberVarMı && <RehberKartı dil={dil} başlıkDüzeyi="h2" />}
+      {projeler.map((proje) => <ProjeKartı dil={dil} proje={proje} başlıkDüzeyi="h2" />)}
+    </div>
+
+    {
+      başarılar.length > 0 && (
+        <section class="kategori-bölümü">
+          <h2>{t.projeler.ilgiliBaşarılar}</h2>
+          <ul class="haber-listesi">
+            {başarılar.map(({ data: başarı }) => (
+              <li>
+                <time datetime={günYaz(başarı.tarih)}>{tarihYaz(dil, başarı.tarih)}</time>
+                <div>
+                  <strong>{başarı.ad[dil]}</strong>
+                  <p>{başarı.açıklama[dil]}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    {
+      yazılar.length > 0 && (
+        <section class="kategori-bölümü">
+          <h2>{t.projeler.ilgiliYazılar}</h2>
+          <ul class="haber-listesi">
+            {yazılar.map(({ data: yazı }) => (
+              <li>
+                <time datetime={günYaz(yazı.tarih)}>{tarihYaz(dil, yazı.tarih)}</time>
+                <div>
+                  <strong>
+                    <a href={kayıtYolu(dil, "blog", yazı.slug)}>{yazı.başlık}</a>
+                  </strong>
+                  <p>{yazı.açıklama}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+  </div>
+
+  <div class="kat">
+    <SahneGörseli
+      görsel={görselAl("Facade", "cephe-alt")}
+      darGörsel={görselAl("Facade", "dar-cephe-alt")}
+    />
+    <a href={`/${dil}/`} class="kapı-kâğıdı cephe-kapısı">{t.projeler.anaSayfayaGir}</a>
+  </div>
+</TemelDüzen>

@@ -1,0 +1,26 @@
+---
+import "../../styles/dünya.css";
+import "../../styles/ana-sayfa.css";
+import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
+import { bölümYolu } from "../../i18n/adresHaritası";
+import TemelDüzen from "../../layouts/TemelDüzen.astro";
+import GökyüzüKatmanı from "../World/GökyüzüKatmanı.astro";
+
+interface Props {
+  dil: Dil;
+}
+
+const { dil } = Astro.props;
+const t = çeviriAl(dil);
+---
+
+<TemelDüzen başlık={t.anaSayfa.hakkımda} dil={dil} açıklama={t.ogAçıklamalar.hakkımda} dünya="bina">
+  <GökyüzüKatmanı sahne="bina" />
+  <article class="hakkımda-kâğıdı">
+    <h1>{t.anaSayfa.hakkımda}</h1>
+    <p>{t.anaSayfa.hakkımdaMetin1}</p>
+    <p>{t.anaSayfa.hakkımdaMetin2}</p>
+    <p>{t.anaSayfa.hakkımdaMetin3}</p>
+    <a class="sahne-düğmesi" href={bölümYolu(dil, "projeler")}>{t.anaSayfa.tümProjeler}</a>
+  </article>
+</TemelDüzen>

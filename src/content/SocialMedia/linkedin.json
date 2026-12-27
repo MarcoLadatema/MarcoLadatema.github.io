@@ -3,7 +3,10 @@
   "kullanıcıAdı": "marcoladatema",
   "url": "https://linkedin.com/in/marcoladatema",
   "ikon": "ti-brand-linkedin",
-  "açıklama": "Profesyonel profil.",
+  "açıklama": {
+    "tr": "Profesyonel profil.",
+    "en": "Professional profile."
+  },
   "sıra": 7,
   "renk": "#0a66c2",
   "hazır": false

@@ -1,0 +1,38 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
+
+/** Aynı açıdan çekilmiş iki kare; kol kaydırıldıkça sonraki hâl açılır. Betik yoksa yarı yarıya durur. */
+interface Props {
+  dil: Dil;
+  karşılaştırma: NonNullable<CollectionEntry<"projeler">["data"]["karşılaştırma"]>;
+}
+
+const { dil, karşılaştırma } = Astro.props;
+const t = çeviriAl(dil);
+---
+
+<figure class="karşılaştırma" id="karşılaştırma">
+  <div class="karşılaştırma-alanı">
+    <img src={karşılaştırma.önce} alt={karşılaştırma.önceAçıklaması[dil]} loading="lazy" />
+    <img
+      src={karşılaştırma.sonra}
+      alt={karşılaştırma.sonraAçıklaması[dil]}
+      class="sonraki-hâl"
+      loading="lazy"
+    />
+    <input type="range" min="0" max="100" value="50" aria-label={t.proje.karşılaştırmaKolu} />
+  </div>
+  <figcaption>
+    <span>{karşılaştırma.önceAçıklaması[dil]}</span>
+    <span>{karşılaştırma.sonraAçıklaması[dil]}</span>
+  </figcaption>
+</figure>
+
+<script>
+  const karşılaştırma = document.querySelector<HTMLElement>("#karşılaştırma")!;
+  const kol = karşılaştırma.querySelector<HTMLInputElement>("input")!;
+  const uygula = () => karşılaştırma.style.setProperty("--açıklık", `${kol.value}%`);
+  kol.addEventListener("input", uygula);
+  uygula();
+</script>

@@ -3,7 +3,10 @@
   "kullanıcıAdı": "marcoladatema",
   "url": "https://discord.gg/marcoladatema",
   "ikon": "ti-brand-discord",
-  "açıklama": "Topluluk ve sohbet.",
+  "açıklama": {
+    "tr": "Topluluk ve sohbet.",
+    "en": "Community and chat."
+  },
   "sıra": 8,
   "renk": "#5865f2",
   "hazır": false

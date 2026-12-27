@@ -1,9 +1,18 @@
 ---
-import TemelDüzen from "../../layouts/TemelDüzen.astro";
+import "../../styles/dünya.css";
+import "../../styles/projeler.css";
 import { getCollection } from "astro:content";
 import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
-import { kayıtYolu } from "../../i18n/adresHaritası";
-import "../../styles/projeler.css";
+import { kategoriYolu, projeYolu, type Kategori } from "../../i18n/adresHaritası";
+import { görselAl } from "../../projeGörselleri";
+import { güncelliğeGöreSırala } from "../../projeSıralaması";
+import { öneÇıkanRehber } from "../../BG3/anaSiteBağlantısı";
+import { CEPHE_SIRALARI, REHBER_PENCERESİ } from "../Projects/cepheDüzeni";
+import TemelDüzen from "../../layouts/TemelDüzen.astro";
+import GökyüzüKatmanı from "../World/GökyüzüKatmanı.astro";
+import SahneGörseli from "../World/SahneGörseli.astro";
+import ProjeKartı from "../Projects/ProjeKartı.astro";
+import RehberKartı from "../Projects/RehberKartı.astro";
 
 interface Props {
   dil: Dil;
@@ -12,58 +21,307 @@ interface Props {
 const { dil } = Astro.props;
 const t = çeviriAl(dil);
 
-const tümProjeler = await getCollection("projeler");
-const projeler = tümProjeler.sort((a, b) => {
-  const sıraA = a.data.sıra ?? Infinity;
-  const sıraB = b.data.sıra ?? Infinity;
-  if (sıraA !== sıraB) return sıraA - sıraB;
-  return a.data.ad.tr.localeCompare(b.data.ad.tr, "tr");
-});
+const projeler = güncelliğeGöreSırala(await getCollection("projeler"));
+const rehber = öneÇıkanRehber(dil);
 
-const kategorirenkler: Record<string, { kenar: string; metin: string }> = {
-  oyun: { kenar: "var(--renk-etiket-oyun)", metin: "var(--renk-etiket-oyun)" },
-  uygulama: { kenar: "var(--renk-etiket-uygulama)", metin: "var(--renk-etiket-uygulama)" },
-  eklenti: { kenar: "var(--renk-etiket-eklenti)", metin: "var(--renk-etiket-eklenti)" },
-  cihaz: { kenar: "var(--renk-etiket-cihaz)", metin: "var(--renk-etiket-cihaz)" },
-};
+const sıralar = CEPHE_SIRALARI.map(({ kat, pencereler }) => ({
+  kat,
+  pencereler: pencereler.map((kimlik) => {
+    const proje = projeler.find((aday) => aday.id === kimlik);
+    if (!proje && kimlik !== REHBER_PENCERESİ) {
+      throw new Error(`Cephede penceresi olan proje kayıtlarda yok: ${kimlik}`);
+    }
+
+    return {
+      kimlik,
+      proje,
+      ad: proje?.data.ad[dil] ?? rehber.ad,
+      yol: proje ? projeYolu(dil, proje) : rehber.yol,
+      kategori: proje?.data.kategori ?? ("oyun-rehberi" as Kategori),
+      raftaMı: proje?.data.durum === "rafa-kaldırıldı",
+    };
+  }),
+}));
+
+const cephedekiler = CEPHE_SIRALARI.flatMap((sıra) => sıra.pencereler);
+const penceresizler = projeler.filter((proje) => !cephedekiler.includes(proje.id));
+
+// Bir türün tabelası, o türün sıradaki ilk penceresinin altına asılır.
+type Sıra = (typeof sıralar)[number];
+function tabelaMı(sıra: Sıra, konum: number): boolean {
+  const önceki = sıra.pencereler[konum - 1];
+  return !önceki || önceki.kategori !== sıra.pencereler[konum].kategori;
+}
+
+const türler = [...new Set([...projeler.map((proje) => proje.data.kategori), "oyun-rehberi"])];
+const türSüzgeçleri = (Object.keys(t.kategoriler) as Kategori[]).filter((tür) =>
+  türler.includes(tür),
+);
+const platformSüzgeçleri = Object.entries(t.proje.platformlar);
+const durumSüzgeçleri = Object.entries(t.projeler.ışıklar).filter(([durum]) =>
+  projeler.some((proje) => proje.data.durum === durum),
+);
 ---
 
-<TemelDüzen başlık={t.projeler.başlık} dil={dil} açıklama={t.ogAçıklamalar.projeler}>
-  <h1>{t.projeler.başlık}</h1>
+<TemelDüzen başlık={t.projeler.başlık} dil={dil} açıklama={t.ogAçıklamalar.projeler} dünya="cephe">
+  <GökyüzüKatmanı sahne="cephe" />
 
-  <div class="projeler-izgara">
+  <div class="kat">
+    <SahneGörseli
+      görsel={görselAl("Facade", "cephe-üst")}
+      darGörsel={görselAl("Facade", "dar-cephe-üst")}
+      ilkMi
+    />
+    <div class="kat-yazısı cephe-tabelası">
+      <h1>{t.projeler.başlık}</h1>
+      <form class="proje-süzgeci" id="proje-süzgeci" role="search" hidden>
+        <div class="süzgeç-arama">
+          <input
+            type="search"
+            name="ara"
+            placeholder={t.projeler.ara}
+            aria-label={t.projeler.ara}
+          />
+          <select name="sıra" aria-label={t.projeler.sırala}>
+            <option value="güncellik">{t.projeler.sıraGüncellik}</option>
+            <option value="ad">{t.projeler.sıraAd}</option>
+          </select>
+        </div>
+        <details class="süzgeç-kutusu" open>
+          <summary>{t.projeler.süz}</summary>
+          <div class="süzgeç-düğmeleri" role="group" aria-labelledby="süzgeç-tür">
+            <span class="süzgeç-adı" id="süzgeç-tür">{t.projeler.türSüzgeci}</span>
+            {
+              türSüzgeçleri.map((tür) => (
+                <button type="button" data-süzgeç="tür" data-değer={tür} aria-pressed="false">
+                  {t.kategoriler[tür]}
+                </button>
+              ))
+            }
+          </div>
+          <div class="süzgeç-düğmeleri" role="group" aria-labelledby="süzgeç-platform">
+            <span class="süzgeç-adı" id="süzgeç-platform">{t.projeler.platformSüzgeci}</span>
+            {
+              platformSüzgeçleri.map(([platform, ad]) => (
+                <button
+                  type="button"
+                  data-süzgeç="platform"
+                  data-değer={platform}
+                  aria-pressed="false"
+                >
+                  {ad}
+                </button>
+              ))
+            }
+          </div>
+        </details>
+      </form>
+    </div>
+  </div>
+
+  <section class="bant bant-ışıklar">
+    <div>
+      <div class="ışık-açıklaması" role="group" aria-labelledby="süzgeç-durum">
+        <span class="süzgeç-adı" id="süzgeç-durum">{t.projeler.durumSüzgeci}</span>
+        {
+          durumSüzgeçleri.map(([durum, metin]) => (
+            <button
+              type="button"
+              class="durum-ışığı"
+              data-süzgeç="durum"
+              data-durum={durum}
+              data-değer={durum}
+              aria-pressed="false"
+            >
+              {metin}
+            </button>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="bant bant-sonuçlar" id="proje-sonuçları" hidden>
+    <div>
+      <div class="sonuç-başlığı">
+        <p
+          id="sonuç-sayısı"
+          role="status"
+          data-metin={t.projeler.sonuçSayısı}
+          data-boş={t.projeler.sonuçYok}
+        >
+        </p>
+        <button type="button" class="vurgulu-bağlantı" id="süzgeçleri-temizle">
+          {t.projeler.temizle}
+        </button>
+      </div>
+      <div class="kart-ızgarası" id="sonuç-kartları"></div>
+    </div>
+  </section>
+
+  <div id="cephe-katları">
     {
-      projeler.map((proje) => {
-        const renk = kategorirenkler[proje.data.kategori];
-        return (
-          <a href={kayıtYolu(dil, "projeler", proje.id)} class="proje-karti">
-            <div class="proje-karti-görsel">
-              {proje.data.görseller?.find((g) => g.kapak) ? (
-                <img
-                  src={proje.data.görseller.find((g) => g.kapak)!.yol}
-                  alt={proje.data.ad[dil]}
-                />
-              ) : (
-                <div class="yer-tutucu-ikon">
-                  <i class={`ti ${proje.data.ikon}`} aria-hidden="true" />
+      sıralar.map((sıra) => (
+        <section class="cephe-sırası">
+          <div class="kat">
+            <SahneGörseli görsel={görselAl("Facade", `cephe-${sıra.kat}`)} />
+            {sıra.pencereler.map((pencere) => (
+              <a
+                href={pencere.yol}
+                class={`sahne-alanı pencere-alanı pencere-${pencere.kimlik}`}
+                tabindex="-1"
+                aria-hidden="true"
+              />
+            ))}
+          </div>
+          <div class="bant">
+            <div class={`pencere-yazıları yazılar-${sıra.kat}`}>
+              {sıra.pencereler.map((pencere, konum) => (
+                <div class="pencere-sütunu">
+                  {tabelaMı(sıra, konum) && (
+                    <h2 class="tür-tabelası">
+                      <a href={kategoriYolu(dil, pencere.kategori)}>
+                        {pencere.raftaMı
+                          ? t.projeler.raftakiOyunlar
+                          : t.kategoriSayfaları[pencere.kategori].başlık}
+                      </a>
+                    </h2>
+                  )}
+                  {pencere.proje ? (
+                    <ProjeKartı dil={dil} proje={pencere.proje} />
+                  ) : (
+                    <RehberKartı dil={dil} />
+                  )}
                 </div>
-              )}
+              ))}
             </div>
-            <div class="proje-karti-gövde">
-              <div class="proje-karti-başlık">{proje.data.ad[dil]}</div>
-              <div class="proje-karti-açıklama">{proje.data.açıklama[dil]}</div>
-              <div class="proje-karti-etiketler">
-                <span class="etiket" style={`border-color: ${renk.kenar}; color: ${renk.metin};`}>
-                  {t.kategoriler[proje.data.kategori]}
-                </span>
-                <span class={`etiket etiket-${proje.data.durum}`}>
-                  {t.durumlar[proje.data.durum]}
-                </span>
-              </div>
+          </div>
+        </section>
+      ))
+    }
+    {
+      penceresizler.length > 0 && (
+        <section class="bant">
+          <div>
+            <h2 class="tür-tabelası">{t.projeler.diğerProjeler}</h2>
+            <div class="kart-ızgarası">
+              {penceresizler.map((proje) => (
+                <ProjeKartı dil={dil} proje={proje} />
+              ))}
             </div>
-          </a>
-        );
-      })
+          </div>
+        </section>
+      )
     }
   </div>
+
+  <div class="kat">
+    <SahneGörseli
+      görsel={görselAl("Facade", "cephe-alt")}
+      darGörsel={görselAl("Facade", "dar-cephe-alt")}
+    />
+    <a href={`/${dil}/`} class="kapı-kâğıdı cephe-kapısı">{t.projeler.anaSayfayaGir}</a>
+  </div>
 </TemelDüzen>
+
+<script>
+  // Projeler zaten sayfada; arama ve süzgeçler kartları tarayıcıda eler. Ölçüt varken cephe gizlenir
+  // ve eşleşen kartlar tek listede çıkar, ölçüt kalkınca cephe geri gelir.
+  const form = document.querySelector<HTMLFormElement>("#proje-süzgeci")!;
+  const arama = form.elements.namedItem("ara") as HTMLInputElement;
+  const sıralama = form.elements.namedItem("sıra") as HTMLSelectElement;
+  const katlar = document.querySelector<HTMLElement>("#cephe-katları")!;
+  const sonuçlar = document.querySelector<HTMLElement>("#proje-sonuçları")!;
+  const sonuçKartları = document.querySelector<HTMLElement>("#sonuç-kartları")!;
+  const sonuçSayısı = document.querySelector<HTMLElement>("#sonuç-sayısı")!;
+  const düğmeler = [...document.querySelectorAll<HTMLButtonElement>("[data-süzgeç]")];
+  const kartlar = [...katlar.querySelectorAll<HTMLElement>("[data-kart]")];
+  const dil = document.documentElement.lang;
+
+  // "Oyun", "OYUN" ve "istatistik" ile "İstatistik" aynı sayılsın; şapkasız yazan da bulsun.
+  function sadeleştir(metin: string): string {
+    return metin
+      .toLocaleLowerCase(dil)
+      .replaceAll("ı", "i")
+      .normalize("NFD")
+      .replace(/\p{M}/gu, "");
+  }
+
+  function seçilenler(süzgeç: string): string[] {
+    return düğmeler
+      .filter(
+        (düğme) => düğme.dataset.süzgeç === süzgeç && düğme.getAttribute("aria-pressed") === "true",
+      )
+      .map((düğme) => düğme.dataset.değer!);
+  }
+
+  function süz() {
+    const aranan = sadeleştir(arama.value.trim());
+    const türler = seçilenler("tür");
+    const platformlar = seçilenler("platform");
+    const durumlar = seçilenler("durum");
+    const adaGöreMi = sıralama.value === "ad";
+    const ölçütVarMı =
+      aranan !== "" || türler.length + platformlar.length + durumlar.length > 0 || adaGöreMi;
+
+    katlar.hidden = ölçütVarMı;
+    sonuçlar.hidden = !ölçütVarMı;
+    if (!ölçütVarMı) {
+      sonuçKartları.replaceChildren();
+      return;
+    }
+
+    const eşleşenler = kartlar
+      .filter(({ dataset: kart }) => {
+        const kartPlatformları = kart.platformlar!.split(" ");
+        return (
+          sadeleştir(kart.metin!).includes(aranan) &&
+          (türler.length === 0 || türler.includes(kart.tür!)) &&
+          (durumlar.length === 0 || durumlar.includes(kart.durum!)) &&
+          (platformlar.length === 0 ||
+            platformlar.some((platform) => kartPlatformları.includes(platform)))
+        );
+      })
+      .sort((a, b) => {
+        const adSırası = a.dataset.ad!.localeCompare(b.dataset.ad!, dil);
+        return adaGöreMi
+          ? adSırası
+          : Number(b.dataset.güncelleme) - Number(a.dataset.güncelleme) || adSırası;
+      });
+
+    sonuçKartları.replaceChildren(...eşleşenler.map((kart) => kart.cloneNode(true)));
+    sonuçSayısı.textContent =
+      eşleşenler.length > 0
+        ? sonuçSayısı.dataset.metin!.replace("{sayı}", String(eşleşenler.length))
+        : sonuçSayısı.dataset.boş!;
+  }
+
+  düğmeler.forEach((düğme) =>
+    düğme.addEventListener("click", () => {
+      düğme.setAttribute("aria-pressed", String(düğme.getAttribute("aria-pressed") !== "true"));
+      süz();
+    }),
+  );
+  arama.addEventListener("input", süz);
+  sıralama.addEventListener("change", süz);
+  form.addEventListener("submit", (olay) => olay.preventDefault());
+  document.querySelector("#süzgeçleri-temizle")!.addEventListener("click", () => {
+    form.reset();
+    düğmeler.forEach((düğme) => düğme.setAttribute("aria-pressed", "false"));
+    süz();
+    arama.focus();
+  });
+
+  // Dar ekranda süzgeçler kapalı başlar; ilk ekranda projeler görünsün.
+  const kutu = form.querySelector<HTMLDetailsElement>(".süzgeç-kutusu")!;
+  const darEkran = matchMedia("(max-width: 960px)");
+  const kutuyuAyarla = () => {
+    kutu.open = !darEkran.matches;
+  };
+  darEkran.addEventListener("change", kutuyuAyarla);
+  kutuyuAyarla();
+
+  form.hidden = false;
+  // Geri tuşuyla dönüldüğünde tarayıcı kutuları dolu bırakabilir.
+  süz();
+</script>

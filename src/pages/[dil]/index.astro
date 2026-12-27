@@ -1,10 +1,18 @@
 ---
-import TemelDüzen from "../../layouts/TemelDüzen.astro";
-import { getCollection } from "astro:content";
-import { çeviriAl, dilAl } from "../../i18n/çeviriAraçları";
-import { bölümYolu, kayıtYolu } from "../../i18n/adresHaritası";
+import "../../styles/dünya.css";
 import "../../styles/ana-sayfa.css";
-import "../../styles/projeler.css";
+import { getCollection, type CollectionEntry } from "astro:content";
+import { çeviriAl, dilAl } from "../../i18n/çeviriAraçları";
+import { bölümYolu, kategoriYolu, kayıtYolu, projeYolu } from "../../i18n/adresHaritası";
+import { günYaz, tarihYaz } from "../../i18n/tarihBiçimi";
+import { sayısalÖzet, sonGelişmeler, öneÇıkanlar, şuAnÇalışılanlar } from "../../anaSayfaSeçimleri";
+import { yayındakiYazılar } from "../../blogYazıları";
+import { görselAl, görselBul } from "../../projeGörselleri";
+import geçişVideosu from "../../assets/Building/obakent-geçiş.mp4?url";
+import TemelDüzen from "../../layouts/TemelDüzen.astro";
+import GökyüzüKatmanı from "../../components/World/GökyüzüKatmanı.astro";
+import SahneGörseli from "../../components/World/SahneGörseli.astro";
+import SahneOdası from "../../components/World/SahneOdası.astro";
 
 export function getStaticPaths() {
   return [{ params: { dil: "tr" } }, { params: { dil: "en" } }];
@@ -12,83 +20,336 @@ export function getStaticPaths() {
 
 const dil = dilAl(Astro.url);
 const t = çeviriAl(dil);
+const metin = t.anaSayfa;
 
-// Sloganın vurgulanan kelimesi çeviride {vurgu} ile işaretlenir. Boşluk ve
-// noktalama cümlenin parçasıdır ve dile göre değişir — İngilizcede vurgudan
-// sonra doğrudan nokta gelirken Türkçede boşluk gelir.
-const [vurguÖncesi, vurguSonrası] = t.anaSayfa.slogan2.split("{vurgu}");
+const projeler = await getCollection("projeler");
+const başarılar = await getCollection("başarılar");
+const yazılar = await yayındakiYazılar(dil);
 
-const tümProjeler = await getCollection("projeler");
-const öneCıkanProjeler = tümProjeler
-  .filter((p) => p.id === "steady-study" || p.id === "ders-takip")
-  .sort((a, b) => {
-    const sıraA = a.data.sıra ?? Infinity;
-    const sıraB = b.data.sıra ?? Infinity;
-    if (sıraA !== sıraB) return sıraA - sıraB;
-    return a.data.ad.tr.localeCompare(b.data.ad.tr, "tr");
-  });
+const seçkiler = öneÇıkanlar(projeler);
+// Televizyonlu oda Obakent için çizildi; başka bir tarayıcı oyunu öne alınırsa oda da yeniden çizilir.
+const denenecek = projeler.find((proje) => proje.id === "obakent")!;
+const çalışılanlar = şuAnÇalışılanlar(projeler, [...seçkiler, denenecek]);
+const özet = sayısalÖzet(projeler, başarılar);
+
+type Kategori = CollectionEntry<"projeler">["data"]["kategori"];
+const KAPILAR: Kategori[] = ["oyun", "oyun-rehberi", "uygulama", "unity-paketi", "cihaz"];
+const kapılar = KAPILAR.map((kategori) => {
+  // TODO: S5'te rehber bir proje kaydı olunca bu ayrım kalkar, sayı kayıtlardan gelir.
+  const rehberMi = kategori === "oyun-rehberi";
+  const sayı = rehberMi ? 1 : projeler.filter((proje) => proje.data.kategori === kategori).length;
+
+  return {
+    kategori,
+    sayı,
+    ad: t.kategoriSayfaları[kategori].başlık,
+    yol: kategoriYolu(dil, kategori),
+    sayıMetni: (sayı === 1 ? metin.kapıSayısıTek : metin.kapıSayısı).replace("{sayı}", `${sayı}`),
+  };
+});
+
+const haberler = sonGelişmeler(başarılar, yazılar).map((haber) => {
+  if (haber.tür === "başarı") {
+    const { data } = haber.kayıt as CollectionEntry<"başarılar">;
+    return { tarih: haber.tarih, ad: data.ad[dil], yol: bölümYolu(dil, "başarılar") };
+  }
+
+  const { data } = haber.kayıt as CollectionEntry<"blog">;
+  return { tarih: haber.tarih, ad: data.başlık, yol: kayıtYolu(dil, "blog", data.slug) };
+});
+
+const özetRakamları = [
+  { sayı: özet.proje, ad: metin.projeSayısı },
+  { sayı: özet.başarı, ad: metin.başarıSayısı },
+].filter((rakam) => rakam.sayı !== undefined);
+
+const katlar = [
+  { no: metin.çatı, kimlik: "çatı", ad: metin.çatıAdı },
+  { no: "6", kimlik: "öne-çıkanlar", ad: metin.öneÇıkanlar },
+  { no: "5", kimlik: "hemen-dene", ad: metin.hemenDene },
+  { no: "4", kimlik: "atölye", ad: metin.şuAnÇalıştıklarım },
+  { no: "3", kimlik: "kapılar", ad: metin.türeGöre },
+  { no: "2", kimlik: "son-gelişmeler", ad: metin.sonGelişmeler },
+  { no: "1", kimlik: "hakkımda", ad: metin.hakkımda },
+  { no: "0", kimlik: "iletişim", ad: metin.sokakAdı },
+];
+
+const bina = (ad: string) => görselAl("Building", ad);
+const dar = (ad: string) => görselBul("Building", `dar-${ad}`);
 ---
 
-<TemelDüzen başlık={t.gezinti.anaSayfa} dil={dil} açıklama={t.ogAçıklamalar.anaSayfa}>
-  <section class="karşılama">
-    <h1 class="karşılama-başlık">
-      {t.anaSayfa.slogan1}<br />
-      {vurguÖncesi}<span>{t.anaSayfa.sloganVurgu}</span>{vurguSonrası}
-    </h1>
-    <p class="karşılama-alt-başlık">{t.anaSayfa.altBaşlık}</p>
-  </section>
+<TemelDüzen başlık={t.gezinti.anaSayfa} dil={dil} açıklama={t.ogAçıklamalar.anaSayfa} dünya="bina">
+  <GökyüzüKatmanı sahne="bina" />
 
-  <section class="ana-bölüm">
-    <h2 class="bölüm-başlık">{t.anaSayfa.hakkımda}</h2>
-    <div class="hakkımda-içerik">
-      <p>{t.anaSayfa.hakkımdaMetin1}</p>
-      <p>{t.anaSayfa.hakkımdaMetin2}</p>
-      <p>{t.anaSayfa.hakkımdaMetin3}</p>
+  <nav class="asansör" aria-label={metin.katlar}>
+    <span aria-hidden="true">{metin.kat}</span>
+    {
+      katlar.map((kat) => (
+        <a href={`#${kat.kimlik}`} aria-label={kat.ad} data-ad={kat.ad}>
+          {kat.no}
+        </a>
+      ))
+    }
+  </nav>
+
+  <header class="karşılama" id="çatı">
+    <h1>{metin.slogan}</h1>
+    <p>{metin.altBaşlık}</p>
+    <a class="vurgulu-bağlantı" href={`${projeYolu(dil, denenecek)}#oyun`}
+      >{metin.karşılamaOyna} →</a
+    >
+  </header>
+  <div class="kat">
+    <SahneGörseli görsel={bina("bina-çatı")} darGörsel={dar("çatı")} ilkMi />
+  </div>
+
+  <section aria-labelledby="öne-çıkanlar">
+    <div class="bant bant-k1">
+      <div class="döşeme-başlığı">
+        <h2 id="öne-çıkanlar">{metin.öneÇıkanlar}</h2>
+        {
+          özetRakamları.map((rakam) => (
+            <p class="özet-rakamı">
+              <strong>{rakam.sayı}</strong> {rakam.ad}
+            </p>
+          ))
+        }
+      </div>
     </div>
-  </section>
-
-  <section class="ana-bölüm">
-    <h2 class="bölüm-başlık">{t.anaSayfa.öneCıkanProjeler}</h2>
-    <div class="projeler-izgara one-cikan-projeler-izgara">
+    <div class="kat">
+      <SahneGörseli görsel={bina("bina-k1")} />
       {
-        öneCıkanProjeler.map((proje) => (
-          <a href={kayıtYolu(dil, "projeler", proje.id)} class="proje-karti">
-            <div class="proje-karti-görsel">
-              {proje.data.görseller?.find((g) => g.kapak) ? (
-                <img
-                  src={proje.data.görseller.find((g) => g.kapak)!.yol}
-                  alt={proje.data.ad[dil]}
-                />
-              ) : (
-                <div class="yer-tutucu-ikon">
-                  <i class={`ti ${proje.data.ikon}`} />
-                </div>
-              )}
-            </div>
-            <div class="proje-karti-gövde">
-              <div class="proje-karti-başlık">{proje.data.ad[dil]}</div>
-              <div class="proje-karti-açıklama">{proje.data.açıklama[dil]}</div>
-              <div class="proje-karti-etiketler">
-                <span class={`etiket etiket-${proje.data.kategori}`}>
-                  {t.kategoriler[proje.data.kategori]}
-                </span>
-                <span class={`etiket etiket-${proje.data.durum}`}>
-                  {t.durumlar[proje.data.durum]}
-                </span>
-              </div>
-            </div>
-          </a>
+        seçkiler.map((proje) => (
+          <a
+            href={projeYolu(dil, proje)}
+            class={`sahne-alanı oda-alanı oda-${proje.id}`}
+            tabindex="-1"
+            aria-hidden="true"
+          />
         ))
       }
     </div>
-    <div class="tüm-projeler-link">
-      <a href={bölümYolu(dil, "projeler")}>{t.anaSayfa.tümProjeleriGör}</a>
+    <div class="bant bant-k2">
+      <div class="oda-yazıları seçki-yazıları">
+        {
+          seçkiler.map((proje) => (
+            <SahneOdası dil={dil} proje={proje} altYazı={t.durumlar[proje.data.durum]} />
+          ))
+        }
+      </div>
+      <p class="tüm-projeler">
+        <a class="vurgulu-bağlantı" href={bölümYolu(dil, "projeler")}>{metin.tümProjeler} →</a>
+      </p>
     </div>
   </section>
 
-  <section class="ana-bölüm iletisime-gec-bolumu">
-    <h2 class="bölüm-başlık">{t.anaSayfa.iletişimeGeç}</h2>
-    <p>{t.anaSayfa.iletişimMetin}</p>
-    <a href={bölümYolu(dil, "iletişim")} class="karşılama-buton">{t.anaSayfa.iletişimButon}</a>
+  <section class="kat televizyon-katı" aria-labelledby="hemen-dene">
+    <SahneGörseli görsel={bina("bina-k2")} darGörsel={dar("televizyon")} />
+    <a
+      href={`${projeYolu(dil, denenecek)}#oyun`}
+      class="sahne-alanı dar-alan televizyon-alanı"
+      tabindex="-1"
+      aria-hidden="true"></a>
+    <div class="kat-yazısı televizyon-yazısı">
+      <h2 id="hemen-dene">{metin.hemenDene}</h2>
+      <p>{metin.hemenDeneMetin}</p>
+      <a
+        class="sahne-düğmesi"
+        id="çantayı-aç"
+        href={projeYolu(dil, denenecek)}
+        data-video={geçişVideosu}
+      >
+        {metin.hemenDeneDüğme}
+      </a>
+      <a class="vurgulu-bağlantı doğrudan-oyna" href={`${projeYolu(dil, denenecek)}#oyun`}>
+        {metin.doğrudanOyna}
+      </a>
+    </div>
   </section>
+
+  <section aria-labelledby="atölye">
+    <div class="bant bant-k3">
+      <div><h2 id="atölye">{metin.şuAnÇalıştıklarım}</h2></div>
+    </div>
+    <div class="kat">
+      <SahneGörseli görsel={bina("bina-k3")} />
+      {
+        çalışılanlar.map((proje) => (
+          <a
+            href={projeYolu(dil, proje)}
+            class={`sahne-alanı oda-alanı oda-${proje.id}`}
+            tabindex="-1"
+            aria-hidden="true"
+          />
+        ))
+      }
+    </div>
+    <div class="bant bant-k4">
+      <div class="oda-yazıları atölye-yazıları">
+        {
+          çalışılanlar.map((proje) => (
+            <SahneOdası
+              dil={dil}
+              proje={proje}
+              altYazı={metin.sonGüncelleme.replace(
+                "{tarih}",
+                tarihYaz(dil, proje.data.sonGüncellemeTarihi!),
+              )}
+            />
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="kapılar">
+    <div class="bant bant-k4 bant-eki">
+      <div class="ayrık"><h2 id="kapılar">{metin.türeGöre}</h2></div>
+    </div>
+    <div class="kat">
+      <SahneGörseli görsel={bina("bina-k4")} darGörsel={dar("kapılar")} />
+      {
+        kapılar.map((kapı, sıra) => (
+          <>
+            <a
+              href={kapı.yol}
+              class={`sahne-alanı dar-alan kapı-alanı kapı-${sıra + 1}`}
+              tabindex="-1"
+              aria-hidden="true"
+            />
+            <span class={`kapı-numarası kapı-${sıra + 1}`} aria-hidden="true">
+              {kapı.sayı}
+            </span>
+          </>
+        ))
+      }
+    </div>
+    <div class="bant bant-k5">
+      <ul class="kapı-adları">
+        {
+          kapılar.map((kapı) => (
+            <li>
+              <a href={kapı.yol}>
+                <strong>{kapı.ad}</strong>
+                <span>{kapı.sayıMetni}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="son-gelişmeler">
+    <div class="bant bant-k5 bant-eki">
+      <div class="ayrık"><h2 id="son-gelişmeler">{metin.sonGelişmeler}</h2></div>
+    </div>
+    <div class="kat">
+      <SahneGörseli görsel={bina("bina-k5")} />
+      <ul>
+        {
+          haberler.map((haber, sıra) => {
+            const kâğıt = bina(`oda-ilan${sıra + 1}`);
+            return (
+              <li class={`kat-yazısı ilan ilan-${sıra + 1}`}>
+                <img
+                  class="yalnız-dar"
+                  src={kâğıt.src}
+                  width={kâğıt.width}
+                  height={kâğıt.height}
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <a href={haber.yol}>
+                  <time datetime={günYaz(haber.tarih)}>{tarihYaz(dil, haber.tarih)}</time>
+                  <strong>{haber.ad}</strong>
+                </a>
+              </li>
+            );
+          })
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="hakkımda">
+    <div class="bant bant-k6"><div></div></div>
+    <div class="kat">
+      <SahneGörseli görsel={bina("bina-k6")} darGörsel={dar("pano")} class="pano-görseli" />
+      <div class="kat-yazısı pano-yazısı">
+        <h2 id="hakkımda">{metin.hakkımda}</h2>
+        <p>{metin.hakkımdaKısa}</p>
+        <a class="vurgulu-bağlantı" href={bölümYolu(dil, "hakkımda")}>{metin.ilerisi} →</a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="iletişim">
+    <div class="bant bant-sokak">
+      <div class="sokak-çağrısı">
+        <h2 id="iletişim">{metin.iletişimMetin}</h2>
+        <a class="sahne-düğmesi yalnız-dar" href={bölümYolu(dil, "iletişim")}
+          >{metin.iletişimeGeç}</a
+        >
+      </div>
+    </div>
+    <div class="kat">
+      <SahneGörseli görsel={bina("bina-sokak")} darGörsel={dar("sokak")} />
+      <a class="kapı-kâğıdı sokak-kapısı yalnız-geniş" href={bölümYolu(dil, "iletişim")}>
+        {metin.iletişimeGeç} →
+      </a>
+    </div>
+  </section>
+
+  <div class="çanta-geçişi" id="çanta-geçişi" hidden>
+    <video muted playsinline preload="none"></video>
+  </div>
 </TemelDüzen>
+
+<script>
+  // Obakent'in çantası açılırken kısa bir geçiş oynar. Geçiş hiçbir zaman beklenmez: video hazır
+  // değilse, hareket istenmiyorsa ya da veri tasarrufu açıksa bağlantı doğrudan çalışır.
+  const açDüğmesi = document.querySelector<HTMLAnchorElement>("#çantayı-aç")!;
+  const geçiş = document.querySelector<HTMLElement>("#çanta-geçişi")!;
+  const video = geçiş.querySelector("video")!;
+
+  const bağlantı = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+  const geçişUygunMu =
+    matchMedia("(min-width: 961px)").matches &&
+    !matchMedia("(prefers-reduced-motion: reduce)").matches &&
+    !bağlantı?.saveData;
+
+  if (geçişUygunMu) {
+    // Video ziyaretçi düğmeye yöneldiğinde iner; sayfayı yalnızca gezen indirmez.
+    const hazırla = () => {
+      if (video.src) return;
+      video.src = açDüğmesi.dataset.video!;
+      video.preload = "auto";
+      video.load();
+    };
+    açDüğmesi.addEventListener("pointerenter", hazırla);
+    açDüğmesi.addEventListener("focus", hazırla);
+
+    açDüğmesi.addEventListener("click", (olay) => {
+      const yeniSekmeMi = olay.ctrlKey || olay.metaKey || olay.shiftKey;
+      if (yeniSekmeMi || video.readyState < HTMLMediaElement.HAVE_FUTURE_DATA) return;
+
+      olay.preventDefault();
+      const git = () => {
+        location.href = açDüğmesi.href;
+      };
+      geçiş.hidden = false;
+      geçiş.addEventListener("click", git);
+      video.addEventListener("ended", git);
+      video.addEventListener("error", git);
+      video.play().catch(git);
+    });
+
+    // Geri tuşuyla dönüldüğünde sayfa geçişin son karesinde kalmasın.
+    window.addEventListener("pageshow", () => {
+      geçiş.hidden = true;
+      video.currentTime = 0;
+    });
+  }
+</script>

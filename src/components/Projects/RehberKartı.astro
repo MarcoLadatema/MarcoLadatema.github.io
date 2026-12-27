@@ -1,0 +1,47 @@
+---
+import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
+import { görselBul } from "../../projeGörselleri";
+import { öneÇıkanRehber } from "../../BG3/anaSiteBağlantısı";
+
+// TODO: S5'te rehber bir proje kaydı olunca bu bileşen silinir, penceresini ProjeKartı çizer.
+interface Props {
+  dil: Dil;
+  başlıkDüzeyi?: "h2" | "h3";
+}
+
+const { dil, başlıkDüzeyi: Başlık = "h3" } = Astro.props;
+const t = çeviriAl(dil);
+const rehber = öneÇıkanRehber(dil);
+const pencere = görselBul("Facade", "pencere-bg3");
+---
+
+<article
+  class="proje-kartı"
+  data-kart
+  data-ad={rehber.ad}
+  data-tür="oyun-rehberi"
+  data-durum="aktif"
+  data-platformlar="tarayıcı"
+  data-güncelleme="0"
+  data-metin={`${rehber.ad} ${rehber.açıklama} ${t.kategoriler["oyun-rehberi"]}`}
+>
+  {
+    pencere && (
+      <img
+        class="kart-penceresi"
+        src={pencere.src}
+        width={pencere.width}
+        height={pencere.height}
+        alt=""
+        loading="lazy"
+        decoding="async"
+      />
+    )
+  }
+  <div class="kart-yazısı">
+    <Başlık class="kart-adı"><a href={rehber.yol}>{rehber.ad}</a></Başlık>
+    <p>{rehber.açıklama}</p>
+    <p class="durum-ışığı" data-durum="aktif">{t.durumlar.aktif}</p>
+    <p class="kart-etiketleri">{t.proje.platformlar.tarayıcı}</p>
+  </div>
+</article>

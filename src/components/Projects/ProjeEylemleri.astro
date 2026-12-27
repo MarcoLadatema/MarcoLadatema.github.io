@@ -1,0 +1,25 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
+import { projeEylemleri } from "../../projeBilgileri";
+
+interface Props {
+  dil: Dil;
+  proje: CollectionEntry<"projeler">;
+  /** Kartta altı çizili bağlantı, proje sayfasında düğme olarak çıkar. */
+  biçim: "bağlantı" | "düğme";
+}
+
+const { dil, proje, biçim } = Astro.props;
+const t = çeviriAl(dil);
+const sınıf = biçim === "düğme" ? "sahne-düğmesi" : "vurgulu-bağlantı kart-eylemi";
+---
+
+{
+  projeEylemleri(dil, proje).map((eylem) => (
+    <a href={eylem.adres} class={sınıf}>
+      {t.proje.eylemler[eylem.tür]}
+      {biçim === "bağlantı" && <span class="gizli-metin">: {proje.data.ad[dil]}</span>}
+    </a>
+  ))
+}

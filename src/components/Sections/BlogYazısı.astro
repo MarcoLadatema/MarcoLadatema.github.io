@@ -1,9 +1,11 @@
 ---
 import TemelDüzen from "../../layouts/TemelDüzen.astro";
+import "../../styles/dünya.css";
 import "../../styles/blog.css";
 import { render, type CollectionEntry } from "astro:content";
 import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
-import { bölümYolu, diğerDilYolu, kayıtYolu } from "../../i18n/adresHaritası";
+import { bölümYolu, kayıtYolu } from "../../i18n/adresHaritası";
+import { sayfaHiyerarşisiVerisi } from "../../i18n/sayfaHiyerarşisi";
 
 interface Props {
   dil: Dil;
@@ -17,35 +19,15 @@ const { Content } = await render(yazı);
 const veri = yazı.data;
 const tarihDili = dil === "tr" ? "tr-TR" : "en-US";
 
-const sayfaHiyerarşisi = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    {
-      "@type": "ListItem",
-      position: 1,
-      name: t.gezinti.anaSayfa,
-      item: new URL(await diğerDilYolu("/", dil), Astro.site).href,
-    },
-    {
-      "@type": "ListItem",
-      position: 2,
-      name: t.gezinti.blog,
-      item: new URL(bölümYolu(dil, "blog"), Astro.site).href,
-    },
-    {
-      "@type": "ListItem",
-      position: 3,
-      name: veri.başlık,
-      item: new URL(kayıtYolu(dil, "blog", veri.slug), Astro.site).href,
-    },
-  ],
-}).replaceAll("<", "\\u003c");
+const sayfaHiyerarşisi = await sayfaHiyerarşisiVerisi(dil, Astro.site, [
+  { ad: t.gezinti.blog, yol: bölümYolu(dil, "blog") },
+  { ad: veri.başlık, yol: kayıtYolu(dil, "blog", veri.slug) },
+]);
 ---
 
-<TemelDüzen başlık={veri.başlık} dil={dil} açıklama={veri.açıklama}>
+<TemelDüzen başlık={veri.başlık} dil={dil} açıklama={veri.açıklama} dünya="gece">
   <Fragment slot="sayfaHiyerarşisi">
-    <script type="application/ld+json" set:html={sayfaHiyerarşisi}></script>
+    <script type="application/ld+json" set:html={sayfaHiyerarşisi} />
   </Fragment>
   <div class="blog-yazı">
     <a href={bölümYolu(dil, "blog")} class="geri-bağlantı">

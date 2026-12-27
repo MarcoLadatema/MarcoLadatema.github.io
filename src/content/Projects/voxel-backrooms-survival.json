@@ -4,11 +4,95 @@
     "en": "Voxel Backrooms Survival"
   },
   "açıklama": {
-    "tr": "Backrooms'ta geçen, dünyası oyun sırasında değiştirilebilen low poly bir korku ve hayatta kalma oyunu.",
+    "tr": "Backrooms'da geçen, dünyası oyun sırasında değiştirilebilen low poly bir korku ve hayatta kalma oyunu.",
     "en": "A low poly horror survival game set in the Backrooms, with a world you can reshape as you play."
   },
   "kategori": "oyun",
   "durum": "aktif",
   "ikon": "ti-map-search",
-  "sıra": 0
+  "platformlar": [
+    "bilgisayar"
+  ],
+  "teknolojiler": [
+    "Unity",
+    "C#"
+  ],
+  "sonGüncellemeTarihi": "2026-12-26",
+  "öneÇıkanlarSırası": 1,
+  "projedekiRol": {
+    "tr": "Tek başıma geliştiriyorum",
+    "en": "Solo developer"
+  },
+  "çantaBölmeleri": [
+    {
+      "etiket": {
+        "tr": "Oyunun dünyası",
+        "en": "The world"
+      },
+      "değer": {
+        "tr": "Oynarken değişen Backrooms",
+        "en": "Backrooms you can reshape"
+      }
+    },
+    {
+      "bilgi": "platformlar"
+    },
+    {
+      "bilgi": "teknolojiler"
+    },
+    {
+      "bilgi": "son-güncelleme"
+    },
+    {
+      "etiket": {
+        "tr": "Tür",
+        "en": "Genre"
+      },
+      "değer": {
+        "tr": "Korku ve hayatta kalma",
+        "en": "Horror survival"
+      }
+    },
+    {
+      "bilgi": "rol"
+    }
+  ],
+  "görseller": [
+    {
+      "yol": "/assets/images/voxel-asansör.webp",
+      "kapak": true,
+      "açıklama": {
+        "tr": "Duvara gömülü bir asansör",
+        "en": "An elevator set into the wall"
+      }
+    },
+    {
+      "yol": "/assets/images/voxel-kazılmış-duvar.webp",
+      "kapak": false,
+      "açıklama": {
+        "tr": "Sökülmüş duvarın ardındaki salon, el feneriyle",
+        "en": "The hall behind a dismantled wall, by flashlight"
+      }
+    },
+    {
+      "yol": "/assets/images/voxel-sütunlu-salon.webp",
+      "kapak": false,
+      "açıklama": {
+        "tr": "Sütunlu salon; sol altta can, açlık, enerji ve akıl sağlığı",
+        "en": "The hall of pillars, with health, hunger, energy and sanity at the bottom left"
+      }
+    },
+    {
+      "yol": "/assets/images/voxel-kapıdan-sızan-ışık.webp",
+      "kapak": false,
+      "açıklama": {
+        "tr": "Karanlıkta aralık kalmış bir kapı",
+        "en": "A door left ajar in the dark"
+      }
+    }
+  ],
+  "edinmeNotu": {
+    "tr": "Henüz indirilemiyor, geliştirmesi sürüyor.",
+    "en": "Not available to download yet, still in development."
+  }
 }

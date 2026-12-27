@@ -1,0 +1,81 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
+import { bölmeyiYaz } from "../../projeBilgileri";
+import { görselBul } from "../../projeGörselleri";
+import SahneGörseli from "../World/SahneGörseli.astro";
+
+/**
+ * Projenin çantası: kapakta adı ve düğmeleri (slot), gözlerde bilgileri. Gözler geniş ekranda üçerli
+ * sıradır ve yazıları altlarındaki köpük şeridinde durur; dar ekranda her göz kendi yazısıyla çıkar.
+ * Çizimi henüz yapılmamış proje aynı düzeni görselsiz kullanır.
+ */
+interface Props {
+  dil: Dil;
+  proje: CollectionEntry<"projeler">;
+}
+
+const { dil, proje } = Astro.props;
+const t = çeviriAl(dil);
+
+const SIRADAKİ_GÖZ_SAYISI = 3;
+const gözler = await Promise.all(
+  proje.data.çantaBölmeleri.map(async (bölme, konum) => ({
+    ...(await bölmeyiYaz(dil, proje, bölme)),
+    görsel: görselBul("Case", `${proje.id}-göz${konum + 1}`),
+  })),
+);
+const sıralar = Array.from({ length: Math.ceil(gözler.length / SIRADAKİ_GÖZ_SAYISI) }, (_, sıra) =>
+  gözler.slice(sıra * SIRADAKİ_GÖZ_SAYISI, (sıra + 1) * SIRADAKİ_GÖZ_SAYISI),
+);
+
+const kapak = görselBul("Case", `${proje.id}-kapak`);
+const şerit = görselBul("Case", `${proje.id}-şerit`);
+const altKenar = görselBul("Case", `${proje.id}-alt`);
+---
+
+<div class:list={["çanta", { çizimsiz: !kapak }]}>
+  <div class="kat çanta-kapağı">
+    {
+      kapak && (
+        <SahneGörseli görsel={kapak} darGörsel={görselBul("Case", `${proje.id}-dar-kapak`)} ilkMi />
+      )
+    }
+    <div class="kat-yazısı kapak-yazısı"><slot /></div>
+  </div>
+
+  <h2 class="gizli-metin">{t.proje.çantadakiler}</h2>
+  <div class="çanta-gözleri">
+    {
+      sıralar.map((sıra, konum) => {
+        const sıraGörseli = görselBul("Case", `${proje.id}-sıra${konum + 1}`);
+        return (
+          <>
+            {sıraGörseli && <SahneGörseli görsel={sıraGörseli} class="göz-sırası" />}
+            <dl class="köpük-şeridi" style={şerit && `--şerit: url(${şerit.src})`}>
+              {sıra.map((göz) => (
+                <div>
+                  <dt>
+                    {göz.görsel && (
+                      <img
+                        src={göz.görsel.src}
+                        width={göz.görsel.width}
+                        height={göz.görsel.height}
+                        alt=""
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    )}
+                    {göz.etiket}
+                  </dt>
+                  <dd>{göz.değer}</dd>
+                </div>
+              ))}
+            </dl>
+          </>
+        );
+      })
+    }
+  </div>
+  {altKenar && <SahneGörseli görsel={altKenar} class="çanta-altı" />}
+</div>

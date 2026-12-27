@@ -1,0 +1,158 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
+
+/** Masaya bantlanmış fotoğraflar. Tıklanan fotoğraf büyür; içeride yakınlaşır ve sürüklenir. */
+interface Props {
+  dil: Dil;
+  ad: string;
+  /** Oyun kareleri 16:9'dur ve kırpılmaz; öbür görseller 13:9 yer kaplar. */
+  oyundanMı: boolean;
+  görseller: NonNullable<CollectionEntry<"projeler">["data"]["görseller"]>;
+}
+
+const { dil, ad, görseller, oyundanMı } = Astro.props;
+const t = çeviriAl(dil);
+---
+
+<div class="fotoğraflar" data-sayı={görseller.length} data-oran={oyundanMı ? "16:9" : "13:9"}>
+  {
+    görseller.map((görsel) => (
+      <figure class="fotoğraf">
+        <button
+          type="button"
+          data-fotoğraf={görsel.yol}
+          aria-label={`${t.proje.yakınlaştır}: ${görsel.açıklama?.[dil] ?? ad}`}
+        >
+          <img
+            src={görsel.yol}
+            alt={görsel.açıklama?.[dil] ?? ad}
+            loading="lazy"
+            decoding="async"
+          />
+        </button>
+        {görsel.açıklama && <figcaption>{görsel.açıklama[dil]}</figcaption>}
+      </figure>
+    ))
+  }
+</div>
+
+<dialog class="büyük-fotoğraf" id="büyük-fotoğraf" aria-label={ad}>
+  <div class="büyük-fotoğraf-alanı"><img alt="" draggable="false" /></div>
+  <p></p>
+  <button type="button" data-yön="-1" aria-label={t.proje.önceki}>
+    <i class="ti ti-chevron-left" aria-hidden="true"></i>
+  </button>
+  <button type="button" data-yön="1" aria-label={t.proje.sonraki}>
+    <i class="ti ti-chevron-right" aria-hidden="true"></i>
+  </button>
+  <button type="button" data-kapat aria-label={t.proje.kapat}>
+    <i class="ti ti-x" aria-hidden="true"></i>
+  </button>
+</dialog>
+
+<script>
+  const pencere = document.querySelector<HTMLDialogElement>("#büyük-fotoğraf")!;
+  const alan = pencere.querySelector<HTMLElement>(".büyük-fotoğraf-alanı")!;
+  const resim = alan.querySelector("img")!;
+  const açıklama = pencere.querySelector("p")!;
+  const okDüğmeleri = [...pencere.querySelectorAll<HTMLButtonElement>("[data-yön]")];
+  const küçükler = [...document.querySelectorAll<HTMLButtonElement>("[data-fotoğraf]")];
+
+  const EN_YAKIN = 4;
+  const TIKLAMA_YAKINLIĞI = 2.5;
+  const SÜRÜKLEME_EŞİĞİ = 4;
+
+  let sıra = 0;
+  let yakınlık = 1;
+  let x = 0;
+  let y = 0;
+  let tutma: { x: number; y: number; sürüklendiMi: boolean } | null = null;
+
+  function yerleştir() {
+    const taşanX = Math.max(0, (resim.offsetWidth * yakınlık - alan.clientWidth) / 2);
+    const taşanY = Math.max(0, (resim.offsetHeight * yakınlık - alan.clientHeight) / 2);
+    x = Math.max(-taşanX, Math.min(taşanX, x));
+    y = Math.max(-taşanY, Math.min(taşanY, y));
+    resim.style.transform = `translate(${x}px, ${y}px) scale(${yakınlık})`;
+    alan.classList.toggle("yakın", yakınlık > 1);
+  }
+
+  function yakınlaştır(yeni: number) {
+    yakınlık = Math.max(1, Math.min(EN_YAKIN, yeni));
+    yerleştir();
+  }
+
+  function göster(yeniSıra: number) {
+    sıra = yeniSıra;
+    const küçük = küçükler[sıra];
+    const kaynak = küçük.querySelector("img")!;
+    resim.src = küçük.dataset.fotoğraf!;
+    resim.alt = kaynak.alt;
+    açıklama.textContent = küçük.parentElement!.querySelector("figcaption")?.textContent ?? "";
+    x = 0;
+    y = 0;
+    yakınlaştır(1);
+    okDüğmeleri.forEach((ok) => {
+      ok.hidden = küçükler[sıra + Number(ok.dataset.yön)] === undefined;
+    });
+  }
+
+  function geç(yön: number) {
+    if (küçükler[sıra + yön]) göster(sıra + yön);
+  }
+
+  küçükler.forEach((küçük, konum) =>
+    küçük.addEventListener("click", () => {
+      pencere.showModal();
+      göster(konum);
+    }),
+  );
+  okDüğmeleri.forEach((ok) => ok.addEventListener("click", () => geç(Number(ok.dataset.yön))));
+  pencere.querySelector("[data-kapat]")!.addEventListener("click", () => pencere.close());
+  pencere.addEventListener("keydown", (olay) => {
+    if (olay.key === "ArrowLeft") geç(-1);
+    if (olay.key === "ArrowRight") geç(1);
+  });
+
+  alan.addEventListener(
+    "wheel",
+    (olay) => {
+      olay.preventDefault();
+      yakınlaştır(yakınlık * (olay.deltaY > 0 ? 0.87 : 1.15));
+    },
+    { passive: false },
+  );
+
+  alan.addEventListener("pointerdown", (olay) => {
+    tutma = { x: olay.clientX - x, y: olay.clientY - y, sürüklendiMi: false };
+    alan.setPointerCapture(olay.pointerId);
+  });
+  alan.addEventListener("pointermove", (olay) => {
+    if (!tutma) return;
+    const yeniX = olay.clientX - tutma.x;
+    const yeniY = olay.clientY - tutma.y;
+    if (Math.hypot(yeniX - x, yeniY - y) > SÜRÜKLEME_EŞİĞİ) tutma.sürüklendiMi = true;
+    if (!tutma.sürüklendiMi || yakınlık === 1) return;
+    x = yeniX;
+    y = yeniY;
+    yerleştir();
+  });
+  alan.addEventListener("pointerup", (olay) => {
+    const sürüklendiMi = tutma?.sürüklendiMi;
+    tutma = null;
+    if (sürüklendiMi) return;
+    // Fotoğrafa tıklamak yakınlaştırır, yanındaki boşluğa tıklamak kapatır.
+    const kutu = resim.getBoundingClientRect();
+    const üstündeMi =
+      olay.clientX >= kutu.left &&
+      olay.clientX <= kutu.right &&
+      olay.clientY >= kutu.top &&
+      olay.clientY <= kutu.bottom;
+    if (üstündeMi) yakınlaştır(yakınlık > 1 ? 1 : TIKLAMA_YAKINLIĞI);
+    else pencere.close();
+  });
+  alan.addEventListener("pointercancel", () => {
+    tutma = null;
+  });
+</script>

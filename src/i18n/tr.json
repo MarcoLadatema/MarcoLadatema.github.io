@@ -7,7 +7,6 @@
     "sosyalMedya": "Sosyal Medya",
     "iletişim": "İletişim"
   },
-
   "ayarlar": {
     "başlık": "Ayarlar",
     "tema": "Tema",
@@ -18,57 +17,140 @@
     "boyut": "Boyut",
     "küçük": "Küçük",
     "normal": "Normal",
-    "büyük": "Büyük"
+    "büyük": "Büyük",
+    "menüyüAç": "Menüyü aç",
+    "menüyüKapat": "Menüyü kapat",
+    "açıkTema": "Açık tema",
+    "otomatikTema": "Otomatik tema",
+    "koyuTema": "Koyu tema",
+    "küçükBoyut": "Küçük yazı",
+    "normalBoyut": "Normal yazı",
+    "büyükBoyut": "Büyük yazı"
   },
-
   "anaSayfa": {
-    "slogan1": "Hayallerimi sisteme,",
-    "slogan2": "sistemleri {vurgu} dönüştürüyorum.",
-    "sloganVurgu": "oyuna",
-    "altBaşlık": "Geliştirici. Yapıcı. Oyuncu.",
+    "slogan": "Hayallerimi sisteme, sistemleri oyuna dönüştürüyorum.",
+    "altBaşlık": "Unity ile ve tarayıcı için oyun geliştiriyorum.",
+    "öneÇıkanlar": "Öne çıkanlar",
+    "tümProjeler": "Bütün projeler",
+    "projeSayısı": "proje",
+    "başarıSayısı": "başarı",
+    "hemenDene": "Obakent'i hemen dene",
+    "hemenDeneMetin": "Televizyon açık. İndirmeden, tarayıcında oyna.",
+    "hemenDeneDüğme": "Obakent'i aç",
+    "şuAnÇalıştıklarım": "Şu an çalıştıklarım",
+    "sonGüncelleme": "Son güncelleme: {tarih}",
+    "türeGöre": "Türüne göre bir kapı seç",
+    "kapıSayısı": "{sayı} proje",
+    "kapıSayısıTek": "{sayı} proje",
+    "sonGelişmeler": "Son gelişmeler",
     "hakkımda": "Hakkımda",
-    "hakkımdaMetin1": "Çocukluğumdan beri zihnimde oyunlar, sistemler ve fikirler vardı. Orta okul ve lisede oyunlara modlar yapmaya çalışırken bir şeyi fark ettim: üretmek, oynamaktan daha keyifli.",
-    "hakkımdaMetin2": "2023'te Unity ile oyun geliştirmeye başladım. Zamanla sadece oyunlar değil, uygulamalar, geliştirici araçları ve teknolojik cihazlar da üretmeye hevesli hale geldim.",
-    "hakkımdaMetin3": "Şu an odağım kendi markam altında oyunlar yayınlamak, faydalı uygulamalar ve oyun geliştirme eklentileri oluşturmak, keyifli cihazlar üretmek.",
-    "öneCıkanProjeler": "Öne Çıkan Projeler",
-    "tümProjeleriGör": "Tüm projeleri gör →",
-    "iletişimeGeç": "İletişime Geç",
+    "hakkımdaKısa": "Çocukluğumdan beri zihnimde oyunlar, sistemler ve fikirler vardı. Oyunlara mod yapmaya çalışırken üretmenin oynamaktan daha keyifli olduğunu fark ettim. 2023'te Unity ile oyun geliştirmeye başladım. Şimdi kendi markam altında oyunlar, uygulamalar ve Unity paketleri geliştiriyor, cihazlar tasarlıyorum.",
+    "ilerisi": "İlerisi",
     "iletişimMetin": "Fikirler konuşulunca şekillenir.",
-    "iletişimButon": "İletişime Geç →"
+    "iletişimeGeç": "İletişime geç",
+    "katlar": "Katlar",
+    "kat": "Kat",
+    "çatı": "Ç",
+    "hakkımdaMetin1": "Çocukluğumdan beri zihnimde oyunlar, sistemler ve fikirler vardı. Ortaokul ve lisede oyunlara modlar yapmaya çalışırken bir şeyi fark ettim: üretmek, oynamaktan daha keyifli.",
+    "hakkımdaMetin2": "2023'te Unity ile oyun geliştirmeye başladım. Zamanla uygulama, geliştirici aracı ve cihaz yapmaya da merak saldım.",
+    "hakkımdaMetin3": "Şu an odağım kendi markam altında oyunlar yayımlamak, faydalı uygulamalar ve oyun geliştirme eklentileri oluşturmak, keyifli cihazlar üretmek.",
+    "doğrudanOyna": "Doğrudan oyna",
+    "çatıAdı": "Çatı",
+    "sokakAdı": "Sokak",
+    "karşılamaOyna": "Obakent'i tarayıcıda oyna"
   },
-
   "projeler": {
     "başlık": "Projeler",
-    "projelereDön": "← Projelere dön",
+    "projelereDön": "Bütün projeler",
+    "ara": "Proje ara",
+    "sırala": "Sıralama",
+    "sıraGüncellik": "Son güncellenen",
+    "sıraAd": "Ada göre",
+    "türSüzgeci": "Tür",
+    "platformSüzgeci": "Platform",
+    "durumSüzgeci": "Durum",
+    "sonuçSayısı": "{sayı} proje bulundu",
+    "sonuçYok": "Bu ölçütlere uyan proje yok.",
+    "temizle": "Süzgeçleri temizle",
+    "raftakiOyunlar": "Raftaki oyunlar",
+    "diğerProjeler": "Diğer projeler",
+    "anaSayfayaGir": "Ana sayfaya gir",
+    "kategoriBoş": "Bu türde henüz yayımlanmış bir proje yok.",
+    "ilgiliBaşarılar": "Bu türdeki başarılar",
+    "ilgiliYazılar": "İlgili yazılar",
+    "ışıklar": {
+      "aktif": "Işık açık: üzerinde çalışılıyor",
+      "bakımda": "Loş ışık: bakımda",
+      "ara-verildi": "Perde aralık: ara verildi",
+      "fikir": "Işık yanmadı: fikir aşamasında",
+      "rafa-kaldırıldı": "Stor inik: rafa kaldırıldı"
+    },
+    "süz": "Süz"
+  },
+  "proje": {
+    "eylemler": {
+      "oyna": "Oyna",
+      "indir": "İndir",
+      "mağaza": "Mağaza",
+      "rehberi-aç": "Rehberi aç"
+    },
+    "bilgiler": {
+      "durum": "Durum",
+      "platformlar": "Platform",
+      "teknolojiler": "Teknolojiler",
+      "başlangıç": "Başlangıç",
+      "son-güncelleme": "Son güncelleme",
+      "rol": "Rolüm",
+      "temel-proje": "Üzerine kurulduğu paket",
+      "üstüne-kurulanlar": "Üstüne kurulanlar"
+    },
+    "platformlar": {
+      "tarayıcı": "Tarayıcı",
+      "bilgisayar": "Bilgisayar",
+      "telefon": "Telefon"
+    },
+    "çantadakiler": "Çantadakiler",
+    "oyunuOyna": "Oyunu oyna",
+    "oyunMetni": "İndirmeden, tarayıcında.",
+    "başlat": "Başlat",
     "oyunÇerçevesi": "{ad} oyunu",
     "yeniSekmedeAç": "Yeni sekmede aç",
-    "oyunİpucu": "Fareyle sol tık seçer, sağ tık emir verir. Telefonda dokunmatik kontroller açılır."
+    "tamEkran": "Tam ekran",
+    "oyundanKareler": "Oyundan kareler",
+    "yakınlaştır": "Görseli büyüt",
+    "önceki": "Önceki",
+    "sonraki": "Sonraki",
+    "kapat": "Kapat",
+    "karşılaştırma": "Aynı yer, önce ve sonra",
+    "karşılaştırmaKolu": "Önce ve sonra arasında kaydır",
+    "video": "Tanıtım videosu",
+    "üstüneTakılanlar": "Üstüne takılanlar",
+    "çizim": "{ad} simgesinin dört yandan çizimi",
+    "defterden": "Defterden",
+    "diğerProjeler": "Diğer projeler",
+    "görseller": "Görseller",
+    "kapakNotu": "Kapaktaki resim illüstrasyondur, oyundan görüntü değildir.",
+    "kapakNotuGenel": "Kapaktaki resim illüstrasyondur.",
+    "illüstrasyon": "İllüstrasyon",
+    "oyunİpucuFare": "Fareyle sol tık seçer, sağ tık emir verir.",
+    "oyunİpucuDokunma": "Dokunmatik kontrollerle oynanır."
   },
-
   "başarılar": {
     "başlık": "Başarılar"
   },
-
   "blog": {
     "başlık": "Blog",
-    "blogaDön": "← Blog'a dön"
+    "blogaDön": "← Blog'a dön",
+    "yazıYok": "Henüz yayımlanmış bir yazı yok."
   },
-
   "sosyalMedya": {
     "başlık": "Sosyal Medya",
     "platformYok": "Henüz hiçbir platform eklenmedi."
   },
-
-  "henüzHazırDeğil": {
-    "başlık": "Henüz Hazır Değil",
-    "açıklama": "Bu içerik henüz hazır değil. Yakında burada olacak!",
-    "kapat": "Kapat"
-  },
-
   "iletişim": {
     "başlık": "İletişim",
     "merhabaMetin": "Merhaba.",
-    "açıklamaMetin": "Bir fikrin, önerin veya sorun mu var? Bu formu kullanarak doğrudan ulaşabilirsin. En kısa sürede geri döneceğim.",
+    "açıklamaMetin": "Bir fikrin, önerin veya sorun mu var? Bu formla bana doğrudan ulaşabilirsin. En kısa sürede geri döneceğim.",
     "gizlilikNotu": "Mesajın yalnızca bana iletilir.",
     "ad": "Ad",
     "soyad": "Soyad",
@@ -84,17 +166,14 @@
     "başarılar": "Başarılar",
     "blog": "Blog"
   },
-
   "altBilgi": {
     "haklar": "Tüm hakları saklıdır."
   },
-
   "hata404": {
     "başlık": "Sayfa Bulunamadı",
     "açıklama": "Aradığın sayfa mevcut değil ya da taşınmış olabilir.",
     "anaSayfaButon": "Ana Sayfaya Dön"
   },
-
   "durumlar": {
     "aktif": "Aktif Geliştiriliyor",
     "bakımda": "Bakımda",
@@ -102,20 +181,47 @@
     "fikir": "Fikir Aşamasında",
     "rafa-kaldırıldı": "Rafa Kaldırıldı"
   },
-
   "ogAçıklamalar": {
-    "anaSayfa": "Geliştirici, yapıcı ve oyuncu. Unity ile oyunlar, uygulamalar, eklentiler ve cihazlar üretiyorum. Hayallerimi sisteme, sistemleri oyuna dönüştürüyorum.",
+    "anaSayfa": "Oyunlar, uygulamalar ve Unity paketleri geliştiriyor, cihazlar tasarlıyorum. Hayallerimi sisteme, sistemleri oyuna dönüştürüyorum.",
     "projeler": "Marco La'datema'nın geliştirdiği oyunlar, uygulamalar, eklentiler ve cihazlar.",
     "başarılar": "Marco La'datema'nın aldığı ödüller ve ulaştığı kilometre taşları.",
     "blog": "Geliştirici notları, fikirler ve deneyimler.",
     "sosyalMedya": "Marco La'datema'nın bulunduğu sosyal medya platformları.",
+    "hakkımda": "Marco La'datema oyun yapmaya nasıl başladı ve şimdi neler üretiyor.",
     "iletişim": "Fikir, öneri veya sorun için doğrudan ulaş."
   },
-
   "kategoriler": {
     "oyun": "Oyun",
+    "oyun-rehberi": "Oyun Rehberi",
     "uygulama": "Uygulama",
-    "eklenti": "Unity Paketi",
+    "unity-paketi": "Unity Paketi",
+    "mod": "Mod",
     "cihaz": "Cihaz"
+  },
+  "kategoriSayfaları": {
+    "oyun": {
+      "başlık": "Oyunlar",
+      "tanıtım": "Unity ile ya da tarayıcı için geliştirdiğim oyunlar."
+    },
+    "oyun-rehberi": {
+      "başlık": "Oyun Rehberleri",
+      "tanıtım": "Oynadığım oyunlar için hazırladığım rehberler."
+    },
+    "uygulama": {
+      "başlık": "Uygulamalar",
+      "tanıtım": "Günlük bir işi kolaylaştırmak için yazdığım uygulamalar."
+    },
+    "unity-paketi": {
+      "başlık": "Unity Paketleri",
+      "tanıtım": "Oyunlarımda kullandığım, Unity için yazdığım paketler."
+    },
+    "mod": {
+      "başlık": "Modlar",
+      "tanıtım": "Var olan oyunlar için yaptığım modlar."
+    },
+    "cihaz": {
+      "başlık": "Cihazlar",
+      "tanıtım": "Elektroniği ve yazılımı birlikte tasarlanan cihazlar."
+    }
   }
 }

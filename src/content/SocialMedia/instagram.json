@@ -3,7 +3,10 @@
   "kullanıcıAdı": "@marcoladatema",
   "url": "https://instagram.com/marcoladatema",
   "ikon": "ti-brand-instagram",
-  "açıklama": "Geliştirme sürecinden kareler.",
+  "açıklama": {
+    "tr": "Geliştirme sürecinden kareler.",
+    "en": "Shots from development."
+  },
   "sıra": 3,
   "renk": "#c32aa3",
   "hazır": false

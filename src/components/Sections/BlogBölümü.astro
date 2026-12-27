@@ -1,9 +1,10 @@
 ---
 import TemelDüzen from "../../layouts/TemelDüzen.astro";
+import "../../styles/dünya.css";
 import "../../styles/blog.css";
-import { getCollection } from "astro:content";
 import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
 import { kayıtYolu } from "../../i18n/adresHaritası";
+import { yayındakiYazılar } from "../../blogYazıları";
 
 interface Props {
   dil: Dil;
@@ -12,16 +13,14 @@ interface Props {
 const { dil } = Astro.props;
 const t = çeviriAl(dil);
 
-const tümYazılar = await getCollection("blog");
-const yazılar = tümYazılar
-  .filter((y) => y.data.dil === dil)
-  .sort((a, b) => b.data.tarih.getTime() - a.data.tarih.getTime());
+const yazılar = await yayındakiYazılar(dil);
 
 const tarihDili = dil === "tr" ? "tr-TR" : "en-US";
 ---
 
-<TemelDüzen başlık={t.blog.başlık} dil={dil} açıklama={t.ogAçıklamalar.blog}>
+<TemelDüzen başlık={t.blog.başlık} dil={dil} açıklama={t.ogAçıklamalar.blog} dünya="gece">
   <h1>{t.blog.başlık}</h1>
+  {yazılar.length === 0 && <p>{t.blog.yazıYok}</p>}
 
   <div class="blog-listesi">
     {

@@ -1,9 +1,22 @@
 ---
-import TemelDüzen from "../../layouts/TemelDüzen.astro";
-import { getEntry, type CollectionEntry } from "astro:content";
+import "../../styles/dünya.css";
+import "../../styles/proje-detayı.css";
+import { getCollection, getEntry, render, type CollectionEntry } from "astro:content";
 import { çeviriAl, type Dil } from "../../i18n/çeviriAraçları";
-import { bölümYolu, diğerDilYolu, kayıtYolu } from "../../i18n/adresHaritası";
-import "../../styles/projeler.css";
+import { bölümYolu, kategoriYolu, kayıtYolu, projeYolu } from "../../i18n/adresHaritası";
+import { sayfaHiyerarşisiVerisi } from "../../i18n/sayfaHiyerarşisi";
+import { günYaz, tarihYaz } from "../../i18n/tarihBiçimi";
+import { görselAl, görselBul } from "../../projeGörselleri";
+import { projeYazıları } from "../../blogYazıları";
+import { güncelliğeGöreSırala } from "../../projeSıralaması";
+import { CEPHE_SIRALARI } from "../Projects/cepheDüzeni";
+import TemelDüzen from "../../layouts/TemelDüzen.astro";
+import EşyaÇantası from "../Projects/EşyaÇantası.astro";
+import FotoğrafDuvarı from "../Projects/FotoğrafDuvarı.astro";
+import GömülüOyun from "../Projects/GömülüOyun.astro";
+import KaydırmalıKarşılaştırma from "../Projects/KaydırmalıKarşılaştırma.astro";
+import ProjeEylemleri from "../Projects/ProjeEylemleri.astro";
+import SahneGörseli from "../World/SahneGörseli.astro";
 
 interface Props {
   dil: Dil;
@@ -12,376 +25,251 @@ interface Props {
 
 const { dil, proje } = Astro.props;
 const t = çeviriAl(dil);
-
 const veri = proje.data;
 
-const kategorirenkler: Record<string, { kenar: string; metin: string }> = {
-  oyun: { kenar: "var(--renk-etiket-oyun)", metin: "var(--renk-etiket-oyun)" },
-  uygulama: { kenar: "var(--renk-etiket-uygulama)", metin: "var(--renk-etiket-uygulama)" },
-  eklenti: { kenar: "var(--renk-etiket-eklenti)", metin: "var(--renk-etiket-eklenti)" },
-  cihaz: { kenar: "var(--renk-etiket-cihaz)", metin: "var(--renk-etiket-cihaz)" },
-};
+const DİĞER_PROJE_SAYISI = 3;
 
-const renk = kategorirenkler[veri.kategori];
+const projeler = await getCollection("projeler");
+const açıklama = await getEntry("projeAçıklamaları", `${proje.id}.${dil}`);
+if (!açıklama) throw new Error(`Uzun açıklama yok: ProjectDescriptions/${proje.id}.${dil}.md`);
+const { Content: UzunAçıklama } = await render(açıklama);
 
-const detayGörseller = veri.görseller?.filter((g) => g.detaydaGöster !== false) ?? [];
+const kapak = veri.görseller?.find((görsel) => görsel.kapak);
+const fotoğraflar = veri.görseller?.filter((görsel) => görsel.detaydaGöster !== false) ?? [];
 
-const oyunAdresi = veri.gömülüOyun ? `${veri.gömülüOyun}?dil=${dil}` : undefined;
+const çizim = görselBul("Case", `${proje.id}-çizim`);
+const resim = görselBul("Case", `${proje.id}-resim`);
 
-const bağlıBaşarılar = veri.bağlıBaşarılar
-  ? await Promise.all(veri.bağlıBaşarılar.map((id) => getEntry("başarılar", id))).then((sonuçlar) =>
-      sonuçlar.filter((b) => b !== undefined && b.data.tür === "ödül"),
-    )
-  : [];
+// Bu paketin üstüne kurulan projeler, çizimdeki soldan sağa sırayla.
+const çizimSırası = CEPHE_SIRALARI.flatMap((sıra) => sıra.pencereler);
+const takılanlar = projeler
+  .filter((aday) => aday.data.temelProje === proje.id)
+  .toSorted((a, b) => çizimSırası.indexOf(a.id) - çizimSırası.indexOf(b.id));
+const takılıÇizim = görselBul("Case", `${proje.id}-bağlı`);
 
-const sayfaHiyerarşisi = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    {
-      "@type": "ListItem",
-      position: 1,
-      name: t.gezinti.anaSayfa,
-      item: new URL(await diğerDilYolu("/", dil), Astro.site).href,
-    },
-    {
-      "@type": "ListItem",
-      position: 2,
-      name: t.gezinti.projeler,
-      item: new URL(bölümYolu(dil, "projeler"), Astro.site).href,
-    },
-    {
-      "@type": "ListItem",
-      position: 3,
-      name: veri.ad[dil],
-      item: new URL(kayıtYolu(dil, "projeler", proje.id), Astro.site).href,
-    },
-  ],
-}).replaceAll("<", "\\u003c");
+const başarılar = await getCollection("başarılar", (başarı) =>
+  Boolean(veri.bağlıBaşarılar?.includes(başarı.id)),
+);
+const ödüller = başarılar.filter((başarı) => başarı.data.tür === "ödül");
+const yazılar = await projeYazıları(dil, [proje.id]);
+const defter = [
+  ...başarılar.map(({ data }) => ({
+    tarih: data.tarih,
+    ad: data.ad[dil],
+    metin: data.açıklama[dil],
+  })),
+  ...yazılar.map(({ data }) => ({
+    tarih: data.tarih,
+    ad: data.başlık,
+    metin: data.açıklama,
+    yol: kayıtYolu(dil, "blog", data.slug),
+  })),
+].toSorted((a, b) => +b.tarih - +a.tarih);
+
+// Önce aynı türden projeler gelir, yer kalırsa en son güncellenenler.
+const türdeşlik = (aday: CollectionEntry<"projeler">) =>
+  aday.data.kategori === veri.kategori && aday.data.durum !== "rafa-kaldırıldı" ? 0 : 1;
+const diğerProjeler = güncelliğeGöreSırala(projeler.filter((aday) => aday.id !== proje.id))
+  .toSorted((a, b) => türdeşlik(a) - türdeşlik(b))
+  .slice(0, DİĞER_PROJE_SAYISI);
+
+const sayfaHiyerarşisi = await sayfaHiyerarşisiVerisi(dil, Astro.site, [
+  { ad: t.gezinti.projeler, yol: bölümYolu(dil, "projeler") },
+  { ad: t.kategoriSayfaları[veri.kategori].başlık, yol: kategoriYolu(dil, veri.kategori) },
+  { ad: veri.ad[dil], yol: projeYolu(dil, proje) },
+]);
 ---
 
 <TemelDüzen
   başlık={veri.ad[dil]}
   dil={dil}
   açıklama={veri.açıklama[dil]}
-  ogGörsel={veri.görseller?.find((g) => g.kapak)?.yol}
+  ogGörsel={kapak?.yol}
+  dünya="çanta"
 >
   <Fragment slot="sayfaHiyerarşisi">
-    <script type="application/ld+json" set:html={sayfaHiyerarşisi}></script>
+    <script is:inline type="application/ld+json" set:html={sayfaHiyerarşisi} />
   </Fragment>
-  <div class="proje-detay">
-    <a href={bölümYolu(dil, "projeler")} class="geri-bağlantı">{t.projeler.projelereDön}</a>
 
-    <div class="proje-detay-içerik">
-      <h1 class="proje-detay-ad">{veri.ad[dil]}</h1>
-      <p class="proje-detay-açıklama">{veri.açıklama[dil]}</p>
-
-      <div class="proje-karti-etiketler">
-        <span class="etiket" style={`border-color: ${renk.kenar}; color: ${renk.metin};`}>
-          {t.kategoriler[veri.kategori]}
-        </span>
-        <span class={`etiket etiket-${veri.durum}`}>
-          {t.durumlar[veri.durum]}
-        </span>
+  <div class="çanta-sayfası" data-proje={proje.id}>
+    <EşyaÇantası dil={dil} proje={proje}>
+      <a href={kategoriYolu(dil, veri.kategori)} class="üst-sayfa">
+        ← {t.kategoriSayfaları[veri.kategori].başlık}
+      </a>
+      <h1>{veri.ad[dil]}</h1>
+      <p>{veri.açıklama[dil]}</p>
+      <ul class="çıkartmalar">
+        <li>{t.kategoriler[veri.kategori]}</li>
+        <li>{t.durumlar[veri.durum]}</li>
+        {ödüller.map((ödül) => <li class="ödül-çıkartması">{ödül.data.ad[dil]}</li>)}
+      </ul>
+      <div class="kapak-düğmeleri">
+        <ProjeEylemleri dil={dil} proje={proje} biçim="düğme" />
       </div>
-
+      {veri.edinmeNotu && <p class="edinme-notu">{veri.edinmeNotu[dil]}</p>}
       {
-        bağlıBaşarılar.length > 0 && (
-          <div class="proje-bağlı-başarılar">
-            {bağlıBaşarılar.map((başarı) => (
-              <div class="proje-başarı-rozeti">
-                <i class={`ti ${başarı!.data.ikon}`} aria-hidden="true" />
-                <span>{başarı!.data.ad[dil]}</span>
-              </div>
+        !çizim && (
+          <p class="kapak-notu">
+            {veri.kategori === "oyun" ? t.proje.kapakNotu : t.proje.kapakNotuGenel}
+          </p>
+        )
+      }
+    </EşyaÇantası>
+
+    {veri.gömülüOyun && <GömülüOyun dil={dil} ad={veri.ad[dil]} yol={veri.gömülüOyun} />}
+
+    <section class:list={["masa-bölümü", "broşür", { görselli: çizim ?? resim }]}>
+      {
+        çizim && (
+          <figure class="kâğıt broşür-çizimi">
+            <img
+              src={çizim.src}
+              width={çizim.width}
+              height={çizim.height}
+              alt={t.proje.çizim.replace("{ad}", veri.ad[dil])}
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+        )
+      }
+      <div class="kâğıt broşür-kâğıdı">
+        {
+          resim && (
+            <figure class="broşür-resmi">
+              <img
+                src={resim.src}
+                width={resim.width}
+                height={resim.height}
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>{t.proje.illüstrasyon}</figcaption>
+            </figure>
+          )
+        }
+        <div class="broşür-metni"><UzunAçıklama /></div>
+      </div>
+    </section>
+
+    {
+      veri.tanıtımVideosu && (
+        <section class="masa-bölümü">
+          <h2>{t.proje.video}</h2>
+          <video
+            class="tanıtım-videosu"
+            src={veri.tanıtımVideosu}
+            poster={kapak?.yol}
+            controls
+            preload="none"
+          />
+        </section>
+      )
+    }
+
+    {
+      veri.karşılaştırma && (
+        <section class="masa-bölümü">
+          <h2>{t.proje.karşılaştırma}</h2>
+          <KaydırmalıKarşılaştırma dil={dil} karşılaştırma={veri.karşılaştırma} />
+        </section>
+      )
+    }
+
+    {
+      fotoğraflar.length > 0 && (
+        <section class="masa-bölümü">
+          <h2>{veri.kategori === "oyun" ? t.proje.oyundanKareler : t.proje.görseller}</h2>
+          <FotoğrafDuvarı
+            dil={dil}
+            ad={veri.ad[dil]}
+            görseller={fotoğraflar}
+            oyundanMı={veri.kategori === "oyun"}
+          />
+        </section>
+      )
+    }
+
+    {
+      takılanlar.length > 0 && (
+        <section class="masa-bölümü takılanlar">
+          <h2>{t.proje.üstüneTakılanlar}</h2>
+          {takılıÇizim && <SahneGörseli görsel={takılıÇizim} />}
+          <ul>
+            {takılanlar.map((takılan) => {
+              const darÇizim = görselBul("Case", `${proje.id}-bağlı-${takılan.id}`);
+              return (
+                <li>
+                  {darÇizim && (
+                    <img
+                      class="yalnız-dar"
+                      src={darÇizim.src}
+                      width={darÇizim.width}
+                      height={darÇizim.height}
+                      alt=""
+                      loading="lazy"
+                    />
+                  )}
+                  <h3>
+                    <a href={projeYolu(dil, takılan)}>{takılan.data.ad[dil]}</a>
+                  </h3>
+                  <p>{takılan.data.açıklama[dil]}</p>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )
+    }
+
+    {
+      defter.length > 0 && (
+        <section class="masa-bölümü defter">
+          <h2>{t.proje.defterden}</h2>
+          <ul>
+            {defter.map((not) => (
+              <li class="kâğıt bilet">
+                <time datetime={günYaz(not.tarih)}>{tarihYaz(dil, not.tarih)}</time>
+                <strong>{"yol" in not ? <a href={not.yol}>{not.ad}</a> : not.ad}</strong>
+                <p>{not.metin}</p>
+              </li>
             ))}
-          </div>
-        )
-      }
+          </ul>
+        </section>
+      )
+    }
 
-      {
-        oyunAdresi && (
-          <>
-            <hr class="proje-ayraç" />
-            <div class="proje-oyun">
-              <div class="proje-oyun-çerçeve">
-                <iframe
-                  src={oyunAdresi}
-                  title={t.projeler.oyunÇerçevesi.replace("{ad}", veri.ad[dil])}
-                  loading="lazy"
-                  allow="fullscreen"
-                  allowfullscreen
-                />
-              </div>
-              <div class="proje-oyun-alt">
-                <p class="proje-oyun-ipucu">{t.projeler.oyunİpucu}</p>
-                <a href={oyunAdresi} target="_blank" rel="noopener" class="proje-oyun-bağlantı">
-                  {t.projeler.yeniSekmedeAç}
-                  <i class="ti ti-external-link" aria-hidden="true" />
+    <section class="masa-bölümü">
+      <h2>{t.proje.diğerProjeler}</h2>
+      <ul class="anahtarlar">
+        {
+          diğerProjeler.map((diğer, konum) => {
+            const anahtar = görselAl("Case", `anahtar${konum + 1}`);
+            return (
+              <li>
+                <a href={projeYolu(dil, diğer)}>
+                  <img
+                    src={anahtar.src}
+                    width={anahtar.width}
+                    height={anahtar.height}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="anahtar-etiketi">
+                    {diğer.data.ad[dil]}
+                    <small>
+                      {t.kategoriler[diğer.data.kategori]},{" "}
+                      {t.durumlar[diğer.data.durum].toLocaleLowerCase(dil)}
+                    </small>
+                  </span>
                 </a>
-              </div>
-            </div>
-          </>
-        )
-      }
-
-      {
-        detayGörseller.length > 0 && (
-          <>
-            <hr class="proje-ayraç" />
-            <div class="proje-galeri-sistem" id="galeri">
-              <div class="proje-galeri-ana" id="galeri-ana">
-                <img src={detayGörseller[0].yol} alt={veri.ad[dil]} id="galeri-ana-gorsel" />
-              </div>
-              {detayGörseller.length > 1 && (
-                <div class="proje-galeri-şerit-kap">
-                  <button class="galeri-ok galeri-ok-sol" id="galeri-sol" aria-label="Önceki">
-                    <i class="ti ti-chevron-left" aria-hidden="true" />
-                  </button>
-                  <div class="proje-galeri-şerit" id="galeri-şerit">
-                    {detayGörseller.map((gorsel, i) => (
-                      <img
-                        src={gorsel.yol}
-                        alt={veri.ad[dil]}
-                        class={i === 0 ? "secili" : ""}
-                        data-index={i}
-                        data-yol={gorsel.yol}
-                      />
-                    ))}
-                  </div>
-                  <button class="galeri-ok galeri-ok-sag" id="galeri-sag" aria-label="Sonraki">
-                    <i class="ti ti-chevron-right" aria-hidden="true" />
-                  </button>
-                </div>
-              )}
-            </div>
-          </>
-        )
-      }
-
-      {
-        veri.detaylıAçıklama && (
-          <>
-            <hr class="proje-ayraç" />
-            <div class="proje-detaylı-açıklama">
-              {veri.detaylıAçıklama[dil].split("\n\n").map((paragraf) => (
-                <p>{paragraf}</p>
-              ))}
-            </div>
-          </>
-        )
-      }
-    </div>
-  </div>
-
-  <div class="galeri-lightbox" id="lightbox" aria-hidden="true">
-    <button class="lightbox-kapat" id="lightbox-kapat" aria-label="Kapat">
-      <i class="ti ti-x" aria-hidden="true"></i>
-    </button>
-    <div class="lightbox-içerik">
-      <button class="lightbox-ok lightbox-ok-sol" id="lightbox-sol" aria-label="Önceki">
-        <i class="ti ti-chevron-left" aria-hidden="true"></i>
-      </button>
-      <div class="lightbox-görsel-alan" id="lightbox-alan">
-        <img src="" alt="" id="lightbox-gorsel" />
-      </div>
-      <button class="lightbox-ok lightbox-ok-sag" id="lightbox-sag" aria-label="Sonraki">
-        <i class="ti ti-chevron-right" aria-hidden="true"></i>
-      </button>
-    </div>
+              </li>
+            );
+          })
+        }
+      </ul>
+    </section>
   </div>
 </TemelDüzen>
-
-<script>
-  const anaGorsel = document.getElementById("galeri-ana-gorsel") as HTMLImageElement;
-  const anaGaleri = document.getElementById("galeri-ana") as HTMLElement;
-  const şerit = document.getElementById("galeri-şerit");
-  const solOk = document.getElementById("galeri-sol") as HTMLButtonElement;
-  const sagOk = document.getElementById("galeri-sag") as HTMLButtonElement;
-  const lightbox = document.getElementById("lightbox") as HTMLElement;
-  const lightboxGorsel = document.getElementById("lightbox-gorsel") as HTMLImageElement;
-  const lightboxKapat = document.getElementById("lightbox-kapat") as HTMLButtonElement;
-
-  let mevcutIndex = 0;
-  const çokluGörsel = şerit !== null;
-
-  function görselleriAl(): HTMLImageElement[] {
-    if (!şerit) return [];
-    return Array.from(şerit.querySelectorAll("img"));
-  }
-
-  function okGüncelle() {
-    const toplam = görselleriAl().length;
-    if (çokluGörsel) {
-      if (solOk) solOk.style.visibility = mevcutIndex === 0 ? "hidden" : "visible";
-      if (sagOk) sagOk.style.visibility = mevcutIndex === toplam - 1 ? "hidden" : "visible";
-    }
-    const lightboxSolEl = document.getElementById("lightbox-sol") as HTMLButtonElement;
-    const lightboxSagEl = document.getElementById("lightbox-sag") as HTMLButtonElement;
-    if (lightboxSolEl) lightboxSolEl.style.visibility = mevcutIndex === 0 ? "hidden" : "visible";
-    if (lightboxSagEl)
-      lightboxSagEl.style.visibility = mevcutIndex === toplam - 1 ? "hidden" : "visible";
-  }
-
-  function seçiliGüncelle(index: number) {
-    const görseller = görselleriAl();
-    if (!görseller.length) return;
-    mevcutIndex = index;
-    const yol = görseller[index].dataset.yol ?? "";
-    anaGorsel.src = yol;
-    görseller.forEach((g, i) => g.classList.toggle("secili", i === index));
-    const kartGenişlik = 130;
-    şerit?.scrollTo({
-      left: Math.max(0, index * kartGenişlik - kartGenişlik),
-      behavior: "smooth",
-    });
-    okGüncelle();
-  }
-
-  function lightboxAç() {
-    lightboxGorsel.src = anaGorsel.src;
-    lightbox.classList.add("açık");
-    lightbox.setAttribute("aria-hidden", "false");
-    lightboxGorsel.onload = () => boyutlarıGüncelle();
-    if (lightboxGorsel.complete) boyutlarıGüncelle();
-  }
-
-  function lightboxKapat2() {
-    lightbox.classList.remove("açık");
-    lightbox.setAttribute("aria-hidden", "true");
-    zoomSıfırla();
-  }
-
-  function lightboxGezin(yön: number) {
-    if (!çokluGörsel) return;
-    const toplam = görselleriAl().length;
-    const yeniIndex = mevcutIndex + yön;
-    if (yeniIndex >= 0 && yeniIndex < toplam) {
-      zoomSıfırla();
-      seçiliGüncelle(yeniIndex);
-      lightboxGorsel.src = anaGorsel.src;
-      lightboxGorsel.onload = () => boyutlarıGüncelle();
-      if (lightboxGorsel.complete) boyutlarıGüncelle();
-    }
-  }
-
-  anaGaleri?.addEventListener("click", () => lightboxAç());
-
-  görselleriAl().forEach((gorsel, i) => {
-    gorsel.addEventListener("click", () => seçiliGüncelle(i));
-  });
-
-  solOk?.addEventListener("click", () => {
-    if (mevcutIndex > 0) seçiliGüncelle(mevcutIndex - 1);
-  });
-
-  sagOk?.addEventListener("click", () => {
-    const toplam = görselleriAl().length;
-    if (mevcutIndex < toplam - 1) seçiliGüncelle(mevcutIndex + 1);
-  });
-
-  lightboxKapat?.addEventListener("click", () => lightboxKapat2());
-
-  lightbox?.addEventListener("click", (e) => {
-    if (e.target === lightbox) lightboxKapat2();
-  });
-
-  document.addEventListener("keydown", (e) => {
-    if (!lightbox.classList.contains("açık")) return;
-    if (e.key === "Escape") lightboxKapat2();
-    if (e.key === "ArrowLeft") lightboxGezin(-1);
-    if (e.key === "ArrowRight") lightboxGezin(1);
-  });
-
-  // Lightbox ok butonları
-  const lightboxSol = document.getElementById("lightbox-sol") as HTMLButtonElement;
-  const lightboxSag = document.getElementById("lightbox-sag") as HTMLButtonElement;
-  lightboxSol?.addEventListener("click", (e) => {
-    e.stopPropagation();
-    lightboxGezin(-1);
-  });
-  lightboxSag?.addEventListener("click", (e) => {
-    e.stopPropagation();
-    lightboxGezin(1);
-  });
-
-  okGüncelle();
-
-  // Zoom ve sürükleme sistemi
-  const lightboxAlan = document.getElementById("lightbox-alan") as HTMLElement;
-  let zoom = 1;
-  const MIN_ZOOM = 1;
-  const MAX_ZOOM = 4;
-  let sürükleniyor = false;
-  let başlangıçX = 0;
-  let başlangıçY = 0;
-  let kaydırmaX = 0;
-  let kaydırmaY = 0;
-
-  let alanGenişlik = 0;
-  let alanYükseklik = 0;
-  let görselGenişlik = 0;
-  let görselYükseklik = 0;
-
-  function boyutlarıGüncelle() {
-    alanGenişlik = lightboxAlan.offsetWidth;
-    alanYükseklik = lightboxAlan.offsetHeight;
-    görselGenişlik = lightboxGorsel.naturalWidth;
-    görselYükseklik = lightboxGorsel.naturalHeight;
-  }
-
-  function zoomUygula() {
-    const maxKaydırmaX = Math.max(0, (görselGenişlik * zoom - alanGenişlik) / 2);
-    const maxKaydırmaY = Math.max(0, (görselYükseklik * zoom - alanYükseklik) / 2);
-    kaydırmaX = Math.max(-maxKaydırmaX, Math.min(maxKaydırmaX, kaydırmaX));
-    kaydırmaY = Math.max(-maxKaydırmaY, Math.min(maxKaydırmaY, kaydırmaY));
-    lightboxGorsel.style.transform = `translate(${kaydırmaX}px, ${kaydırmaY}px) scale(${zoom})`;
-    lightboxGorsel.style.cursor = zoom > 1 ? "grab" : "default";
-  }
-
-  function zoomSıfırla() {
-    zoom = 1;
-    kaydırmaX = 0;
-    kaydırmaY = 0;
-    zoomUygula();
-  }
-
-  lightboxAlan?.addEventListener(
-    "wheel",
-    (e) => {
-      e.preventDefault();
-      const delta = e.deltaY > 0 ? -0.15 : 0.15;
-      zoom = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, zoom + delta));
-      if (zoom === MIN_ZOOM) {
-        kaydırmaX = 0;
-        kaydırmaY = 0;
-      }
-      zoomUygula();
-    },
-    { passive: false },
-  );
-
-  lightboxGorsel?.addEventListener("mousedown", (e) => {
-    if (zoom <= 1) return;
-    e.preventDefault();
-    sürükleniyor = true;
-    başlangıçX = e.clientX - kaydırmaX;
-    başlangıçY = e.clientY - kaydırmaY;
-    lightboxGorsel.style.cursor = "grabbing";
-  });
-
-  let animasyonKaresi: number | null = null;
-
-  document.addEventListener("mousemove", (e) => {
-    if (!sürükleniyor) return;
-    kaydırmaX = e.clientX - başlangıçX;
-    kaydırmaY = e.clientY - başlangıçY;
-    if (animasyonKaresi) cancelAnimationFrame(animasyonKaresi);
-    animasyonKaresi = requestAnimationFrame(() => zoomUygula());
-  });
-
-  document.addEventListener("mouseup", () => {
-    if (!sürükleniyor) return;
-    sürükleniyor = false;
-    lightboxGorsel.style.cursor = zoom > 1 ? "grab" : "default";
-  });
-</script>
