@@ -1,5 +1,5 @@
 import type { CollectionEntry } from "astro:content";
-import { yayındakiYazılar } from "../blogYazıları";
+import { blogAçıkMı, yayındakiYazılar } from "../blogYazıları";
 import type { Dil } from "./çeviriAraçları";
 
 export type BölümAnahtarı =
@@ -142,6 +142,9 @@ export async function diğerDilYolu(yol: string, hedefDil: Dil): Promise<string>
     const hedefKategori = kategoriYolu(hedefDil, kategori);
     return kayıtSlugu ? `${hedefKategori}${kayıtSlugu}/` : hedefKategori;
   }
+
+  // Hedef dilde yazı yokken blogun sayfası da yoktur.
+  if (anahtar === "blog" && !(await blogAçıkMı(hedefDil))) return `/${hedefDil}/`;
 
   if (!kayıtSlugu) return bölümYolu(hedefDil, anahtar);
 

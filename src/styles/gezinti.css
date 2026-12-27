@@ -366,14 +366,14 @@
 
 /*
  * Mobil menüye geçiş eşiği seçilen metin boyutuna bağlıdır. Menünün ihtiyacı
- * boyutla birlikte büyür (0.85× → 813 px, 1× → 946 px, 1.15× → 1078 px) ama
+ * boyutla birlikte büyür (0.85× → 895 px, 1× → 1041 px, 1.15× → 1188 px) ama
  * medya sorguları kök yazı boyutunu GÖRMEZ: sorgudaki `rem` bile tarayıcının
  * varsayılanına göre çözülür. Bu yüzden seçilen oran `<html>` üzerine yazılır
  * ve her oran kendi eşiğini kullanır. Oran daha yazılmamışken (betik çalışmadan
  * önce) normal boyutun eşiği geçerlidir.
  */
 
-@media (max-width: 830px) {
+@media (max-width: 910px) {
   html[data-boyut="0.85"] .gezinti {
     padding: 0 1rem;
   }
@@ -389,7 +389,7 @@
   }
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1060px) {
   html:not([data-boyut="0.85"]):not([data-boyut="1.15"]) .gezinti {
     padding: 0 1rem;
   }
@@ -405,7 +405,7 @@
   }
 }
 
-@media (max-width: 1090px) {
+@media (max-width: 1205px) {
   html[data-boyut="1.15"] .gezinti {
     padding: 0 1rem;
   }

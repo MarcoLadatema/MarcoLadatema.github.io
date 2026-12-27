@@ -33,7 +33,7 @@ const bağlantılar = [
   { ad: t.gezinti.anaSayfa, yol: `/${dil}/` },
   { ad: t.gezinti.projeler, yol: bölümYolu(dil, "projeler") },
   { ad: t.gezinti.başarılar, yol: bölümYolu(dil, "başarılar") },
-  ...((await blogAçıkMı()) ? [{ ad: t.gezinti.blog, yol: bölümYolu(dil, "blog") }] : []),
+  ...((await blogAçıkMı(dil)) ? [{ ad: t.gezinti.blog, yol: bölümYolu(dil, "blog") }] : []),
   { ad: t.gezinti.sosyalMedya, yol: bölümYolu(dil, "sosyalMedya") },
   rehberBağlantısı(dil),
   { ad: t.gezinti.iletişim, yol: bölümYolu(dil, "iletişim") },

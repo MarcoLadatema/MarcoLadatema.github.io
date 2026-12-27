@@ -63,18 +63,19 @@ function dizinBiçimine(yol: string): string {
 const diğerDil: Dil = dil === "tr" ? "en" : "tr";
 const diğerYol = diğerDilAdresi ?? (await diğerDilYolu(sayfaYolu, diğerDil));
 const bölüm = bölümÇöz(sayfaYolu);
-const çevirisizBlogYazısıMı =
+// Karşılığı olmayan yazı ve blog listesi hreflang vermez; dil düğmesi yine en yakın sayfaya gider.
+const blogKarşılığıYokMu =
   diğerDilAdresi === undefined &&
   bölüm?.anahtar === "blog" &&
-  Boolean(bölüm.kayıtSlugu) &&
-  diğerYol === bölümYolu(diğerDil, "blog");
+  (diğerYol === `/${diğerDil}/` ||
+    (Boolean(bölüm.kayıtSlugu) && diğerYol === bölümYolu(diğerDil, "blog")));
 
 const kendiYolu = dizinBiçimine(Astro.url.pathname);
 const sayfaUrl = new URL(
   diğerDilAdresi === undefined ? kendiYolu : Astro.url.pathname,
   Astro.site,
 ).toString();
-const eşYol = çevirisizBlogYazısıMı ? undefined : dizinBiçimine(diğerYol);
+const eşYol = blogKarşılığıYokMu ? undefined : dizinBiçimine(diğerYol);
 const türkçeYol = dil === "tr" ? sayfaUrl : eşYol && new URL(eşYol, Astro.site).toString();
 const ingilizceYol = dil === "en" ? sayfaUrl : eşYol && new URL(eşYol, Astro.site).toString();
 ---

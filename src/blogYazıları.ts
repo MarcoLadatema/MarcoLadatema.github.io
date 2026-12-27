@@ -25,7 +25,7 @@ export async function projeYazıları(dil: Dil, projeKimlikleri: string[]): Prom
   );
 }
 
-/** Hiçbir dilde yazı yokken blogun sayfası üretilmez ve menüde yeri olmaz; ilk yazıyla geri gelir. */
-export async function blogAçıkMı(): Promise<boolean> {
-  return (await yayındakiYazılar()).length > 0;
+/** Bir dilde yazı yokken blogun o dilde sayfası üretilmez ve menüde yeri olmaz; ilk yazıyla geri gelir. */
+export async function blogAçıkMı(dil: Dil): Promise<boolean> {
+  return (await yayındakiYazılar(dil)).length > 0;
 }

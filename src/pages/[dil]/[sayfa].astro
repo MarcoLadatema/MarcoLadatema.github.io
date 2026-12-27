@@ -11,14 +11,18 @@ import İletişimBölümü from "../../components/Sections/İletişimBölümü.a
 
 export async function getStaticPaths() {
   const diller: Dil[] = ["tr", "en"];
-  const blogVarMı = await blogAçıkMı();
-  const bölümler = bölümAnahtarları().filter((anahtar) => anahtar !== "blog" || blogVarMı);
-  return diller.flatMap((dil) =>
-    bölümler.map((anahtar) => ({
-      params: { dil, sayfa: bölümSlugu(dil, anahtar) },
-      props: { dil, anahtar },
-    })),
-  );
+  const sayfalar = diller.map(async (dil) => {
+    const blogVarMı = await blogAçıkMı(dil);
+
+    return bölümAnahtarları()
+      .filter((anahtar) => anahtar !== "blog" || blogVarMı)
+      .map((anahtar) => ({
+        params: { dil, sayfa: bölümSlugu(dil, anahtar) },
+        props: { dil, anahtar },
+      }));
+  });
+
+  return (await Promise.all(sayfalar)).flat();
 }
 
 interface Props {
