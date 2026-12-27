@@ -76,7 +76,7 @@
 .karşılama {
   position: relative;
   z-index: 1;
-  margin-bottom: -9vw;
+  margin-bottom: max(-9vw, -180px);
   padding: 7rem 15.4% 0;
 }
 
@@ -306,13 +306,19 @@
   height: 62%;
 }
 
-.doğrudan-oyna {
-  display: inline-block;
-  margin-left: 1.4rem;
+.televizyon-yazısı {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.4rem;
+}
+
+.televizyon-yazısı :is(h2, p) {
+  width: 100%;
 }
 
 .televizyon-yazısı p {
-  margin: 0.55em 0 1.1em;
+  margin: 0 0 0.35em;
   font-size: max(1.3cqw, 1rem);
 }
 
@@ -377,6 +383,20 @@
 
 /* #endregion */
 /* #region Son Gelişmeler */
+
+/* Kâğıt görüntünün içindedir. Görüntü gecikirse koyu yazı koyu zeminde kalmasın diye katın o yerinde
+   kâğıt renginde bir yedek durur; görüntü gelince üstünü bütünüyle örter. */
+.kat:has(> ul > .ilan) {
+  background: linear-gradient(#e9dfd7, #e9dfd7) 54% 36% / 50% 56% no-repeat;
+}
+
+.kat:has(> .pano-yazısı) {
+  background: linear-gradient(#e9dfd7, #e9dfd7) 64% 27% / 42% 64% no-repeat;
+}
+
+.kat:has(> .sokak-kapısı) {
+  background: linear-gradient(#e8ddd5, #e8ddd5) 28.4% 47% / 8.4% 24% no-repeat;
+}
 
 .ilan {
   top: 30.5%;
@@ -501,6 +521,61 @@
 }
 
 /* #endregion */
+/* #region Sahneye Sığan Yazı */
+
+/* Kâğıt, pano ve oda çizimin parçasıdır, ekranla küçülür. Yazının okunur alt sınırı (rem) bu yüzden bir de
+   sahneye bağlı üst sınır alır (cqw): ne dar pencerede ne büyük yazı seçiliyken kâğıdından büyük olur. */
+@media (min-width: 961px) {
+  [data-dünya] .televizyon-yazısı h2 {
+    font-size: min(clamp(2.3rem, 3.5vw, 3.6rem), 3.6cqw);
+  }
+
+  /* Ok, adın yanından alt satıra düşmesin. */
+  [data-dünya] .seçki-yazıları h3 {
+    font-size: min(clamp(1.7rem, 2.3vw, 2.4rem), 2.5vw);
+  }
+
+  .televizyon-yazısı p {
+    font-size: min(max(1.3cqw, 1rem), 1.55cqw);
+  }
+
+  .televizyon-yazısı .sahne-düğmesi {
+    font-size: min(clamp(1.45rem, 1.75vw, 1.9rem), 2.3cqw);
+  }
+
+  .doğrudan-oyna {
+    font-size: min(1.0625rem, 1.6cqw);
+  }
+
+  .ilan time {
+    font-size: min(max(1.12cqw, 0.94rem), 1.36cqw);
+  }
+
+  .ilan strong {
+    font-size: min(clamp(1.35rem, 1.9cqw, 2rem), 2.05cqw);
+  }
+
+  /* Kutunun kendi boyu da sahneye bağlıdır: satır arası bağlantının değil, kutunun boyundan gelir. */
+  .pano-yazısı {
+    padding-inline: 2cqw;
+    font-size: 1.2cqw;
+  }
+
+  [data-dünya] .pano-yazısı h2 {
+    font-size: 2.8cqw;
+  }
+
+  .pano-yazısı p {
+    font-size: min(max(1.24cqw, 0.94rem), 1.3cqw);
+    line-height: 1.42;
+  }
+
+  .pano-yazısı a {
+    font-size: min(max(1.2cqw, 0.97rem), 1.36cqw);
+  }
+}
+
+/* #endregion */
 /* #region Dar Ekran */
 
 @media (max-width: 960px) {
@@ -508,11 +583,6 @@
     max-width: 40rem;
     margin-inline: auto;
     padding-inline: 0.75rem;
-  }
-
-  [data-dünya="bina"] .gökyüzü {
-    left: calc(50% - 50vw);
-    width: 100vw;
   }
 
   [data-sahne="bina"] :is(.süs-3, .süs-4, .süs-5, .süs-7, .süs-8) {
@@ -684,6 +754,7 @@
   }
 
   .ilan img {
+    background: #e9dfd7;
     width: 100%;
     height: auto;
     aspect-ratio: 1 / 0.74;

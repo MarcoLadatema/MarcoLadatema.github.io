@@ -75,10 +75,11 @@
   background: var(--renk-yüzey);
   border: 0.5px solid var(--renk-kenar);
   border-radius: var(--yarıçap);
+  min-height: 2.75rem;
   padding: 0.6rem 0.875rem;
   color: var(--renk-metin);
   font-family: var(--font-gövde);
-  font-size: 0.9rem;
+  font-size: 1rem;
   width: 100%;
   transition: border-color var(--geçiş);
   box-sizing: border-box;
@@ -110,6 +111,7 @@
 }
 
 .form-gonder-butonu {
+  min-height: 2.75rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;

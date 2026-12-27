@@ -4,9 +4,11 @@
 
 [data-dünya="cephe"] {
   color: #2a2433;
+  /* Menü yazısı kısa sayfada da koyu tonda kalsın diye ilk duraklar pikselle verilir. */
   background: linear-gradient(
-    #6a4f86 0,
-    #c07898 11%,
+    #5f477b 0,
+    #6a4f86 6rem,
+    #c07898 max(11%, 20rem),
     #e9a08e 19%,
     #a86f92 30%,
     #56447a 46%,
@@ -168,7 +170,14 @@
   color: var(--gece);
 }
 
-.ışık-açıklaması button {
+.bant-ışıklar > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+}
+
+.bant-ışıklar > div button {
+  height: auto;
   min-height: 2.4rem;
   padding: 0.3rem 0.75rem;
   border: 1.5px solid #2a243355;
@@ -179,11 +188,11 @@
   cursor: pointer;
 }
 
-.ışık-açıklaması button:hover {
+.bant-ışıklar > div button:hover {
   border-color: #2a2433;
 }
 
-.ışık-açıklaması button[aria-pressed="true"] {
+.bant-ışıklar > div button[aria-pressed="true"] {
   border-color: #2a2433;
   background: #2a2433;
   color: var(--kâğıt);
@@ -208,6 +217,19 @@
   font-family: var(--font-gövde);
   font-size: 1rem;
   cursor: pointer;
+}
+
+/* Tabela çizimin parçasıdır; içindekiler onunla küçülür. */
+@media (min-width: 961px) {
+  .cephe-tabelası :is(input, select) {
+    height: min(2.75rem, 4.2cqw);
+    font-size: min(1rem, 1.6cqw);
+  }
+
+  .cephe-tabelası .süzgeç-düğmeleri button {
+    height: min(2.4rem, 3.8cqw);
+    font-size: min(0.94rem, 1.52cqw);
+  }
 }
 
 /* #endregion */
@@ -404,6 +426,11 @@
 /* #endregion */
 /* #region Sokak Kapısı */
 
+/* Kapıdaki kâğıt görüntünün içindedir; görüntü gecikirse yazı yine okunsun. */
+[data-dünya="cephe"] .kat:has(> .cephe-kapısı) {
+  background: linear-gradient(#eadfd3, #eadfd3) 50% 37% / 9% 20% no-repeat;
+}
+
 .cephe-kapısı {
   left: 50%;
   top: 39.6%;
@@ -420,7 +447,10 @@
   margin-inline: auto;
   padding: clamp(2rem, 4vw, 4rem) clamp(1.5rem, 4.6vw, 6rem);
   border-top: 1.1rem solid #35574a;
-  background: url("../assets/Facade/duvar-s1.webp") 50% 0 / 130% auto repeat-y;
+  /* Alt uç, sokak görüntüsünün üst kenarındaki tona yaklaşır; birleşim çizgi gibi durmaz. */
+  background:
+    linear-gradient(transparent, #a69498) 0 100% / 100% 16rem no-repeat,
+    url("../assets/Facade/duvar-s1.webp") 50% 0 / 130% auto repeat-y;
   box-shadow: 0 -0.6rem 0 #24443a;
 }
 
@@ -532,12 +562,13 @@
 
   .süzgeç-arama {
     position: static;
+    flex-wrap: wrap;
     width: 100%;
     margin-top: 0.75rem;
   }
 
   .süzgeç-arama input {
-    flex: 1;
+    flex: 1 1 6rem;
     width: auto;
     min-width: 0;
   }
@@ -575,9 +606,13 @@
     margin-top: 0.4rem;
   }
 
+  .bant-ışıklar > div {
+    display: block;
+  }
+
   .ışık-açıklaması {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
   }
 
   .ışık-açıklaması .süzgeç-adı {

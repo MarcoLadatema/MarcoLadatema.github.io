@@ -123,9 +123,16 @@ const ingilizceYol = dil === "en" ? sayfaUrl : eşYol && new URL(eşYol, Astro.s
     <TemaBaşlatıcı />
   </head>
   <body data-dünya={dünya}>
+    {
+      dünya && (
+        <a href="#içerik" class="içeriğe-atla">
+          {t.gezinti.içeriğeAtla}
+        </a>
+      )
+    }
     <YükleniyorAnimasyon />
     <Gezinti dil={dil} t={t} diğerDilAdresi={diğerDilAdresi} />
-    <main>
+    <main id={dünya && "içerik"} tabindex={dünya && "-1"}>
       <slot />
     </main>
     <AltBilgi dil={dil} t={t}>

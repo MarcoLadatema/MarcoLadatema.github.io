@@ -99,21 +99,6 @@ const durumSüzgeçleri = Object.entries(t.projeler.ışıklar).filter(([durum])
               ))
             }
           </div>
-          <div class="süzgeç-düğmeleri" role="group" aria-labelledby="süzgeç-platform">
-            <span class="süzgeç-adı" id="süzgeç-platform">{t.projeler.platformSüzgeci}</span>
-            {
-              platformSüzgeçleri.map(([platform, ad]) => (
-                <button
-                  type="button"
-                  data-süzgeç="platform"
-                  data-değer={platform}
-                  aria-pressed="false"
-                >
-                  {ad}
-                </button>
-              ))
-            }
-          </div>
         </details>
       </form>
     </div>
@@ -134,6 +119,21 @@ const durumSüzgeçleri = Object.entries(t.projeler.ışıklar).filter(([durum])
               aria-pressed="false"
             >
               {metin}
+            </button>
+          ))
+        }
+      </div>
+      <div
+        class="süzgeç-düğmeleri"
+        id="platform-süzgeci"
+        role="group"
+        aria-labelledby="süzgeç-platform"
+      >
+        <span class="süzgeç-adı" id="süzgeç-platform">{t.projeler.platformSüzgeci}</span>
+        {
+          platformSüzgeçleri.map(([platform, ad]) => (
+            <button type="button" data-süzgeç="platform" data-değer={platform} aria-pressed="false">
+              {ad}
             </button>
           ))
         }
@@ -312,11 +312,15 @@ const durumSüzgeçleri = Object.entries(t.projeler.ışıklar).filter(([durum])
     arama.focus();
   });
 
-  // Dar ekranda süzgeçler kapalı başlar; ilk ekranda projeler görünsün.
+  // Dar ekranda süzgeçler kapalı başlar; ilk ekranda projeler görünsün. Platform satırı geniş ekranda
+  // duvardadır, çünkü tabela çizimin parçasıdır ve ikinci satıra yetmez.
   const kutu = form.querySelector<HTMLDetailsElement>(".süzgeç-kutusu")!;
   const darEkran = matchMedia("(max-width: 960px)");
+  const platformlar = document.querySelector<HTMLElement>("#platform-süzgeci")!;
+  const duvar = platformlar.parentElement!;
   const kutuyuAyarla = () => {
     kutu.open = !darEkran.matches;
+    (darEkran.matches ? kutu : duvar).append(platformlar);
   };
   darEkran.addEventListener("change", kutuyuAyarla);
   kutuyuAyarla();

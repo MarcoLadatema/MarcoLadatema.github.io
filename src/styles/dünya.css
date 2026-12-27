@@ -62,7 +62,8 @@ html :where([data-dünya]:not([data-dünya="gece"])) main {
 }
 
 [data-dünya] h1 {
-  font-size: clamp(2.9rem, 6.3vw, 6.5rem);
+  /* En uzun başlık sözcüğü 320 pikselde büyük yazıyla da sığar. */
+  font-size: clamp(min(2.9rem, 13vw), 6.3vw, 6.5rem);
   letter-spacing: -0.01em;
 }
 
@@ -107,6 +108,28 @@ html :where([data-dünya]:not([data-dünya="gece"]) main) :is(p, a, dl, dd, figu
   color: #d9d2dc;
 }
 
+/* Klavyeyle gezen, menüyü atlayıp içeriğe geçer; yalnız odaklanınca görünür. */
+.içeriğe-atla {
+  position: absolute;
+  z-index: 400;
+  left: 1rem;
+  top: -10rem;
+  padding: 0.8rem 1.2rem;
+  border-radius: 5px;
+  background: var(--lamba);
+  color: var(--gece);
+  font-weight: 700;
+}
+
+.içeriğe-atla:focus {
+  top: 1rem;
+}
+
+[data-dünya] main:focus {
+  outline: 0;
+  box-shadow: none;
+}
+
 .gizli-metin {
   position: absolute;
   width: 1px;
@@ -130,7 +153,7 @@ html :where([data-dünya]:not([data-dünya="gece"]) main) :is(p, a, dl, dd, figu
 }
 
 [data-dünya] .gezinti-logo span {
-  font-size: 1.55rem;
+  font-size: min(1.55rem, 7.2vw);
   font-weight: 800;
   letter-spacing: 0;
 }
@@ -151,6 +174,22 @@ html :where([data-dünya]:not([data-dünya="gece"]) main) :is(p, a, dl, dd, figu
 
 [data-dünya] .gezinti-menü a.aktif {
   color: #ffe3b0;
+}
+
+/* Bu sayfalarda üst satır sayfayla kayar; açık panel de onunla gider. */
+[data-dünya] :is(.ayarlar-paneli, .mobil-menü) {
+  position: absolute;
+}
+
+/* Simgelerin yeri değişmez, basılan alan 44 piksele çıkar. */
+[data-dünya] .gezinti-sağ {
+  gap: 0;
+  margin-right: -0.6rem;
+}
+
+[data-dünya] :is(.hamburger, .ayarlar-butonu) {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
 }
 
 /* Sahnenin ışığı sabit olduğundan tema seçimi bu sayfalarda bir şey değiştirmez. */
@@ -176,6 +215,70 @@ html :where([data-dünya]:not([data-dünya="gece"]) main) :is(p, a, dl, dd, figu
 
 .kat-yazısı {
   position: absolute;
+}
+
+/* Bina çok geniş ekranda büyümeyi bırakır, yoksa yazısı küçük kalır ve bir kat ekrana sığmaz. Gökyüzü
+   main'e değil sayfaya yayılır. */
+:is([data-dünya="bina"], [data-dünya="cephe"]) main {
+  position: static;
+  max-width: 2000px;
+  margin-inline: auto;
+}
+
+/* Sokağın yanlara uzayan parçası. Renkler ve yükseklikler, sokak görüntüsünün kenar sütunundandır. */
+@media (min-width: 2001px) {
+  [data-dünya="bina"] main > section:last-of-type > .kat,
+  [data-dünya="cephe"] main > .kat:last-of-type {
+    isolation: isolate;
+  }
+
+  /* Görüntünün iki ucu uzantıya karışır, birleşim yeri görünmez. */
+  [data-dünya="bina"] main > section:last-of-type > .kat > picture,
+  [data-dünya="cephe"] main > .kat:last-of-type > picture {
+    mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  }
+
+  [data-dünya="bina"] main > section:last-of-type > .kat::before,
+  [data-dünya="cephe"] main > .kat:last-of-type::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0 calc(50% - 50vw);
+    background: linear-gradient(
+      to top,
+      #352531 9.9%,
+      #3f2a38 9.9% 14%,
+      #5c4757 14% 14.3%,
+      #664c5e 14.3% 15.5%,
+      #6f5668 15.5% 16.2%,
+      #654d5e 16.2% 17.7%,
+      #5b4b58 17.7% 18.4%,
+      #4f404c 18.4% 18.6%,
+      #2f1f2b 18.6% 18.8%,
+      #251f26 18.8% 27.4%,
+      transparent 27.4%
+    );
+  }
+
+  [data-dünya="cephe"] main > .kat:last-of-type::before {
+    background: linear-gradient(
+      to top,
+      #362e3e 9.5%,
+      #413341 9.5% 10%,
+      #534150 10% 15.6%,
+      #5d495e 15.6% 15.9%,
+      #634c68 15.9% 17.3%,
+      #6c5572 17.3% 17.5%,
+      #77607a 17.5% 17.8%,
+      #826b79 17.8% 18.7%,
+      #786373 18.7% 19.7%,
+      #6c596d 19.7% 20.8%,
+      #5b4c5f 20.8% 21%,
+      #322b3b 21% 27.6%,
+      #2a2631 27.6% 31%,
+      transparent 31%
+    );
+  }
 }
 
 /* Bant: iki kat arasındaki döşeme. Yüzeyi binanın kendi dilimidir ve yazı uzadıkça tekrarlanır. */
@@ -241,6 +344,7 @@ html :where([data-dünya]:not([data-dünya="gece"]) main) :is(p, a, dl, dd, figu
 }
 
 .vurgulu-bağlantı {
+  position: relative;
   font-weight: 700;
   text-decoration: underline;
   text-decoration-thickness: 2px;
@@ -251,12 +355,20 @@ html :where([data-dünya]:not([data-dünya="gece"]) main) :is(p, a, dl, dd, figu
   text-decoration-thickness: 3px;
 }
 
+/* Kısa bağlantının görünüşü aynı kalır, basılan alanı büyür. */
+:is(.vurgulu-bağlantı, .üst-sayfa)::before {
+  content: "";
+  position: absolute;
+  inset: -0.65rem -0.4rem;
+}
+
 /* Sokak kapısındaki kâğıt: iki binada da kapının camına asılıdır. */
 .kapı-kâğıdı {
   position: absolute;
   translate: -50% -50%;
+  padding-inline: 0.5cqw;
   text-align: center;
-  font: 800 max(1.85cqw, 1.25rem) / 1.02 var(--font-başlık);
+  font: 800 min(max(1.7cqw, 1.25rem), 1.75cqw) / 1.02 var(--font-başlık);
 }
 
 [data-dünya] main .kapı-kâğıdı {
