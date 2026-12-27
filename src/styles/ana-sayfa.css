@@ -72,8 +72,10 @@
 /* #endregion */
 /* #region Karşılama ve Kat Düğmeleri */
 
+/* Çatının saydam üst kısmı bu yazının altına uzanır. Yazı önde durmazsa bağlantıya basılamaz. */
 .karşılama {
   position: relative;
+  z-index: 1;
   margin-bottom: -9vw;
   padding: 7rem 15.4% 0;
 }

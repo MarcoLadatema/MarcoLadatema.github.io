@@ -644,10 +644,15 @@
     background: #cdc4c2;
   }
 
+  /* Kapı ve başlık ekranla küçülür: en uzun başlık sözcüğü 320 pikselde de satıra sığmalı. */
   .kategori-girişi {
-    grid-template-columns: 8rem 1fr;
-    gap: 1.5rem;
+    grid-template-columns: min(8rem, 26vw) minmax(0, 1fr);
+    gap: min(1.5rem, 5vw);
     align-items: center;
+  }
+
+  [data-dünya] .kategori-girişi h1 {
+    font-size: min(2.9rem, 11.5vw);
   }
 
   .haber-listesi li {
