@@ -366,9 +366,16 @@ html :where([data-dünya]:not([data-dünya="gece"]) main) :is(p, a, dl, dd, figu
 .kapı-kâğıdı {
   position: absolute;
   translate: -50% -50%;
-  padding-inline: 0.5cqw;
   text-align: center;
-  font: 800 min(max(1.7cqw, 1.25rem), 1.75cqw) / 1.02 var(--font-başlık);
+  font: 800 min(1.4rem, 5vw) / 1.02 var(--font-başlık);
+}
+
+/* Dar ekranda kat bir kapsayıcı değildir, cqw orada ekranı ölçer; bu sınır yalnız geniş sahnede geçerlidir. */
+@media (min-width: 961px) {
+  .kapı-kâğıdı {
+    padding-inline: 0.5cqw;
+    font-size: min(max(1.7cqw, 1.25rem), 1.75cqw);
+  }
 }
 
 [data-dünya] main .kapı-kâğıdı {

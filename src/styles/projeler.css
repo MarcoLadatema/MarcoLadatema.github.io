@@ -4,11 +4,12 @@
 
 [data-dünya="cephe"] {
   color: #2a2433;
-  /* Menü yazısı kısa sayfada da koyu tonda kalsın diye ilk duraklar pikselle verilir. */
+  /* Menü yazısı kısa sayfada da koyu tonda kalsın diye ilk durak pikselle verilir. Sonrakiler yüzdedir:
+     biri pikselle verilirse kısa sayfada öbürünü geçer ve gökyüzünde çizgi görünür. */
   background: linear-gradient(
     #5f477b 0,
     #6a4f86 6rem,
-    #c07898 max(11%, 20rem),
+    #c07898 11%,
     #e9a08e 19%,
     #a86f92 30%,
     #56447a 46%,
@@ -669,7 +670,6 @@
     left: 42.4%;
     top: 39%;
     width: 21%;
-    font-size: 1.4rem;
   }
 
   .kategori-duvarı {
