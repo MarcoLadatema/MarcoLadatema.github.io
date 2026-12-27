@@ -58,6 +58,10 @@ Ana sayfa kesit bina, Projeler binanın cephesi, proje sayfası eşya çantasıd
 
 ### Açık kalanlar
 
+- **Denenmeyenler:** Gerçek telefon, Safari, Firefox ve ekran okuyucu.
+- **Telefonda süzgeç:** Süzgeç seçilince sonuç başlığı ekranın altında kalabiliyor.
+- **Tür denetimi:** Projede TypeScript kurulu değil, türler yalnız derlemede görülen kadar denetleniyor.
+
 - **Başlangıç tarihleri:** Yalnız Obakent (deposunun ilk günü) ve Kurokos (jam’in ilk günü) dolu; ötekiler boş ve sayfada görünmüyor.
 
 ---
@@ -215,6 +219,13 @@ Rehber içeriği şeritte tek toplam olarak görünür. Türe göre döküm Oyun
 - Rehberin adres haritası BG3 proje köküne bağlanır. Rehber bağlantılarına sondaki eğik çizgi eklenir ve ana menüdeki Oyun Rehberleri başlığı kaldırılır.
 - Rehberin sayımı kendi kapısından verilir. Ana sayfadaki toplam ve kategori kutusu ile kategori sayfasındaki tür dökümleri bağlanır.
 - Adres geçişi, rehberin ayrı depoya taşınma planıyla birlikte ele alınır.
+- Rehberin 27 Aralık 2026 denetiminde bulunan görünüm kusurları bu fazda düzeltilir:
+  - 600 piksel ve altında kabiliyet ve seviye tablolarının sağı görünmüyor, yana kaydığını gösteren bir işaret yok.
+  - Giriş kartı 320 pikselde 23 piksel taşıyor, 390 pikselde üç sütuna sıkışıyor.
+  - Büyüler sayfası telefonda yaklaşık 49 ekran; başa dönme ya da harfe atlama yok.
+  - 961 pikselde menüdeki üç başlık iki satıra bölünüyor.
+  - Başlıkla altındaki yazı ya da kart arasında boşluk yok, bazı etiketler 11,2 piksel. İstenen 600 kalınlığı yüklü olmadığı için kalın yazılar yapay görünüyor.
+  - Açık temada hane sayılarının karşıtlığı 4,1. İçeriğe atlama bağlantısı yalnız ana sitede var.
 
 **Bağımlılık.** S0 ve `main` dalının `bg3/rehber` dalına birleştirilmesi.
 
