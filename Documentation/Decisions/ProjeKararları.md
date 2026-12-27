@@ -1058,9 +1058,23 @@ Aynı geçişte iki terim düzeltildi: `kurtarmaZarı` alanı **`kurtarmaAtış�
 
 Obakent, aynı alan adında ayrı bir GitHub Pages proje sitesi olarak `/obakent/` altında yayınlanır. Proje sayfası oyunu bir çerçevede gösterir; ziyaretçi siteden ayrılmadan oynar.
 
-Şemaya isteğe bağlı **`gömülüOyun`** alanı eklendi. Değeri oyunun kök-göreli yoludur (`"/obakent/"`). `ProjeDetayı.astro` alan doluysa yola sayfanın dilini `?dil=tr|en` olarak ekler ve oyunu galeriden önce, 16:9 (dar ekranda 3:4), `loading="lazy"` bir çerçevede gösterir. Çerçeve, oyunun tam ekran düğmesi çalışsın diye `allow="fullscreen"` taşır. Altında kısa bir kontrol ipucu ve "Yeni sekmede aç" bağlantısı durur; metinler `tr.json`/`en.json` içindedir.
+Şemaya isteğe bağlı **`gömülüOyun`** alanı eklendi. Değeri oyunun kök-göreli yoludur (`"/obakent/"`). `ProjeDetayı.astro` alan doluysa galeriden önce, 16:9 (dar ekranda 3:4) bir alanda projenin kapağını ve **Oyna** düğmesini gösterir. Oyun yalnızca düğmeye basılınca, sayfanın dili `?dil=tr|en` olarak eklenmiş adresten yüklenir. Çerçeve, oyunun kendi tam ekran düğmesi çalışsın diye `allow="fullscreen"` taşır. Altında kısa bir kontrol ipucu, oyun yüklenince beliren "Tam ekran" düğmesi ve "Yeni sekmede aç" bağlantısı durur. Tam ekranı desteklemeyen tarayıcıda (iPhone) düğme gizli kalır; metinler `tr.json`/`en.json` içindedir.
 
 `?dil=` parametresi ve `/obakent/` yolu iki depo arasındaki tek sözleşmedir. Oyun siteye, site oyunun koduna bağımlı değildir. Biri değişirse bu kayıt da güncellenir. Yerel önizlemede çerçeve 404 verir; oyun yalnızca yayında vardır.
+
+---
+
+## 64. Ana site çizilmiş bir dünyada geçer
+
+Ana sayfa bir binanın kesiti, Projeler o binanın cephesi, proje sayfası açık bir eşya çantasıdır (kullanıcı onayı, 26 Aralık 2026).
+
+- **Sahne görüntü, yazı HTML’dir.** Görüntülerin içinde yalnız kutu kapaklarının adı ve çizimlerdeki yön yazıları vardır. Yazı uzayınca katların arasındaki döşeme bantları uzar.
+- **Görüntü proje kimliğiyle bulunur** (`src/projeGörselleri.ts`). Çizimi olmayan proje düzeni bozmaz: çantası düz renkle çizilir, penceresi yoksa Projeler sayfasının altındaki bantta çıkar.
+- **Pencerelerin sırası iki yerde tutulur:** `cepheDüzeni.ts` ve görüntüyü çizen `cephe.py`. Biri değişirse öbürü de değişir. Bir projenin durumu değişince penceresi yeniden çizilir, çünkü ışık, perde ve stor görüntünün içindedir.
+- **Tema seçimi bu sayfalarda yoktur.** Sahnenin ışığı sabittir; açık ve koyu tema rehberde geçerlidir.
+- **960 pikselin altında** bina tek sütuna iner ve her oda kendi kadrajıyla gelir.
+- **Oyundan kare ile illüstrasyon ayrı durur.** Üretilen görsel yalnız kapakta kullanılır ve kapakta illüstrasyon olduğu yazar.
+- Yazı tipleri Big Shoulders Display ve Instrument Sans’tır; ikisi de SIL Open Font License 1.1 ile npm paketinden gelir.
 
 ---
 

@@ -29,11 +29,32 @@ Kararlar 4–5 Aralık 2026’da kullanıcı tarafından verildi. Doğrulanacak 
 
 ---
 
-## Durum (26 Aralık 2026)
+## Durum (27 Aralık 2026)
 
-- **S0:** Durum değerleri PR #10 ile yenilendi ve Türkçe karakterle yazılıyor: `aktif`, `bakımda`, `ara-verildi`, `fikir`, `rafa-kaldırıldı`. Şemanın yeni alanları ve kategori adresleri ad seçimini bekliyor.
-- **S3:** Ana sayfa için altı görsel yön çizildi, seçim kullanıcıda. S1 ve S2’nin görünümü seçilen yöne uyar.
-- **S4:** Obakent’in proje kaydı ve gömülü oyunu PR #9 ile açıldı (karar 63). Kalanlar: oyunun **Oyna** ile yüklenmesi, tam ekran düğmesi, yeni kategori adresi, **Hemen dene** bağlantısı ve mobil denemenin kaydı.
+Ana sayfa kesit bina, Projeler binanın cephesi, proje sayfası eşya çantasıdır (karar 64). Taslaklar ve görselleri çizen betikler marka deposunda, `Documentation/SiteTasarımları/2026-12-26/Taslaklar3/` altındadır.
+
+- **S0:** Tamam (karar 63 ve öncesi). Adları değişebilecekler: kategori değerleri (`oyun-rehberi`, `unity-paketi`, `mod`), alan adları `çantaBölmeleri`, `temelProje`, `karşılaştırma`, `edinmeNotu`, `projeAçıklamaları` ve bileşen adları (`src/components/World/`, `src/components/Projects/`).
+- **S1, S2, S3:** Kodlandı. Derleme geçti, ana sitede kırık bağlantı ve yatay taşma yok; süzgeç, arama, fotoğraf büyütme, karşılaştırma kolu ve oyunun açılması tıklanarak denendi. İki bağımsız eleştirinin küçük maddeleri işlendi.
+  - **Yapılmadı:** gerçek telefon ve ekran okuyucu denemesi, tanıtım videosu (kaydı olan proje yok), Obakent’in ileri çağ ve savaş kareleri.
+- **S4:** Oyun proje sayfasındaki el konsolunda **Başlat** ile yükleniyor, ana sayfadaki televizyonlu oda çantaya açılıyor. Kalan: gerçek telefonda deneme.
+- **S5’e kalanlar:** Rehber henüz proje kaydı değil. Penceresini `RehberKartı.astro` çiziyor, ana sayfadaki kapı rehberin bugünkü adresine gidiyor, rehber sayısı özette yok.
+
+### Yeni çizim isteyen iyileştirmeler
+
+- Telefonda çanta kapağındaki kutunun sağ alt köşesi kadrajdan taşıyor.
+- Kapaklar üç ayrı teknikte (resim, kesme kâğıt, keçe); tek elden çıkmış gibi yenilenebilir.
+- Şapka “rol” anlamını Türkçede vermiyor, yerine yaka kartı çizilebilir. Takvim yaprağına gerçek tarih basılabilir.
+- Logo arması menüdeki küçük boyda okunmuyor; sade bir küçük sürüm gerekiyor.
+
+### İçerik ilkeleri
+
+- Site “açık kaynak” demez ve kaynak kodu düğmesi koymaz. Kodu görebilmek kullanma izni değildir. `kaynak-kodu` eylemi şemadan kalktı.
+- Üretilen görsel yalnız kapak ya da illüstrasyondur; oyundan kareler bölümüne yalnız gerçek oyun görüntüsü girer.
+- Yayımlanmış yazı yokken blogun sayfası üretilmez ve menüde yeri olmaz; `taslak` alanı kalkan ilk yazıyla geri gelir. Açılmamış sosyal medya hesabı `hazır: false` ile kayıtta bekler, sayfada görünmez.
+
+### Açık kalanlar
+
+- **Başlangıç tarihleri:** Yalnız Obakent (deposunun ilk günü) ve Kurokos (jam’in ilk günü) dolu; ötekiler boş ve sayfada görünmüyor.
 
 ---
 
@@ -82,7 +103,6 @@ Sayısal özet içerikten otomatik hesaplanır. Eşiğin altındaki rakam gizlen
 | --- | --- |
 | Proje sayısı | 5 |
 | Başarı sayısı | 3 |
-| Platform sayısı | 3 |
 | Rehber içeriği | İçerik türü başına 50 |
 
 Rehber içeriği şeritte tek toplam olarak görünür. Türe göre döküm Oyun Rehberleri kategori kutusunda ve kategori sayfasında yer alır. Ayrılabilirlik kuralı gereği rehberin kendi sayımını `src/BG3/anaSiteBağlantısı.ts` üzerinden sunması önerildi. Sayımın bu kapıdan nasıl verileceği uygulamada netleşir.
@@ -94,7 +114,7 @@ Rehber içeriği şeritte tek toplam olarak görünür. Türe göre döküm Oyun
 - Projeler açılışta kategori başlıkları altında gruplanır. Her başlık kendi kategori sayfasına bağlanır. Süzgeç veya arama kullanıldığında eşleşmeler tek düz listede gösterilir.
 - Tür, platform ve durum süzgeçleri, sıralama ve arama kutusu yer alır. Statik sitede aramanın nasıl yapılacağı araştırılır.
 - Varsayılan sırada son güncellenen proje önce gelir. Sıra, proje kaydındaki son güncelleme tarihinden (ad seçilecek) hesaplanır.
-- Kartın tamamı detay sayfasına açılır. Karttaki **Oyna**, **İndir**, **Mağaza**, **Kaynak kodu** ve **Rehberi aç** eylemleri ayrı çalışır. Kart yapısı bağlantıları iç içe geçirmeden kurulur.
+- Kartın tamamı detay sayfasına açılır. Karttaki **Oyna**, **İndir**, **Mağaza** ve **Rehberi aç** eylemleri ayrı çalışır. Kart yapısı bağlantıları iç içe geçirmeden kurulur.
 - Kartlarda durum, platform ve teknoloji etiketleri görünür.
 - Kategori sayfasında tanıtım yazısı, proje listesi, ilgili başarılar ve ilgili blog yazıları bulunur.
 
@@ -106,12 +126,6 @@ Rehber içeriği şeritte tek toplam olarak görünür. Türe göre döküm Oyun
 - İlgili içerikte bağlı blog yazıları ve bütün bağlı başarılar gösterilir. Bugünkü sayfa bağlı başarılardan yalnızca **ödül** türünü gösteriyor. Blog–proje bağı şemaya eklenir.
 - Video eklenir. Uzun açıklama her proje için Türkçe ve İngilizce `.md` dosyalarına geçer.
 - Tarayıcı oyunları sayfaya gömülür. Oyun **Oyna** düğmesine basıldığında yüklenir ve tam ekran düğmesi sunar. Obakent şu anda `https://marcoladatema.com/obakent/` adresinde ayrı bir depodan yayında. Obakent’in proje kaydı ve detay sayfası gömme işiyle birlikte açılır.
-
-## Standart ihlalleri
-
-Yeniden tasarımda `../.claude/rules/web.md` kapsamındaki şu ihlaller giderilir.
-
-- `ProjelerBölümü.astro` ve `ProjeDetayı.astro` kategori rengini satır içi `style` ile veriyor. İlgili sayfa fazları renk uygulamasını web kuralına uygun hâle getirir.
 
 ---
 
