@@ -1,12 +1,27 @@
 ---
 import "../styles/genel.css";
+import "../styles/dünya.css";
 import "../styles/hata404.css";
-import { çeviriAl } from "../i18n/çeviriAraçları";
+import { çeviriAl, type Dil } from "../i18n/çeviriAraçları";
+import { bölümYolu } from "../i18n/adresHaritası";
+import { görselAl } from "../projeGörselleri";
 import TemaBaşlatıcı from "../components/TemaBaşlatıcı.astro";
 import YükleniyorAnimasyon from "../components/YükleniyorAnimasyon.astro";
 
-const tr = çeviriAl("tr");
-const en = çeviriAl("en");
+// Tek 404 dosyası iki dile de hizmet eder: iki metin de sayfadadır, betik okuyanın dilini açar.
+const diller = (["tr", "en"] satisfies Dil[]).map((dil) => {
+  const t = çeviriAl(dil);
+
+  return {
+    dil,
+    ...t.hata404,
+    bağlantılar: (["projeler", "iletişim"] as const).map((bölüm) => ({
+      ad: t.gezinti[bölüm],
+      yol: bölümYolu(dil, bölüm),
+    })),
+  };
+});
+const ay = görselAl("Sky", "ay");
 ---
 
 <!doctype html>
@@ -19,47 +34,40 @@ const en = çeviriAl("en");
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <TemaBaşlatıcı />
   </head>
-  <body>
+  <body data-dünya="gece">
     <YükleniyorAnimasyon />
-    <div
-      class="hata-sayfa"
-      data-tr-baslik={tr.hata404.başlık}
-      data-tr-aciklama={tr.hata404.açıklama}
-      data-tr-buton={tr.hata404.anaSayfaButon}
-      data-en-baslik={en.hata404.başlık}
-      data-en-aciklama={en.hata404.açıklama}
-      data-en-buton={en.hata404.anaSayfaButon}
-    >
-      <div class="hata-kod">404</div>
-      <i class="ti ti-map-search hata-ikon" aria-hidden="true"></i>
-      <h1 class="hata-başlık" id="hata-başlık">{tr.hata404.başlık}</h1>
-      <p class="hata-açıklama" id="hata-açıklama">{tr.hata404.açıklama}</p>
-      <a href="/tr/" class="hata-buton" id="hata-buton">
-        <i class="ti ti-home" aria-hidden="true"></i>
-        <span id="hata-buton-metin">{tr.hata404.anaSayfaButon}</span>
-      </a>
-    </div>
+    <main class="hata-sayfa">
+      <img src={ay.src} width={ay.width} height={ay.height} alt="" />
+      {
+        diller.map((metin) => (
+          <section lang={metin.dil} hidden={metin.dil !== "tr"}>
+            <h1>{metin.başlık}</h1>
+            <p>{metin.açıklama}</p>
+            <a href={`/${metin.dil}/`} class="sahne-düğmesi">
+              {metin.anaSayfaButon}
+            </a>
+            <nav>
+              {metin.bağlantılar.map((bağlantı) => (
+                <a href={bağlantı.yol} class="vurgulu-bağlantı">
+                  {bağlantı.ad}
+                </a>
+              ))}
+            </nav>
+          </section>
+        ))
+      }
+    </main>
   </body>
 </html>
 
 <script>
-  const sayfaVeri = document.querySelector<HTMLElement>(".hata-sayfa");
+  // Adresteki dil en güvenilir ipucudur; yoksa önceki seçim, o da yoksa tarayıcının dili.
+  const adresDili = location.pathname.match(/^\/(tr|en)(\/|$)/)?.[1];
+  const tarayıcıDili = navigator.language?.startsWith("tr") ? "tr" : "en";
+  const dil = adresDili ?? localStorage.getItem("dil") ?? tarayıcıDili;
 
-  function dilUygula(dil: "tr" | "en") {
-    document.documentElement.lang = dil;
-    localStorage.setItem("dil", dil);
-
-    const başlık = document.getElementById("hata-başlık");
-    const açıklama = document.getElementById("hata-açıklama");
-    const butonMetin = document.getElementById("hata-buton-metin");
-    const buton = document.getElementById("hata-buton") as HTMLAnchorElement;
-    if (başlık) başlık.textContent = sayfaVeri?.dataset[`${dil}Baslik`] ?? "";
-    if (açıklama) açıklama.textContent = sayfaVeri?.dataset[`${dil}Aciklama`] ?? "";
-    if (butonMetin) butonMetin.textContent = sayfaVeri?.dataset[`${dil}Buton`] ?? "";
-    if (buton) buton.href = dil === "tr" ? "/tr/" : "/en/";
-  }
-
-  const kaydedilmiş = localStorage.getItem("dil") as "tr" | "en" | null;
-  const tarayıcıDili: "tr" | "en" = navigator.language?.startsWith("tr") ? "tr" : "en";
-  dilUygula(kaydedilmiş ?? tarayıcıDili);
+  document.documentElement.lang = dil;
+  document.querySelectorAll<HTMLElement>(".hata-sayfa section").forEach((metin) => {
+    metin.hidden = metin.lang !== dil;
+  });
 </script>
